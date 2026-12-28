@@ -1,26 +1,26 @@
 tools/.cache_pdfs/
 tools/.cache_audio/
-*.pdf
-*.docx
-*.zip
-*.mp3
-*.wav
-*.m4a
-*.aac
-*.ogg
-*.wma
-*.flac
+*.[pP][dD][fF]
+*.[dD][oO][cC][xX]
+*.[zZ][iI][pP]
+*.[mM][pP]3
+*.[wW][aA][vV]
+*.[mM]4[aA]
+*.[aA][aA][cC]
+*.[oO][gG][gG]
+*.[wW][mM][aA]
+*.[fF][lL][aA][cC]
 
 !data/papers/
 !data/papers/**/
 !data/papers/**/*.pdf
 
-data/papers/**/*-standard.pdf
-data/papers/**/*-answer.pdf
-data/papers/**/*-explanation.pdf
-data/papers/**/*-analysis.pdf
-data/papers/**/*-doubt.pdf
-data/papers/**/*-cutoffs.pdf
+data/papers/**/*-standard.[pP][dD][fF]
+data/papers/**/*-answer.[pP][dD][fF]
+data/papers/**/*-explanation.[pP][dD][fF]
+data/papers/**/*-analysis.[pP][dD][fF]
+data/papers/**/*-doubt.[pP][dD][fF]
+data/papers/**/*-cutoffs.[pP][dD][fF]
 
 __pycache__/
 *.py[cod]

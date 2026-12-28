@@ -43,7 +43,7 @@ class RedlineGatesTest(unittest.TestCase):
         ]
         for rel in forbidden:
             proc = subprocess.run(
-                ["git", "check-ignore", "-q", rel],
+                ["git", "-c", "core.ignorecase=false", "check-ignore", "-q", rel],
                 cwd=REPO_ROOT,
                 check=False,
             )
@@ -56,7 +56,7 @@ class RedlineGatesTest(unittest.TestCase):
         ]
         for rel in allowed:
             proc = subprocess.run(
-                ["git", "check-ignore", "-q", rel],
+                ["git", "-c", "core.ignorecase=false", "check-ignore", "-q", rel],
                 cwd=REPO_ROOT,
                 check=False,
             )
