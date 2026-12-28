@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "subject": "social",
+  "year": 114,
+  "revision": 1,
+  "bands": [
+    {
+      "mark": "精熟 A++",
+      "minCorrect": 52,
+      "maxCorrect": 54
+    },
+    {
+      "mark": "精熟 A+",
+      "minCorrect": 51,
+      "maxCorrect": 51
+    },
+    {
+      "mark": "精熟 A",
+      "minCorrect": 48,
+      "maxCorrect": 50
+    },
+    {
+      "mark": "基礎 B++",
+      "minCorrect": 41,
+      "maxCorrect": 47
+    },
+    {
+      "mark": "基礎 B+",
+      "minCorrect": 35,
+      "maxCorrect": 40
+    },
+    {
+      "mark": "基礎 B",
+      "minCorrect": 21,
+      "maxCorrect": 34
+    },
+    {
+      "mark": "待加強 C",
+      "minCorrect": 0,
+      "maxCorrect": 20
+    }
+  ],
+  "provenance": {
+    "sourceUrl": "https://cap.rcpet.edu.tw/exam/114/114exam.html",
+    "retrievedAt": "2026-12-28",
+    "note": "表一（114年國中教育會考國文、社會與自然等級加標示與答對題數對照表）：社會科原始答對題數 0..54。"
+  }
+}

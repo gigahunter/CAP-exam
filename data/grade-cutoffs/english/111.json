@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "subject": "english",
+  "year": 111,
+  "revision": 1,
+  "bands": [
+    {
+      "mark": "精熟 A++",
+      "minCorrect": 9628,
+      "maxCorrect": 10000
+    },
+    {
+      "mark": "精熟 A+",
+      "minCorrect": 9347,
+      "maxCorrect": 9627
+    },
+    {
+      "mark": "精熟 A",
+      "minCorrect": 8884,
+      "maxCorrect": 9346
+    },
+    {
+      "mark": "基礎 B++",
+      "minCorrect": 8044,
+      "maxCorrect": 8883
+    },
+    {
+      "mark": "基礎 B+",
+      "minCorrect": 6915,
+      "maxCorrect": 8043
+    },
+    {
+      "mark": "基礎 B",
+      "minCorrect": 3843,
+      "maxCorrect": 6914
+    },
+    {
+      "mark": "待加強 C",
+      "minCorrect": 0,
+      "maxCorrect": 3842
+    }
+  ],
+  "subLevels": [
+    {
+      "mark": "基礎",
+      "minCorrect": 13,
+      "maxCorrect": 21
+    },
+    {
+      "mark": "待加強",
+      "minCorrect": 0,
+      "maxCorrect": 12
+    }
+  ],
+  "provenance": {
+    "sourceUrl": "https://cap.rcpet.edu.tw/exam/111/111exam.html",
+    "retrievedAt": "2026-12-28",
+    "note": "表二備註 1、2（111年國中教育會考英語科等級加標示與加權分數對照表）：官方表採 0.00–100.00 加權分數（四捨五入至小數點後 2 位）；本檔主 bands 以 ×100 整數（0..10000, unit=weighted_score_x100）儲存以相容 GradeCutoffBand 整數連續區間契約；subLevels 為英語（聽力）原始答對題數 0..21（兩級：基礎／待加強）。"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "subject": "social",
+  "generation": "108",
+  "appliesToYears": [111, 112, 113, 114, 115],
+  "provenance": {
+    "sourceUrl": "https://www.naer.edu.tw/upload/1/16/doc/819/%E5%8D%81%E4%BA%8C%E5%B9%B4%E5%9C%8B%E6%B0%91%E5%9F%BA%E6%9C%AC%E6%95%99%E8%82%B2%E8%AA%B2%E7%A8%8B%E7%B6%B1%E8%A6%81%E5%9C%8B%E6%B0%91%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%9A%A8%E6%99%AE%E9%80%9A%E5%9E%8B%E9%AB%98%E7%B4%9A%E4%B8%AD%E7%AD%89%E5%AD%B8%E6%A0%A1-%E7%A4%BE%E6%9C%83%E9%A0%98%E5%9F%9F.pdf",
+    "retrievedAt": "2026-12-28",
+    "note": "依 108 課綱社會領域第四學習階段學習重點（歷史、地理、公民與社會）自寫精要重點。"
+  },
+  "chapters": [
+    {
+      "id": "social:history-taiwan",
+      "subject": "social",
+      "subSubject": "歷史",
+      "title": "臺灣史",
+      "sortOrder": 1,
+      "summaryMd": "涵蓋史前與原住民族、大航海時代、清帝國、日本帝國至戰後當代臺灣之政治、經濟與社會變遷。",
+      "knowledgePoints": [
+        {
+          "id": "social:history-taiwan:early-qing",
+          "chapterId": "social:history-taiwan",
+          "subject": "social",
+          "title": "早期臺灣與清帝國時期",
+          "sortOrder": 1,
+          "tcteCodes": ["歷Ba-Ⅳ-1", "歷Bb-Ⅳ-1", "歷Ca-Ⅳ-1", "歷Cb-Ⅳ-2"],
+          "contentMd": "比較史前文化層序、荷西與鄭氏貿易網絡，以及清領前期消極治臺到後期開港通商後的經濟重心北移。"
+        },
+        {
+          "id": "social:history-taiwan:japan-modern",
+          "chapterId": "social:history-taiwan",
+          "subject": "social",
+          "title": "日治時期與當代臺灣",
+          "sortOrder": 2,
+          "tcteCodes": ["歷Ea-Ⅳ-1", "歷Eb-Ⅳ-1", "歷Fa-Ⅳ-1", "歷Fb-Ⅳ-1"],
+          "contentMd": "掌握日治時期統治階段與基礎建設、戰後政治民主化與經濟轉型（土地改革、加工出口區到高科技產業）。"
+        }
+      ]
+    },
+    {
+      "id": "social:history-china-world",
+      "subject": "social",
+      "subSubject": "歷史",
+      "title": "東亞史與世界史",
+      "sortOrder": 2,
+      "summaryMd": "整合中國／東亞長時段變遷與世界古代文明、近代變革及當代國際局勢。",
+      "knowledgePoints": [
+        {
+          "id": "social:history-china-world:east-asia",
+          "chapterId": "social:history-china-world",
+          "subject": "social",
+          "title": "東亞政治社會變遷與近代轉型",
+          "sortOrder": 1,
+          "tcteCodes": ["歷Ha-Ⅳ-1", "歷Hb-Ⅳ-2", "歷Ia-Ⅳ-1", "歷Ib-Ⅳ-2", "歷Ka-Ⅳ-1"],
+          "contentMd": "連結朝代制度演變、絲路與海上貿易交流，以及晚清自強運動、維新變法到民國初年的現代化挑戰。"
+        },
+        {
+          "id": "social:history-china-world:world",
+          "chapterId": "social:history-china-world",
+          "subject": "social",
+          "title": "世界文明、近代革命與國際秩序",
+          "sortOrder": 2,
+          "tcteCodes": ["歷Na-Ⅳ-1", "歷Nb-Ⅳ-1", "歷Oa-Ⅳ-1", "歷Qa-Ⅳ-1", "歷Qc-Ⅳ-1"],
+          "contentMd": "掌握古文明特色、文藝復興與啟蒙運動、工業革命、兩次世界大戰與冷戰時期的國際關係演變。"
+        }
+      ]
+    },
+    {
+      "id": "social:geography-taiwan-east-asia",
+      "subject": "social",
+      "subSubject": "地理",
+      "title": "地理技能、臺灣與區域地理",
+      "sortOrder": 3,
+      "summaryMd": "掌握地圖判讀、地形與氣候成因、人口聚落產業分布，以及臺灣與全球各區域地理特徵。",
+      "knowledgePoints": [
+        {
+          "id": "social:geography-taiwan-east-asia:skills-taiwan",
+          "chapterId": "social:geography-taiwan-east-asia",
+          "subject": "social",
+          "title": "地理工具與臺灣自然人文環境",
+          "sortOrder": 1,
+          "tcteCodes": ["地Aa-Ⅳ-1", "地Ab-Ⅳ-1", "地Ac-Ⅳ-1", "地Ad-Ⅳ-1", "地Ae-Ⅳ-1"],
+          "contentMd": "熟練經緯度時區、等高線地形圖與氣候圖判讀；連結臺灣板塊地形、季風降水、河川特性與人口產業空間分布。"
+        },
+        {
+          "id": "social:geography-taiwan-east-asia:regions-world",
+          "chapterId": "social:geography-taiwan-east-asia",
+          "subject": "social",
+          "title": "亞洲與世界各區域特色",
+          "sortOrder": 2,
+          "tcteCodes": ["地Ba-Ⅳ-1", "地Bb-Ⅳ-1", "地Bc-Ⅳ-1", "地Be-Ⅳ-1", "地Ca-Ⅳ-1"],
+          "contentMd": "依緯度、海陸位置、季風與洋流分析中國、東南亞、歐洲、美洲與非洲的氣候植被與經濟活動差異。"
+        }
+      ]
+    },
+    {
+      "id": "social:civics-politics-law",
+      "subject": "social",
+      "subSubject": "公民與社會",
+      "title": "社會文化、政治制度與法律",
+      "sortOrder": 4,
+      "summaryMd": "涵蓋自我與家庭、多元文化與公民參與、民主憲政體制與五院職權、基本人權及民刑行政法基礎。",
+      "knowledgePoints": [
+        {
+          "id": "social:civics-politics-law:society-politics",
+          "chapterId": "social:civics-politics-law",
+          "subject": "social",
+          "title": "民主政治、政府體制與公民參與",
+          "sortOrder": 1,
+          "tcteCodes": ["公Aa-Ⅳ-1", "公Ba-Ⅳ-1", "公Bc-Ⅳ-1", "公Be-Ⅳ-1", "公Bf-Ⅳ-1"],
+          "contentMd": "理解權力分立與制衡、地方自治權責、政黨與選舉制度、公投與公民團體如何影響公共政策。"
+        },
+        {
+          "id": "social:civics-politics-law:law-rights",
+          "chapterId": "social:civics-politics-law",
+          "subject": "social",
+          "title": "憲法基本權與生活法律",
+          "sortOrder": 2,
+          "tcteCodes": ["公Bg-Ⅳ-1", "公Bh-Ⅳ-1", "公Bi-Ⅳ-1", "公Bj-Ⅳ-1", "公Bk-Ⅳ-1"],
+          "contentMd": "區分民事、刑事與行政責任及救濟途徑（調解、和解、訴願、訴訟），掌握少年事件處理與權利保障原則。"
+        }
+      ]
+    },
+    {
+      "id": "social:civics-economics",
+      "subject": "social",
+      "subSubject": "公民與社會",
+      "title": "經濟學與全球化",
+      "sortOrder": 5,
+      "summaryMd": "涵蓋資源稀少性、機會成本、比較利益、市場供需價格機能、貨幣金融及全球經濟議題。",
+      "knowledgePoints": [
+        {
+          "id": "social:civics-economics:choices-markets",
+          "chapterId": "social:civics-economics",
+          "subject": "social",
+          "title": "選擇、機會成本與市場供需",
+          "sortOrder": 1,
+          "tcteCodes": ["公Bl-Ⅳ-1", "公Bm-Ⅳ-1", "公Bn-Ⅳ-1", "公Bp-Ⅳ-1", "公Cf-Ⅳ-1"],
+          "contentMd": "比較會計成本與機會成本（含外顯與隱藏成本），正確判讀供需曲線移動與價格變動、匯率升貶對進出口之影響。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "subject": "nature",
+  "generation": "108",
+  "appliesToYears": [111, 112, 113, 114, 115],
+  "provenance": {
+    "sourceUrl": "https://www.naer.edu.tw/upload/1/16/doc/820/%E5%8D%81%E4%BA%8C%E5%B9%B4%E5%9C%8B%E6%B0%91%E5%9F%BA%E6%9C%AC%E6%95%99%E8%82%B2%E8%AA%B2%E7%A8%8B%E7%B6%B1%E8%A6%81%E5%9C%8B%E6%B0%91%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%9A%A8%E6%99%AE%E9%80%9A%E5%9E%8B%E9%AB%98%E7%B4%9A%E4%B8%AD%E7%AD%89%E5%AD%B8%E6%A0%A1-%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%B8%E9%A0%98%E5%9F%9F.pdf",
+    "retrievedAt": "2026-12-28",
+    "note": "依 108 課綱自然科學領域第四學習階段學習重點（生物、理化、地球科學）自寫精要重點。"
+  },
+  "chapters": [
+    {
+      "id": "nature:biology",
+      "subject": "nature",
+      "subSubject": "生物",
+      "title": "細胞、生理、遺傳與生態",
+      "sortOrder": 1,
+      "summaryMd": "涵蓋細胞構造與物質進出、營養運輸與協調恆定、細胞分裂與遺傳規律、演化分類及生態系能量流轉。",
+      "knowledgePoints": [
+        {
+          "id": "nature:biology:cells-physiology",
+          "chapterId": "nature:biology",
+          "subject": "nature",
+          "title": "細胞代謝與動植物生理",
+          "sortOrder": 1,
+          "tcteCodes": ["Da-Ⅳ-1", "Db-Ⅳ-1", "Bc-Ⅳ-1", "Bc-Ⅳ-3", "Dc-Ⅳ-1"],
+          "contentMd": "區分原核／真核與動植物細胞構造；比較光合作用與呼吸作用之反應物與能量轉換，掌握血液循環、神經與內分泌協調。"
+        },
+        {
+          "id": "nature:biology:genetics-ecology",
+          "chapterId": "nature:biology",
+          "subject": "nature",
+          "title": "遺傳、演化與生態環境",
+          "sortOrder": 2,
+          "tcteCodes": ["Bd-Ⅳ-1", "Bd-Ⅳ-3", "Ga-Ⅳ-1", "Ga-Ⅳ-3", "Gc-Ⅳ-1", "La-Ⅳ-1"],
+          "contentMd": "理解有絲分裂與減數分裂差異、孟德爾遺傳法則與基因型機率，以及食物網、生物累積與碳循環平衡。"
+        }
+      ]
+    },
+    {
+      "id": "nature:chemistry",
+      "subject": "nature",
+      "subSubject": "理化",
+      "title": "物質組成、化學反應與有機物",
+      "sortOrder": 2,
+      "summaryMd": "涵蓋原子與週期表、混合物分離、溶液濃度、化學反應計量、反應速率與平衡、酸鹼鹽、氧化還原及有機化合物。",
+      "knowledgePoints": [
+        {
+          "id": "nature:chemistry:matter-solutions",
+          "chapterId": "nature:chemistry",
+          "subject": "nature",
+          "title": "原子結構、物質分類與水溶液",
+          "sortOrder": 1,
+          "tcteCodes": ["Aa-Ⅳ-1", "Aa-Ⅳ-5", "Ab-Ⅳ-3", "Ca-Ⅳ-1", "Cb-Ⅳ-1"],
+          "contentMd": "掌握元素與化合物區別、密度與溶解度概念，以及結晶、過濾與色層分析等分離原理。"
+        },
+        {
+          "id": "nature:chemistry:reactions-acid-redox",
+          "chapterId": "nature:chemistry",
+          "subject": "nature",
+          "title": "化學計量、酸鹼、氧化還原與有機物",
+          "sortOrder": 2,
+          "tcteCodes": ["Ja-Ⅳ-1", "Jb-Ⅳ-1", "Jc-Ⅳ-1", "Jd-Ⅳ-1", "Je-Ⅳ-1"],
+          "contentMd": "利用莫耳數平衡反應方程式，判斷勒沙特列原理移動方向、pH 值與酸鹼中和、活性序列及常見有機官能基。"
+        }
+      ]
+    },
+    {
+      "id": "nature:physics-mechanics-energy",
+      "subject": "nature",
+      "subSubject": "理化",
+      "title": "熱、波動、力學與能量",
+      "sortOrder": 3,
+      "summaryMd": "涵蓋溫度比熱與熱傳播、聲波與光學成像、牛頓運動定律、壓力浮力、功與力學能守恆及簡單機械。",
+      "knowledgePoints": [
+        {
+          "id": "nature:physics-mechanics-energy:heat-wave-optics",
+          "chapterId": "nature:physics-mechanics-energy",
+          "subject": "nature",
+          "title": "熱量、波動與光學",
+          "sortOrder": 1,
+          "tcteCodes": ["Bb-Ⅳ-1", "Bb-Ⅳ-3", "Ka-Ⅳ-1", "Ka-Ⅳ-5", "Ka-Ⅳ-8"],
+          "contentMd": "計算 \\(H = m s \\Delta T\\) 與熱平衡，理解聲波頻率／振幅／波速關係，以及平面鏡反射、透鏡折射成像規律。"
+        },
+        {
+          "id": "nature:physics-mechanics-energy:motion-forces-work",
+          "chapterId": "nature:physics-mechanics-energy",
+          "subject": "nature",
+          "title": "直線運動、力學、浮力與能量守恆",
+          "sortOrder": 2,
+          "tcteCodes": ["Ba-Ⅳ-5", "Ba-Ⅳ-7", "Eb-Ⅳ-1", "Eb-Ⅳ-6", "Kb-Ⅳ-1", "Kb-Ⅳ-2"],
+          "contentMd": "從 \\(v-t\\) 圖求加速度與位移，應用 \\(F = ma\\)、作用力與反作用力、帕斯卡與阿基米德浮力原理及槓桿平衡。"
+        }
+      ]
+    },
+    {
+      "id": "nature:physics-electromagnetism",
+      "subject": "nature",
+      "subSubject": "理化",
+      "title": "靜電、電路與電磁作用",
+      "sortOrder": 4,
+      "summaryMd": "涵蓋摩擦起電、歐姆定律、串並聯電路、電功率、電流磁效應、磁力與電磁感應。",
+      "knowledgePoints": [
+        {
+          "id": "nature:physics-electromagnetism:circuits-induction",
+          "chapterId": "nature:physics-electromagnetism",
+          "subject": "nature",
+          "title": "直流電路、電功率與電磁感應",
+          "sortOrder": 1,
+          "tcteCodes": ["Kc-Ⅳ-1", "Kc-Ⅳ-4", "Kc-Ⅳ-6", "Ba-Ⅳ-4", "Eb-Ⅳ-10"],
+          "contentMd": "熟練 \\(V = IR\\)、\\(P = IV\\) 與串並聯分壓分流；判斷載流導線周圍磁場方向（右手定則）與冷次定律感應電流方向。"
+        }
+      ]
+    },
+    {
+      "id": "nature:earth-science",
+      "subject": "nature",
+      "subSubject": "地球科學",
+      "title": "地質、大氣、海洋與天文",
+      "sortOrder": 5,
+      "summaryMd": "涵蓋板塊運動與地層事件先後、氣象鋒面與颱風、晝夜四季、月相日月食及星體運動。",
+      "knowledgePoints": [
+        {
+          "id": "nature:earth-science:geology-weather",
+          "chapterId": "nature:earth-science",
+          "subject": "nature",
+          "title": "地質作用、板塊與大氣氣象",
+          "sortOrder": 1,
+          "tcteCodes": ["Ea-Ⅳ-1", "Mc-Ⅳ-1", "Mc-Ⅳ-4", "Md-Ⅳ-1", "Md-Ⅳ-3"],
+          "contentMd": "依沉積、侵蝕、斷層、岩脈入侵判斷地質事件先後；判讀等壓線天氣圖、氣團與高低氣壓環流對臺灣天氣的影響。"
+        },
+        {
+          "id": "nature:earth-science:astronomy",
+          "chapterId": "nature:earth-science",
+          "subject": "nature",
+          "title": "日月地系統與天文觀測",
+          "sortOrder": 2,
+          "tcteCodes": ["Ma-Ⅳ-1", "Mb-Ⅳ-1", "Me-Ⅳ-1", "Me-Ⅳ-4"],
+          "contentMd": "理解地球自轉與公轉造成晝夜長短及四季變化，辨識月相變化周期、日月食成因與潮汐規律。"
+        }
+      ]
+    },
+    {
+      "id": "nature:inquiry-practice",
+      "subject": "nature",
+      "subSubject": "探究與實作",
+      "title": "科學探究與實驗判讀",
+      "sortOrder": 6,
+      "summaryMd": "對應會考高比例實驗素養題：變因控制、數據表格分析、誤差判斷與結論合理性評估。",
+      "knowledgePoints": [
+        {
+          "id": "nature:inquiry-practice:variables-evidence",
+          "chapterId": "nature:inquiry-practice",
+          "subject": "nature",
+          "title": "變因設計、圖表判讀與論證",
+          "sortOrder": 1,
+          "tcteCodes": ["po-Ⅳ-1", "pe-Ⅳ-1", "pe-Ⅳ-2", "pa-Ⅳ-1", "pa-Ⅳ-2", "pc-Ⅳ-1", "ah-Ⅳ-1"],
+          "contentMd": "區分操縱變因、控制變因與應變變因；閱讀實驗數據時確認是否達平衡、重複試驗平均值及證據是否足以支持推論。"
+        }
+      ]
+    }
+  ]
+}

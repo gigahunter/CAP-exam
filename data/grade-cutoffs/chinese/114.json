@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "subject": "chinese",
+  "year": 114,
+  "revision": 1,
+  "bands": [
+    {
+      "mark": "精熟 A++",
+      "minCorrect": 40,
+      "maxCorrect": 42
+    },
+    {
+      "mark": "精熟 A+",
+      "minCorrect": 38,
+      "maxCorrect": 39
+    },
+    {
+      "mark": "精熟 A",
+      "minCorrect": 36,
+      "maxCorrect": 37
+    },
+    {
+      "mark": "基礎 B++",
+      "minCorrect": 32,
+      "maxCorrect": 35
+    },
+    {
+      "mark": "基礎 B+",
+      "minCorrect": 28,
+      "maxCorrect": 31
+    },
+    {
+      "mark": "基礎 B",
+      "minCorrect": 18,
+      "maxCorrect": 27
+    },
+    {
+      "mark": "待加強 C",
+      "minCorrect": 0,
+      "maxCorrect": 17
+    }
+  ],
+  "provenance": {
+    "sourceUrl": "https://cap.rcpet.edu.tw/exam/114/114exam.html",
+    "retrievedAt": "2026-12-28",
+    "note": "表一（114年國中教育會考國文、社會與自然等級加標示與答對題數對照表）：國文科原始答對題數 0..42。"
+  }
+}

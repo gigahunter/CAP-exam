@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "subject": "nature",
+  "year": 112,
+  "revision": 1,
+  "bands": [
+    {
+      "mark": "精熟 A++",
+      "minCorrect": 48,
+      "maxCorrect": 50
+    },
+    {
+      "mark": "精熟 A+",
+      "minCorrect": 47,
+      "maxCorrect": 47
+    },
+    {
+      "mark": "精熟 A",
+      "minCorrect": 44,
+      "maxCorrect": 46
+    },
+    {
+      "mark": "基礎 B++",
+      "minCorrect": 37,
+      "maxCorrect": 43
+    },
+    {
+      "mark": "基礎 B+",
+      "minCorrect": 30,
+      "maxCorrect": 36
+    },
+    {
+      "mark": "基礎 B",
+      "minCorrect": 19,
+      "maxCorrect": 29
+    },
+    {
+      "mark": "待加強 C",
+      "minCorrect": 0,
+      "maxCorrect": 18
+    }
+  ],
+  "provenance": {
+    "sourceUrl": "https://cap.rcpet.edu.tw/exam/112/112exam.html",
+    "retrievedAt": "2026-12-28",
+    "note": "表一（112年國中教育會考國文、社會與自然等級加標示與答對題數對照表）：自然科原始答對題數 0..50。"
+  }
+}

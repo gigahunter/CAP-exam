@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "docType": "index",
+  "subject": "english",
+  "noticeText": "本檔記錄歷屆國中教育會考英語科聽力測驗官方音檔可用性盤點結果；官方音檔屬錄音著作，不入本公開內容倉與 Release bundle。109 年因 COVID-19 防疫暫停施測英語聽力，hasOfficialAudio 標記為 null（fail-closed 例外）。",
+  "years": [
+    109,
+    111,
+    112,
+    113,
+    114,
+    115
+  ],
+  "provenance": {
+    "sourceUrl": "https://cap.rcpet.edu.tw/examination.html",
+    "retrievedAt": "2026-12-28",
+    "note": "逐年盤點臺師大心測中心歷屆試題年度頁；音檔僅盤點可用性，不入倉。"
+  },
+  "availability": [
+    {
+      "year": 109,
+      "hasOfficialAudio": null,
+      "officialSourceUrl": "https://cap.rcpet.edu.tw/exam/109/109exam.html",
+      "retrievedAt": "2026-12-28",
+      "note": "COVID-19 防疫暫停施測英語聽力（官網年度頁無聽力連結，fail-closed 例外）。"
+    },
+    {
+      "year": 111,
+      "hasOfficialAudio": true,
+      "officialSourceUrl": "https://cap.rcpet.edu.tw/exam/111/111exam.html",
+      "retrievedAt": "2026-12-28",
+      "note": "官方提供 111P_Listening.zip（含題本 PDF 與音檔，僅盤點不入倉）。"
+    },
+    {
+      "year": 112,
+      "hasOfficialAudio": true,
+      "officialSourceUrl": "https://cap.rcpet.edu.tw/exam/112/112exam.html",
+      "retrievedAt": "2026-12-28",
+      "note": "官方提供 112P_Listening.zip（含題本 PDF 與音檔，僅盤點不入倉）。"
+    },
+    {
+      "year": 113,
+      "hasOfficialAudio": true,
+      "officialSourceUrl": "https://cap.rcpet.edu.tw/exam/113/113exam.html",
+      "retrievedAt": "2026-12-28",
+      "note": "官方提供 113_Listening.zip（Google Drive 大檔下載會觸發病毒掃描警示頁，建檔切檔時需以 confirm=t 確認內容後定案，僅盤點不入倉）。"
+    },
+    {
+      "year": 114,
+      "hasOfficialAudio": true,
+      "officialSourceUrl": "https://cap.rcpet.edu.tw/exam/114/114exam.html",
+      "retrievedAt": "2026-12-28",
+      "note": "官方提供 114P_Listening.zip（含題本 PDF 與音檔，僅盤點不入倉）。"
+    },
+    {
+      "year": 115,
+      "hasOfficialAudio": true,
+      "officialSourceUrl": "https://cap.rcpet.edu.tw/exam/115/115exam.html",
+      "retrievedAt": "2026-12-28",
+      "note": "官方提供 115P_Listening.zip（含題本 PDF 與音檔，僅盤點不入倉）。"
+    }
+  ]
+}

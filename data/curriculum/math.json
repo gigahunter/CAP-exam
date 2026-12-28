@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "subject": "math",
+  "generation": "108",
+  "appliesToYears": [111, 112, 113, 114, 115],
+  "provenance": {
+    "sourceUrl": "https://www.naer.edu.tw/upload/1/16/doc/815/%E5%8D%81%E4%BA%8C%E5%B9%B4%E5%9C%8B%E6%B0%91%E5%9F%BA%E6%9C%AC%E6%95%99%E8%82%B2%E8%AA%B2%E7%A8%8B%E7%B6%B1%E8%A6%81%E5%9C%8B%E6%B0%91%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%9A%A8%E6%99%AE%E9%80%9A%E5%9E%8B%E9%AB%98%E7%B4%9A%E4%B8%AD%E7%AD%89%E5%AD%B8%E6%A0%A1-%E6%95%B8%E5%AD%B8%E9%A0%98%E5%9F%9F.pdf",
+    "retrievedAt": "2026-12-28",
+    "note": "依 108 課綱數學領域第四學習階段學習表現與 7–9 年級學習內容自寫精要重點。"
+  },
+  "chapters": [
+    {
+      "id": "math:number-quantity",
+      "subject": "math",
+      "subSubject": "數與量",
+      "title": "整數、分數、根式與數列級數",
+      "sortOrder": 1,
+      "summaryMd": "涵蓋負數與數線運算、因數倍數、指數律與科學記號、比例式、二次方根及等差／等比數列與級數。",
+      "knowledgePoints": [
+        {
+          "id": "math:number-quantity:integers-ratios",
+          "chapterId": "math:number-quantity",
+          "subject": "math",
+          "title": "負數、因倍數、指數律與比例",
+          "sortOrder": 1,
+          "tcteCodes": ["n-IV-1", "n-IV-2", "n-IV-3", "n-IV-4", "N-7-1", "N-7-4", "N-7-9"],
+          "contentMd": "熟練正負數四則運算、標準分解式求 \\(\\gcd\\) 與 \\(\\mathrm{lcm}\\)、科學記號大小比較，以及正反比與連比應用題。"
+        },
+        {
+          "id": "math:number-quantity:roots-sequences",
+          "chapterId": "math:number-quantity",
+          "subject": "math",
+          "title": "二次方根與數列級數",
+          "sortOrder": 2,
+          "tcteCodes": ["n-IV-5", "n-IV-7", "n-IV-8", "N-8-1", "N-8-3", "N-8-6"],
+          "contentMd": "掌握根式化簡、有理化分母及區間估算；熟記等差數列 \\(a_n = a_1 + (n-1)d\\)、等差級數求和與等比數列規律。"
+        }
+      ]
+    },
+    {
+      "id": "math:algebra-functions",
+      "subject": "math",
+      "subSubject": "代數與函數",
+      "title": "方程式、不等式、多項式與函數",
+      "sortOrder": 2,
+      "summaryMd": "從一元一次、二元一次聯立與一元一次不等式，延伸至多項式、因式分解、一元二次方程式及線型／二次函數圖形。",
+      "knowledgePoints": [
+        {
+          "id": "math:algebra-functions:linear-inequalities",
+          "chapterId": "math:algebra-functions",
+          "subject": "math",
+          "title": "一次方程式、聯立方程組與不等式",
+          "sortOrder": 1,
+          "tcteCodes": ["a-IV-1", "a-IV-2", "a-IV-3", "a-IV-4", "A-7-2", "A-7-4", "A-7-8"],
+          "contentMd": "依題意設未知數列式，求解後務必回代檢查生活情境合理性（如整數解、範圍限制與不等號乘除負數變號）。"
+        },
+        {
+          "id": "math:algebra-functions:polynomials-quadratics",
+          "chapterId": "math:algebra-functions",
+          "subject": "math",
+          "title": "乘法公式、因式分解與一元二次方程式",
+          "sortOrder": 2,
+          "tcteCodes": ["a-IV-5", "a-IV-6", "A-8-1", "A-8-4", "A-8-7"],
+          "contentMd": "靈活運用乘法公式、十字交乘與配方法；理解判別式 \\(b^2 - 4ac\\) 判斷實數解個數。"
+        },
+        {
+          "id": "math:algebra-functions:functions-graphs",
+          "chapterId": "math:algebra-functions",
+          "subject": "math",
+          "title": "坐標平面、線型函數與二次函數",
+          "sortOrder": 3,
+          "tcteCodes": ["f-IV-1", "f-IV-2", "f-IV-3", "g-IV-1", "F-8-1", "F-9-1", "F-9-2"],
+          "contentMd": "掌握直線斜率與交點求法，以及二次函數配成頂點式 \\(y = a(x-h)^2 + k\\) 後的開口方向、對稱軸與極值。"
+        }
+      ]
+    },
+    {
+      "id": "math:geometry",
+      "subject": "math",
+      "subSubject": "空間與形狀",
+      "title": "平面幾何、相似、圓與立體圖形",
+      "sortOrder": 3,
+      "summaryMd": "涵蓋角與平行線、三角形全等與邊角性質、畢氏定理、相似三角形、圓的角與線段性質、三角形三心及常見柱錐體積表面積。",
+      "knowledgePoints": [
+        {
+          "id": "math:geometry:triangles-parallel",
+          "chapterId": "math:geometry",
+          "subject": "math",
+          "title": "平行線、三角形全等與畢氏定理",
+          "sortOrder": 1,
+          "tcteCodes": ["s-IV-2", "s-IV-3", "s-IV-7", "s-IV-9", "S-8-3", "S-8-6", "S-8-9"],
+          "contentMd": "熟練 SSS/SAS/ASA/AAS/RHS 全等判別、內外角與平行線截角性質，並以畢氏定理結合坐標距離公式解題。"
+        },
+        {
+          "id": "math:geometry:similarity-circles",
+          "chapterId": "math:geometry",
+          "subject": "math",
+          "title": "相似形、圓與三角形三心",
+          "sortOrder": 2,
+          "tcteCodes": ["s-IV-6", "s-IV-11", "s-IV-12", "s-IV-14", "S-9-1", "S-9-5", "S-9-8", "S-9-11"],
+          "contentMd": "掌握平行線截比例線段、面積比等於邊長平方比；圓心角與圓周角關係、切線性質，以及外心、內心與重心幾何意義。"
+        },
+        {
+          "id": "math:geometry:solids",
+          "chapterId": "math:geometry",
+          "subject": "math",
+          "title": "立體幾何與三視圖",
+          "sortOrder": 3,
+          "tcteCodes": ["s-IV-15", "s-IV-16", "S-7-2", "S-9-12", "S-9-13"],
+          "contentMd": "正確判讀柱體與錐體的展開圖、表面積與體積計算，以及三視圖與空間線面位置關係。"
+        }
+      ]
+    },
+    {
+      "id": "math:data-probability",
+      "subject": "math",
+      "subSubject": "資料與不確定性",
+      "title": "統計圖表、百分位數與機率",
+      "sortOrder": 4,
+      "summaryMd": "判讀直方圖、折線圖、盒狀圖與累積相對次數，計算集中與離散趨勢指標並處理基本機率情境。",
+      "knowledgePoints": [
+        {
+          "id": "math:data-probability:statistics",
+          "chapterId": "math:data-probability",
+          "subject": "math",
+          "title": "統計量、盒狀圖與百分位數",
+          "sortOrder": 1,
+          "tcteCodes": ["d-IV-1", "D-7-1", "D-8-1", "D-9-1", "D-9-2"],
+          "contentMd": "區分平均數、中位數與眾數的適用情境，掌握四分位數、全距與四分位距的盒狀圖解讀。"
+        },
+        {
+          "id": "math:data-probability:probability",
+          "chapterId": "math:data-probability",
+          "subject": "math",
+          "title": "古典機率與樹狀圖",
+          "sortOrder": 2,
+          "tcteCodes": ["d-IV-2", "D-9-3"],
+          "contentMd": "透過有系統列舉樣本空間與樹狀圖避免重複或遺漏，確認各基本事件是否等可能。"
+        }
+      ]
+    },
+    {
+      "id": "math:non-choice",
+      "subject": "math",
+      "subSubject": "非選擇題",
+      "title": "數學非選擇題：策略與表達",
+      "sortOrder": 5,
+      "summaryMd": "對應會考數學非選 0–3 級分評分規準（擬定策略、表達過程），訓練完整列式、說明理由與檢查邊界條件。",
+      "knowledgePoints": [
+        {
+          "id": "math:non-choice:modeling-proof",
+          "chapterId": "math:non-choice",
+          "subject": "math",
+          "title": "情境建模、推理說明與完整作答",
+          "sortOrder": 1,
+          "tcteCodes": ["s-IV-4", "a-IV-3", "n-IV-4", "N-9-1"],
+          "contentMd": "非選題不僅看最終數值，須清楚寫出假設、關鍵推導步驟、幾何依據或反例驗證，並於結尾明確回答題目所問。"
+        }
+      ]
+    }
+  ]
+}

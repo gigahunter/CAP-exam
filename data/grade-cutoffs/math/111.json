@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "subject": "math",
+  "year": 111,
+  "revision": 1,
+  "bands": [
+    {
+      "mark": "精熟 A++",
+      "minCorrect": 9660,
+      "maxCorrect": 10000
+    },
+    {
+      "mark": "精熟 A+",
+      "minCorrect": 8980,
+      "maxCorrect": 9659
+    },
+    {
+      "mark": "精熟 A",
+      "minCorrect": 8050,
+      "maxCorrect": 8979
+    },
+    {
+      "mark": "基礎 B++",
+      "minCorrect": 7050,
+      "maxCorrect": 8049
+    },
+    {
+      "mark": "基礎 B+",
+      "minCorrect": 6100,
+      "maxCorrect": 7049
+    },
+    {
+      "mark": "基礎 B",
+      "minCorrect": 3970,
+      "maxCorrect": 6099
+    },
+    {
+      "mark": "待加強 C",
+      "minCorrect": 0,
+      "maxCorrect": 3969
+    }
+  ],
+  "provenance": {
+    "sourceUrl": "https://cap.rcpet.edu.tw/exam/111/111exam.html",
+    "retrievedAt": "2026-12-28",
+    "note": "表三備註 1（111年國中教育會考數學科等級加標示與加權分數對照表）：官方表採 0.00–100.00 加權分數（四捨五入至小數點後 2 位）；本檔主 bands 以 ×100 整數（0..10000, unit=weighted_score_x100）儲存以相容 GradeCutoffBand 整數連續區間契約。"
+  }
+}

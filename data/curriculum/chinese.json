@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "subject": "chinese",
+  "generation": "108",
+  "appliesToYears": [111, 112, 113, 114, 115],
+  "provenance": {
+    "sourceUrl": "https://www.naer.edu.tw/upload/1/16/doc/806/%E5%8D%81%E4%BA%8C%E5%B9%B4%E5%9C%8B%E6%B0%91%E5%9F%BA%E6%9C%AC%E6%95%99%E8%82%B2%E8%AA%B2%E7%A8%8B%E7%B6%B1%E8%A6%81%E5%9C%8B%E6%B0%91%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%9A%A8%E6%99%AE%E9%80%9A%E5%9E%8B%E9%AB%98%E7%B4%9A%E4%B8%AD%E7%AD%89%E5%AD%B8%E6%A0%A1%28%E8%AA%9E%E6%96%87%E9%A0%98%E5%9F%9F%E2%94%80%E5%9C%8B%E8%AA%9E%E6%96%87%29.pdf",
+    "retrievedAt": "2026-12-28",
+    "note": "依 108 課綱語文領域—國語文第四學習階段學習表現與學習內容自寫精要重點。"
+  },
+  "chapters": [
+    {
+      "id": "chinese:characters-words",
+      "subject": "chinese",
+      "subSubject": "語文知識",
+      "title": "字形、字音、字義與詞語",
+      "sortOrder": 1,
+      "summaryMd": "涵蓋國中會考高頻字音辨正、形近字與同音異字辨析、六書造字原則、一字多義、成語運用及詞性判斷。",
+      "knowledgePoints": [
+        {
+          "id": "chinese:characters-words:forms-sounds",
+          "chapterId": "chinese:characters-words",
+          "subject": "chinese",
+          "title": "字形、字音辨正與造字原則",
+          "sortOrder": 1,
+          "tcteCodes": ["4-Ⅳ-1", "4-Ⅳ-2", "Ab-Ⅳ-1", "Ab-Ⅳ-2", "Ab-Ⅳ-3"],
+          "contentMd": "會考字形字音題著重生活高頻易錯字與破音字：須依語境判讀讀音，並善用形聲字形符、聲符區分形近字與同音字。"
+        },
+        {
+          "id": "chinese:characters-words:meanings-idioms",
+          "chapterId": "chinese:characters-words",
+          "subject": "chinese",
+          "title": "字義辨析與成語運用",
+          "sortOrder": 2,
+          "tcteCodes": ["Ab-Ⅳ-4", "Ab-Ⅳ-5", "Ab-Ⅳ-6", "Ab-Ⅳ-7", "Ab-Ⅳ-8"],
+          "contentMd": "辨析實詞本義、引申義與古今異義，掌握虛詞語氣功能；成語題應先判斷褒貶色彩、適用對象與字面典故是否誤用。"
+        }
+      ]
+    },
+    {
+      "id": "chinese:syntax-rhetoric",
+      "subject": "chinese",
+      "subSubject": "語文知識",
+      "title": "句型、修辭與標點符號",
+      "sortOrder": 2,
+      "summaryMd": "掌握四大句型（敘事、表態、有無、判斷）、複句關聯詞、常見修辭技巧、標點符號及應用文格式規範。",
+      "knowledgePoints": [
+        {
+          "id": "chinese:syntax-rhetoric:sentences-punctuation",
+          "chapterId": "chinese:syntax-rhetoric",
+          "subject": "chinese",
+          "title": "句型結構、關聯詞與標點",
+          "sortOrder": 1,
+          "tcteCodes": ["Ac-Ⅳ-1", "Ac-Ⅳ-2", "Ac-Ⅳ-3"],
+          "contentMd": "區分單句與複句的因果、轉折、條件、遞進關係，檢查否定詞數量與句意方向；熟記冒號、分號、破折號與引號的標準用法。"
+        },
+        {
+          "id": "chinese:syntax-rhetoric:rhetoric-application",
+          "chapterId": "chinese:syntax-rhetoric",
+          "subject": "chinese",
+          "title": "修辭表現與應用文常識",
+          "sortOrder": 2,
+          "tcteCodes": ["Be-Ⅳ-1", "Be-Ⅳ-2", "Be-Ⅳ-3", "Cb-Ⅳ-1"],
+          "contentMd": "辨識譬喻、轉化、誇飾、借代、設問、映襯等修辭效果；熟悉書信稱謂、柬帖、對聯平仄與題辭適用場合。"
+        }
+      ]
+    },
+    {
+      "id": "chinese:modern-reading",
+      "subject": "chinese",
+      "subSubject": "閱讀理解",
+      "title": "白話文與非連續文本閱讀",
+      "sortOrder": 3,
+      "summaryMd": "強化記敘、抒情、說明、議論四大文類之主旨歸納、篇章結構與觀點推論，並涵蓋圖表與雙文本整合判讀。",
+      "knowledgePoints": [
+        {
+          "id": "chinese:modern-reading:narrative-lyric",
+          "chapterId": "chinese:modern-reading",
+          "subject": "chinese",
+          "title": "記敘與抒情文本理解",
+          "sortOrder": 1,
+          "tcteCodes": ["5-Ⅳ-2", "5-Ⅳ-3", "Ba-Ⅳ-1", "Ba-Ⅳ-2", "Bb-Ⅳ-1", "Bb-Ⅳ-2"],
+          "contentMd": "掌握敘事視角、時間順序、情節轉折與人物刻畫細節，並從景物描寫與意象中推論作者的情感寄託。"
+        },
+        {
+          "id": "chinese:modern-reading:exposition-argument",
+          "chapterId": "chinese:modern-reading",
+          "subject": "chinese",
+          "title": "說明、議論與跨文本推論",
+          "sortOrder": 2,
+          "tcteCodes": ["5-Ⅳ-4", "5-Ⅳ-5", "5-Ⅳ-6", "Bc-Ⅳ-1", "Bc-Ⅳ-2", "Bd-Ⅳ-1", "Bd-Ⅳ-2"],
+          "contentMd": "區分事實陳述與主觀立場，找出論點、論據與推論漏洞；非連續文本題須逐項核對圖表數據、單位與條件限制。"
+        }
+      ]
+    },
+    {
+      "id": "chinese:classical-chinese",
+      "subject": "chinese",
+      "subSubject": "閱讀理解",
+      "title": "文言文與韻文賞析",
+      "sortOrder": 4,
+      "summaryMd": "培養文言文句讀、省略補全、倒裝與詞類活用判讀能力，並掌握近體詩、詞、曲格律與文學流變。",
+      "knowledgePoints": [
+        {
+          "id": "chinese:classical-chinese:prose",
+          "chapterId": "chinese:classical-chinese",
+          "subject": "chinese",
+          "title": "文言文閱讀與句意判讀",
+          "sortOrder": 1,
+          "tcteCodes": ["5-Ⅳ-1", "Ad-Ⅳ-1", "Ad-Ⅳ-2", "Ad-Ⅳ-3"],
+          "contentMd": "閱讀文言短文時先辨識主語省略與句末語氣詞（矣、焉、哉、乎），再依上下文推斷通假字、代詞指涉與使動／意動用法。"
+        },
+        {
+          "id": "chinese:classical-chinese:poetry-culture",
+          "chapterId": "chinese:classical-chinese",
+          "subject": "chinese",
+          "title": "韻文格律與文化內涵",
+          "sortOrder": 2,
+          "tcteCodes": ["Ad-Ⅳ-4", "Ca-Ⅳ-1", "Ca-Ⅳ-2", "Cb-Ⅳ-2", "Cc-Ⅳ-1"],
+          "contentMd": "辨別古體詩與近體詩（絕句、律詩）之對仗、押韻與季節意象；理解經典文本所反映的傳統禮俗與價值觀。"
+        }
+      ]
+    },
+    {
+      "id": "chinese:writing",
+      "subject": "chinese",
+      "subSubject": "寫作表達",
+      "title": "會考寫作測驗",
+      "sortOrder": 5,
+      "summaryMd": "對齊會考寫作測驗四向度（立意取材、結構組織、遣詞造句、錯別字格式與標點），訓練資訊解讀與經驗連結。",
+      "knowledgePoints": [
+        {
+          "id": "chinese:writing:prompt-structure",
+          "chapterId": "chinese:writing",
+          "subject": "chinese",
+          "title": "審題立意、選材與布局",
+          "sortOrder": 1,
+          "tcteCodes": ["6-Ⅳ-1", "6-Ⅳ-2", "6-Ⅳ-3", "6-Ⅳ-4", "6-Ⅳ-5", "6-Ⅳ-6"],
+          "contentMd": "面對情境圖表或話題引導題，須先完整回應題幹要求（說明理解或選定詞彙），再結合個人具體經驗深化省思，注意分段脈絡與錯別字標點。"
+        }
+      ]
+    }
+  ]
+}

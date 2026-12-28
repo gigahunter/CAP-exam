@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "bundleVersion": "2026.12.28.1",
+  "generatedAt": "2026-12-28T14:59:09Z",
+  "minAppSchemaVersion": 11,
+  "subjects": [
+    {
+      "slug": "chinese",
+      "nameZh": "國文",
+      "shortNameZh": "國文",
+      "tcteCode": "cap-chinese",
+      "sortOrder": 1,
+      "availableYears": [],
+      "questionCount": 0
+    },
+    {
+      "slug": "english",
+      "nameZh": "英語",
+      "shortNameZh": "英語",
+      "tcteCode": "cap-english",
+      "sortOrder": 2,
+      "availableYears": [],
+      "questionCount": 0
+    },
+    {
+      "slug": "math",
+      "nameZh": "數學",
+      "shortNameZh": "數學",
+      "tcteCode": "cap-math",
+      "sortOrder": 3,
+      "availableYears": [],
+      "questionCount": 0
+    },
+    {
+      "slug": "social",
+      "nameZh": "社會",
+      "shortNameZh": "社會",
+      "tcteCode": "cap-social",
+      "sortOrder": 4,
+      "availableYears": [],
+      "questionCount": 0
+    },
+    {
+      "slug": "nature",
+      "nameZh": "自然",
+      "shortNameZh": "自然",
+      "tcteCode": "cap-nature",
+      "sortOrder": 5,
+      "availableYears": [],
+      "questionCount": 0
+    }
+  ],
+  "files": {
+    "data/curriculum/chinese.json": {
+      "kind": "curriculum",
+      "subject": "chinese",
+      "sha256": "da550adc1c9254de729b38449485cb07f46775184563401aac3a3ca85be79243",
+      "bytes": 7139
+    },
+    "data/curriculum/english.json": {
+      "kind": "curriculum",
+      "subject": "english",
+      "sha256": "876984301aaba2f6a98b01e24346b98b822ad071e902a14b073437f82d37e43a",
+      "bytes": 6098
+    },
+    "data/curriculum/math.json": {
+      "kind": "curriculum",
+      "subject": "math",
+      "sha256": "b0140c565bcee809aa1f8f9096b4c3c97961faf2074e06dc4c075a8a98328778",
+      "bytes": 7836
+    },
+    "data/curriculum/nature.json": {
+      "kind": "curriculum",
+      "subject": "nature",
+      "sha256": "2de4dbab84c48558e8cd1c1ff3a68d84c398119d71c22f621c43c507e519a494",
+      "bytes": 7904
+    },
+    "data/curriculum/social.json": {
+      "kind": "curriculum",
+      "subject": "social",
+      "sha256": "377961c20a18001d5c7b7d4cef522f4631ec930b9fe14f9c6daa70818ecc11b5",
+      "bytes": 7021
+    },
+    "data/grade-cutoffs/chinese/111.json": {
+      "kind": "grade_cutoffs",
+      "subject": "chinese",
+      "year": 111,
+      "sha256": "737601c7cc08136ad9d868ee3aa7c32364b796c967c1230b737258ea75504bff",
+      "bytes": 984
+    },
+    "data/grade-cutoffs/chinese/112.json": {
+      "kind": "grade_cutoffs",
+      "subject": "chinese",
+      "year": 112,
+      "sha256": "0784f98d464b9f33a41b6cb10f2b389760a4404a8617a2b7bad5fa4a867cbdeb",
+      "bytes": 984
+    },
+    "data/grade-cutoffs/chinese/113.json": {
+      "kind": "grade_cutoffs",
+      "subject": "chinese",
+      "year": 113,
+      "sha256": "7d3296ea51fc15c5e90b2a4c2d91aa873d84fde601a2a86303ef46e1ff210c6e",
+      "bytes": 984
+    },
+    "data/grade-cutoffs/chinese/114.json": {
+      "kind": "grade_cutoffs",
+      "subject": "chinese",
+      "year": 114,
+      "sha256": "9f4bd04df049b7404bff601d98c1f557c380f5476d199bc6d903bc45deb174be",
+      "bytes": 984
+    },
+    "data/grade-cutoffs/chinese/115.json": {
+      "kind": "grade_cutoffs",
+      "subject": "chinese",
+      "year": 115,
+      "sha256": "01f2751c711a197f51c7b14eb2494c740181ef639c8fcbc7d489af871067450d",
+      "bytes": 984
+    },
+    "data/grade-cutoffs/english/111.json": {
+      "kind": "grade_cutoffs",
+      "subject": "english",
+      "year": 111,
+      "sha256": "0f0ed34c417668ed568246eee610f232b6d18fc7a5175a5d3d50eb865d825113",
+      "bytes": 1466
+    },
+    "data/grade-cutoffs/english/112.json": {
+      "kind": "grade_cutoffs",
+      "subject": "english",
+      "year": 112,
+      "sha256": "7698a0739da1c6068154614b1e35d67ac9784507fd72efe506dbd20262469dec",
+      "bytes": 1466
+    },
+    "data/grade-cutoffs/english/113.json": {
+      "kind": "grade_cutoffs",
+      "subject": "english",
+      "year": 113,
+      "sha256": "ae8480e5f927a5e3eebb4c6fdd42989e47d5bed4bc00abd26dca972d5c2ed6e1",
+      "bytes": 1466
+    },
+    "data/grade-cutoffs/english/114.json": {
+      "kind": "grade_cutoffs",
+      "subject": "english",
+      "year": 114,
+      "sha256": "e325ef2a3c423774a61cec0c5edd74ef3d12f935ed4c13c652659055a069d4eb",
+      "bytes": 1466
+    },
+    "data/grade-cutoffs/english/115.json": {
+      "kind": "grade_cutoffs",
+      "subject": "english",
+      "year": 115,
+      "sha256": "a9ad32b68dffc02680df30673c5523484f66fae58939e23d0a1bee28fa95a1fe",
+      "bytes": 1466
+    },
+    "data/grade-cutoffs/math/111.json": {
+      "kind": "grade_cutoffs",
+      "subject": "math",
+      "year": 111,
+      "sha256": "1e5d02a21a650b1525fc2002f78078ff72183585178a035bd285dab22f53bad7",
+      "bytes": 1177
+    },
+    "data/grade-cutoffs/math/112.json": {
+      "kind": "grade_cutoffs",
+      "subject": "math",
+      "year": 112,
+      "sha256": "898de6f23c03a8a8bd55bf4bf97c5b318aaf1d84da448a0a0304b4af233cc92e",
+      "bytes": 1177
+    },
+    "data/grade-cutoffs/math/113.json": {
+      "kind": "grade_cutoffs",
+      "subject": "math",
+      "year": 113,
+      "sha256": "ee6866eb5bea4a51f9f97e92a760ffb4ee83036499bc404e615387fb3725f932",
+      "bytes": 1177
+    },
+    "data/grade-cutoffs/math/114.json": {
+      "kind": "grade_cutoffs",
+      "subject": "math",
+      "year": 114,
+      "sha256": "0878f3a041998d31cef742b28f1fcb308db40ca99d2f040443d9e1878d91d846",
+      "bytes": 1177
+    },
+    "data/grade-cutoffs/math/115.json": {
+      "kind": "grade_cutoffs",
+      "subject": "math",
+      "year": 115,
+      "sha256": "3e58f087251a701697e8271c9bf54a9c2ed74428f49c03241effe9b0a0696569",
+      "bytes": 1177
+    },
+    "data/grade-cutoffs/nature/111.json": {
+      "kind": "grade_cutoffs",
+      "subject": "nature",
+      "year": 111,
+      "sha256": "0997b821b6d3ec36276d5e4d0d5a5f5c322a02256b1a9af30abf5eb0b4a3f2c6",
+      "bytes": 983
+    },
+    "data/grade-cutoffs/nature/112.json": {
+      "kind": "grade_cutoffs",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "ec2d77e1e5db30e8dd01515e39c92d4fc1bc4d9333e49c9fa868c2ee69cf5b7b",
+      "bytes": 983
+    },
+    "data/grade-cutoffs/nature/113.json": {
+      "kind": "grade_cutoffs",
+      "subject": "nature",
+      "year": 113,
+      "sha256": "76f323396911c394e6d47eedb3693e7c8b896bfb20ef6c226ded33b4d9a2902f",
+      "bytes": 983
+    },
+    "data/grade-cutoffs/nature/114.json": {
+      "kind": "grade_cutoffs",
+      "subject": "nature",
+      "year": 114,
+      "sha256": "c201d92e54078aeb364a03488907334d1f7739f288c0bcc43cb38391f10491eb",
+      "bytes": 983
+    },
+    "data/grade-cutoffs/nature/115.json": {
+      "kind": "grade_cutoffs",
+      "subject": "nature",
+      "year": 115,
+      "sha256": "76bd266601c5348f73cfa4bf3129d5ea215942989ad2b49793df4a6d5f3f7b63",
+      "bytes": 983
+    },
+    "data/grade-cutoffs/social/111.json": {
+      "kind": "grade_cutoffs",
+      "subject": "social",
+      "year": 111,
+      "sha256": "f979f922ed46919ef597b7af3901101009f2f388794c6294c1cb824058659e85",
+      "bytes": 983
+    },
+    "data/grade-cutoffs/social/112.json": {
+      "kind": "grade_cutoffs",
+      "subject": "social",
+      "year": 112,
+      "sha256": "4d389e4aa969de3a80b9d76875006fc4aa431ee16daee403072213a8a9efdb67",
+      "bytes": 983
+    },
+    "data/grade-cutoffs/social/113.json": {
+      "kind": "grade_cutoffs",
+      "subject": "social",
+      "year": 113,
+      "sha256": "7908fa4aa96060e6b4b03fc37d7e42ced524f7f4a03fa67627f292d88119d448",
+      "bytes": 983
+    },
+    "data/grade-cutoffs/social/114.json": {
+      "kind": "grade_cutoffs",
+      "subject": "social",
+      "year": 114,
+      "sha256": "a03491e7e0dbcf6d059432d570e111f67617a998bf5825aa9cb25e082dae9ab0",
+      "bytes": 983
+    },
+    "data/grade-cutoffs/social/115.json": {
+      "kind": "grade_cutoffs",
+      "subject": "social",
+      "year": 115,
+      "sha256": "8da46dc28a8682d5666316217cff24e51faf0cfbd2e4d466ff3e2e3a20f4b8e2",
+      "bytes": 983
+    },
+    "data/listening/availability.json": {
+      "kind": "reference",
+      "subject": "english",
+      "sha256": "948ce913f3d58a6606e3831b4ca13970d05eb0adf1f1ec21207e220a9ccdfb29",
+      "bytes": 2458
+    },
+    "data/subjects.json": {
+      "kind": "subjects",
+      "sha256": "01ba3f4946230c38a75df6281fd5443e778369aff2b58be5c6048c428f7740e1",
+      "bytes": 1050
+    },
+    "data/writing/chinese.json": {
+      "kind": "writing",
+      "subject": "chinese",
+      "sha256": "adf608bfe1074b70d1315e09037753e96174e4ff0a9cfc2fc025384b42a2543e",
+      "bytes": 6839
+    }
+  }
+}

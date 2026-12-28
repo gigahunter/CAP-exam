@@ -14,6 +14,20 @@
 
 ---
 
+## [v2026.12.28.1] - 2026-12-28
+
+### Added
+
+- 建立 `data/subjects.json` 五計分科登錄（`chinese`、`english`、`math`、`social`、`nature`，保留必填鍵 `tcteCode`；寫作測驗掛 `chinese` 下不佔 slug）。
+- 建立五科 `data/curriculum-index/{subject}.json`（108 課綱第四學習階段學習表現與學習內容原文，來自國教院正式發布版 PDF，共 1,957 筆條目，含英語附錄五表一基本 1,200 字詞表共 1,210 筆 unique 條目；CI-only 不進 manifest）。
+- 建立五科 `data/curriculum/{subject}.json` 三層章節要點（自寫精要重點並掛接合法課綱條目，通過 Gate 1 參照完整性檢查）。
+- 建立 `data/listening/availability.json`（`reference`/`index` 包裝，盤點 111–115 `hasOfficialAudio: true` 與 109 `null` fail-closed 例外；音檔不入倉）。
+- 建立 `data/writing/chinese.json`（111–115 五屆寫作測驗題目與說明文字，不含六級分樣卷）。
+- 建立 25 份 `data/grade-cutoffs/{subject}/{111..115}.json`（忠實轉錄心測中心官方等級對照表；國/社/自與英聽 `subLevels` 採整數題數，英/數主表採 `×100` 整數 basis points 0..10000 並標註 `unit=weighted_score_x100`；原 PDF 不入倉）。
+- 建置初始 `manifest.json`（`schemaVersion: 1`、`minAppSchemaVersion: 11`、`bundleVersion: "2026.12.28.1"`）。
+
+---
+
 ## [Unreleased]
 
 ### Added

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "subjects": [
+    {
+      "slug": "chinese",
+      "nameZh": "國文",
+      "shortNameZh": "國文",
+      "tcteCode": "cap-chinese",
+      "sortOrder": 1,
+      "availableYears": [],
+      "questionCount": 0
+    },
+    {
+      "slug": "english",
+      "nameZh": "英語",
+      "shortNameZh": "英語",
+      "tcteCode": "cap-english",
+      "sortOrder": 2,
+      "availableYears": [],
+      "questionCount": 0
+    },
+    {
+      "slug": "math",
+      "nameZh": "數學",
+      "shortNameZh": "數學",
+      "tcteCode": "cap-math",
+      "sortOrder": 3,
+      "availableYears": [],
+      "questionCount": 0
+    },
+    {
+      "slug": "social",
+      "nameZh": "社會",
+      "shortNameZh": "社會",
+      "tcteCode": "cap-social",
+      "sortOrder": 4,
+      "availableYears": [],
+      "questionCount": 0
+    },
+    {
+      "slug": "nature",
+      "nameZh": "自然",
+      "shortNameZh": "自然",
+      "tcteCode": "cap-nature",
+      "sortOrder": 5,
+      "availableYears": [],
+      "questionCount": 0
+    }
+  ]
+}
