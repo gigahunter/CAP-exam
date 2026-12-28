@@ -1,0 +1,164 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/gigahunter/cap-exam/main/tools/schemas/curriculum.schema.json",
+  "title": "CAP-exam Qbank Curriculum",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "subject",
+    "provenance",
+    "chapters"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1
+    },
+    "subject": {
+      "$ref": "#/definitions/subjectSlug"
+    },
+    "generation": {
+      "type": "string",
+      "enum": [
+        "99",
+        "108",
+        "116"
+      ]
+    },
+    "appliesToYears": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "integer",
+        "minimum": 100,
+        "maximum": 999
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sourceUrl",
+        "retrievedAt"
+      ],
+      "properties": {
+        "sourceUrl": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "retrievedAt": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "chapters": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/chapter"
+      }
+    }
+  },
+  "definitions": {
+    "subjectSlug": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+    },
+    "chapter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "subSubject",
+        "title",
+        "sortOrder",
+        "summaryMd"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "subject": {
+          "$ref": "#/definitions/subjectSlug"
+        },
+        "subSubject": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "sortOrder": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "summaryMd": {
+          "type": "string"
+        },
+        "knowledgePoints": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/knowledgePoint"
+          }
+        }
+      }
+    },
+    "knowledgePoint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "sortOrder",
+        "contentMd"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "chapterId": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "subject": {
+          "$ref": "#/definitions/subjectSlug"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "sortOrder": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tcteCodes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "contentMd": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

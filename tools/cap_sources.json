@@ -1,0 +1,147 @@
+{
+  "111": {
+    "pageUrl": "https://cap.rcpet.edu.tw/exam/111/111exam.html",
+    "doubtUrl": "https://cap.rcpet.edu.tw/111doubt.html",
+    "expectedCounts": {
+      "chinese": 42,
+      "english_reading": 43,
+      "english_listening": 21,
+      "math": 25,
+      "math_non_choice": 2,
+      "social": 54,
+      "nature": 50,
+      "writing": 1
+    },
+    "files": {
+      "chinese": { "driveId": "174XqqVxF7_kIR7aqRaHpDe9m8-YJBFzY", "kind": "pdf", "redline": "allow_paper" },
+      "english_reading": { "driveId": "1IyJBtIjySeyVAisE1YiCclYsSldQpHBf", "kind": "pdf", "redline": "allow_paper" },
+      "english_listening_zip": { "driveId": "1EVRfZmxfQQMTQ-2ksTmb1i5sozNM819a", "kind": "zip", "filename": "111P_Listening.zip", "sizeLabel": "25.7 MB", "redline": "forbidden_audio_zip" },
+      "math": { "driveId": "15GDoX37pXdUsluIw79o2bkhgfiL1HxCG", "kind": "pdf", "redline": "allow_paper" },
+      "social": { "driveId": "1th-vb5HCBAhIv65OKXY646kHYbyggwQu", "kind": "pdf", "redline": "allow_paper" },
+      "nature": { "driveId": "1OiQVdqtDQauNW_qwlCFTWLmcfBHuCjdm", "kind": "pdf", "redline": "allow_paper" },
+      "writing": { "driveId": "1AkgLsD9UNsfIhulaXSqMGLKdXoWWPT4P", "kind": "pdf", "redline": "allow_paper" },
+      "answer": { "driveId": "1IeMHI4BmTpC_2Oc1lQ1Qj6XWHDf9qwGd", "kind": "pdf", "redline": "forbidden_answer" },
+      "explanation": { "driveId": "17TjMgVA4xXZYPlSPW9idgheMY9LR5agy", "kind": "pdf", "redline": "forbidden_explanation" },
+      "cutoffs": { "driveId": "1JjoXzUIeHPDQt49WhtRNSK41fO2WyINs", "kind": "pdf", "redline": "transcribe_only_cutoffs" },
+      "doubt": { "url": "https://cap.rcpet.edu.tw/111doubt.html", "kind": "html", "redline": "note_only_doubt" }
+    },
+    "notes": []
+  },
+  "112": {
+    "pageUrl": "https://cap.rcpet.edu.tw/exam/112/112exam.html",
+    "doubtUrl": "https://cap.rcpet.edu.tw/112doubt.html",
+    "expectedCounts": {
+      "chinese": 42,
+      "english_reading": 43,
+      "english_listening": 21,
+      "math": 25,
+      "math_non_choice": 2,
+      "social": 54,
+      "nature": 50,
+      "writing": 1
+    },
+    "files": {
+      "chinese": { "driveId": "1dy9SuFFJro5R8SOIZRbA8ytq2Ol-UnZ9", "kind": "pdf", "redline": "allow_paper" },
+      "english_reading": { "driveId": "1SXbjT6B_F8eQh2GZEvB6KmgR0k2lDK8A", "kind": "pdf", "redline": "allow_paper" },
+      "english_listening_zip": { "driveId": "119yW4wSJXxczoMJqGihwXOsu94p8cmXU", "kind": "zip", "filename": "112P_Listening.zip", "sizeLabel": "24.1 MB", "redline": "forbidden_audio_zip" },
+      "math": { "driveId": "1im3JF0E8d8RC__Z8MW9MQXCuonjPN3f_", "kind": "pdf", "redline": "allow_paper" },
+      "social": { "driveId": "1vIVX90btDzk3XnNVfSQv0wRTw2A6omjL", "kind": "pdf", "redline": "allow_paper" },
+      "nature": { "driveId": "1Bo87vJFakmGzyUqqjHzTCF-fv75DFgx_", "kind": "pdf", "redline": "allow_paper" },
+      "writing": { "driveId": "1EUA2uOUApWOF-rrB91umx2Hi887KQ_3t", "kind": "pdf", "redline": "allow_paper" },
+      "answer": { "driveId": "1OT5r0que_0bXSy0kwLEOEJMssce2OnL0", "kind": "pdf", "redline": "forbidden_answer" },
+      "explanation": { "driveId": "1ryCrnCTkwWib6PTbw-PPHCcV7K3Tc2p4", "kind": "pdf", "redline": "forbidden_explanation" },
+      "cutoffs": { "driveId": "1Wbv2cPa-QvByEe99596jmxy6nGCwAYHu", "kind": "pdf", "redline": "transcribe_only_cutoffs" },
+      "doubt": { "url": "https://cap.rcpet.edu.tw/112doubt.html", "kind": "html", "redline": "note_only_doubt", "note": "JS 動態頁，建檔時需人工核實" }
+    },
+    "notes": [
+      "112doubt.html 為 JS 動態頁，需人工開啟核實社會第 6 題更新紀錄",
+      "112 英語閱讀第 1 題為官方公告一律給分送分題（依 D-30 保留原題供練習）"
+    ]
+  },
+  "113": {
+    "pageUrl": "https://cap.rcpet.edu.tw/exam/113/113exam.html",
+    "doubtUrl": "https://cap.rcpet.edu.tw/113doubt.html",
+    "expectedCounts": {
+      "chinese": 42,
+      "english_reading": 43,
+      "english_listening": 21,
+      "math": 25,
+      "math_non_choice": 2,
+      "social": 54,
+      "nature": 50,
+      "writing": 1
+    },
+    "files": {
+      "chinese": { "driveId": "1Xr5AwMNQipYZblCEbZadyBvLVcT_8XSv", "kind": "pdf", "redline": "allow_paper" },
+      "english_reading": { "driveId": "1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S", "kind": "pdf", "redline": "allow_paper" },
+      "english_listening_zip": { "driveId": "1iAZySLpGHqKdwyIlriM58ve8vW9aMV0Q", "kind": "zip", "filename": "113_Listening.zip", "redline": "forbidden_audio_zip", "driveVirusWarning": true },
+      "math": { "driveId": "1MXfrOI_4KyxF6A-2NNd_J_eIuo3Epa46", "kind": "pdf", "redline": "allow_paper" },
+      "social": { "driveId": "1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz", "kind": "pdf", "redline": "allow_paper" },
+      "nature": { "driveId": "1lO1_3Iq62BmTHR8m29or7I8VtS8qZdDR", "kind": "pdf", "redline": "allow_paper" },
+      "writing": { "driveId": "1fhW7ywN8LoIGGroAMQS5JzqCStKlY2Ux", "kind": "pdf", "redline": "allow_paper" },
+      "answer": { "driveId": "1cWlogP9FBRX1eD5kjgVDP2_6f8VCLSB4", "kind": "pdf", "redline": "forbidden_answer" },
+      "explanation": { "driveId": "1YzrMP9JN6st0fcL5Vg_D0J75wUSBHOpW", "kind": "pdf", "redline": "forbidden_explanation" },
+      "cutoffs": { "driveId": "1t0f7uXr1iunZ7wPXCwhsiKhF9Rflr7tE", "kind": "pdf", "redline": "transcribe_only_cutoffs" },
+      "doubt": { "url": "https://cap.rcpet.edu.tw/113doubt.html", "kind": "html", "redline": "note_only_doubt" }
+    },
+    "notes": [
+      "113_Listening.zip 觸發 Google Drive 病毒掃描警示頁，下載需帶 confirm=t 或人工置入 tools/.cache_pdfs/"
+    ]
+  },
+  "114": {
+    "pageUrl": "https://cap.rcpet.edu.tw/exam/114/114exam.html",
+    "doubtUrl": "https://cap.rcpet.edu.tw/114doubt.html",
+    "expectedCounts": {
+      "chinese": 42,
+      "english_reading": 43,
+      "english_listening": 21,
+      "math": 25,
+      "math_non_choice": 2,
+      "social": 54,
+      "nature": 50,
+      "writing": 1
+    },
+    "files": {
+      "chinese": { "driveId": "102j8F3hoCvGgMCVP6x6oHN9cCd0R6_Ii", "kind": "pdf", "redline": "allow_paper" },
+      "english_reading": { "driveId": "1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK", "kind": "pdf", "redline": "allow_paper" },
+      "english_listening_zip": { "driveId": "1NQNXowVBpE4N7i790_88YXZ03zt2ktFn", "kind": "zip", "filename": "114P_Listening.zip", "sizeLabel": "18.3 MB", "redline": "forbidden_audio_zip" },
+      "math": { "driveId": "1c2AGC67Bq344EdGSZkO9SZhrY50hHTJx", "kind": "pdf", "redline": "allow_paper" },
+      "social": { "driveId": "1vFl3qctoBXYcCtWbAqKUqhekIMgV6q-m", "kind": "pdf", "redline": "allow_paper" },
+      "nature": { "driveId": "18_lHom7zYhyOoMvxHt4hKJS_CynFOoZ1", "kind": "pdf", "redline": "allow_paper" },
+      "writing": { "driveId": "15yGt7NgV0OsYTP8LdYF7BCntfTjZwQ7q", "kind": "pdf", "redline": "allow_paper" },
+      "answer": { "driveId": "175hz0lHG4GTDNxYet9lrRDu0lmC_G08o", "kind": "pdf", "redline": "forbidden_answer" },
+      "explanation": { "driveId": "11HW_piDqYm9Gq6qo-BSONsxZ-jgTri4h", "kind": "pdf", "redline": "forbidden_explanation" },
+      "cutoffs": { "driveId": "1ath-dpjr8pS9qG9MBgkmCrhjcGN_SRqX", "kind": "pdf", "redline": "transcribe_only_cutoffs" },
+      "doubt": { "url": "https://cap.rcpet.edu.tw/114doubt.html", "kind": "html", "redline": "note_only_doubt" }
+    },
+    "notes": []
+  },
+  "115": {
+    "pageUrl": "https://cap.rcpet.edu.tw/exam/115/115exam.html",
+    "doubtUrl": "https://cap.rcpet.edu.tw/115doubt.html",
+    "expectedCounts": {
+      "chinese": 42,
+      "english_reading": 43,
+      "english_listening": 21,
+      "math": 25,
+      "math_non_choice": 2,
+      "social": 54,
+      "nature": 50,
+      "writing": 1
+    },
+    "files": {
+      "chinese": { "driveId": "1FQtq4_a4GTsTKURdzPhDkKmONKRXtTJ9", "kind": "pdf", "redline": "allow_paper" },
+      "english_reading": { "driveId": "1pzRZpkZEBg4x7GNTAIrdfGJCxNSKgok-", "kind": "pdf", "redline": "allow_paper" },
+      "english_listening_zip": { "driveId": "1zRjsoyQhLRJfmmHtBJfi5qJa6ND1uVJ6", "kind": "zip", "filename": "115P_Listening.zip", "sizeLabel": "18.3 MB", "redline": "forbidden_audio_zip" },
+      "math": { "driveId": "1G-grfVw1NldMD3TRG-7Lco-yOuaoTKoK", "kind": "pdf", "redline": "allow_paper" },
+      "social": { "driveId": "1ITxBlFhNSIbg1u1C7FrU2ODk951wt-RT", "kind": "pdf", "redline": "allow_paper" },
+      "nature": { "driveId": "1ZJNPG9Wz3zuI8UkPGUY50URejxxZYmQ8", "kind": "pdf", "redline": "allow_paper" },
+      "writing": { "driveId": "1NceEHPUXT0fZo6UgdCuSdGApQ4embM0t", "kind": "pdf", "redline": "allow_paper" },
+      "answer": { "driveId": "1fxfOLQPMdCEMSuziD1qsQZg3vVOGt8df", "kind": "pdf", "redline": "forbidden_answer" },
+      "explanation": { "driveId": "1uCImBYbMxkme8DxV2Wj5RdxBnNgTeD5n", "kind": "pdf", "redline": "forbidden_explanation" },
+      "cutoffs": { "driveId": "1PpG5c7rijz5guz6T1XwkeIRwtrV3f0uL", "kind": "pdf", "redline": "transcribe_only_cutoffs" },
+      "doubt": { "url": "https://cap.rcpet.edu.tw/115doubt.html", "kind": "html", "redline": "note_only_doubt" }
+    },
+    "notes": []
+  }
+}

@@ -1,0 +1,94 @@
+name: Validate Qbank
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: tools/requirements.txt
+
+      - name: Install Python dependencies
+        run: python -m pip install --upgrade pip && pip install -r tools/requirements.txt && pip install pytest
+
+      - name: Scan tracked files for copyright red-line violations
+        run: |
+          python - <<'PY'
+          import re, subprocess, sys
+          files = subprocess.check_output(["git", "ls-files"], text=True).splitlines()
+          audio_or_zip = re.compile(r"\.(mp3|wav|m4a|aac|ogg|wma|flac|zip)$", re.I)
+          allowed_pdf = re.compile(r"^data/papers/[a-z0-9\-]+/\d{3}/[a-z0-9\-]+-(?:paper|listening-paper)\.pdf$")
+          errors = []
+          for f in files:
+              if audio_or_zip.search(f):
+                  errors.append(f"FORBIDDEN AUDIO/ZIP: {f}")
+              elif f.lower().endswith(".pdf") and not allowed_pdf.match(f):
+                  errors.append(f"FORBIDDEN PDF PATH: {f}")
+          if errors:
+              print("\n".join(errors), file=sys.stderr)
+              sys.exit(1)
+          print(f"RED-LINE SCAN PASSED ({len(files)} tracked files).")
+          PY
+
+      - name: Check contract snapshot alignment
+        run: python tools/generate_contract_snapshot.py --check
+
+      - name: Check subjects summary alignment
+        run: python tools/build_subjects.py --check
+
+      - name: Run strict qbank validation
+        run: python tools/validate_qbank.py --strict
+
+      - name: Generate coverage report
+        run: python tools/validate_qbank.py --strict --coverage-report
+
+      - name: Run tools unit and contract tests
+        run: pytest tools/tests -q
+
+  publish-bundles:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Package content and image bundles
+        run: python tools/build_manifest.py --package-bundles-dir dist-bundles
+
+      - name: Publish bundles to GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          BUNDLE_VERSION=$(python -c "import json; print(json.load(open('manifest.json', encoding='utf-8'))['bundleVersion'])")
+          TAG="bundle-${BUNDLE_VERSION}"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist-bundles/qbank-content.zip dist-bundles/qbank-images.zip --clobber
+          else
+            gh release create "$TAG" dist-bundles/qbank-content.zip dist-bundles/qbank-images.zip \
+              --title "題庫打包檔 ${BUNDLE_VERSION}" \
+              --notes "由 CI 自動依據 manifest.json 打包產生，供 App 單次下載更新（qbank-content.zip、qbank-images.zip；不含任何音檔）。"
+          fi

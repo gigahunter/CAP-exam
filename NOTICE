@@ -1,0 +1,32 @@
+# NOTICE — 著作權與內容來源聲明
+
+本倉庫（`CAP-exam`）收錄國中教育會考（CAP）相關備考資料，相關著作權歸屬、紅線邊界、自製內容區分與下架處理管道聲明如下：
+
+## 1. 歷屆試題本與聽力題本文字（著作權法第 9 條第 1 項第 5 款豁免）
+
+- 歷屆試題本 PDF（含英語聽力題本 PDF，位於 `data/papers/`）及其轉錄之結構化試題文字，係依中華民國《著作權法》第 9 條第 1 項第 5 款規定「依法令舉行之各類考試試題及其備用試題」辦理，不得為著作權之標的。
+- 各官方文件之來源 URL 與擷取日期記錄於各資料檔之 `provenance` 欄位，原始來源為國立臺灣師範大學心理與教育測驗研究發展中心（`https://cap.rcpet.edu.tw/examination.html`）。
+
+## 2. 參考答案、試題說明、試題分析與疑義釋覆稿紅線（嚴禁入倉）
+
+- 心測中心公布之**參考答案 PDF**、**試題說明 PDF**、**試題分析**、**疑義釋覆稿**及年度統計報告，均不在《著作權法》第 9 條第 1 項第 5 款之豁免範圍內，**嚴禁納入本公開倉庫或 `manifest.json`**；試題說明 PDF 亦絕不作為詳解複製來源。
+- 本倉庫透過 `.gitignore` 三層 negation 規則、CI `git ls-files` 不分大小寫黑名單掃描與 `tools/validate_qbank.py --strict` 紅線斷言三層防禦，機械化阻擋 `data/papers/**/*-standard.pdf`、`*-answer.pdf`、`*-explanation.pdf`、`*-analysis.pdf`、`*-doubt.pdf`、`*-cutoffs.pdf` 等檔案進入版控。
+- 答案核對所用之參考答案 PDF 僅留存於建檔者本機暫存目錄（`tools/.cache_pdfs/`），並於 `tools/key_audit_log.csv` 登記檔案 SHA-256 雜湊值以資稽核（會考參考答案為單檔跨六科 2 頁 PDF，同屆各科共用同一 SHA-256）。
+
+## 3. 自製內容區分聲明
+
+- 逐題詳解（`explanationMd`）、章節與知識點要點（`summaryMd`、`contentMd`）、英語聽力言談聽打稿（`stemMd` 內 `【播放內容】` 段落）及結構化索引，均屬本專案配合學習流程自製編寫之輔助整理內容，與官方試題原文明確區分。
+- 若對原題題意、圖表或官方答案有任何疑義，一切以心測中心官方公告之最新正試題本與公告資訊為準。
+
+## 4. 侵權通報與下架聯繫管道
+
+- 若您為本倉庫任一資料、圖片或整理內容之權利人，認為內容有侵害著作權、標示不當或應予撤下之情事，請透過以下管道通知維運者：
+  - **GitHub Issue**：<https://github.com/gigahunter/cap-exam/issues>（標題請註明 `[Takedown / 下架通知]` 與受影響檔案路徑）
+  - **維護窗口**：請於 Issue 中附上權利證明或聯絡方式，如需私下聯繫請於 Issue 內註明並等候維運者回覆處理。
+- 維運者將於收到通知後儘速檢視、移除受影響檔案（含必要之歷史參照更新），並重新執行 `tools/build_manifest.py` 重算 `manifest.json` 與 SHA-256 清單。
+
+## 5. 英語聽力音檔不入倉（錄音著作）
+
+- 心測中心歷屆發布之英語聽力官方音檔（ZIP 內含之音訊檔）屬**錄音著作**，《著作權法》第 9 條第 1 項第 5 款之試題豁免不及於錄音著作。
+- **嚴禁將任何音檔副檔名（`.mp3`、`.wav`、`.m4a`、`.aac`、`.ogg`、`.wma`、`.flac`）或原始音檔壓縮檔（`.zip`）納入本公開倉庫、`manifest.json` 或 GitHub Release bundle**。
+- 本倉庫僅於 `data/listening/availability.json` 記錄歷年官方音檔可用性盤點結果，並由聽打 SOP（`docs/LISTENING-TRANSCRIPT-SOP.md`）產出自製聽打文字稿。

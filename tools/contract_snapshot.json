@@ -1,0 +1,66 @@
+{
+  "allowedAudioSources": [
+    "official",
+    "synthetic"
+  ],
+  "allowedCurriculumGenerations": [
+    "108",
+    "116",
+    "99"
+  ],
+  "allowedFileKinds": [
+    "audio",
+    "blueprint",
+    "curriculum",
+    "grade_cutoffs",
+    "groups",
+    "image",
+    "manual",
+    "questions",
+    "reference",
+    "subjects",
+    "writing"
+  ],
+  "allowedQuestionTypes": [
+    "fill_blank",
+    "free_response",
+    "reorder",
+    "single_choice",
+    "translate"
+  ],
+  "allowedReferenceDocTypes": [
+    "booklet",
+    "gallery",
+    "index",
+    "rubric"
+  ],
+  "allowedScoringModes": [
+    "exactMatch",
+    "rubricLevels"
+  ],
+  "audioPathRegex": "^assets/audio/([a-z][a-z0-9]*(?:-[a-z0-9]+)*)/(\\d{3})/([a-z0-9\\-_]+)\\.m4a$",
+  "expectedGradeCutoffsSchemaVersion": 1,
+  "expectedQuestionsSchemaVersions": [
+    1,
+    2
+  ],
+  "expectedSchemaVersion": 1,
+  "groupIdRegex": "^([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\\d{3})-g(\\d+)$",
+  "maxAudioBytes": 2097152,
+  "maxImageBytes": 5242880,
+  "maxJsonBytes": 10485760,
+  "maxPayloadItemLength": 500,
+  "maxReferenceImageBytes": 512000,
+  "maxRubricDescriptionLength": 1000,
+  "minAppSchemaVersion": 11,
+  "nonChoiceQuestionTypes": [
+    "fill_blank",
+    "free_response",
+    "reorder",
+    "translate"
+  ],
+  "questionIdRegex": "^([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\\d{3})-(?:nc(\\d+)-)?(\\d+)(?:-s(\\d+))?$",
+  "safeRelativePathRegex": "^(data|assets)/[a-z0-9\\-_/]+\\.(json|webp|md|m4a)$",
+  "sha256HexRegex": "^[a-f0-9]{64}$",
+  "sourceTag": "v1.1.1"
+}
