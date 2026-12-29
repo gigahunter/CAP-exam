@@ -14,6 +14,27 @@
 
 ---
 
+## [v2026.12.29.5] - 2026-12-29
+
+### Added
+
+- 完成 111 屆國中教育會考五計分科正試建檔（共 237 題、25 個題組、115 張零缺陷視覺核驗之 300 DPI 純白底 WebP 附圖，含補裁之 `chinese/111/q36_cave.webp` 與 `english/111/q01_cake.webp`；不含音檔、紅線文件與 `111S.zip` 補考卷，依 D-06）：
+  - `chinese`：42 題、8 題組、6 張 WebP。
+  - `english`：64 題（閱讀 `1..43` `sectionNumber: 1` 四選一＋聽力 `101..121` `sectionNumber: 2` 三選一 A/B/C，附 `【播放內容】` 聽打稿且不含題側 `audios` 欄位）、8 題組、22 張 WebP。
+  - `math`：27 題（選擇 `1..25`＋非選 `math-111-nc2-1`/`math-111-nc2-2` 採 `rubricLevels` 兩軸 `0..3` 評分規準）、1 題組、13 張 WebP。
+  - `social`：54 題、4 題組、36 張 WebP。
+  - `nature`：50 題、4 題組、38 張 WebP。
+- 納入 6 份 111 官方白名單正試試題本 PDF（含自 `111P_Listening.zip` 單獨解出之 `english-111-listening-paper.pdf`）與 5 份 CI-only `data/answer-keys/{subject}/111.json`（共用 `answer_pdf_sha256: 37cc7270caaa0173522933c36217a24ed59cc389563d7f27bd360dbad0b62bee`）。
+- 核實 `111doubt.html` 官方疑義釋覆結果：共 26 題疑義（國 8、英閱 2［另 1 則題數疑義為一般說明］、數 2、社 5、自 9；英聽無疑義）皆維持原公布答案，無送分題與異動；依 D-06 未收錄 `111S` 補考卷。
+- 寫入 111 稽核紀錄於 `tools/key_audit_log.csv`（五科隨機抽樣 N=5，`seed=1112026`，25/25 與首末邊界對照 `answer_p1.png`/`answer_p2.png` 零差異）與 `tools/transcript_audit_log.csv`（使用者授權 AI 二次核對，`auditor=ai-second-pass(user-delegated)`、`ai_assisted=true`，待後續人工可選抽查；`111P_Listening.zip` 音檔未入倉，未收錄 111S 補考卷）。
+- **里程碑：111–115 五屆正試五計分科共 1,185 題全數齊備**（`chinese=210`、`english=320`、`math=135`、`social=270`、`nature=250`）。
+
+### Changed
+
+- 更新 `data/subjects.json`（五科 `availableYears` 納入完整 `[111, 112, 113, 114, 115]`）與 `manifest.json`（`bundleVersion: "2026.12.29.5"`、`minAppSchemaVersion: 11`）。
+
+---
+
 ## [v2026.12.29.4] - 2026-12-29
 
 ### Added

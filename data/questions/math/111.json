@@ -1,0 +1,1165 @@
+{
+  "schemaVersion": 2,
+  "subject": "math",
+  "year": 111,
+  "tctePaperCode": null,
+  "curriculumGeneration": "108",
+  "provenance": {
+    "sourceUrl": "https://cap.rcpet.edu.tw/exam/111/111exam.html",
+    "retrievedAt": "2026-12-29",
+    "note": "正試題本依 2026-12-29 查閱 111doubt.html 確認數學第 15、25 題疑義皆維持原答案：選擇題 1–25 與非選擇題 1–2（rubricLevels 兩軸 0–3 級分）。所有 explanationMd 與 rubric 為自寫內容，未參考試題說明 PDF。"
+  },
+  "groups": [
+    {
+      "id": "math-111-g24",
+      "subject": "math",
+      "year": 111,
+      "title": "日光燈管數據與方案比較（題24–25）",
+      "contextMd": "表(一)、表(二)呈現 PA、PB 兩種日光燈管的相關數據，其中光通量用來衡量日光燈管的明亮程度。\n\n**表(一)**\n\n| PA燈管類別 | 直徑(毫米) | 長度(毫米) | 功率(瓦) | 光通量(流明) |\n| :--- | :---: | :---: | :---: | :---: |\n| PA-20 | 25.4 | 580 | 20 | 1440 |\n| PA-30 | 25.4 | 895 | 30 | 2340 |\n| PA-40 | 25.4 | 1198 | 40 | 3360 |\n\n**表(二)**\n\n| PB燈管類別 | 直徑(毫米) | 長度(毫米) | 功率(瓦) | 光通量(流明) |\n| :--- | :---: | :---: | :---: | :---: |\n| PB-14 | 15.8 | 549 | 14 | 1200 |\n| PB-28 | 15.8 | 1149 | 28 | 2600 |",
+      "questionIds": [
+        "math-111-24-s1",
+        "math-111-25-s2"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "math-111-1",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 1,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(一)數線上的 \\(A\\)、\\(B\\)、\\(C\\)、\\(D\\) 四點所表示的數分別為 \\(a\\)、\\(b\\)、\\(c\\)、\\(d\\)，且 \\(O\\) 為原點。根據圖中各點的位置判斷，下列何者的值最小？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(|a|\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(|b|\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(|c|\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(|d|\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "絕對值表示該點到原點 \\(O\\) 的距離。由圖(一)可知 \\(A\\) 點離原點 \\(O\\) 最近，故 \\(|a|\\) 的值最小，選 (A)。",
+      "images": [
+        {
+          "id": "math-111-q01_fig1",
+          "role": "stem",
+          "path": "assets/images/math/111/q01_fig1.webp",
+          "sha256": "b152a8d858c4a75029d9982c1d855e4c546c9c8f1f973611341cd628b7ad4015",
+          "width": 957,
+          "height": 237
+        }
+      ]
+    },
+    {
+      "id": "math-111-2",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 2,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:polynomials-quadratics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "計算多項式 \\(6x^2 + 4x\\) 除以 \\(2x^2\\) 後，得到的餘式為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(2\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(4\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2x\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(4x\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "\\(6x^2 + 4x = 2x^2 \\times 3 + 4x\\)，因 \\(4x\\) 的次數小於除式 \\(2x^2\\) 的次數，故餘式為 \\(4x\\)，選 (D)。"
+    },
+    {
+      "id": "math-111-3",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 3,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "下列何者為 \\(156\\) 的質因數？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(11\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(12\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(13\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(14\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "將 \\(156\\) 做質因數分解得 \\(156 = 2^2 \\times 3 \\times 13\\)，因此質因數有 \\(2\\)、\\(3\\)、\\(13\\)，選項中只有 \\(13\\) 符合，故選 (C)。"
+    },
+    {
+      "id": "math-111-4",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 4,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:solids"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(二)為一個長方體的展開圖，且長方體的底面為正方形。根據圖中標示的長度，求此長方體的體積為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(144\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(224\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(264\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(300\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "底面為正方形，三個側面矩形並排總寬度為 \\(12\\)，故底面正方形邊長為 \\(12 \\div 3 = 4\\)。展開圖垂直總長為「底邊＋高＋底邊 \\(= 22\\)」，因此長方體的高為 \\(22 - 4 - 4 = 14\\)。體積為 \\(4 \\times 4 \\times 14 = 224\\)，故選 (B)。",
+      "images": [
+        {
+          "id": "math-111-q04_fig2",
+          "role": "stem",
+          "path": "assets/images/math/111/q04_fig2.webp",
+          "sha256": "7b39a8aef695f687cdcc3120f50a5161e69b0d108be91afc3e2a7f83cc086524",
+          "width": 666,
+          "height": 691
+        }
+      ]
+    },
+    {
+      "id": "math-111-5",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 5,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "算式 \\(\\frac{9}{22} + \\frac{11}{18} - \\left(\\frac{23}{22} - \\frac{7}{18}\\right)\\) 之值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\frac{4}{11}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\frac{9}{10}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\frac{1}{9}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\frac{5}{4}\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "去括號後同分母合併：\\(\\frac{9}{22} - \\frac{23}{22} + \\frac{11}{18} + \\frac{7}{18} = -\\frac{14}{22} + \\frac{18}{18} = -\\frac{7}{11} + 1 = \\frac{4}{11}\\)，故選 (A)。"
+    },
+    {
+      "id": "math-111-6",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 6,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:roots-sequences"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "\\(\\sqrt{2022}\\) 的值介於下列哪兩個數之間？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(25\\)，\\(30\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(30\\)，\\(35\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(35\\)，\\(40\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(40\\)，\\(45\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "計算 \\(40^2 = 1600\\)、\\(45^2 = 2025\\)。因 \\(1600 < 2022 < 2025\\)，故 \\(40 < \\sqrt{2022} < 45\\)，選 (D)。"
+    },
+    {
+      "id": "math-111-7",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 7,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:functions-graphs"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "已知坐標平面上有一直線 \\(L\\) 與一點 \\(A\\)。若 \\(L\\) 的方程式為 \\(x = -2\\)，\\(A\\) 點坐標為 \\((6, 5)\\)，則 \\(A\\) 點到直線 \\(L\\) 的距離為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(3\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(4\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(7\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(8\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "直線 \\(L: x = -2\\) 為鉛直線，點 \\(A(6, 5)\\) 到 \\(L\\) 的距離為 \\(x\\) 坐標差之絕對值：\\(|6 - (-2)| = 8\\)，故選 (D)。"
+    },
+    {
+      "id": "math-111-8",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 8,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:polynomials-quadratics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "多項式 \\(39x^2 + 5x - 14\\) 可因式分解成 \\((3x + a)(bx + c)\\)，其中 \\(a\\)、\\(b\\)、\\(c\\) 均為整數，求 \\(a + 2c\\) 之值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-12\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-3\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(3\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(12\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "由首項係數得 \\(3b = 39 \\Rightarrow b = 13\\)。十字交乘驗證 \\(39x^2 + 5x - 14 = (3x + 2)(13x - 7)\\)（一次項為 \\(3(-7) + 13(2) = -21 + 26 = 5\\)），故 \\(a = 2\\)、\\(c = -7\\)。因此 \\(a + 2c = 2 + 2(-7) = -12\\)，選 (A)。"
+    },
+    {
+      "id": "math-111-9",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 9,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:data-probability",
+      "topicTags": [
+        "math:data-probability:probability"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "箱子內有分別標示號碼 \\(1 \\sim 6\\) 的球，每個號碼各 \\(2\\) 顆，總共 \\(12\\) 顆。已知小茹先從箱內抽出 \\(5\\) 顆球且不將球放回箱內，這 \\(5\\) 顆球的號碼分別是 \\(1\\)、\\(2\\)、\\(2\\)、\\(3\\)、\\(5\\)。今阿純打算從此箱內剩下的球中抽出 \\(1\\) 顆球，若箱內剩下的每顆球被他抽出的機會相等，則他抽出的球的號碼，與小茹已抽出的 \\(5\\) 顆球中任意一顆球的號碼相同的機率是多少？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\frac{3}{6}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\frac{4}{6}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\frac{3}{7}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\frac{4}{7}\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "箱內剩下 \\(12 - 5 = 7\\) 顆球，號碼分別為 \\(1\\)、\\(3\\)、\\(4\\)、\\(4\\)、\\(5\\)、\\(6\\)、\\(6\\)。其中與已抽出號碼 \\(\\{1, 2, 3, 5\\}\\) 相同的球有 \\(1\\)、\\(3\\)、\\(5\\) 共 \\(3\\) 顆，故機率為 \\(\\frac{3}{7}\\)，選 (C)。"
+    },
+    {
+      "id": "math-111-10",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 10,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:polynomials-quadratics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "已知一元二次方程式 \\((x - 2)^2 = 3\\) 的兩根為 \\(a\\)、\\(b\\)，且 \\(a > b\\)，求 \\(2a + b\\) 之值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(9\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-3\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(6 + \\sqrt{3}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(-6 + \\sqrt{3}\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "兩邊開平方得 \\(x - 2 = \\pm\\sqrt{3}\\Rightarrow x = 2 \\pm \\sqrt{3}\\)。因 \\(a > b\\)，故 \\(a = 2 + \\sqrt{3}\\)、\\(b = 2 - \\sqrt{3}\\)。因此 \\(2a + b = 2(2 + \\sqrt{3}) + (2 - \\sqrt{3}) = 6 + \\sqrt{3}\\)，選 (C)。"
+    },
+    {
+      "id": "math-111-11",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 11,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:linear-inequalities"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據圖(三)中兩人的對話紀錄，求出哥哥買遊戲機的預算為多少元？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(3800\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(4800\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(5800\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(6800\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "設哥哥的預算為 \\(x\\) 元，由對話可知原售價為 \\((x + 1200)\\) 元，打 \\(8\\) 折後比預算少 \\(200\\) 元，故列式 \\(0.8(x + 1200) = x - 200\\)。展開得 \\(0.8x + 960 = x - 200 \\Rightarrow 0.2x = 1160 \\Rightarrow x = 5800\\)，故選 (C)。",
+      "images": [
+        {
+          "id": "math-111-q11_fig3",
+          "role": "stem",
+          "path": "assets/images/math/111/q11_fig3.webp",
+          "sha256": "39051f47d6bc4d4adc5baabceb0079b6a5547ff933a6943c9d42c2be400c20aa",
+          "width": 982,
+          "height": 1224
+        }
+      ]
+    },
+    {
+      "id": "math-111-12",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 12,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "已知 \\(p = 7.52 \\times 10^{-6}\\)，下列關於 \\(p\\) 值的敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "小於 \\(0\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "介於 \\(0\\) 與 \\(1\\) 兩數之間，兩數中比較接近 \\(0\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "介於 \\(0\\) 與 \\(1\\) 兩數之間，兩數中比較接近 \\(1\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "大於 \\(1\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "\\(p = 7.52 \\times 10^{-6} = 0.00000752\\)，為極小的正數，介於 \\(0\\) 與 \\(1\\) 之間且明顯較接近 \\(0\\)，故選 (B)。"
+    },
+    {
+      "id": "math-111-13",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 13,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:similarity-circles"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(四)，\\(\\overline{AB}\\) 為圓 \\(O\\) 的一弦，且 \\(C\\) 點在 \\(\\overline{AB}\\) 上。若 \\(\\overline{AC} = 6\\)，\\(\\overline{BC} = 2\\)，\\(\\overline{AB}\\) 的弦心距為 \\(3\\)，則 \\(\\overline{OC}\\) 的長度為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(3\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(4\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\sqrt{11}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\sqrt{13}\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "過圓心 \\(O\\) 作 \\(\\overline{OM} \\perp \\overline{AB}\\) 交於 \\(M\\)，由弦心距性質知 \\(M\\) 為 \\(\\overline{AB}\\) 中點且 \\(\\overline{OM} = 3\\)。因 \\(\\overline{AB} = 6 + 2 = 8\\)，得 \\(\\overline{AM} = 4\\)，故 \\(\\overline{MC} = 6 - 4 = 2\\)。在 \\(\\mathrm{Rt}\\triangle OMC\\) 中，\\(\\overline{OC} = \\sqrt{3^2 + 2^2} = \\sqrt{13}\\)，選 (D)。",
+      "images": [
+        {
+          "id": "math-111-q13_fig4",
+          "role": "stem",
+          "path": "assets/images/math/111/q13_fig4.webp",
+          "sha256": "ac48608f133fe57bce58527cf8922d43599640b3dee3c9531ce0a49f8221d189",
+          "width": 483,
+          "height": 566
+        }
+      ]
+    },
+    {
+      "id": "math-111-14",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 14,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:data-probability",
+      "topicTags": [
+        "math:data-probability:statistics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "某國主計處調查 2017 年該國所有受僱員工的年薪資料，並公布調查結果如圖(五)的直方圖所示。\n\n已知總調查人數為 \\(750\\) 萬人，根據圖中資訊計算，該國受僱員工年薪低於平均數的人數占總調查人數的百分率為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(6\\%\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(50\\%\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(68\\%\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(73\\%\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "圖(五)標示平均數為 \\(60\\) 萬元，將年薪低於 \\(60\\) 萬元各組人數加總：\\(5 + 5 + 10 + 40 + 80 + 100 + 80 + 80 + 65 + 45 = 510\\)（萬人）。占總調查人數 \\(750\\) 萬人的百分率為 \\(\\frac{510}{750} \\times 100\\% = 68\\%\\)，故選 (C)。",
+      "images": [
+        {
+          "id": "math-111-q14_fig5",
+          "role": "stem",
+          "path": "assets/images/math/111/q14_fig5.webp",
+          "sha256": "5f0b0956568e19529076bc7a88979d4c736dae9e19d47d75eec77e154e4fc38d",
+          "width": 1924,
+          "height": 933
+        }
+      ]
+    },
+    {
+      "id": "math-111-15",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 15,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:triangles-parallel"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(六)，\\(\\triangle ABC\\) 中，\\(D\\) 點在 \\(\\overline{AB}\\) 上，\\(E\\) 點在 \\(\\overline{BC}\\) 上，\\(\\overline{DE}\\) 為 \\(\\overline{AB}\\) 的中垂線。若 \\(\\angle B = \\angle C\\)，且 \\(\\angle EAC > 90^\\circ\\)，則根據圖中標示的角，判斷下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\angle 1 = \\angle 2\\)，\\(\\angle 1 < \\angle 3\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\angle 1 = \\angle 2\\)，\\(\\angle 1 > \\angle 3\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\angle 1 \\neq \\angle 2\\)，\\(\\angle 1 < \\angle 3\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\angle 1 \\neq \\angle 2\\)，\\(\\angle 1 > \\angle 3\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "因 \\(\\overline{DE}\\) 為 \\(\\overline{AB}\\) 的中垂線，故 \\(\\triangle BDE \\cong \\triangle ADE\\)（SAS），得 \\(\\angle 1 = \\angle 2\\) 且 \\(\\angle EAB = \\angle B\\)。設 \\(\\angle B = \\angle C = x\\)，則 \\(\\angle 1 = \\angle 2 = 90^\\circ - x\\)，且由外角定理得 \\(\\angle 3 = \\angle B + \\angle EAB = 2x\\)。又 \\(\\angle A = 180^\\circ - 2x = x + \\angle EAC > x + 90^\\circ\\)，解得 \\(x < 30^\\circ\\)。因此 \\(\\angle 1 = 90^\\circ - x > 60^\\circ\\)、\\(\\angle 3 = 2x < 60^\\circ\\)，即 \\(\\angle 1 > \\angle 3\\)，故選 (B)。",
+      "images": [
+        {
+          "id": "math-111-q15_fig6",
+          "role": "stem",
+          "path": "assets/images/math/111/q15_fig6.webp",
+          "sha256": "3a7070b60bd95fa509f7b7b32ca24c169e13987ec2c5bc7575796eb047c50f32",
+          "width": 949,
+          "height": 441
+        }
+      ]
+    },
+    {
+      "id": "math-111-16",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 16,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "緩降機是火災發生時避難的逃生設備，圖(七)是廠商提供的緩降機安裝示意圖，圖中呈現在三樓安裝緩降機時，使用此緩降機直接緩降到一樓地面的所需繩長（不計安全帶）。若某棟建築的每個樓層高度皆為 \\(3\\) 公尺，則根據圖(七)的安裝方式在該建築八樓安裝緩降機時，使用此緩降機直接緩降到一樓地面的所需繩長（不計安全帶）為多少公尺？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(21.7\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(22.6\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(24.7\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(25.6\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "八樓樓地板至一樓地面共有 \\(8 - 1 = 7\\) 個樓層高度，距離為 \\(7 \\times 3 = 21\\) 公尺。由圖(七)可知緩降機主體高於安裝樓層 \\(1.6 - 0.4 = 1.2\\) 公尺，且底部安全帶占 \\(0.5\\) 公尺（不計入繩長），故所需繩長為 \\(21 + 1.2 - 0.5 = 21.7\\) 公尺，選 (A)。",
+      "images": [
+        {
+          "id": "math-111-q16_fig7",
+          "role": "stem",
+          "path": "assets/images/math/111/q16_fig7.webp",
+          "sha256": "2ae8f4d1d444381d93d92d6f62153285389f767b3cd4c8887af25cfc824d7a77",
+          "width": 857,
+          "height": 1287
+        }
+      ]
+    },
+    {
+      "id": "math-111-17",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 17,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:triangles-parallel"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(八)為兩直線 \\(L\\)、\\(M\\) 與 \\(\\triangle ABC\\) 相交的情形，其中 \\(L\\)、\\(M\\) 分別與 \\(\\overline{BC}\\)、\\(\\overline{AB}\\) 平行。根據圖中標示的角度，求 \\(\\angle B\\) 的度數為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(55\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(60\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(65\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(70\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "因 \\(L \\parallel \\overline{BC}\\)，同側內角互補得 \\(\\angle C = 180^\\circ - 120^\\circ = 60^\\circ\\)。又因 \\(M \\parallel \\overline{AB}\\)，同側內角互補得 \\(\\angle A = 180^\\circ - 115^\\circ = 65^\\circ\\)。由三角形內角和得 \\(\\angle B = 180^\\circ - 65^\\circ - 60^\\circ = 55^\\circ\\)，故選 (A)。",
+      "images": [
+        {
+          "id": "math-111-q17_fig8",
+          "role": "stem",
+          "path": "assets/images/math/111/q17_fig8.webp",
+          "sha256": "6fdc6ded3f728684490f0f7dc537951683816bb1168a04a8454c6ca798562802",
+          "width": 624,
+          "height": 725
+        }
+      ]
+    },
+    {
+      "id": "math-111-18",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 18,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:linear-inequalities"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "某鞋店正舉辦開學特惠活動，圖(九)為活動說明。\n\n小徹打算在該店同時購買一雙球鞋及一雙皮鞋，且他有一張所有購買的商品定價皆打 \\(8\\) 折的折價券。若小徹計算後發現使用折價券與參加特惠活動兩者的花費相差 \\(50\\) 元，則下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "使用折價券的花費較少，且兩雙鞋的定價相差 \\(100\\) 元"
+        },
+        {
+          "key": "B",
+          "textMd": "使用折價券的花費較少，且兩雙鞋的定價相差 \\(250\\) 元"
+        },
+        {
+          "key": "C",
+          "textMd": "參加特惠活動的花費較少，且兩雙鞋的定價相差 \\(100\\) 元"
+        },
+        {
+          "key": "D",
+          "textMd": "參加特惠活動的花費較少，且兩雙鞋的定價相差 \\(250\\) 元"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "設兩雙鞋定價為 \\(x\\)、\\(y\\) 元且 \\(x \\ge y\\)。使用折價券花費為 \\(0.8(x + y) = 0.8x + 0.8y\\)；參加特惠活動（價低者打 \\(6\\) 折）花費為 \\(x + 0.6y\\)。兩者差為 \\((x + 0.6y) - (0.8x + 0.8y) = 0.2(x - y) \\ge 0\\)。因相差 \\(50\\) 元，得 \\(0.2(x - y) = 50 \\Rightarrow x - y = 250\\) 元，且使用折價券的花費較少，故選 (B)。",
+      "images": [
+        {
+          "id": "math-111-q18_fig9",
+          "role": "stem",
+          "path": "assets/images/math/111/q18_fig9.webp",
+          "sha256": "7dc7054ba1446091e8a689d94d463a06159982427e522e0ae161a18367e3fa34",
+          "width": 1145,
+          "height": 587
+        }
+      ]
+    },
+    {
+      "id": "math-111-19",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 19,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:similarity-circles"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(十)，\\(\\triangle ABC\\) 的重心為 \\(G\\)，\\(\\overline{BC}\\) 的中點為 \\(D\\)，今以 \\(G\\) 為圓心，\\(\\overline{GD}\\) 長為半徑畫一圓，且作 \\(A\\) 點到圓 \\(G\\) 的兩切線段 \\(\\overline{AE}\\)、\\(\\overline{AF}\\)，其中 \\(E\\)、\\(F\\) 均為切點。根據圖中標示的角與角度，求 \\(\\angle 1\\) 與 \\(\\angle 2\\) 的度數和為多少？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(30\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(35\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(40\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(45\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "由重心性質可知 \\(A\\)、\\(G\\)、\\(D\\) 共線且 \\(\\overline{AG} : \\overline{GD} = 2 : 1\\)。設圓半徑 \\(\\overline{GD} = r\\)，則 \\(\\overline{AG} = 2r\\)、\\(\\overline{GE} = \\overline{GF} = r\\)。因切線垂直半徑，在 \\(\\mathrm{Rt}\\triangle AGE\\) 與 \\(\\mathrm{Rt}\\triangle AGF\\) 中斜邊皆為一股的 \\(2\\) 倍，故 \\(\\angle GAE = \\angle GAF = 30^\\circ\\)，得 \\(\\angle EAF = 60^\\circ\\)。又 \\(\\angle BAC = 180^\\circ - 40^\\circ - 45^\\circ = 95^\\circ\\)，故 \\(\\angle 1 + \\angle 2 = 95^\\circ - 60^\\circ = 35^\\circ\\)，選 (B)。",
+      "images": [
+        {
+          "id": "math-111-q19_fig10",
+          "role": "stem",
+          "path": "assets/images/math/111/q19_fig10.webp",
+          "sha256": "3a49f41f71f2ce16500d90a37258d6c7ffa97247ed4c8fb1de61085546c48015",
+          "width": 829,
+          "height": 541
+        }
+      ]
+    },
+    {
+      "id": "math-111-20",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 20,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:similarity-circles"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(十一)為一張正三角形紙片 \\(ABC\\)，其中 \\(D\\) 點在 \\(\\overline{AB}\\) 上，\\(E\\) 點在 \\(\\overline{BC}\\) 上。今以 \\(\\overline{DE}\\) 為摺線將 \\(B\\) 點往右摺後，\\(\\overline{BD}\\)、\\(\\overline{BE}\\) 分別與 \\(\\overline{AC}\\) 相交於 \\(F\\) 點、\\(G\\) 點，如圖(十二)所示。若 \\(\\overline{AD} = 10\\)，\\(\\overline{AF} = 16\\)，\\(\\overline{DF} = 14\\)，\\(\\overline{BF} = 8\\)，則 \\(\\overline{CG}\\) 的長度為多少？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(7\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(8\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(9\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(10\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "由摺疊性質知摺後 \\(\\angle B = 60^\\circ\\)，且原 \\(\\overline{BD} = \\overline{DF} + \\overline{BF} = 14 + 8 = 22\\)。故正三角形邊長 \\(\\overline{AC} = \\overline{AB} = 10 + 22 = 32\\)。又 \\(\\angle A = \\angle B = 60^\\circ\\) 且對頂角 \\(\\angle AFD = \\angle BFG\\)，故 \\(\\triangle ADF \\sim \\triangle BGF\\)（AA 相似）。由相似比 \\(\\frac{\\overline{BF}}{\\overline{AF}} = \\frac{8}{16} = \\frac{1}{2}\\)，得 \\(\\overline{FG} = \\frac{1}{2}\\overline{DF} = 7\\)。因此 \\(\\overline{CG} = \\overline{AC} - \\overline{AF} - \\overline{FG} = 32 - 16 - 7 = 9\\)，選 (C)。",
+      "images": [
+        {
+          "id": "math-111-q20_fig11_12",
+          "role": "stem",
+          "path": "assets/images/math/111/q20_fig11_12.webp",
+          "sha256": "5befd56680f20ded755700a8ba6c5d46ef2f1c1ac5a50eaa972846ba2a94bb4e",
+          "width": 1037,
+          "height": 545
+        }
+      ]
+    },
+    {
+      "id": "math-111-21",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 21,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:similarity-circles"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "有一直徑為 \\(\\overline{AB}\\) 的圓，且圓上有 \\(C\\)、\\(D\\)、\\(E\\)、\\(F\\) 四點，其位置如圖(十三)所示。若 \\(\\overline{AC} = 6\\)，\\(\\overline{AD} = 8\\)，\\(\\overline{AE} = 5\\)，\\(\\overline{AF} = 9\\)，\\(\\overline{AB} = 10\\)，則下列弧長關係何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\overset{\\frown}{AC} + \\overset{\\frown}{AD} = \\overset{\\frown}{AB}\\)，\\(\\overset{\\frown}{AE} + \\overset{\\frown}{AF} = \\overset{\\frown}{AB}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\overset{\\frown}{AC} + \\overset{\\frown}{AD} = \\overset{\\frown}{AB}\\)，\\(\\overset{\\frown}{AE} + \\overset{\\frown}{AF} \\neq \\overset{\\frown}{AB}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\overset{\\frown}{AC} + \\overset{\\frown}{AD} \\neq \\overset{\\frown}{AB}\\)，\\(\\overset{\\frown}{AE} + \\overset{\\frown}{AF} = \\overset{\\frown}{AB}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\overset{\\frown}{AC} + \\overset{\\frown}{AD} \\neq \\overset{\\frown}{AB}\\)，\\(\\overset{\\frown}{AE} + \\overset{\\frown}{AF} \\neq \\overset{\\frown}{AB}\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "因 \\(\\overline{AB}\\) 為直徑，\\(\\angle ACB = 90^\\circ\\)，由畢氏定理得 \\(\\overline{BC} = \\sqrt{10^2 - 6^2} = 8 = \\overline{AD}\\)。同圓中等弦對等弧（皆為劣弧），故 \\(\\overset{\\frown}{AD} = \\overset{\\frown}{BC}\\)，得 \\(\\overset{\\frown}{AC} + \\overset{\\frown}{AD} = \\overset{\\frown}{AC} + \\overset{\\frown}{BC} = \\overset{\\frown}{AB}\\)。同理 \\(\\overline{BF} = \\sqrt{10^2 - 9^2} = \\sqrt{19} \\neq 5 = \\overline{AE}\\)，故 \\(\\overset{\\frown}{AE} \\neq \\overset{\\frown}{BF}\\)，即 \\(\\overset{\\frown}{AE} + \\overset{\\frown}{AF} \\neq \\overset{\\frown}{AB}\\)，選 (B)。",
+      "images": [
+        {
+          "id": "math-111-q21_fig13",
+          "role": "stem",
+          "path": "assets/images/math/111/q21_fig13.webp",
+          "sha256": "bb9060258689cb3fd6cf02ecfaea7cfe81078dd2f81ae066966f61dd2a7b880a",
+          "width": 657,
+          "height": 683
+        }
+      ]
+    },
+    {
+      "id": "math-111-22",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 22,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:functions-graphs"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "已知坐標平面上有二次函數 \\(y = -(x + 6)^2 + 5\\) 的圖形，函數圖形與 \\(x\\) 軸相交於 \\((a, 0)\\)、\\((b, 0)\\) 兩點，其中 \\(a < b\\)。今將此函數圖形往上平移，平移後函數圖形與 \\(x\\) 軸相交於 \\((c, 0)\\)、\\((d, 0)\\) 兩點，其中 \\(c < d\\)，判斷下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\((a + b) = (c + d)\\)，\\((b - a) < (d - c)\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\((a + b) = (c + d)\\)，\\((b - a) > (d - c)\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\((a + b) < (c + d)\\)，\\((b - a) < (d - c)\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\((a + b) < (c + d)\\)，\\((b - a) > (d - c)\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "向上平移 \\(k > 0\\) 後方程式為 \\(y = -(x + 6)^2 + (5 + k)\\)，對稱軸仍為 \\(x = -6\\)。兩交點必對稱於對稱軸，故 \\(\\frac{a + b}{2} = \\frac{c + d}{2} = -6\\)，得 \\(a + b = c + d\\)。又因圖形開口向下且向上平移，與 \\(x\\) 軸兩交點距離變大：\\(b - a = 2\\sqrt{5} < 2\\sqrt{5 + k} = d - c\\)，故選 (A)。"
+    },
+    {
+      "id": "math-111-23",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 23,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:similarity-circles"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "\\(\\triangle ABC\\) 的邊上有 \\(D\\)、\\(E\\)、\\(F\\) 三點，各點位置如圖(十四)所示。若 \\(\\angle B = \\angle FAC\\)，\\(\\overline{BD} = \\overline{AC}\\)，\\(\\angle BDE = \\angle C\\)，則根據圖中標示的長度，求四邊形 \\(ADEF\\) 與 \\(\\triangle ABC\\) 的面積比為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1 : 3\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(1 : 4\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2 : 5\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(3 : 8\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "由已知 \\(\\angle B = \\angle FAC\\)、\\(\\overline{BD} = \\overline{AC}\\)、\\(\\angle BDE = \\angle C\\)，根據 ASA 全等性質得 \\(\\triangle BDE \\cong \\triangle ACF\\)，故兩者面積相等。又 \\(\\overline{BC} = 7 + 4 + 5 = 16\\)，\\(\\triangle ACF\\) 與 \\(\\triangle ABC\\) 同高（頂點 \\(A\\) 至 \\(\\overline{BC}\\)），故 \\(\\triangle ACF : \\triangle ABC = \\overline{FC} : \\overline{BC} = 5 : 16\\)，同理 \\(\\triangle BDE : \\triangle ABC = 5 : 16\\)。因此四邊形 \\(ADEF\\) 面積占 \\(\\triangle ABC\\) 的 \\(1 - \\frac{5}{16} - \\frac{5}{16} = \\frac{6}{16} = \\frac{3}{8}\\)，面積比為 \\(3 : 8\\)，故選 (D)。",
+      "images": [
+        {
+          "id": "math-111-q23_fig14",
+          "role": "stem",
+          "path": "assets/images/math/111/q23_fig14.webp",
+          "sha256": "ae59dd337cb7cadcd0f95be6f366efe84dc3ad205ad996c76905f2acdaf32cbd",
+          "width": 691,
+          "height": 428
+        }
+      ]
+    },
+    {
+      "id": "math-111-24-s1",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 24,
+      "sectionNumber": 1,
+      "groupId": "math-111-g24",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "已知日光燈管的發光效率為光通量與功率的比值，甲、乙兩人根據表(一)、表(二)的資訊提出以下看法：\n\n- (甲) PA-20 日光燈管的發光效率比 PB-14 日光燈管高\n- (乙) PA 日光燈管中，功率較大的燈管其發光效率較高\n\n關於甲、乙兩人的看法，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲、乙皆正確"
+        },
+        {
+          "key": "B",
+          "textMd": "甲、乙皆錯誤"
+        },
+        {
+          "key": "C",
+          "textMd": "甲正確，乙錯誤"
+        },
+        {
+          "key": "D",
+          "textMd": "甲錯誤，乙正確"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "計算發光效率（光通量 \\(\\div\\) 功率）：PA-20 為 \\(\\frac{1440}{20} = 72\\)、PA-30 為 \\(\\frac{2340}{30} = 78\\)、PA-40 為 \\(\\frac{3360}{40} = 84\\)；PB-14 為 \\(\\frac{1200}{14} \\approx 85.7\\)。比較可知 PA-20（\\(72\\)）低於 PB-14（約 \\(85.7\\)），故 (甲) 錯誤；而 PA 系列功率 \\(20 < 30 < 40\\) 對應效率 \\(72 < 78 < 84\\)，故 (乙) 正確。選 (D)。"
+    },
+    {
+      "id": "math-111-25-s2",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 25,
+      "sectionNumber": 1,
+      "groupId": "math-111-g24",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:linear-inequalities"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "有一間公司請水電工程廠商安裝日光燈管，廠商提供兩種方案如表(三)所示。\n\n**表(三)**\n\n| 方案 | 施工內容 | 施工費用(含材料費) |\n| :--- | :--- | :---: |\n| 基本方案 | 安裝 90 支 PA-40 日光燈管 | 45000 元 |\n| 省電方案 | 安裝 120 支 PB-28 日光燈管 | 60000 元 |\n\n已知 \\(n\\) 支功率皆為 \\(w\\) 瓦的燈管都使用 \\(t\\) 小時後消耗的電能（度）\\(= \\frac{n}{1000} \\times w \\times t\\)，若每支燈管使用時間皆相同，且只考慮燈管消耗的電能並以每度 \\(5\\) 元計算電費，則兩種方案相比，燈管使用時間至少要超過多少小時，採用省電方案所節省的電費才會高於兩者相差的施工費用？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(12200\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(12300\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(12400\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(12500\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "兩方案施工費差額為 \\(60000 - 45000 = 15000\\) 元。基本方案總功率為 \\(90 \\times 40 = 3600\\) 瓦，省電方案總功率為 \\(120 \\times 28 = 3360\\) 瓦，每小時節省電能 \\(\\frac{3600 - 3360}{1000} = 0.24\\) 度，即節省電費 \\(0.24 \\times 5 = 1.2\\) 元。列不等式 \\(1.2t > 15000 \\Rightarrow t > 12500\\)，故至少要超過 \\(12500\\) 小時，選 (D)。"
+    },
+    {
+      "id": "math-111-nc2-1",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 1,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "free_response",
+      "chapterId": "math:non-choice",
+      "topicTags": [
+        "math:non-choice:modeling-proof"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "健康生技公司培養綠藻以製作「綠藻粉」，再經過後續的加工步驟，製成綠藻相關的保健食品。已知該公司製作每 \\(1\\) 公克的「綠藻粉」需要 \\(60\\) 億個綠藻細胞。\n\n請根據上述資訊回答下列問題，完整寫出你的解題過程並詳細解釋：\n\n(1) 假設在光照充沛的環境下，\\(1\\) 個綠藻細胞每 \\(20\\) 小時可分裂成 \\(4\\) 個綠藻細胞，且分裂後的細胞亦可繼續分裂。今從 \\(1\\) 個綠藻細胞開始培養，若培養期間綠藻細胞皆未死亡且培養環境的光照充沛，經過 \\(15\\) 天後，共分裂成 \\(4^k\\) 個綠藻細胞，則 \\(k\\) 之值為何？\n(2) 承(1)，已知 \\(60\\) 億介於 \\(2^{32}\\) 與 \\(2^{33}\\) 之間，請判斷 \\(4^k\\) 個綠藻細胞是否足夠製作 \\(8\\) 公克的「綠藻粉」？",
+      "options": [],
+      "answer": "rubric_self_assessed",
+      "explanationMd": "(1) \\(15\\) 天共有 \\(15 \\times 24 = 360\\) 小時，每 \\(20\\) 小時分裂一次，故共分裂 \\(360 \\div 20 = 18\\) 次。每次數量變為原來的 \\(4\\) 倍，從 \\(1\\) 個開始經過 \\(18\\) 次後為 \\(4^{18}\\) 個，因此 \\(k = 18\\)。(2) 足夠。由指數律得 \\(4^{18} = (2^2)^{18} = 2^{36}\\)。已知製作 \\(1\\) 公克需要 \\(60\\) 億個且 \\(2^{32} < 60\\text{億} < 2^{33}\\)，故製作 \\(8\\) 公克需要 \\(8 \\times 60\\text{億} = 2^3 \\times 60\\text{億} < 2^3 \\times 2^{33} = 2^{36} = 4^{18}\\)，因此足夠製作 \\(8\\) 公克的「綠藻粉」。",
+      "payload": {
+        "scoringMode": "rubricLevels",
+        "referenceAnswer": "(1) k = 18。15 天 = 15×24 = 360 小時，共分裂 360÷20 = 18 次，數量為 4^18 個，故 k = 18。\n(2) 足夠。4^18 = (2^2)^18 = 2^36。製作 8 公克綠藻粉需要 8×60 億個細胞；因 60 億 < 2^33 且 8 = 2^3，故 8×60 億 < 2^3×2^33 = 2^36 = 4^18，因此足夠。",
+        "rubric": {
+          "maxLevel": 3,
+          "levels": [
+            {
+              "level": 0,
+              "descriptionMd": "未作答或與題意無關，無法計算分裂次數，亦無法運用指數律進行大小比較。"
+            },
+            {
+              "level": 1,
+              "descriptionMd": "正確算出第 (1) 小題 \\(k = 18\\)（或寫出完整換算過程但有小計算失誤），但第 (2) 小題未能有效比較。"
+            },
+            {
+              "level": 2,
+              "descriptionMd": "正確算出 \\(k = 18\\)，第 (2) 小題知道須將 \\(4^{18}\\) 換成底數 \\(2\\) 的次方並與 \\(8 \\times 60\\) 億比較，但推導或說明略欠嚴謹。"
+            },
+            {
+              "level": 3,
+              "descriptionMd": "完整算出 \\(k = 18\\)，並清楚以指數律說明 \\(8 \\times 60\\text{億} < 2^3 \\times 2^{33} = 2^{36} = 4^{18}\\)，明確回答「足夠」。"
+            }
+          ],
+          "axes": [
+            {
+              "id": "strategy",
+              "labelMd": "擬定策略：正確換算時間求分裂次數，並將 \\(4^k\\) 與 \\(8 \\times 60\\) 億統一轉化為以 \\(2\\) 為底的次方比較。"
+            },
+            {
+              "id": "expression",
+              "labelMd": "表達過程：清楚呈現單位換算、指數律推導與不等式比較並寫出明確結論。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "math-111-nc2-2",
+      "subject": "math",
+      "year": 111,
+      "questionNumber": 2,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "free_response",
+      "chapterId": "math:non-choice",
+      "topicTags": [
+        "math:non-choice:modeling-proof"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "一副完整的撲克牌有 \\(4\\) 種花色，且每種花色皆有 \\(13\\) 種點數，分別為 \\(2\\)、\\(3\\)、\\(4\\)、\\(5\\)、\\(6\\)、\\(7\\)、\\(8\\)、\\(9\\)、\\(10\\)、\\(J\\)、\\(Q\\)、\\(K\\)、\\(A\\)，共 \\(52\\) 張。\n\n某撲克牌遊戲中，玩家可以利用「牌值」來評估尚未發出的牌之點數大小。「牌值」的計算方式為：未發牌時先設「牌值」為 \\(0\\)；若發出的牌點數為 \\(2\\) 至 \\(9\\) 時，表示發出點數小的牌，則「牌值」加 \\(1\\)；若發出的牌點數為 \\(10\\)、\\(J\\)、\\(Q\\)、\\(K\\)、\\(A\\) 時，表示發出點數大的牌，則「牌值」減 \\(1\\)。\n\n例如：從一副完整的撲克牌發出了 \\(6\\) 張牌，點數依序為 \\(3\\)、\\(A\\)、\\(8\\)、\\(9\\)、\\(Q\\)、\\(5\\)，則此時的「牌值」為 \\(0 + 1 - 1 + 1 + 1 - 1 + 1 = 2\\)。\n\n請根據上述資訊回答下列問題，完整寫出你的解題過程並詳細解釋：\n\n(1) 若一副完整的撲克牌發出了 \\(11\\) 張點數小的牌及 \\(4\\) 張點數大的牌，則此時的「牌值」為何？\n(2) 已知一副完整的撲克牌已發出 \\(28\\) 張牌，且此時的「牌值」為 \\(10\\)。若剩下的牌中每一張牌被發出的機會皆相等，則下一張發出的牌是點數大的牌的機率是多少？",
+      "options": [],
+      "answer": "rubric_self_assessed",
+      "explanationMd": "(1) 依規則計算：\\(0 + 11 \\times 1 + 4 \\times (-1) = 11 - 4 = 7\\)，故此時的「牌值」為 \\(7\\)。(2) 設已發出點數小的牌 \\(x\\) 張、點數大的牌 \\(y\\) 張，依題意列聯立方程式：\\(\\begin{cases} x + y = 28 \\\\ x - y = 10 \\end{cases}\\)，解得 \\(x = 19\\)、\\(y = 9\\)。一整副牌中點數大的牌（\\(10\\)、\\(J\\)、\\(Q\\)、\\(K\\)、\\(A\\)）共有 \\(5 \\times 4 = 20\\) 張，故剩下的牌共有 \\(52 - 28 = 24\\) 張，其中點數大的牌剩 \\(20 - 9 = 11\\) 張。因此下一張發出點數大的牌的機率為 \\(\\frac{11}{24}\\)。",
+      "payload": {
+        "scoringMode": "rubricLevels",
+        "referenceAnswer": "(1) 7。依規則 0 + 11×1 + 4×(-1) = 7。\n(2) 11/24。設已發小牌 x 張、大牌 y 張，則 x+y=28 且 x-y=10，解得 x=19、y=9。一副牌大牌共 5×4=20 張，剩餘總張數 52-28=24 張，剩餘大牌 20-9=11 張，故下一張發出大牌的機率為 11/24。",
+        "rubric": {
+          "maxLevel": 3,
+          "levels": [
+            {
+              "level": 0,
+              "descriptionMd": "未作答或與題意無關，未能理解「牌值」加減規則。"
+            },
+            {
+              "level": 1,
+              "descriptionMd": "正確算出第 (1) 小題牌值為 \\(7\\)，但第 (2) 小題未能列出正確關係式求出已發出大牌張數。"
+            },
+            {
+              "level": 2,
+              "descriptionMd": "正確算出牌值為 \\(7\\) 且求出已發出小牌 \\(19\\) 張、大牌 \\(9\\) 張，但計算剩餘大牌總數或分母張數時略有錯誤。"
+            },
+            {
+              "level": 3,
+              "descriptionMd": "完整算出 (1) \\(7\\)，並正確解出已發大牌 \\(9\\) 張、剩餘大牌 \\(11\\) 張與剩餘總數 \\(24\\) 張，求得機率 \\(\\frac{11}{24}\\)。"
+            }
+          ],
+          "axes": [
+            {
+              "id": "strategy",
+              "labelMd": "擬定策略：依「牌值」定義建立聯立方程求出已發出大小牌張數，並正確扣除計算剩餘牌機率。"
+            },
+            {
+              "id": "expression",
+              "labelMd": "表達過程：清楚定義變數、列式求解並完整交代剩餘大牌數與總張數之計算過程。"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

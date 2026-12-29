@@ -1,0 +1,2227 @@
+{
+  "schemaVersion": 2,
+  "subject": "nature",
+  "year": 111,
+  "tctePaperCode": null,
+  "curriculumGeneration": "108",
+  "provenance": {
+    "sourceUrl": "https://cap.rcpet.edu.tw/exam/111/111exam.html",
+    "retrievedAt": "2026-12-29",
+    "note": "正試題本依 111doubt.html 確認自然第 24、30、33、38、40、41、43、49、50 題疑義皆維持原公布答案（無異動）。所有 explanationMd 為自寫精簡解析，未參考試題說明 PDF。"
+  },
+  "groups": [
+    {
+      "id": "nature-111-g42",
+      "subject": "nature",
+      "year": 111,
+      "title": "沼氣厭氧發酵實驗（題42–44）",
+      "contextMd": "沼氣是指有機物經微生物厭氧(缺氧)發酵所產生的氣體，主成分為甲烷、二氧化碳和微量的硫化氫等氣體。下列實驗探討不同發酵條件對於沼氣產量的影響。步驟如下：\n\n1. 至生態池中挖取含有微生物的汙泥，並去除雜質。\n2. 將適量的廚餘、水、汙泥混合後，均分成三等分，分別置於三瓶發酵瓶中，再將發酵瓶分別放入不同溫度的恆溫水浴中，並組成三組排水集氣裝置。\n3. 次日開始，每隔 24 小時，定時測量一次集氣瓶中的排開水量，並記錄之。\n4. 檢測集氣瓶內的氣體，以確保收集氣體的過程，發酵還在進行。\n5. 每日於檢測後，將集氣瓶重新裝滿水再放回水槽中，繼續收集氣體。\n\n實驗結果如表(十)所示：\n\n**表(十)**\n\n| 水浴溫度 (\\({}^\\circ\\text{C}\\)) | 排開水量 第一天 (\\(\\text{g}\\)) | 第二天 (\\(\\text{g}\\)) | 第三天 (\\(\\text{g}\\)) | 第四天 (\\(\\text{g}\\)) | 第五天 (\\(\\text{g}\\)) |\n|---|---|---|---|---|---|\n| 24 | 30 | 110 | 160 | 182 | 172 |\n| 28 | 55 | 175 | 278 | 212 | 181 |\n| 34 | 107 | 501 | 431 | 170 | 153 |",
+      "questionIds": [
+        "nature-111-42-s1",
+        "nature-111-43-s2",
+        "nature-111-44-s3"
+      ]
+    },
+    {
+      "id": "nature-111-g45",
+      "subject": "nature",
+      "year": 111,
+      "title": "維管束植物莖的運輸構造（題45–46）",
+      "contextMd": "老師在介紹維管束植物體內的運輸構造時，繪製了某植物莖的切面示意圖，如圖(二十五)所示，並以甲、乙、丙及丁分別標示不同的構造。老師接著請 4 位同學上臺，各自寫出醣類與水在植物體內主要的運輸位置與方向，學生的作答結果如表(十一)所示。\n\n**表(十一)**\n\n| 同學 \\\\ 構造 | 甲 | 乙 | 丙 | 丁 |\n|---|---|---|---|---|\n| 同學 1 | 醣類 ↓ | | 水 ↑ | |\n| 同學 2 | | | 醣類 ↓ | 水 ↑ |\n| 同學 3 | | 水 ↑ | 水 ↑ | 醣類 ↓ |\n| 同學 4 | | | 水 ↑ | 醣類 ↓↑ |",
+      "images": [
+        {
+          "id": "nature-111-g45_fig25",
+          "role": "context",
+          "path": "assets/images/nature/111/g45_fig25.webp",
+          "sha256": "cc6f693786d109fcb53bafdfd6ed795d8c21fd8d4b99722562aba73bcc91ebb7",
+          "width": 691,
+          "height": 591
+        }
+      ],
+      "questionIds": [
+        "nature-111-45-s1",
+        "nature-111-46-s2"
+      ]
+    },
+    {
+      "id": "nature-111-g47",
+      "subject": "nature",
+      "year": 111,
+      "title": "歐姆定律與電路組裝（題47–48）",
+      "contextMd": "圖(二十六)為兩個安培計、兩個電阻器、一個電池與數條導線，其中的電阻器為符合歐姆定律的導體，圖(二十七)為一電路圖。老師要求小玉將圖(二十六)中的器材依據圖(二十七)組裝，並將兩個安培計測得的電流值記錄於實驗報告中。",
+      "images": [
+        {
+          "id": "nature-111-g47_fig26",
+          "role": "context",
+          "path": "assets/images/nature/111/g47_fig26.webp",
+          "sha256": "50877427189b6bcd49efa1c1d9a0e44dd948f0181923669457fdb574911e3865",
+          "width": 824,
+          "height": 616
+        },
+        {
+          "id": "nature-111-g47_fig27",
+          "role": "context",
+          "path": "assets/images/nature/111/g47_fig27.webp",
+          "sha256": "e80d6e5f68aa3d8d30c62e379b171b7da7b959c5d94765c969518cf6c8879257",
+          "width": 424,
+          "height": 566
+        }
+      ],
+      "questionIds": [
+        "nature-111-47-s1",
+        "nature-111-48-s2"
+      ]
+    },
+    {
+      "id": "nature-111-g49",
+      "subject": "nature",
+      "year": 111,
+      "title": "月相卡牌遊戲「月猜月快」（題49–50）",
+      "contextMd": "阿明和小豪正在試玩一套自行設計的月相卡牌遊戲，其規則與流程說明如下所示：\n\n> **月猜月快**\n>\n> **遊戲物件：**\n> 1. 兩組卡牌各 29 張，其中一面寫著農曆初一(1)到二十九日(29)，另一面為代表該日期的月相。\n> 2. 按鈴一只。\n> 3. 紙板兩張，皆寫著：日期數字較小者、日期數字較大者以及對應的置牌區。\n>\n> **遊戲流程：**\n> 1. 玩家各取一張紙板、一組卡牌。洗亂卡牌後將月相那面朝上擺放。\n> 2. 遊戲開始時，兩人各自取牌堆的首兩張卡牌，在不翻面的情況下，思考卡牌代表的月相日期，將其放置在自己的紙板上，並按鈴搶答。\n>\n> **計分方式：**\n> 按鈴者翻開卡牌，若卡牌組合放置正確得 2 分，錯誤則由另一位玩家得 1 分。\n\n兩人在某次取牌後，阿明先放置好卡牌並按鈴，小豪聽到鈴聲數秒後，才將卡牌放置完成，兩人的卡牌組合如圖(二十八)所示。",
+      "images": [
+        {
+          "id": "nature-111-g49_fig28",
+          "role": "context",
+          "path": "assets/images/nature/111/g49_fig28.webp",
+          "sha256": "fd2f3315fd37ef0c8583d2da39d315c9f95b827bbf473bcb9cd14e241d91490b",
+          "width": 1796,
+          "height": 491
+        }
+      ],
+      "questionIds": [
+        "nature-111-49-s1",
+        "nature-111-50-s2"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "nature-111-1",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 1,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:earth-science",
+      "topicTags": [
+        "nature:earth-science:geology-weather"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "氣象報導時常可見「百帕」一詞，下列有關百帕的敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "百帕是氣壓的單位"
+        },
+        {
+          "key": "B",
+          "textMd": "百帕是溫度的單位"
+        },
+        {
+          "key": "C",
+          "textMd": "百帕是風速的單位"
+        },
+        {
+          "key": "D",
+          "textMd": "百帕是下雨的機會"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "百帕（\\(\\text{hPa}\\)）是氣象學中用來表示大氣壓力的常用單位。故選 (A)。"
+    },
+    {
+      "id": "nature-111-2",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 2,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:physics-mechanics-energy",
+      "topicTags": [
+        "nature:physics-mechanics-energy:motion-forces-work"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "成熟的蓮霧會自然從樹上掉落到地面，蓮霧在掉落的過程中，其速率逐漸增加。上述現象是下列何種能量減少而轉換成其他形式的能量所造成的？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "動能"
+        },
+        {
+          "key": "B",
+          "textMd": "熱能"
+        },
+        {
+          "key": "C",
+          "textMd": "重力位能"
+        },
+        {
+          "key": "D",
+          "textMd": "彈力(性)位能"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "蓮霧從高處落下時高度降低、速率增加，是重力位能減少並轉換成動能（及少量克服空氣阻力的熱能）。故選 (C)。"
+    },
+    {
+      "id": "nature-111-3",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 3,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:chemistry",
+      "topicTags": [
+        "nature:chemistry:matter-solutions"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "博物館的貴重畫冊常會保存在充滿氮氣的密閉容器中，以防止畫冊氧化。上述使用氮氣的原因，主要是考量氮氣具有下列何種性質？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "密度較大"
+        },
+        {
+          "key": "B",
+          "textMd": "比熱較小"
+        },
+        {
+          "key": "C",
+          "textMd": "沸點較大"
+        },
+        {
+          "key": "D",
+          "textMd": "活性較小"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "氮氣在常溫下化學性質穩定、活性較小，不易與畫冊材質或空氣成分發生氧化反應，適合作為保護氣體。故選 (D)。"
+    },
+    {
+      "id": "nature-111-4",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 4,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:biology",
+      "topicTags": [
+        "nature:biology:genetics-ecology"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "人類將人工魚礁投入水底以增加藻類、珊瑚及魚類的棲息空間，這些魚礁最可能被置放在下列哪一地區？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "溪流區"
+        },
+        {
+          "key": "B",
+          "textMd": "河口區"
+        },
+        {
+          "key": "C",
+          "textMd": "淺海區"
+        },
+        {
+          "key": "D",
+          "textMd": "大洋區"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "藻類與珊瑚需要充足陽光才能行光合作用或共生生長，因此人工魚礁最適合投置於陽光可穿透水底的淺海區。故選 (C)。"
+    },
+    {
+      "id": "nature-111-5",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 5,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:biology",
+      "topicTags": [
+        "nature:biology:cells-physiology"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "下列為四種植物對於環境刺激的感應，何者從接受刺激到出現反應，所需的時間最長？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "朱槿植株受光刺激後向光彎曲"
+        },
+        {
+          "key": "B",
+          "textMd": "捕蠅草受昆蟲刺激後葉片閉合"
+        },
+        {
+          "key": "C",
+          "textMd": "酢漿草在太陽下山後葉片下垂"
+        },
+        {
+          "key": "D",
+          "textMd": "含羞草受外力觸碰後小葉閉合"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "向光性由生長素分布不均造成兩側生長速率不同，屬於較緩慢的生長運動，通常需數小時至數天；捕蠅草閉合、酢漿草睡眠運動與含羞草觸發運動皆涉及細胞膨壓變化，反應時間較短。故選 (A)。"
+    },
+    {
+      "id": "nature-111-6",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 6,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:earth-science",
+      "topicTags": [
+        "nature:earth-science:astronomy"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "住在英國的大介到紐西蘭歡度聖誕節(12/25)，他發現此時紐西蘭的氣候型態與常見慶祝活動和英國大不相同，其比較如表(一)。根據表中資訊，下列何者也是大介當時在紐西蘭可發現的現象？\n\n**表(一)**\n\n| 國家 | 紐西蘭 | 英國 |\n|---|---|---|\n| 所在位置 | 南緯41度 | 北緯51度 |\n| 氣候型態 | 炙熱、艷陽高照 | 寒冷、冰天雪地 |\n| 常見慶祝活動 | 水上活動、野餐、烤肉 | 滑雪、堆雪人、裝飾聖誕樹 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "紐西蘭的夜晚長度比英國長"
+        },
+        {
+          "key": "B",
+          "textMd": "紐西蘭的白晝長度比英國長"
+        },
+        {
+          "key": "C",
+          "textMd": "紐西蘭的白晝與夜晚長度大約相同"
+        },
+        {
+          "key": "D",
+          "textMd": "紐西蘭的白晝與夜晚長度都和英國大約相同"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "12/25 為北半球冬季、南半球夏季，太陽直射南半球。位於南半球的紐西蘭晝長夜短，位於北半球的英國晝短夜長，因此紐西蘭的白晝長度比英國長。故選 (B)。"
+    },
+    {
+      "id": "nature-111-7",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 7,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:inquiry-practice",
+      "topicTags": [
+        "nature:inquiry-practice:variables-evidence"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "小真和小文到高山上旅遊，發現密封包裝的洋芋片其外包裝比在山下膨脹許多，如圖(一)所示。以下為兩人對包裝的膨脹現象是否與氣溫有關的對話：小真：「包裝膨脹應該是因為山上氣溫較低，你看在山下的時候氣溫高就不會。」小文：「應該不是氣溫的關係吧！……」已知上述對話中小文不同意小真的論點，則下列說法何者最不適合用來反駁小真？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "我在平地的家中開冷氣時，溫度跟山上相同，洋芋片包裝卻沒有膨脹的現象"
+        },
+        {
+          "key": "B",
+          "textMd": "你看這瓶玻璃瓶裝可樂，同樣到氣溫較低的山上，玻璃瓶卻沒有膨脹的現象"
+        },
+        {
+          "key": "C",
+          "textMd": "山上的便利商店內有暖氣，溫度跟山下相同，可是洋芋片包裝也有膨脹的現象"
+        },
+        {
+          "key": "D",
+          "textMd": "開車上山的過程中，車內空調讓溫度保持不變，可是洋芋片包裝也有膨脹的現象"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "反駁「氣溫造成包裝膨脹」須控制氣溫或氣壓變因並以相同材質包裝驗證。玻璃瓶瓶身剛硬，即使內外壓力差改變也不易膨脹，因此 (B) 最不適合用來反駁小真的論點。故選 (B)。",
+      "images": [
+        {
+          "id": "nature-111-q07_fig1",
+          "role": "stem",
+          "path": "assets/images/nature/111/q07_fig1.webp",
+          "sha256": "dbed65e39af9db4de0d6546a701572884c276e1d124f35b373638d5fe36f8cc0",
+          "width": 332,
+          "height": 441
+        }
+      ]
+    },
+    {
+      "id": "nature-111-8",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 8,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:biology",
+      "topicTags": [
+        "nature:biology:cells-physiology"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "將月球、太陽、氫原子、口腔皮膜細胞依照體積大小，標示於圖(二)中的體積尺度示意圖。圖中越靠近數線左端的物質，體積越小；越靠近數線右端的物質，體積越大。則下列四項甲、乙、丙、丁的對應方式，何者最合理？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲－氫原子，乙－口腔皮膜細胞，丙－太陽，丁－月球"
+        },
+        {
+          "key": "B",
+          "textMd": "甲－氫原子，乙－口腔皮膜細胞，丙－月球，丁－太陽"
+        },
+        {
+          "key": "C",
+          "textMd": "甲－口腔皮膜細胞，乙－氫原子，丙－太陽，丁－月球"
+        },
+        {
+          "key": "D",
+          "textMd": "甲－口腔皮膜細胞，乙－氫原子，丙－月球，丁－太陽"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "四者體積由小到大依序為：氫原子（約 \\(10^{-10}\\ \\text{m}\\)）< 口腔皮膜細胞（數十微米）< 月球 < 太陽，故甲為氫原子、乙為口腔皮膜細胞、丙為月球、丁為太陽。故選 (B)。",
+      "images": [
+        {
+          "id": "nature-111-q08_fig2",
+          "role": "stem",
+          "path": "assets/images/nature/111/q08_fig2.webp",
+          "sha256": "9f2d4ec5e2643113e235294feba7e21630ea5498f1ada4e0632d8c98c3a5a238",
+          "width": 732,
+          "height": 307
+        }
+      ]
+    },
+    {
+      "id": "nature-111-9",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 9,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:chemistry",
+      "topicTags": [
+        "nature:chemistry:matter-solutions"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "製作蛋糕時，常會在白色的鮮奶油中加入些許色素混合，使其顏色變化增加美觀，而鮮奶油仍維持原本的性質。做好的蛋糕需妥善冷藏，以防止鮮奶油腐壞變質。關於上述鮮奶油「變色」和鮮奶油「變質」兩者的說明，下列何者最合理？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "兩者都是化學變化"
+        },
+        {
+          "key": "B",
+          "textMd": "兩者都不是化學變化"
+        },
+        {
+          "key": "C",
+          "textMd": "只有後者是化學變化"
+        },
+        {
+          "key": "D",
+          "textMd": "只有前者是化學變化"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "鮮奶油混入色素變色仍維持原性質，未產生新物質，屬於物理變化；鮮奶油腐壞變質會產生新物質，屬於化學變化。只有後者是化學變化。故選 (C)。"
+    },
+    {
+      "id": "nature-111-10",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 10,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:chemistry",
+      "topicTags": [
+        "nature:chemistry:reactions-acid-redox"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "蘋果酸是蘋果等水果中含有的成分，化學式為 \\(\\text{C}_4\\text{H}_6\\text{O}_5\\)，分子中含有兩個\\(-\\text{COOH}\\)原子團，是蘋果的酸味來源，常作為食品添加劑。關於蘋果酸的說明，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "屬於有機化合物，也是電解質"
+        },
+        {
+          "key": "B",
+          "textMd": "屬於有機化合物，也是非電解質"
+        },
+        {
+          "key": "C",
+          "textMd": "屬於無機化合物，也是電解質"
+        },
+        {
+          "key": "D",
+          "textMd": "屬於無機化合物，也是非電解質"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "蘋果酸 \\(\\text{C}_4\\text{H}_6\\text{O}_5\\) 含碳且為有機酸（分子含兩個 \\(-\\text{COOH}\\) 羧基），屬於有機化合物；其水溶液可解離出 \\(\\text{H}^+\\) 與酸根離子而導電，也屬於電解質。故選 (A)。"
+    },
+    {
+      "id": "nature-111-11",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 11,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:biology",
+      "topicTags": [
+        "nature:biology:genetics-ecology"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "人類的 ABO 血型是由一對遺傳因子控制，而控制此血型的遺傳因子有 \\(\\text{I}^\\text{A}\\)、\\(\\text{I}^\\text{B}\\)和 \\(\\text{i}\\) 三種型式，其中 \\(\\text{I}^\\text{A}\\) 和 \\(\\text{I}^\\text{B}\\) 是顯性，\\(\\text{i}\\) 是隱性，血型和基因型的關係如表(二)所示。表(三)為甲～丁四組父母的血型配對，在不考慮突變的情況下，則表(三)中的何種組別不可能生下 O 型血型的子女？\n\n**表(二)**\n\n| 血型 | 基因型 |\n|---|---|\n| A | \\(\\text{I}^\\text{A}\\text{I}^\\text{A}\\) 或 \\(\\text{I}^\\text{A}\\text{i}\\) |\n| B | \\(\\text{I}^\\text{B}\\text{I}^\\text{B}\\) 或 \\(\\text{I}^\\text{B}\\text{i}\\) |\n| AB | \\(\\text{I}^\\text{A}\\text{I}^\\text{B}\\) |\n| O | \\(\\text{ii}\\) |\n\n**表(三)**\n\n| 組別 | 父 | 母 |\n|---|---|---|\n| 甲 | A | A |\n| 乙 | A | B |\n| 丙 | O | AB |\n| 丁 | O | O |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲"
+        },
+        {
+          "key": "B",
+          "textMd": "乙"
+        },
+        {
+          "key": "C",
+          "textMd": "丙"
+        },
+        {
+          "key": "D",
+          "textMd": "丁"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "要生下 O 型（\\(\\text{ii}\\)）子女，父母雙方皆須各提供一個 \\(\\text{i}\\) 遺傳因子。丙組父母為 O 型（\\(\\text{ii}\\)）與 AB 型（\\(\\text{I}^\\text{A}\\text{I}^\\text{B}\\)），AB 型無法提供 \\(\\text{i}\\)，故子女僅可能為 \\(\\text{I}^\\text{A}\\text{i}\\) 或 \\(\\text{I}^\\text{B}\\text{i}\\)，不可能為 O 型。故選 (C)。"
+    },
+    {
+      "id": "nature-111-12",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 12,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:inquiry-practice",
+      "topicTags": [
+        "nature:inquiry-practice:variables-evidence"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "小蘭想了解山坡地發生山崩時，不同因素對建築物破壞程度的影響，而設計以下實驗，裝置如圖(三)所示。\\(\\theta\\)為斜面與水平面間的夾角，實驗方式是讓石塊從斜面上滑落撞擊下方的模型房屋。表(四)則是小蘭 4 次實驗的一些參數。下列有關此實驗的敘述，何者正確？\n\n**表(四)**\n\n| 實驗編號 | 夾角 (\\(\\theta\\)) | 斜面長度 | 石塊重量 |\n|---|---|---|---|\n| 1 | \\(20^\\circ\\) | \\(100\\ \\text{cm}\\) | \\(2\\ \\text{kgw}\\) |\n| 2 | \\(20^\\circ\\) | \\(50\\ \\text{cm}\\) | \\(2\\ \\text{kgw}\\) |\n| 3 | \\(40^\\circ\\) | \\(100\\ \\text{cm}\\) | \\(4\\ \\text{kgw}\\) |\n| 4 | \\(40^\\circ\\) | \\(50\\ \\text{cm}\\) | \\(4\\ \\text{kgw}\\) |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "在實驗編號 1、2 中，石塊重量控制不變"
+        },
+        {
+          "key": "B",
+          "textMd": "在實驗編號 3、4 中，斜面長度控制不變"
+        },
+        {
+          "key": "C",
+          "textMd": "若要了解夾角\\(\\theta\\)的影響，可參考實驗編號 2、4 的結果"
+        },
+        {
+          "key": "D",
+          "textMd": "若要了解斜面長度的影響，可參考實驗編號 1、3 的結果"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "依表(四)，實驗 1、2 的石塊重量皆為 \\(2\\ \\text{kgw}\\)（控制不變），A 正確。實驗 3、4 斜面長度不同（\\(100\\ \\text{cm}\\) 與 \\(50\\ \\text{cm}\\)）；實驗 2、4 的石塊重量不同，無法單獨檢驗夾角影響；實驗 1、3 的夾角與重量皆不同，無法單獨檢驗斜面長度影響。故選 (A)。",
+      "images": [
+        {
+          "id": "nature-111-q12_fig3",
+          "role": "stem",
+          "path": "assets/images/nature/111/q12_fig3.webp",
+          "sha256": "1dd1a42ef697b9a548a8099f65efde82d3bb29a6941aaf730100f83d3d184b9d",
+          "width": 624,
+          "height": 432
+        }
+      ]
+    },
+    {
+      "id": "nature-111-13",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 13,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:earth-science",
+      "topicTags": [
+        "nature:earth-science:geology-weather"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據地震波波速變化可知，地球內部可分為地殼、地函、地核三層。上述分層與岩石圈和軟流圈厚度範圍的關係，下列何者最合理？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "岩石圈的厚度範圍與地殼相等"
+        },
+        {
+          "key": "B",
+          "textMd": "軟流圈的厚度範圍與地函相等"
+        },
+        {
+          "key": "C",
+          "textMd": "岩石圈包括了地殼與一部分的地函"
+        },
+        {
+          "key": "D",
+          "textMd": "軟流圈包括了地函與一部分的地殼"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "岩石圈包含整個地殼與最上部固態地函；軟流圈則是位於上部地函中岩石圈下方的部分熔融層，範圍小於地函且不含地殼。故選 (C)。"
+    },
+    {
+      "id": "nature-111-14",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 14,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:physics-mechanics-energy",
+      "topicTags": [
+        "nature:physics-mechanics-energy:heat-wave-optics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "下列選項中的四個活動，光線經過「」中的裝置後，哪一個不會改變光的傳播方向？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "利用「針孔」成像觀察日食"
+        },
+        {
+          "key": "B",
+          "textMd": "利用「放大鏡」觀察校園中的花朵"
+        },
+        {
+          "key": "C",
+          "textMd": "利用「汽車後照鏡」觀察後方的車輛位置"
+        },
+        {
+          "key": "D",
+          "textMd": "利用「三稜鏡」將陽光分散成七種不同顏色的光"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "針孔成像是利用光的直線傳播，光線通過針孔不會改變行進方向；放大鏡與三稜鏡會使光線折射，汽車後照鏡會使光線反射，三者皆會改變光的傳播方向。故選 (A)。"
+    },
+    {
+      "id": "nature-111-15",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 15,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:earth-science",
+      "topicTags": [
+        "nature:earth-science:geology-weather"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(四)為某一地區的地層剖面示意圖，圖中灰色部分岩層飽含地下水。關於甲、乙、丙、丁所指的各種交界面，何者為地下水面？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲"
+        },
+        {
+          "key": "B",
+          "textMd": "乙"
+        },
+        {
+          "key": "C",
+          "textMd": "丙"
+        },
+        {
+          "key": "D",
+          "textMd": "丁"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "地下水面是指飽含地下水的透水層（灰色砂岩層）上邊界，即圖中虛線丙所示位置。甲為地表，乙為河床底部，丁為透水層與不透水層（頁岩）的交界面。故選 (C)。",
+      "images": [
+        {
+          "id": "nature-111-q15_fig4",
+          "role": "stem",
+          "path": "assets/images/nature/111/q15_fig4.webp",
+          "sha256": "941b9034cf1bdea6c0917b4aeaee46c4c27c486d8235138fa1de2dc315872ece",
+          "width": 1082,
+          "height": 632
+        }
+      ]
+    },
+    {
+      "id": "nature-111-16",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 16,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:physics-electromagnetism",
+      "topicTags": [
+        "nature:physics-electromagnetism:circuits-induction"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "水平桌面上畫有由大小相等正方形組成的方格，一條導線沿著桌面上的直線水平放置，將導線通入穩定電流，如圖(五)所示。關於載流導線在桌面上 P、Q 兩點所產生的磁場強度及方向，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "強度相同，方向相同"
+        },
+        {
+          "key": "B",
+          "textMd": "強度相同，方向不同"
+        },
+        {
+          "key": "C",
+          "textMd": "強度不同，方向相同"
+        },
+        {
+          "key": "D",
+          "textMd": "強度不同，方向不同"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "由方格圖可知 P、Q 兩點距載流直導線的垂直距離皆為 2 格，因此磁場強度相同；依安培右手定則，向右電流在導線上方 P 點產生的磁場垂直桌面向上（射出紙面），在下方 Q 點產生的磁場垂直桌面向下（射入紙面），故方向不同。故選 (B)。",
+      "images": [
+        {
+          "id": "nature-111-q16_fig5",
+          "role": "stem",
+          "path": "assets/images/nature/111/q16_fig5.webp",
+          "sha256": "55585f5a3b74b1b8b12115c5db2ac47223e4e6fb531efcdc684cfd8a1ba875c6",
+          "width": 632,
+          "height": 575
+        }
+      ]
+    },
+    {
+      "id": "nature-111-17",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 17,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:biology",
+      "topicTags": [
+        "nature:biology:cells-physiology"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(六)為實驗課的二臺顯微鏡，阿彥和阿秀想利用顯微鏡觀察一朵小花，若阿彥要觀察萼片細胞的葉綠體大小，而阿秀要觀察雄蕊的數目，則最適合他們使用的顯微鏡分別為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "兩人皆為複式顯微鏡"
+        },
+        {
+          "key": "B",
+          "textMd": "兩人皆為解剖顯微鏡"
+        },
+        {
+          "key": "C",
+          "textMd": "阿彥為複式顯微鏡，阿秀為解剖顯微鏡"
+        },
+        {
+          "key": "D",
+          "textMd": "阿彥為解剖顯微鏡，阿秀為複式顯微鏡"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "觀察萼片細胞內的葉綠體屬於微細平面構造，需使用放大倍率較高的複式顯微鏡（阿彥）；觀察整朵小花的雄蕊數目屬於肉眼可見或低倍立體構造，適合使用解剖顯微鏡（阿秀）。故選 (C)。",
+      "images": [
+        {
+          "id": "nature-111-q17_fig6",
+          "role": "stem",
+          "path": "assets/images/nature/111/q17_fig6.webp",
+          "sha256": "5cb23c2c4b3505cb546572dd84000a761adc9faac0e490a55095fb40fb80aabc",
+          "width": 516,
+          "height": 474
+        }
+      ]
+    },
+    {
+      "id": "nature-111-18",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 18,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:biology",
+      "topicTags": [
+        "nature:biology:cells-physiology"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "一株植物含有不同類型的細胞，以榕樹為例，關於其可行光合作用的細胞數目（甲）與可行呼吸作用的細胞數目（乙）之比較及其原因，下列何者最合理？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲大於乙，因植物的部分細胞不具有粒線體"
+        },
+        {
+          "key": "B",
+          "textMd": "甲小於乙，因植物的部分細胞不具有粒線體"
+        },
+        {
+          "key": "C",
+          "textMd": "甲小於乙，因植物的部分細胞不具有葉綠體"
+        },
+        {
+          "key": "D",
+          "textMd": "甲等於乙，因植物細胞皆具有葉綠體與粒線體"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "植物大多數活細胞皆含有粒線體，能進行呼吸作用；但根部細胞、表皮細胞等缺乏葉綠體，無法行光合作用。因此可行光合作用的細胞數目（甲）小於可行呼吸作用的細胞數目（乙）。故選 (C)。"
+    },
+    {
+      "id": "nature-111-19",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 19,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:earth-science",
+      "topicTags": [
+        "nature:earth-science:geology-weather"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "「一氧化二氮無色、無味，在常溫常壓下為氣態。它會吸收地表輻射，也對人體的中樞神經有作用，常在醫療上作為麻醉使用。」根據上述介紹，可知一氧化二氮會造成溫室效應，其原因最可能是上述提到的何種特性？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "無色、無味"
+        },
+        {
+          "key": "B",
+          "textMd": "會吸收地表輻射"
+        },
+        {
+          "key": "C",
+          "textMd": "常溫常壓下為氣態"
+        },
+        {
+          "key": "D",
+          "textMd": "對人體的中樞神經有作用"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "溫室氣體造成溫室效應的主因是能吸收地表釋放的長波（紅外線）輻射，使熱量保留在大氣中。故選 (B)。"
+    },
+    {
+      "id": "nature-111-20",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 20,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:earth-science",
+      "topicTags": [
+        "nature:earth-science:geology-weather"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(七)是近 30 年臺北和恆春不同月的平均氣溫(折線圖)與平均降雨量(柱狀圖)情形。根據圖中數據所做的推論，下列何者最不合理？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "恆春的晝夜溫差較臺北小，約為 \\(7^\\circ\\text{C}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "臺北的每月平均降雨量都超過 \\(50\\ \\text{mm}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "相較於臺北，恆春大部分的降雨集中在 5～10 月"
+        },
+        {
+          "key": "D",
+          "textMd": "臺北不同月的平均氣溫變化較恆春大，約為 \\(13^\\circ\\text{C}\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "圖(七)折線呈現的是各月的「月平均氣溫」，並非單日內的「晝夜溫差」，因此無法由圖推論恆春或臺北的晝夜溫差（(A) 最不合理）。其餘敘述均與圖中折線及柱狀數據相符。故選 (A)。",
+      "images": [
+        {
+          "id": "nature-111-q20_fig7",
+          "role": "stem",
+          "path": "assets/images/nature/111/q20_fig7.webp",
+          "sha256": "f02e20580fb6dd066378a78e97a4409144f0ed4d1cf505c6d636648fe61aa861",
+          "width": 991,
+          "height": 791
+        }
+      ]
+    },
+    {
+      "id": "nature-111-21",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 21,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:chemistry",
+      "topicTags": [
+        "nature:chemistry:reactions-acid-redox"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(八)～圖(十)為一則新聞報導，有一種「自熱罐」飲料，罐身下方隔層有 \\(\\text{CaO}\\)和水，兩者混合後會放出熱量，可使飲料溫度上升至 \\(60^\\circ\\text{C}\\) 左右，且續熱半小時以上，在寒冷的冬天相當方便。小禾認為圖(十)中說明產生的物質有誤，應更正為何種物質？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "碳酸鈉"
+        },
+        {
+          "key": "B",
+          "textMd": "硫酸鈣"
+        },
+        {
+          "key": "C",
+          "textMd": "氫氧化鈉"
+        },
+        {
+          "key": "D",
+          "textMd": "氫氧化鈣"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "氧化鈣（生石灰）與水會發生化合反應並放出大量熱量：\\(\\text{CaO} + \\text{H}_2\\text{O} \\rightarrow \\text{Ca(OH)}_2\\)，產物為氫氧化鈣（熟石灰），而非碳酸鈣。故選 (D)。",
+      "images": [
+        {
+          "id": "nature-111-q21_fig8_10",
+          "role": "stem",
+          "path": "assets/images/nature/111/q21_fig8_10.webp",
+          "sha256": "f9b8f52907292dd57d1ccc4001ac0d43d297f40189c14c740194b81d3590232e",
+          "width": 1666,
+          "height": 458
+        }
+      ]
+    },
+    {
+      "id": "nature-111-22",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 22,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:chemistry",
+      "topicTags": [
+        "nature:chemistry:reactions-acid-redox"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "為避免攝取過量咖啡因，可先降低咖啡豆中的咖啡因含量。將咖啡豆浸泡在有機溶劑中，咖啡因會溶於溶劑中，之後取出咖啡豆加熱，使溶劑揮發掉。二氯甲烷是過往常用的有機溶劑，去除咖啡因效果好又易揮發，但後來因安全疑慮而棄用，並改用乙酸乙酯。因為酯類_______，所以較無安全性疑慮，美國食品藥物管理局許可使用乙酸乙酯來去除咖啡因，且無明定殘留許可標準。\n\n依據上述資訊，畫線處最適合填入下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "只由碳和氫兩種原子所組成"
+        },
+        {
+          "key": "B",
+          "textMd": "是香蕉、柳丁等水果就含有的物質"
+        },
+        {
+          "key": "C",
+          "textMd": "沸點比二氯甲烷高，而不易揮發去除"
+        },
+        {
+          "key": "D",
+          "textMd": "是油脂與鹼性物質進行皂化反應後的產物"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "酯類含碳、氫、氧三種元素，具水果芳香氣味且天然存在於香蕉、柳丁等水果中，較無安全性疑慮。此外題文已指出乙酸乙酯易於揮發去除，且油脂與鹼皂化反應的產物為脂肪酸鹽與甘油而非酯類。故選 (B)。"
+    },
+    {
+      "id": "nature-111-23",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 23,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:biology",
+      "topicTags": [
+        "nature:biology:genetics-ecology"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(十一)為某地的一條食物鏈，圖(十二)則為依據此食物鏈各層級生物體總能量所繪製成的能量塔示意圖(面積不代表實際能量大小)，若其中蛇類族群的總能量約為 10,000 能量單位，則乙階層所含的總能量最接近下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "100 能量單位"
+        },
+        {
+          "key": "B",
+          "textMd": "1,000 能量單位"
+        },
+        {
+          "key": "C",
+          "textMd": "10,000 能量單位"
+        },
+        {
+          "key": "D",
+          "textMd": "100,000 能量單位"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "食物鏈由底層生產者往上依序為：稻米（甲）→ 鼠（乙）→ 蛇（丙）→ 鷹（丁）。能量向上一層傳遞約剩十分之一，已知蛇（丙）總能量約為 \\(10{,}000\\) 單位，故上一層鼠（乙）總能量約為 \\(10{,}000 \\times 10 = 100{,}000\\) 能量單位。故選 (D)。",
+      "images": [
+        {
+          "id": "nature-111-q23_fig11",
+          "role": "stem",
+          "path": "assets/images/nature/111/q23_fig11.webp",
+          "sha256": "83a46fe1a5a3f4f2ddda55ef1a91d20966b8e04bf16120d8c2dcecf2cd49677f",
+          "width": 1466,
+          "height": 416
+        },
+        {
+          "id": "nature-111-q23_fig12",
+          "role": "stem",
+          "path": "assets/images/nature/111/q23_fig12.webp",
+          "sha256": "ca96430c69c0270bf3798b0c53cbae6f3f176619f63441ecf46efabd6a2fe3b4",
+          "width": 474,
+          "height": 487
+        }
+      ]
+    },
+    {
+      "id": "nature-111-24",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 24,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:earth-science",
+      "topicTags": [
+        "nature:earth-science:geology-weather"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(十三)為臺灣附近的地面天氣簡圖，圖中黑色曲線為等壓線。此時全臺各地皆受天氣系統甲的影響，目前的地面風向大致以東北風為主。同時在呂宋島東方海面的天氣系統乙則有機會發展為輕度颱風。根據上述資訊，下列推論何者最合理？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "由天氣系統甲的位置判斷，其氣團性質與太平洋暖氣團相同"
+        },
+        {
+          "key": "B",
+          "textMd": "由天氣簡圖判斷，當天呂宋島北部的地面風向大致為北風或東北風"
+        },
+        {
+          "key": "C",
+          "textMd": "受天氣系統甲的影響，臺灣南部及東南部的雨勢比北部及東北部強"
+        },
+        {
+          "key": "D",
+          "textMd": "未來若天氣系統乙移至呂宋島上方，會使呂宋島產生晴朗炎熱的天氣型態"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "由日期（11 月）與全臺吹東北風可知系統甲為位於大陸的高氣壓（冷氣團），系統乙為可能發展成颱風的熱帶低氣壓。呂宋島北部位於高壓甲的東南側、低壓乙的西北側，空氣由高壓流向低壓並受北半球科氏力向右偏轉，地面風向大致為北風或東北風。故選 (B)。",
+      "images": [
+        {
+          "id": "nature-111-q24_fig13",
+          "role": "stem",
+          "path": "assets/images/nature/111/q24_fig13.webp",
+          "sha256": "8f59132b2277ac3196f97aca8f57611e6edab8857681bca943f0b7e848c9e89b",
+          "width": 724,
+          "height": 699
+        }
+      ]
+    },
+    {
+      "id": "nature-111-25",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 25,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:physics-mechanics-energy",
+      "topicTags": [
+        "nature:physics-mechanics-energy:motion-forces-work"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "在筆直的道路上有甲、乙、丙、丁四輛車，圖(十四)為四車的速度 (\\(v\\)) 與時間 (\\(t\\))關係圖。若 \\(t = 0\\ \\text{s}\\) 時，四車位於同一位置，則有關 \\(t > 0\\ \\text{s}\\) 車輛間距離的敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲、乙兩車的距離保持不變"
+        },
+        {
+          "key": "B",
+          "textMd": "丙、丁兩車的距離保持不變"
+        },
+        {
+          "key": "C",
+          "textMd": "甲、丙兩車的距離愈來愈近"
+        },
+        {
+          "key": "D",
+          "textMd": "乙、丁兩車的距離愈來愈遠"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "四車在 \\(t = 0\\) 位於同一位置，甲、乙皆向正方向等速運動（速率甲 > 乙），丙、丁皆向負方向等速運動（速率丁 > 丙）。因此 \\(t > 0\\) 時甲乙距離愈來愈遠、丙丁距離愈來愈遠、甲丙反方向愈來愈遠、乙丁亦反方向愈來愈遠。故選 (D)。",
+      "images": [
+        {
+          "id": "nature-111-q25_fig14",
+          "role": "stem",
+          "path": "assets/images/nature/111/q25_fig14.webp",
+          "sha256": "faea12c4c7e866f306dd73158554ca17cea35a71f207a874c00fbbe9e49f8919",
+          "width": 487,
+          "height": 541
+        }
+      ]
+    },
+    {
+      "id": "nature-111-26",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 26,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:biology",
+      "topicTags": [
+        "nature:biology:cells-physiology"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "表(五)為某人體心臟內甲、乙兩個心室的血液中 \\(\\text{O}_2\\) 含量，根據此表，推測此兩心室所連接的血管，下列敘述何者最合理？\n\n**表(五)**\n\n| 心室代號 | \\(\\text{O}_2\\) 含量 (\\(\\text{mL}/100\\ \\text{mL}\\)) |\n|---|---|\n| 甲 | 19.8 |\n| 乙 | 15.2 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲與大靜脈連接"
+        },
+        {
+          "key": "B",
+          "textMd": "甲與肺靜脈連接"
+        },
+        {
+          "key": "C",
+          "textMd": "乙與主動脈連接"
+        },
+        {
+          "key": "D",
+          "textMd": "乙與肺動脈連接"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "甲心室血液含氧量較高（\\(19.8\\ \\text{mL}/100\\ \\text{mL}\\)），為充氧血所在的左心室，連接主動脈；乙心室血液含氧量較低（\\(15.2\\ \\text{mL}/100\\ \\text{mL}\\)），為缺氧血所在的右心室，連接肺動脈。故選 (D)。"
+    },
+    {
+      "id": "nature-111-27",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 27,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:earth-science",
+      "topicTags": [
+        "nature:earth-science:geology-weather"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(十五)為甲和乙兩國在 2015 年，以及 2030 年時預計達成的發電方式比例圖：參考表(六)資料，假設沿用同樣的發電機組，僅考慮發電方式的比例改變，不考慮其他因素，則與 2015 年相比，預測兩國在 2030 年平均每度電的碳排放量會如何變化？\n\n**表(六)**\n\n| 機組 | 每度電碳排放量 (\\(\\text{g}\\)) |\n|---|---|\n| 燃煤發電 | 約 790 |\n| 燃氣發電 | 約 380 |\n| 核能發電 | 接近 0 |\n| 再生能源發電 | 接近 0 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "兩國都會增加"
+        },
+        {
+          "key": "B",
+          "textMd": "兩國都會減少"
+        },
+        {
+          "key": "C",
+          "textMd": "甲國增加，乙國減少"
+        },
+        {
+          "key": "D",
+          "textMd": "甲國減少，乙國增加"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "比較 2015 與 2030 年比例：甲國燃煤由 \\(33\\%\\) 降至 \\(25\\%\\)、燃氣由 \\(43\\%\\) 降至 \\(26\\%\\)，低碳之核能與再生能源由 \\(21\\%\\) 升至 \\(46\\%\\)，碳排明顯減少；乙國燃煤由 \\(47\\%\\) 降至 \\(32\\%\\)（減 \\(15\\%\\)），燃氣由 \\(30\\%\\) 升至 \\(45\\%\\)（增 \\(15\\%\\)），因燃煤每度電碳排（約 \\(790\\ \\text{g}\\)）遠高於燃氣（約 \\(380\\ \\text{g}\\)），故乙國平均碳排亦會減少。故選 (B)。",
+      "images": [
+        {
+          "id": "nature-111-q27_fig15",
+          "role": "stem",
+          "path": "assets/images/nature/111/q27_fig15.webp",
+          "sha256": "d861cada193615441bfb5c10780941610caf024a2217489a4d0924df76d409b1",
+          "width": 2007,
+          "height": 616
+        }
+      ]
+    },
+    {
+      "id": "nature-111-28",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 28,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:physics-mechanics-energy",
+      "topicTags": [
+        "nature:physics-mechanics-energy:heat-wave-optics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "小禮將一杯 \\(20^\\circ\\text{C}\\) 的純水分為甲、乙兩杯，甲、乙兩杯純水的質量分別為 \\(M_{\\text{甲}}\\)、\\(M_{\\text{乙}}\\)，他將兩杯水分別以相同的熱源加熱，並記錄其加熱時間與上升溫度。已知\\(M_{\\text{甲}} : M_{\\text{乙}} = 3 : 2\\)，若熱源發出的熱量完全被水吸收，且水的蒸發忽略不計，則水的上升溫度與加熱時間之關係圖最接近下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "(A)"
+        },
+        {
+          "key": "B",
+          "textMd": "(B)"
+        },
+        {
+          "key": "C",
+          "textMd": "(C)"
+        },
+        {
+          "key": "D",
+          "textMd": "(D)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "由 \\(H = m s \\Delta T\\) 可知，相同熱源加熱相同時間時兩杯水吸熱相同，又皆為純水比熱相同，故上升溫度與質量成反比：\\(\\Delta T_{\\text{甲}} : \\Delta T_{\\text{乙}} = M_{\\text{乙}} : M_{\\text{甲}} = 2 : 3\\)。圖 (B) 中加熱 10 分鐘時甲上升 \\(20^\\circ\\text{C}\\)、乙上升 \\(30^\\circ\\text{C}\\)，比例恰為 \\(2 : 3\\)。故選 (B)。",
+      "images": [
+        {
+          "id": "nature-111-q28_a",
+          "role": "option",
+          "path": "assets/images/nature/111/q28_a.webp",
+          "sha256": "d9c0435c5f22b91fe897a29a211559e14445a3fe54509212179fe81f33e8b787",
+          "width": 479,
+          "height": 428,
+          "optionKey": "A"
+        },
+        {
+          "id": "nature-111-q28_b",
+          "role": "option",
+          "path": "assets/images/nature/111/q28_b.webp",
+          "sha256": "b544320dbd9efad49ac062d1e996b1c8b4a85729c13637fc3829f371797a752a",
+          "width": 471,
+          "height": 428,
+          "optionKey": "B"
+        },
+        {
+          "id": "nature-111-q28_c",
+          "role": "option",
+          "path": "assets/images/nature/111/q28_c.webp",
+          "sha256": "8d0246ca64a3cd1e1c90511722e793cc3bc0c63ac8f044ffd5398b403d2efaf5",
+          "width": 475,
+          "height": 428,
+          "optionKey": "C"
+        },
+        {
+          "id": "nature-111-q28_d",
+          "role": "option",
+          "path": "assets/images/nature/111/q28_d.webp",
+          "sha256": "8afcabab09c6ac1352968f36a510f035eb2a36eed32118e9fea471b9cf5b97fd",
+          "width": 483,
+          "height": 428,
+          "optionKey": "D"
+        }
+      ]
+    },
+    {
+      "id": "nature-111-29",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 29,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:chemistry",
+      "topicTags": [
+        "nature:chemistry:reactions-acid-redox"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "「新聞報導某處養殖池的白蝦大量暴斃，調查後初步推測是高溫與暴雨，使養殖池的溶氧量和 \\(\\text{pH}\\) 值劇烈變化，導致水質改變所造成的。專家建議為避免白蝦大量死亡，應注意水溫變化，可先用水車調整水中的溶氧量，並監控水中的\\(\\text{pH}\\) 值，投放熟石灰(氫氧化鈣)調整至合適的 \\(\\text{pH}\\) 值。」關於上述專家建議的方法，下列說明何者最合理？\n\n> 說明：溶氧量是指溶解於水中的氧氣量。",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "使水中的溶氧量增加，\\(\\text{pH}\\) 值增加"
+        },
+        {
+          "key": "B",
+          "textMd": "使水中的溶氧量增加，\\(\\text{pH}\\) 值減少"
+        },
+        {
+          "key": "C",
+          "textMd": "使水中的溶氧量減少，\\(\\text{pH}\\) 值增加"
+        },
+        {
+          "key": "D",
+          "textMd": "使水中的溶氧量減少，\\(\\text{pH}\\) 值減少"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "水車轉動攪拌池水可增加空氣與水的接觸面積，使水中溶氧量增加；熟石灰（氫氧化鈣 \\(\\text{Ca(OH)}_2\\)）溶於水呈鹼性，投放後可提高水池的 \\(\\text{pH}\\) 值。故選 (A)。"
+    },
+    {
+      "id": "nature-111-30",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 30,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:chemistry",
+      "topicTags": [
+        "nature:chemistry:reactions-acid-redox"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(十六)分別為在鑰匙上鍍銅和鋅銅電池的裝置示意圖。已知圖中的，其中一個代表電子流動方向，另一個代表電流流動方向。依據圖中資訊判斷，鋅銅電池中乙電極進行的反應，應為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\text{Cu}^{2+} + 2\\text{e}^- \\rightarrow \\text{Cu}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\text{Cu} \\rightarrow \\text{Cu}^{2+} + 2\\text{e}^-\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\text{Zn}^{2+} + 2\\text{e}^- \\rightarrow \\text{Zn}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\text{Zn} \\rightarrow \\text{Zn}^{2+} + 2\\text{e}^-\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "左圖鍍銅槽中 \\(\\text{Cu}^{2+}\\) 移向鑰匙，可知鑰匙接直流電源負極，故實心黑箭頭向下表示電流方向（流向負極）。由此推出右圖空心灰箭頭代表電子流動方向，電子流向乙電極，因此乙為鋅銅電池的正極（銅片），其上發生還原反應 \\(\\text{Cu}^{2+} + 2\\text{e}^- \\rightarrow \\text{Cu}\\)。故選 (A)。",
+      "images": [
+        {
+          "id": "nature-111-q30_fig16",
+          "role": "stem",
+          "path": "assets/images/nature/111/q30_fig16.webp",
+          "sha256": "ecaa787f4e7c7873436f2d990f22ac73eaf8936fa0700043468122055afe93d3",
+          "width": 1249,
+          "height": 658
+        }
+      ]
+    },
+    {
+      "id": "nature-111-31",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 31,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:chemistry",
+      "topicTags": [
+        "nature:chemistry:matter-solutions"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "有一個帶電的離子含有 X、Y、Z 三種粒子(質子、電子、中子，未依照順序排列)，且 X、Y、Z 的粒子數目依序為 \\(N_X\\)、\\(N_Y\\)、\\(N_Z\\)。已知 X 粒子的質量最小，關於此離子的說明，下列何者最合理？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "若為陽離子，且 \\(N_Y > N_X = N_Z\\)，則 Z 為質子"
+        },
+        {
+          "key": "B",
+          "textMd": "若為陽離子，且 \\(N_Y > N_X = N_Z\\)，則 Z 為電子"
+        },
+        {
+          "key": "C",
+          "textMd": "若為陰離子，且 \\(N_X = N_Y > N_Z\\)，則 Z 為質子"
+        },
+        {
+          "key": "D",
+          "textMd": "若為陰離子，且 \\(N_X > N_Y = N_Z\\)，則 Z 為電子"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "電子質量遠小於質子與中子，故 X 為電子。陽離子須質子數 > 電子數（\\(> N_X\\)），(A)(B) 中 \\(N_Y > N_X = N_Z\\)，故 Y 必為質子、Z 為中子；陰離子須電子數 > 質子數（\\(N_X >\\) 質子數），(C) 中 \\(N_X = N_Y > N_Z\\)，故只有 Z 小於 \\(N_X\\)，Z 必為質子（Y 為中子）；(D) 則無法確定 Z 為質子或中子。故選 (C)。"
+    },
+    {
+      "id": "nature-111-32",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 32,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:biology",
+      "topicTags": [
+        "nature:biology:cells-physiology"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "已知蜂蜜中含有分解澱粉的酵素。現有甲、乙兩試管皆裝有等量且濃度相同的澱粉液，隨機在其中一支加入蜂蜜，另一支加入等量的水。將兩支試管充分搖勻，靜置於適宜的溫度，待足夠的反應時間後，以碘液檢測。結果顯示甲呈現藍黑色，乙呈現黃褐色。根據此結果，推測哪一支試管加入了蜂蜜及其理由，下列何者最合理？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲，因未檢測出澱粉"
+        },
+        {
+          "key": "B",
+          "textMd": "甲，因有檢測出澱粉"
+        },
+        {
+          "key": "C",
+          "textMd": "乙，因未檢測出澱粉"
+        },
+        {
+          "key": "D",
+          "textMd": "乙，因有檢測出澱粉"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "碘液遇澱粉呈藍黑色，無澱粉時呈黃褐色。乙試管呈黃褐色表示未檢測出澱粉，代表其中的澱粉已被蜂蜜內的酵素分解，故加入蜂蜜的是乙試管。故選 (C)。"
+    },
+    {
+      "id": "nature-111-33",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 33,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:physics-mechanics-energy",
+      "topicTags": [
+        "nature:physics-mechanics-energy:motion-forces-work"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "有一槓桿其轉軸 \\(O_1\\) 點在槓桿中央，同時在距 \\(O_1\\) 點兩側 \\(20\\ \\text{cm}\\) 處，垂直槓桿施予大小為 \\(F\\) 的力，如圖(十七)所示，兩力對此槓桿產生的合力矩大小為 \\(L_1\\)。另有一槓桿其轉軸 \\(O_2\\) 點在槓桿的一端，在距 \\(O_2\\) 點 \\(40\\ \\text{cm}\\) 處，垂直槓桿施予大小為 \\(F\\) 的力，如圖(十八)所示，此力對此槓桿產生的力矩大小為 \\(L_2\\)。關於\\(L_1\\) 及 \\(L_2\\) 兩者的關係，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(L_1 = L_2\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(L_1 = 2L_2\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2L_1 = L_2\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(L_1 = 0\\)，且 \\(L_1 < L_2\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "圖(十七)中兩力分別在轉軸兩側垂直施力，兩者對 \\(O_1\\) 產生的力矩同為逆時針方向，合力矩大小 \\(L_1 = 20F + 20F = 40F\\)；圖(十八)中單一力對 \\(O_2\\) 產生的力矩大小 \\(L_2 = 40F\\)。因此 \\(L_1 = L_2\\)。故選 (A)。",
+      "images": [
+        {
+          "id": "nature-111-q33_fig17",
+          "role": "stem",
+          "path": "assets/images/nature/111/q33_fig17.webp",
+          "sha256": "943f5dda9282c1c54f3fc53e9255723227611046607c03a75048a3a775642818",
+          "width": 496,
+          "height": 333
+        },
+        {
+          "id": "nature-111-q33_fig18",
+          "role": "stem",
+          "path": "assets/images/nature/111/q33_fig18.webp",
+          "sha256": "c7e563d6f89768a33cb97d9837d357738fa41154c55febadffa9a73ba7b1a092",
+          "width": 491,
+          "height": 333
+        }
+      ]
+    },
+    {
+      "id": "nature-111-34",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 34,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:physics-mechanics-energy",
+      "topicTags": [
+        "nature:physics-mechanics-energy:heat-wave-optics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "一條輕繩的一端固定於水平桌面的桌緣上，拉直此繩使其呈水平後，再以固定頻率鉛直上下振動，產生相同頻率的繩波，其示意圖如圖(十九)所示。繩波上一點 P 與桌面水平線的鉛直高度與時間的關係如表(七)所示，依據此表推論下列何者最可能是此繩波的週期？\n\n**表(七)**\n\n| 時間 (\\(10^{-2}\\ \\text{s}\\)) | 0 | 0.5 | 1.0 | 1.5 | 2.0 | 2.5 | 3.0 | 3.5 | 4.0 | 4.5 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| P 點的鉛直高度 (\\(\\text{cm}\\)) | 5.0 | 2.5 | -2.5 | -5.0 | -2.5 | 2.5 | 5.0 | 2.5 | -2.5 | -5.0 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1.0 \\times 10^{-2}\\ \\text{s}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(1.5 \\times 10^{-2}\\ \\text{s}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2.0 \\times 10^{-2}\\ \\text{s}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(3.0 \\times 10^{-2}\\ \\text{s}\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "週期為質點完成一次完整振動所需的時間。由表(七)可知 P 點於 \\(t = 0\\) 位於最高點（\\(+5.0\\ \\text{cm}\\)），經最低點（\\(-5.0\\ \\text{cm}\\)，\\(t = 1.5 \\times 10^{-2}\\ \\text{s}\\)）後，再次回到最高點（\\(+5.0\\ \\text{cm}\\)）的時間為 \\(t = 3.0 \\times 10^{-2}\\ \\text{s}\\)，即為週期。故選 (D)。",
+      "images": [
+        {
+          "id": "nature-111-q34_fig19",
+          "role": "stem",
+          "path": "assets/images/nature/111/q34_fig19.webp",
+          "sha256": "5191cb801780c12dfa60696b0085d109d4646670bf29bd2e13a1cf406453eae9",
+          "width": 882,
+          "height": 383
+        }
+      ]
+    },
+    {
+      "id": "nature-111-35",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 35,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:biology",
+      "topicTags": [
+        "nature:biology:cells-physiology"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "小萍比較人體血液中的尿素與氧氣在「流出甲器官後」的濃度變化，結果如表(八)所示。根據上述，推測甲器官最可能是下列何者？\n\n**表(八)**\n\n| 物質 | 流出甲器官後濃度變化 |\n|---|---|\n| 尿素 | 上升 |\n| 氧氣 | 下降 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "膀胱"
+        },
+        {
+          "key": "B",
+          "textMd": "肝臟"
+        },
+        {
+          "key": "C",
+          "textMd": "肺臟"
+        },
+        {
+          "key": "D",
+          "textMd": "腎臟"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "人體內的尿素是在肝臟由毒性較高的氨轉換合成，因此血液流出肝臟後尿素濃度上升；同時肝細胞行呼吸作用會消耗氧氣，使血液氧氣濃度下降。甲器官為肝臟。故選 (B)。"
+    },
+    {
+      "id": "nature-111-36",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 36,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:physics-mechanics-energy",
+      "topicTags": [
+        "nature:physics-mechanics-energy:motion-forces-work"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "阿忠與小志想要移動地上的書櫃，發現書櫃裝滿書時，他們無法推動書櫃，因此將裡面的書先拿下，之後就可以輕鬆推動書櫃。兩人對此現象的解釋如下：阿忠：由牛頓第二運動定律 \\(F = ma\\) 可知，書櫃裝滿書時，質量 \\(m\\) 較大，因此推動書櫃所需的力 \\(F\\) 也較大，而造成我們推不動書櫃。小志：書櫃裝滿書時，書櫃垂直作用於地面的力較大，因此書櫃與地面間的最大靜摩擦力較大，而造成我們推不動書櫃。關於兩人的解釋是否合理？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "兩人均合理"
+        },
+        {
+          "key": "B",
+          "textMd": "兩人均不合理"
+        },
+        {
+          "key": "C",
+          "textMd": "只有阿忠合理"
+        },
+        {
+          "key": "D",
+          "textMd": "只有小志合理"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "書櫃原本靜止且推不動，是因推力未超過書櫃與地面間的最大靜摩擦力；裝滿書時正向力較大，最大靜摩擦力也隨之變大。此時淨力為 0，並非由 \\(F = ma\\) 計算移動所需推力，故只有小志的解釋合理。故選 (D)。"
+    },
+    {
+      "id": "nature-111-37",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 37,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:earth-science",
+      "topicTags": [
+        "nature:earth-science:astronomy"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "小淳和朋友到新竹的新月沙灣玩水，他們在早上 8 點到達。他觀察當地的海浪變化，發現下列現象：①早上 10 點時，海浪打到沙灘上的位置，比他們 8 點剛到的時候低。②中午 12 點用餐時，海浪打到沙灘上的位置比早上 10 點時更低了。③下午 2 點，準備要離開時，海浪打到沙灘上的位置比中午 12 點時更高。已知海浪打到沙灘上的位置變化是受到潮汐的影響，根據小淳的發現，推算當地的滿潮或乾潮時間應在下列哪個時間範圍內？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "乾潮時間可能在早上 8 點～早上 10 點間"
+        },
+        {
+          "key": "B",
+          "textMd": "乾潮時間可能在中午 12 點～下午 2 點間"
+        },
+        {
+          "key": "C",
+          "textMd": "滿潮時間可能在早上 8 點～中午 12 點間"
+        },
+        {
+          "key": "D",
+          "textMd": "滿潮時間可能在中午 12 點～下午 2 點間"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "早上 8 點到 10 點再到中午 12 點，海浪位置持續下降（退潮）；中午 12 點到下午 2 點，海浪位置反而升高（漲潮）。因此由退潮轉為漲潮的最低水位（乾潮）時間可能落在中午 12 點～下午 2 點之間。故選 (B)。"
+    },
+    {
+      "id": "nature-111-38",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 38,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:chemistry",
+      "topicTags": [
+        "nature:chemistry:matter-solutions"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(二十)為一個內部為真空的密閉空心金屬球，其金屬成分為純銅。小詩將此金屬球放入水裡，球會完全沒入水中，測得排開水的體積為 \\(V\\)，再用天平量測其質量為 \\(M\\)，她發現利用密度 \\(D = M / V\\) 計算出的 \\(D\\) 值與課本上記載的純銅密度 \\(8.96\\ \\text{g/cm}^3\\) 明顯不同。若小詩的測量與計算過程皆無錯誤，則下列何者最合理？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(D < 8.96\\ \\text{g/cm}^3\\)，因為 \\(M\\) 為金屬成分的質量，但 \\(V\\) 大於金屬成分的體積"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(D < 8.96\\ \\text{g/cm}^3\\)，因為 \\(V\\) 為金屬成分的體積，但 \\(M\\) 小於金屬成分的質量"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(D > 8.96\\ \\text{g/cm}^3\\)，因為 \\(M\\) 為金屬成分的質量，但 \\(V\\) 小於金屬成分的體積"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(D > 8.96\\ \\text{g/cm}^3\\)，因為 \\(V\\) 為金屬成分的體積，但 \\(M\\) 大於金屬成分的質量"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "球內為真空（質量可忽略），天平測得的 \\(M\\) 仍等於純銅金屬的質量；但將球完全沒入水中時，排開水的體積 \\(V\\) 為球體外體積，包含內部真空部分，因此 \\(V\\) 大於純銅金屬實際體積。由 \\(D = M / V\\) 可知，算出的平均密度 \\(D\\) 會小於 \\(8.96\\ \\text{g/cm}^3\\)。故選 (A)。",
+      "images": [
+        {
+          "id": "nature-111-q38_fig20",
+          "role": "stem",
+          "path": "assets/images/nature/111/q38_fig20.webp",
+          "sha256": "74b6a7f19c193aa28aafda01b41b394a0157bc64469a3663526b95eb18ba6833",
+          "width": 316,
+          "height": 420
+        }
+      ]
+    },
+    {
+      "id": "nature-111-39",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 39,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:biology",
+      "topicTags": [
+        "nature:biology:genetics-ecology"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "細胞內的染色體組成會因為細胞種類的不同而有差異，編號甲、乙、丙和丁分別代表人體中不同的細胞，如表(九)所示，下列何者不具有成對的性染色體？\n\n**表(九)**\n\n| 編號 | 細胞種類 |\n|---|---|\n| 甲 | 卵細胞 |\n| 乙 | 受精卵 |\n| 丙 | 口腔皮膜細胞 |\n| 丁 | 成熟的紅血球 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "只有甲"
+        },
+        {
+          "key": "B",
+          "textMd": "甲和丁"
+        },
+        {
+          "key": "C",
+          "textMd": "丙和丁"
+        },
+        {
+          "key": "D",
+          "textMd": "乙、丙和丁"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "卵細胞（甲）屬於生殖細胞，僅含單套染色體（1 條 X 性染色體），不成對；成熟的紅血球（丁）不含細胞核，沒有染色體。受精卵與口腔皮膜細胞為雙套體細胞，皆具成對的性染色體。故選 (B)。"
+    },
+    {
+      "id": "nature-111-40",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 40,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:earth-science",
+      "topicTags": [
+        "nature:earth-science:geology-weather"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(二十一)為某地的地質剖面圖，已知此地地層未倒轉，且乙岩層的沉積年代為距今15,000 年～10,000 年前之間，下列有關其他各岩層的沉積年代或形成年代，何者最合理？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲岩層的沉積年代距今至少 15,000 年"
+        },
+        {
+          "key": "B",
+          "textMd": "丙岩層的沉積年代距今不到 10,000 年"
+        },
+        {
+          "key": "C",
+          "textMd": "火成岩脈的形成時間距今至少 10,000 年"
+        },
+        {
+          "key": "D",
+          "textMd": "火成岩脈的形成時間距今不到 15,000 年"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "地層未倒轉時由老到新為丙 → 乙 → 甲，又圖(二十一)中火成岩脈入侵丙、乙兩岩層，表示火成岩脈形成時間晚於乙岩層沉積時間。已知乙岩層形成於距今 15,000～10,000 年前，故火成岩脈形成時間必小於 15,000 年前（不到 15,000 年）。故選 (D)。",
+      "images": [
+        {
+          "id": "nature-111-q40_fig21",
+          "role": "stem",
+          "path": "assets/images/nature/111/q40_fig21.webp",
+          "sha256": "b774b3591f4c9901e0d882c0c52b59a291e57e4c162c2bd056bde90a4d935f04",
+          "width": 833,
+          "height": 591
+        }
+      ]
+    },
+    {
+      "id": "nature-111-41",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 41,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "nature:chemistry",
+      "topicTags": [
+        "nature:chemistry:reactions-acid-redox"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(二十二)為老師進行實驗的步驟示意圖，在步驟四乙瓶溶液倒入前，若要預測甲瓶溶液顏色變化的可能情形，則下列的預測何者最合理？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "只有一種可能，會觀察到顏色由無色變成紅色"
+        },
+        {
+          "key": "B",
+          "textMd": "只有一種可能，會觀察到顏色由紅色變成無色"
+        },
+        {
+          "key": "C",
+          "textMd": "有兩種可能，會觀察到顏色由無色變成紅色或維持無色"
+        },
+        {
+          "key": "D",
+          "textMd": "有兩種可能，會觀察到顏色由紅色變成無色或維持紅色"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "步驟二中甲瓶鈉燃燒生成 \\(\\text{Na}_2\\text{O}\\)，溶於水形成鹼性 \\(\\text{NaOH}\\)，加入酚酞呈紅色；乙瓶硫燃燒生成 \\(\\text{SO}_2\\)，溶於水形成酸性 \\(\\text{H}_2\\text{SO}_3\\)。步驟四將乙瓶倒入甲瓶進行酸鹼中和時，依反應後酸鹼性不同，溶液可能變為酸性或中性（由紅色變成無色），或仍維持鹼性（維持紅色），共兩種可能。故選 (D)。",
+      "images": [
+        {
+          "id": "nature-111-q41_fig22",
+          "role": "stem",
+          "path": "assets/images/nature/111/q41_fig22.webp",
+          "sha256": "c08991307bdd9e180f49c301c1a7d63aab3f5b433f67bfb3e2149bb1ebf551a7",
+          "width": 1924,
+          "height": 750
+        }
+      ]
+    },
+    {
+      "id": "nature-111-42-s1",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 42,
+      "sectionNumber": 1,
+      "groupId": "nature-111-g42",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "nature:inquiry-practice",
+      "topicTags": [
+        "nature:inquiry-practice:variables-evidence"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "完成步驟 2 後的發酵裝置圖，應為下列何者才合理？(考慮橡皮塞的有無和橡皮管兩端的位置)",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "(A)"
+        },
+        {
+          "key": "B",
+          "textMd": "(B)"
+        },
+        {
+          "key": "C",
+          "textMd": "(C)"
+        },
+        {
+          "key": "D",
+          "textMd": "(D)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "厭氧發酵須隔絕外界氧氣，故發酵瓶須塞橡皮塞；導氣管在發酵瓶內應高於液面以免壓出液體，另一端伸入倒置集氣瓶底部收集氣體；集氣瓶口浸在水中且不塞橡皮塞，氣體才能將水排出（排水集氣法）。符合上述條件者為 (B)。故選 (B)。",
+      "images": [
+        {
+          "id": "nature-111-q42_a",
+          "role": "option",
+          "path": "assets/images/nature/111/q42_a.webp",
+          "sha256": "bedfe4e3e5c9c94ce41ec116058dd9f40fd16d712a0fae6beab545e6a717f559",
+          "width": 783,
+          "height": 437,
+          "optionKey": "A"
+        },
+        {
+          "id": "nature-111-q42_b",
+          "role": "option",
+          "path": "assets/images/nature/111/q42_b.webp",
+          "sha256": "e8134d7068b25959922dcec6a17c423ad482cbb6632f47676fe006514db92f95",
+          "width": 782,
+          "height": 437,
+          "optionKey": "B"
+        },
+        {
+          "id": "nature-111-q42_c",
+          "role": "option",
+          "path": "assets/images/nature/111/q42_c.webp",
+          "sha256": "64b379b894396975b64da6449b4b945ae50a32d7f2275d3926351d0322b42b24",
+          "width": 783,
+          "height": 503,
+          "optionKey": "C"
+        },
+        {
+          "id": "nature-111-q42_d",
+          "role": "option",
+          "path": "assets/images/nature/111/q42_d.webp",
+          "sha256": "d380452e74c49ce6d3e1cab36dffe64803b5dc5dec3e06ab0d56d4193786e62a",
+          "width": 782,
+          "height": 503,
+          "optionKey": "D"
+        }
+      ]
+    },
+    {
+      "id": "nature-111-43-s2",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 43,
+      "sectionNumber": 1,
+      "groupId": "nature-111-g42",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "nature:inquiry-practice",
+      "topicTags": [
+        "nature:inquiry-practice:variables-evidence"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "牧牧和小歡兩人針對步驟 4，各自提出檢測方法：牧牧：如圖(二十三)所示，在集氣瓶中加入適量的澄清石灰水溶液，搖晃後，若變混濁，表示有二氧化碳，以推測收集氣體的過程，發酵還在進行。小歡：如圖(二十四)所示，將有火焰的線香放入集氣瓶內，若線香持續燃燒，表示有助燃性氣體，以推測收集氣體的過程，發酵還在進行。依據實驗內容，判斷兩人的檢測說明是否合理？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "兩人皆合理"
+        },
+        {
+          "key": "B",
+          "textMd": "兩人皆不合理"
+        },
+        {
+          "key": "C",
+          "textMd": "只有牧牧合理"
+        },
+        {
+          "key": "D",
+          "textMd": "只有小歡合理"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "沼氣含有二氧化碳，可用澄清石灰水是否變混濁來檢驗，故牧牧的方法合理；沼氣主成分為甲烷與二氧化碳且處於缺氧環境，皆不具助燃性，燃燒的線香放入反而會熄滅，故小歡的方法不合理。故選 (C)。",
+      "images": [
+        {
+          "id": "nature-111-q43_fig23",
+          "role": "stem",
+          "path": "assets/images/nature/111/q43_fig23.webp",
+          "sha256": "6cf2473452bc1c199c284cc323baf4de628f4ff563724dd9f4e817fcdf2ea9d9",
+          "width": 374,
+          "height": 495
+        },
+        {
+          "id": "nature-111-q43_fig24",
+          "role": "stem",
+          "path": "assets/images/nature/111/q43_fig24.webp",
+          "sha256": "29d61b7136337485de69c153c26247b4b135bde374e36d8afc321c1ea921b511",
+          "width": 332,
+          "height": 537
+        }
+      ]
+    },
+    {
+      "id": "nature-111-44-s3",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 44,
+      "sectionNumber": 1,
+      "groupId": "nature-111-g42",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "nature:inquiry-practice",
+      "topicTags": [
+        "nature:inquiry-practice:variables-evidence"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "依據實驗內容與結果，可以判斷出下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "厭氧發酵溫度越高，微生物的活性反而會降低"
+        },
+        {
+          "key": "B",
+          "textMd": "此厭氧發酵所產生的氣體，都屬於易溶於水的氣體"
+        },
+        {
+          "key": "C",
+          "textMd": "三種溫度所產生的沼氣，甲烷的體積百分比都在 20% 左右"
+        },
+        {
+          "key": "D",
+          "textMd": "表中排開水量數值越大，可表示當天該條件下的發酵速率越快"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "實驗每日重新裝滿水並測量 24 小時內的排開水量，因此排開水量越大代表該天產氣越多、發酵速率越快（(D) 正確）。前三天溫度越高產氣越多，(A) 錯；能用排水集氣法收集代表難溶於水，(B) 錯；實驗未測定甲烷體積百分比，(C) 錯。故選 (D)。"
+    },
+    {
+      "id": "nature-111-45-s1",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 45,
+      "sectionNumber": 1,
+      "groupId": "nature-111-g45",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "nature:biology",
+      "topicTags": [
+        "nature:biology:cells-physiology"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據圖(二十五)，推論此植物屬於下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "藻類"
+        },
+        {
+          "key": "B",
+          "textMd": "蘚苔植物"
+        },
+        {
+          "key": "C",
+          "textMd": "單子葉植物"
+        },
+        {
+          "key": "D",
+          "textMd": "雙子葉植物"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "圖(二十五)植物莖橫切面的維管束呈環狀排列，且內外層間具有白色形成層構造，符合雙子葉植物莖的特徵。故選 (D)。"
+    },
+    {
+      "id": "nature-111-46-s2",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 46,
+      "sectionNumber": 1,
+      "groupId": "nature-111-g45",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "nature:biology",
+      "topicTags": [
+        "nature:biology:cells-physiology"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據本文，推論哪一位同學的作答結果正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "同學 1"
+        },
+        {
+          "key": "B",
+          "textMd": "同學 2"
+        },
+        {
+          "key": "C",
+          "textMd": "同學 3"
+        },
+        {
+          "key": "D",
+          "textMd": "同學 4"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "雙子葉植物莖的維管束中，形成層內側（丙）為木質部，負責將水分由下往上單向運輸（水↑）；形成層外側（丁）為韌皮部，負責雙向運輸醣類（醣類↓↑）。表(十一)中僅同學 4 填寫完全正確。故選 (D)。"
+    },
+    {
+      "id": "nature-111-47-s1",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 47,
+      "sectionNumber": 1,
+      "groupId": "nature-111-g47",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "nature:physics-electromagnetism",
+      "topicTags": [
+        "nature:physics-electromagnetism:circuits-induction"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "下列哪一個組裝方式符合圖(二十七)中的電路圖？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "(A)"
+        },
+        {
+          "key": "B",
+          "textMd": "(B)"
+        },
+        {
+          "key": "C",
+          "textMd": "(C)"
+        },
+        {
+          "key": "D",
+          "textMd": "(D)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "依圖(二十七)電路，電池負極分支連接安培計甲（負端）與電阻丁一端；甲（正端）接電阻丙一端；丙與丁另一端會合後再接安培計乙（負端），最後乙（正端）接回電池正極。核對各選項實體接線，僅 (A) 完全符合。故選 (A)。",
+      "images": [
+        {
+          "id": "nature-111-q47_a",
+          "role": "option",
+          "path": "assets/images/nature/111/q47_a.webp",
+          "sha256": "cca5d724f6bfbc38e126efbcd4ba96c79e181abecbd622ea82e344c8f70cbc39",
+          "width": 808,
+          "height": 554,
+          "optionKey": "A"
+        },
+        {
+          "id": "nature-111-q47_b",
+          "role": "option",
+          "path": "assets/images/nature/111/q47_b.webp",
+          "sha256": "335f0d4497a07b795a3ad9265b5282d604ddc6cbd26b83a17d6d116ef2d37b40",
+          "width": 791,
+          "height": 554,
+          "optionKey": "B"
+        },
+        {
+          "id": "nature-111-q47_c",
+          "role": "option",
+          "path": "assets/images/nature/111/q47_c.webp",
+          "sha256": "78503a08cd6f251d9300751d2de5a719b04217b27c9307aa139d17ddd5bd2058",
+          "width": 808,
+          "height": 607,
+          "optionKey": "C"
+        },
+        {
+          "id": "nature-111-q47_d",
+          "role": "option",
+          "path": "assets/images/nature/111/q47_d.webp",
+          "sha256": "940f6acb5877aa33347cac507cf9560f2d97e67174f8cfae7260e5358bbe21b2",
+          "width": 866,
+          "height": 607,
+          "optionKey": "D"
+        }
+      ]
+    },
+    {
+      "id": "nature-111-48-s2",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 48,
+      "sectionNumber": 1,
+      "groupId": "nature-111-g47",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "nature:physics-electromagnetism",
+      "topicTags": [
+        "nature:physics-electromagnetism:circuits-induction"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "表(十二)為小玉報告中所記錄的電流值，若根據圖(二十七)來判斷表中 \\(I_{\\text{甲}} > I_{\\text{乙}}\\) 是否合理，下列的判斷與論述何者最適當？\n\n**表(十二)**\n\n| 安培計 | 代號 | 電流 |\n|---|---|---|\n| 甲 | \\(I_{\\text{甲}}\\) | \\(200\\ \\text{mA}\\) |\n| 乙 | \\(I_{\\text{乙}}\\) | \\(100\\ \\text{mA}\\) |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "合理，因為負極為電子流流出端，而甲較靠近電池負極，所以 \\(I_{\\text{甲}} > I_{\\text{乙}}\\) 合理"
+        },
+        {
+          "key": "B",
+          "textMd": "合理，因為甲測得的電流值應為流過丙與丁的電流值相加，所以 \\(I_{\\text{甲}} > I_{\\text{乙}}\\) 合理"
+        },
+        {
+          "key": "C",
+          "textMd": "不合理，因為正極為電流流出端，而乙較靠近電池正極，所以 \\(I_{\\text{乙}} > I_{\\text{甲}}\\) 才合理"
+        },
+        {
+          "key": "D",
+          "textMd": "不合理，因為乙測得的電流值應為流過丙與丁的電流值相加，所以 \\(I_{\\text{乙}} > I_{\\text{甲}}\\) 才合理"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "在圖(二十七)中，安培計甲與電阻丙串聯於同一支路，僅測得流過丙的電流；安培計乙位於總電路（乾路），測得流過丙與丁兩支路的電流總和。因此必為 \\(I_{\\text{乙}} > I_{\\text{甲}}\\)，表(十二)中的 \\(I_{\\text{甲}} > I_{\\text{乙}}\\) 不合理。故選 (D)。"
+    },
+    {
+      "id": "nature-111-49-s1",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 49,
+      "sectionNumber": 1,
+      "groupId": "nature-111-g49",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "nature:earth-science",
+      "topicTags": [
+        "nature:earth-science:astronomy"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "關於此回合阿明和小豪的得分與卡牌放置組合，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "阿明得 2 分，且小豪的卡牌組合是錯誤的"
+        },
+        {
+          "key": "B",
+          "textMd": "阿明得 2 分，但小豪的卡牌組合也是正確的"
+        },
+        {
+          "key": "C",
+          "textMd": "小豪得 1 分，且小豪放置卡牌組合也是正確的"
+        },
+        {
+          "key": "D",
+          "textMd": "小豪得 1 分，但小豪放置卡牌組合錯誤，會得分是因為阿明答錯"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "臺灣（北半球面南觀察）農曆上半月（初一～十五）月亮西側（圖右）亮，下半月（十五～二十九）東側（圖左）亮。阿明將「滿月（十五）」置於較小、「眉月（約初三～四）」置於較大，組合錯誤；小豪將「盈凸月（約初十～十二）」置於較小、「殘月（約二十六～二十七）」置於較大，組合正確。依規則阿明先按鈴但答錯，故小豪得 1 分，且小豪組合也正確。故選 (C)。"
+    },
+    {
+      "id": "nature-111-50-s2",
+      "subject": "nature",
+      "year": 111,
+      "questionNumber": 50,
+      "sectionNumber": 1,
+      "groupId": "nature-111-g49",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "nature:biology",
+      "topicTags": [
+        "nature:biology:cells-physiology"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據本文，關於此回合兩人玩遊戲時的神經傳遞敘述，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "兩人從接受刺激至產生反應的時間相同"
+        },
+        {
+          "key": "B",
+          "textMd": "眼睛內的肌肉接收刺激"
+        },
+        {
+          "key": "C",
+          "textMd": "刺激經由感覺神經元傳遞至腦幹並發出命令"
+        },
+        {
+          "key": "D",
+          "textMd": "命令經由運動神經元傳遞至手指以按鈴搶答"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "阿明透過視覺刺激搶答、小豪透過聽覺刺激後才完成，反應時間不同（(A) 錯）；接受光線刺激的是眼內視網膜受器而非肌肉（(B) 錯）；思考月相與發出按鈴命令的中樞為大腦而非腦幹（(C) 錯）；大腦發出的命令須經由運動神經元傳遞至手指動器執行按鈴（(D) 對）。故選 (D)。"
+    }
+  ]
+}

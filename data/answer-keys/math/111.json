@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "subject": "math",
+  "year": 111,
+  "tctePaperCode": null,
+  "provenance": {
+    "sourceUrl": "https://cap.rcpet.edu.tw/exam/111/111exam.html",
+    "retrievedAt": "2026-12-29",
+    "note": "解析自官方 2 頁跨六科參考答案 PDF（sha256=37cc7270caaa0173522933c36217a24ed59cc389563d7f27bd360dbad0b62bee）。選擇題 1–25（非選擇題 2 題採 rubricLevels）。111doubt.html 數學第 15、25 題疑義皆維持原答案。"
+  },
+  "answers": {
+    "1": "A",
+    "2": "D",
+    "3": "C",
+    "4": "B",
+    "5": "A",
+    "6": "D",
+    "7": "D",
+    "8": "A",
+    "9": "C",
+    "10": "C",
+    "11": "C",
+    "12": "B",
+    "13": "D",
+    "14": "C",
+    "15": "B",
+    "16": "A",
+    "17": "A",
+    "18": "B",
+    "19": "B",
+    "20": "C",
+    "21": "B",
+    "22": "A",
+    "23": "D",
+    "24": "D",
+    "25": "D"
+  }
+}

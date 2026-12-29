@@ -8,12 +8,13 @@
       "tcteCode": "cap-chinese",
       "sortOrder": 1,
       "availableYears": [
+        111,
         112,
         113,
         114,
         115
       ],
-      "questionCount": 168
+      "questionCount": 210
     },
     {
       "slug": "english",
@@ -22,12 +23,13 @@
       "tcteCode": "cap-english",
       "sortOrder": 2,
       "availableYears": [
+        111,
         112,
         113,
         114,
         115
       ],
-      "questionCount": 256
+      "questionCount": 320
     },
     {
       "slug": "math",
@@ -36,12 +38,13 @@
       "tcteCode": "cap-math",
       "sortOrder": 3,
       "availableYears": [
+        111,
         112,
         113,
         114,
         115
       ],
-      "questionCount": 108
+      "questionCount": 135
     },
     {
       "slug": "social",
@@ -50,12 +53,13 @@
       "tcteCode": "cap-social",
       "sortOrder": 4,
       "availableYears": [
+        111,
         112,
         113,
         114,
         115
       ],
-      "questionCount": 216
+      "questionCount": 270
     },
     {
       "slug": "nature",
@@ -64,12 +68,13 @@
       "tcteCode": "cap-nature",
       "sortOrder": 5,
       "availableYears": [
+        111,
         112,
         113,
         114,
         115
       ],
-      "questionCount": 200
+      "questionCount": 250
     }
   ]
 }
