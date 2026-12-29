@@ -42,8 +42,8 @@
       "year": 113,
       "hasOfficialAudio": true,
       "officialSourceUrl": "https://cap.rcpet.edu.tw/exam/113/113exam.html",
-      "retrievedAt": "2026-12-28",
-      "note": "官方提供 113_Listening.zip（Google Drive 大檔下載會觸發病毒掃描警示頁，建檔切檔時需以 confirm=t 確認內容後定案，僅盤點不入倉）。"
+      "retrievedAt": "2026-12-29",
+      "note": "113_Listening.zip（26,847,918 bytes，PK zip 有效，經 Drive confirm=t 下載）實測含 113P_Listening.pdf（已單獨萃取入倉）與 27 個官方 MP3 音檔（21 題＋6 說明／轉場，未入公開倉）。"
     },
     {
       "year": 114,

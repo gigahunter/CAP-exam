@@ -1,0 +1,1227 @@
+{
+  "schemaVersion": 2,
+  "subject": "math",
+  "year": 113,
+  "tctePaperCode": null,
+  "curriculumGeneration": "108",
+  "provenance": {
+    "sourceUrl": "https://cap.rcpet.edu.tw/exam/113/113exam.html",
+    "retrievedAt": "2026-12-29",
+    "note": "正試題本依 2026-12-29 查閱 113doubt.html 確認 22 題提出疑義全數維持原公布答案（無異動）：選擇題 1–25 與非選擇題 1–2（rubricLevels 兩軸 0–3 級分）。所有 explanationMd 與 rubric 為自寫內容，未參考試題說明 PDF。"
+  },
+  "groups": [
+    {
+      "id": "math-113-g24",
+      "subject": "math",
+      "year": 113,
+      "title": "成年人理想體重計算方式（題24–25）",
+      "contextMd": "體重為衡量個人健康的重要指標之一，表(一)為成年人利用身高（公尺）計算理想體重（公斤）的三種方式，由於這些計算方式沒有考慮脂肪及肌肉重量占體重的比例，因此結果僅供參考。\n\n**表(一)**\n\n| | 女性理想體重 | 男性理想體重 |\n|---|---|---|\n| 算法 ① | 身高 × 身高 × 22 | 身高 × 身高 × 22 |\n| 算法 ② | (100 × 身高 − 70) × 0.6 | (100 × 身高 − 80) × 0.7 |\n| 算法 ③ | (100 × 身高 − 158) × 0.5 + 52 | (100 × 身高 − 170) × 0.6 + 62 |",
+      "questionIds": [
+        "math-113-24-s1",
+        "math-113-25-s2"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "math-113-1",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 1,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "算式 \\(\\frac{3}{7} - (-\\frac{1}{4})\\) 之值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\frac{19}{28}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\frac{5}{28}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\frac{4}{11}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\frac{2}{3}\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "負負得正並通分：\\(\\frac{3}{7} + \\frac{1}{4} = \\frac{12}{28} + \\frac{7}{28} = \\frac{19}{28}\\)，故選 (A)。"
+    },
+    {
+      "id": "math-113-2",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 2,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:solids"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(一)為一個直三角柱的展開圖，其中三個面被標示為甲、乙、丙。將此展開圖摺成直三角柱後，判斷下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲與乙平行，甲與丙垂直"
+        },
+        {
+          "key": "B",
+          "textMd": "甲與乙平行，甲與丙平行"
+        },
+        {
+          "key": "C",
+          "textMd": "甲與乙垂直，甲與丙垂直"
+        },
+        {
+          "key": "D",
+          "textMd": "甲與乙垂直，甲與丙平行"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "甲與乙為直三角柱的兩個全等三角形底面，彼此平行；丙為側面長方形，與底面甲垂直，故選 (A)。",
+      "images": [
+        {
+          "id": "math-113-q02_fig1",
+          "role": "stem",
+          "path": "assets/images/math/113/q02_fig1.webp",
+          "sha256": "18c26bff1d8bb91cf011d3dbd2c780d2e9ddd3c22fbd4d41282fea6e5685a347",
+          "width": 658,
+          "height": 624
+        }
+      ]
+    },
+    {
+      "id": "math-113-3",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 3,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:linear-inequalities"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "若二元一次聯立方程式 \\(\\begin{cases} 5x - 3y = 28 \\\\ y = -3x \\end{cases}\\) 的解為 \\(\\begin{cases} x = a \\\\ y = b \\end{cases}\\)，則 \\(a + b\\) 之值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-28\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-14\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(-4\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(14\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "將 \\(y = -3x\\) 代入第一式得 \\(5x - 3(-3x) = 14x = 28\\)，故 \\(a = x = 2\\)，\\(b = y = -6\\)，則 \\(a + b = 2 + (-6) = -4\\)，故選 (C)。"
+    },
+    {
+      "id": "math-113-4",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 4,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:linear-inequalities"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "若想在圖(二)的方格紙上沿著格線畫出坐標平面的 \\(x\\) 軸、\\(y\\) 軸並標記原點，且以小方格邊長作為單位長，則下列哪一種畫法可在方格紙的範圍內標出 \\((5, 3)\\)、\\((-4, -4)\\)、\\((-3, 4)\\)、\\((3, -5)\\) 四點？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "(A)"
+        },
+        {
+          "key": "B",
+          "textMd": "(B)"
+        },
+        {
+          "key": "C",
+          "textMd": "(C)"
+        },
+        {
+          "key": "D",
+          "textMd": "(D)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "欲標出這四點，\\(x\\) 坐標範圍須涵蓋 \\(-4\\) 至 \\(5\\)（原點左側至少 4 格、右側至少 5 格），\\(y\\) 坐標範圍須涵蓋 \\(-5\\) 至 \\(4\\)（原點上方至少 4 格、下方至少 5 格）。檢視四個選項，僅 (D) 的原點位置滿足上述四方向格數需求，故選 (D)。",
+      "images": [
+        {
+          "id": "math-113-q04_fig2",
+          "role": "stem",
+          "path": "assets/images/math/113/q04_fig2.webp",
+          "sha256": "245a40ba597d27d64b47848eebb5f3ce28d38b55f0cc848b73f8b983fe9755f4",
+          "width": 554,
+          "height": 629
+        },
+        {
+          "id": "math-113-q04_opt_a",
+          "role": "option",
+          "path": "assets/images/math/113/q04_opt_a.webp",
+          "sha256": "dd887074ae3c971c822f76c60c616030d62e185a333eabb9e7f08c3070cda639",
+          "width": 529,
+          "height": 537,
+          "optionKey": "A"
+        },
+        {
+          "id": "math-113-q04_opt_b",
+          "role": "option",
+          "path": "assets/images/math/113/q04_opt_b.webp",
+          "sha256": "5378465a3262a9ffbd5c0bd2fa36f17f67c7955a11d397fb5ced48d408791aed",
+          "width": 529,
+          "height": 537,
+          "optionKey": "B"
+        },
+        {
+          "id": "math-113-q04_opt_c",
+          "role": "option",
+          "path": "assets/images/math/113/q04_opt_c.webp",
+          "sha256": "2421c059f871d797022ec78b1f95b74e37262f3cb8dd9405b37b465363217ed4",
+          "width": 529,
+          "height": 537,
+          "optionKey": "C"
+        },
+        {
+          "id": "math-113-q04_opt_d",
+          "role": "option",
+          "path": "assets/images/math/113/q04_opt_d.webp",
+          "sha256": "c4c6b63503e19cc54c710f24975d7dd0b2d7e30dd05323cd12703082bce0f92a",
+          "width": 529,
+          "height": 537,
+          "optionKey": "D"
+        }
+      ]
+    },
+    {
+      "id": "math-113-5",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 5,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:roots-sequences"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "阿賢利用便利貼拼成一個聖誕樹圖案，聖誕樹圖案共有 \\(10\\) 層，每一層由三列的便利貼拼成，前 \\(3\\) 層如圖(三)所示。若同一層中每一列皆比前一列多 \\(2\\) 張，且每一層第一列皆比前一層第一列多 \\(2\\) 張，則此聖誕樹圖案由多少張便利貼拼成？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(354\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(360\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(384\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(390\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "第 \\(k\\) 層三列張數依序為 \\(2k - 1\\)、\\(2k + 1\\)、\\(2k + 3\\)，合計 \\(6k + 3\\) 張。共有 \\(10\\) 層，總數為首項 \\(9\\)、末項 \\(63\\) 的等差級數：\\(\\frac{10(9 + 63)}{2} = 360\\)，故選 (B)。",
+      "images": [
+        {
+          "id": "math-113-q05_fig3",
+          "role": "stem",
+          "path": "assets/images/math/113/q05_fig3.webp",
+          "sha256": "0d48f71c489796e88daafc726c68ea8446c7df9834fcca041d7a5240138226f1",
+          "width": 950,
+          "height": 796
+        }
+      ]
+    },
+    {
+      "id": "math-113-6",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 6,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:data-probability",
+      "topicTags": [
+        "math:data-probability:probability"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "箱內有 \\(50\\) 顆白球和 \\(10\\) 顆紅球，小慧打算從箱內抽球 \\(31\\) 次，每次從箱內抽出一球，如果抽出白球則將白球放回箱內，如果抽出紅球則<u>不</u>將紅球放回箱內。已知小慧在前 \\(30\\) 次抽球中共抽出紅球 \\(4\\) 次，若她第 \\(31\\) 次抽球時箱內的每顆球被抽出的機會相等，則這次她抽出紅球的機率為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\frac{1}{5}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\frac{1}{6}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\frac{5}{12}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\frac{3}{28}\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "白球皆有放回，故仍為 \\(50\\) 顆；紅球抽出 \\(4\\) 次未放回，剩下 \\(10 - 4 = 6\\) 顆。第 \\(31\\) 次抽出紅球的機率為 \\(\\frac{6}{50 + 6} = \\frac{6}{56} = \\frac{3}{28}\\)，故選 (D)。"
+    },
+    {
+      "id": "math-113-7",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 7,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:triangles-parallel"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(四)有 A、B 兩種圖案，其中 A 經過上下翻轉後與 B 相同，且圖案的外圍是正方形，圖(五)是將四個 A 圖以緊密且不重疊的方式排列成大正方形，圖(六)是將兩個 A 圖與兩個 B 圖以緊密且不重疊的方式排列成大正方形。判斷圖(五)、圖(六)是否為線對稱圖形？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "圖(五)、圖(六)皆是"
+        },
+        {
+          "key": "B",
+          "textMd": "圖(五)、圖(六)皆不是"
+        },
+        {
+          "key": "C",
+          "textMd": "圖(五)是，圖(六)不是"
+        },
+        {
+          "key": "D",
+          "textMd": "圖(五)不是，圖(六)是"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "圖(五)由四個 A 圖旋轉排列而成，僅具旋轉對稱而無對稱軸，不是線對稱圖形；圖(六)上下各由 A、B 互為上下翻轉的圖案構成，以水平中線對摺可完全重疊，是線對稱圖形，故選 (D)。",
+      "images": [
+        {
+          "id": "math-113-q07_fig4_6",
+          "role": "stem",
+          "path": "assets/images/math/113/q07_fig4_6.webp",
+          "sha256": "d912a90203210e32c96d15369ec786308054f433e1ba5ac35d9a9e620d8552ba",
+          "width": 1316,
+          "height": 533
+        }
+      ]
+    },
+    {
+      "id": "math-113-8",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 8,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "若 \\(a = 3.2 \\times 10^{-5}\\)，\\(b = 7.5 \\times 10^{-5}\\)，\\(c = 6.3 \\times 10^{-6}\\)，則 \\(a\\)、\\(b\\)、\\(c\\) 三數的大小關係為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(a < b < c\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(a < c < b\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(c < a < b\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(c < b < a\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "將 \\(c\\) 改寫為 \\(0.63 \\times 10^{-5}\\)，比較係數得 \\(0.63 < 3.2 < 7.5\\)，因此 \\(c < a < b\\)，故選 (C)。"
+    },
+    {
+      "id": "math-113-9",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 9,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:data-probability",
+      "topicTags": [
+        "math:data-probability:statistics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "癌症分期是為了區別惡性腫瘤影響人體健康的程度，某國統計 2011 年確診四種癌症一到四期的患者在 3 年後存活的比率（3 年存活率），並依據癌症類別與不同分期將資料整理成圖(七)。\n\n甲、乙兩人對該國 2011 年確診上述四種癌症的患者提出看法如下：\n(甲) 一到四期的乳癌患者的 3 年存活率皆高於 \\(50\\%\\)\n(乙) 在這四種癌症中，三期與四期的 3 年存活率相差最多的是胃癌\n\n對於甲、乙兩人的看法，下列判斷何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲、乙皆正確"
+        },
+        {
+          "key": "B",
+          "textMd": "甲、乙皆錯誤"
+        },
+        {
+          "key": "C",
+          "textMd": "甲正確，乙錯誤"
+        },
+        {
+          "key": "D",
+          "textMd": "甲錯誤，乙正確"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "由圖(七)觀察：乳癌在一到四期的 3 年存活率最低約為第四期的 \\(54\\%\\)，皆高於 \\(50\\%\\)，故甲正確；三期與四期的差值中，大腸癌約由 \\(83\\%\\) 降至 \\(30\\%\\)（差約 \\(53\\%\\)），大於胃癌的 \\(56\\% - 20\\% = 36\\%\\)，故乙錯誤。選 (C)。",
+      "images": [
+        {
+          "id": "math-113-q09_fig7",
+          "role": "stem",
+          "path": "assets/images/math/113/q09_fig7.webp",
+          "sha256": "3332d17878a36544354d1eb0a3a4c1e2ec8c9cc378351d04ee9a5a5a506e80a8",
+          "width": 1612,
+          "height": 764
+        }
+      ]
+    },
+    {
+      "id": "math-113-10",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 10,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:polynomials-quadratics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "下列何者為多項式 \\(5x(5x - 2) - 4(5x - 2)^2\\) 的因式分解？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\((5x - 2)(25x - 8)\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\((5x - 2)(5x - 4)\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\((5x - 2)(-15x + 8)\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\((5x - 2)(-20x + 4)\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "提出公因式 \\((5x - 2)\\)：\\((5x - 2)[5x - 4(5x - 2)] = (5x - 2)(5x - 20x + 8) = (5x - 2)(-15x + 8)\\)，故選 (C)。"
+    },
+    {
+      "id": "math-113-11",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 11,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:roots-sequences"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "將 \\(\\frac{9}{4 - \\sqrt{7}}\\) 化簡為 \\(a + b\\sqrt{7}\\)，其中 \\(a\\)、\\(b\\) 為整數，求 \\(a + b\\) 之值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(5\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(3\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(-9\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(-15\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "分子分母同乘有理化因式 \\(4 + \\sqrt{7}\\)：\\(\\frac{9(4 + \\sqrt{7})}{16 - 7} = 4 + \\sqrt{7}\\)，故 \\(a = 4\\)、\\(b = 1\\)，得 \\(a + b = 5\\)，故選 (A)。"
+    },
+    {
+      "id": "math-113-12",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 12,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:functions-graphs"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "甲、乙兩個二次函數分別為 \\(y = (x + 20)^2 + 60\\)、\\(y = -(x - 30)^2 + 60\\)，判斷下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲有最大值，且其值為 \\(x = 20\\) 時的 \\(y\\) 值"
+        },
+        {
+          "key": "B",
+          "textMd": "甲有最小值，且其值為 \\(x = 20\\) 時的 \\(y\\) 值"
+        },
+        {
+          "key": "C",
+          "textMd": "乙有最大值，且其值為 \\(x = 30\\) 時的 \\(y\\) 值"
+        },
+        {
+          "key": "D",
+          "textMd": "乙有最小值，且其值為 \\(x = 30\\) 時的 \\(y\\) 值"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "甲開口向上，在 \\(x = -20\\) 時有最小值 \\(60\\)；乙開口向下，在 \\(x = 30\\) 時有最大值 \\(60\\)，故選 (C)。"
+    },
+    {
+      "id": "math-113-13",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 13,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(八)為阿成調整他的電腦畫面的解析度時看到的選項，當他從建議選項 \\(1920 \\times 1080\\) 調整成 \\(1400 \\times 1050\\) 時，由於比例改變（\\(1920 : 1080 \\neq 1400 : 1050\\)），畫面左右會出現黑色區域，當比例不變就不會有此問題。判斷阿成將他的電腦畫面解析度從 \\(1920 \\times 1080\\) 調整成下列哪一種時，畫面左右不會出現黑色區域？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1680 \\times 1050\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(1600 \\times 900\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(1440 \\times 900\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(1280 \\times 1024\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "\\(1920 : 1080 = 16 : 9\\)。檢驗選項比值：\\(1680 : 1050 = 8 : 5\\)、\\(1600 : 900 = 16 : 9\\)、\\(1440 : 900 = 8 : 5\\)、\\(1280 : 1024 = 5 : 4\\)，故選 (B)。",
+      "images": [
+        {
+          "id": "math-113-q13_fig8",
+          "role": "stem",
+          "path": "assets/images/math/113/q13_fig8.webp",
+          "sha256": "7a69a393cd01820cadc9a1980afb80442e4bb40a9e2e61d85f58c63e9cf8e22a",
+          "width": 558,
+          "height": 682
+        }
+      ]
+    },
+    {
+      "id": "math-113-14",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 14,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:linear-inequalities"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "小玲搭飛機出國旅遊，已知她搭飛機產生的碳排放量為 \\(800\\) 公斤，為了彌補這些碳排放量，她決定上下班時從駕駛汽車改成搭公車。依據圖(九)的資訊，假設小玲每日上下班駕駛汽車或搭公車的來回總距離皆為 \\(20\\) 公里，則與駕駛汽車相比，她至少要改搭公車上下班幾天，減少產生的碳排放量才會超過她搭飛機產生的碳排放量？\n\n**圖(九)：每人使用各種交通工具每移動 1 公里產生的碳排放量**\n- 自行車：0 公斤\n- 公車：0.04 公斤\n- 機車：0.05 公斤\n- 汽車：0.17 公斤",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "310 天"
+        },
+        {
+          "key": "B",
+          "textMd": "309 天"
+        },
+        {
+          "key": "C",
+          "textMd": "308 天"
+        },
+        {
+          "key": "D",
+          "textMd": "307 天"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "每日改搭公車可減少碳排放 \\((0.17 - 0.04) \\times 20 = 2.6\\) 公斤。設需 \\(x\\) 天，則 \\(2.6x > 800 \\Rightarrow x > \\frac{800}{2.6} \\approx 307.69\\)，故至少要 \\(308\\) 天，選 (C)。"
+    },
+    {
+      "id": "math-113-15",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 15,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "甲、乙兩個最簡分數分別為 \\(\\frac{10}{a}\\)、\\(\\frac{18}{b}\\)，其中 \\(a\\)、\\(b\\) 為正整數。若將甲、乙通分化成相同的分母後，甲的分子變為 \\(50\\)，乙的分子變為 \\(54\\)，則下列關於 \\(a\\) 的敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(a\\) 是 \\(3\\) 的倍數，也是 \\(5\\) 的倍數"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(a\\) 是 \\(3\\) 的倍數，但不是 \\(5\\) 的倍數"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(a\\) 是 \\(5\\) 的倍數，但不是 \\(3\\) 的倍數"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(a\\) 不是 \\(3\\) 的倍數，也不是 \\(5\\) 的倍數"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "甲分子由 \\(10\\) 變 \\(50\\) 擴大 \\(5\\) 倍，乙分子由 \\(18\\) 變 \\(54\\) 擴大 \\(3\\) 倍，故共同分母滿足 \\(5a = 3b\\)。因 \\(5\\) 與 \\(3\\) 互質，故 \\(a\\) 是 \\(3\\) 的倍數；又 \\(\\frac{10}{a}\\) 為最簡分數且 \\(5 \\mid 10\\)，故 \\(a\\) 不是 \\(5\\) 的倍數，選 (B)。"
+    },
+    {
+      "id": "math-113-16",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 16,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:linear-inequalities"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "有研究報告指出，1880 年至 2020 年全球平均氣溫上升趨勢約為每十年上升 \\(0.08^\\circ\\text{C}\\)。已知 2020 年全球平均氣溫為 \\(14.88^\\circ\\text{C}\\)，假設未來的全球平均氣溫上升趨勢與上述趨勢相同，且每年上升的度數相同，則預估 2020 年之後第 \\(x\\) 年的全球平均氣溫為多少 \\(^\\circ\\text{C}\\)？（以 \\(x\\) 表示）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(14.88 + 0.08x\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(14.88 + 0.008x\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(14.88 + 0.08[x + (2020 - 1880)]\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(14.88 + 0.008[x + (2020 - 1880)]\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "每十年上升 \\(0.08^\\circ\\text{C}\\)，相當於每年上升 \\(0.08 \\div 10 = 0.008^\\circ\\text{C}\\)。從 2020 年基準 \\(14.88^\\circ\\text{C}\\) 起算，第 \\(x\\) 年預估為 \\(14.88 + 0.008x\\)，故選 (B)。"
+    },
+    {
+      "id": "math-113-17",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 17,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:similarity-circles"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "\\(\\triangle ABC\\) 中，\\(\\angle B = 55^\\circ\\)，\\(\\angle C = 65^\\circ\\)。今分別以 \\(B\\)、\\(C\\) 為圓心，\\(\\overline{BC}\\) 長為半徑畫圓 \\(B\\)、圓 \\(C\\)，關於 \\(A\\) 點位置，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "在圓 \\(B\\) 外部，在圓 \\(C\\) 內部"
+        },
+        {
+          "key": "B",
+          "textMd": "在圓 \\(B\\) 外部，在圓 \\(C\\) 外部"
+        },
+        {
+          "key": "C",
+          "textMd": "在圓 \\(B\\) 內部，在圓 \\(C\\) 內部"
+        },
+        {
+          "key": "D",
+          "textMd": "在圓 \\(B\\) 內部，在圓 \\(C\\) 外部"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "\\(\\angle A = 180^\\circ - 55^\\circ - 65^\\circ = 60^\\circ\\)。依大角對大邊，\\(\\angle C > \\angle A > \\angle B \\Rightarrow \\overline{AB} > \\overline{BC} > \\overline{AC}\\)。因半徑皆為 \\(\\overline{BC}\\)，故 \\(A\\) 點在圓 \\(B\\) 外部、在圓 \\(C\\) 內部，選 (A)。"
+    },
+    {
+      "id": "math-113-18",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 18,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:triangles-parallel"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(十)，平行四邊形 \\(ABCD\\) 與平行四邊形 \\(EFGH\\) 全等，且 \\(A\\)、\\(B\\)、\\(C\\)、\\(D\\) 的對應頂點分別是 \\(H\\)、\\(E\\)、\\(F\\)、\\(G\\)，其中 \\(E\\) 在 \\(\\overline{DC}\\) 上，\\(F\\) 在 \\(\\overline{BC}\\) 上，\\(C\\) 在 \\(\\overline{FG}\\) 上。若 \\(\\overline{AB} = 7\\)，\\(\\overline{AD} = 5\\)，\\(\\overline{FC} = 3\\)，則四邊形 \\(ECGH\\) 的周長為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(21\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(20\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(19\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(18\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "由全等對應得 \\(\\overline{HE} = \\overline{AB} = 7\\)、\\(\\overline{GH} = \\overline{AD} = 5\\)、\\(\\overline{FG} = \\overline{DC} = 7\\)、\\(\\overline{EF} = \\overline{BC} = 5\\)，故 \\(\\overline{CG} = \\overline{FG} - \\overline{FC} = 7 - 3 = 4\\)。又 \\(\\angle EFC = \\angle EFG = \\angle BCD\\)，得 \\(\\triangle EFC\\) 為等腰三角形，\\(\\overline{EC} = \\overline{EF} = 5\\)。因此周長為 \\(5 + 4 + 5 + 7 = 21\\)，故選 (A)。",
+      "images": [
+        {
+          "id": "math-113-q18_fig10",
+          "role": "stem",
+          "path": "assets/images/math/113/q18_fig10.webp",
+          "sha256": "3a95afda639129902e70d5947149712b8355a0958fd2babc01ecb5824f33c026",
+          "width": 712,
+          "height": 503
+        }
+      ]
+    },
+    {
+      "id": "math-113-19",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 19,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(十一)的數線上有 \\(A(-2)\\)、\\(O(0)\\)、\\(B(2)\\) 三點。今打算在此數線上標示 \\(P(p)\\)、\\(Q(q)\\) 兩點，且 \\(p\\)、\\(q\\) 互為倒數，若 \\(P\\) 在 \\(A\\) 的左側，則下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(Q\\) 在 \\(\\overline{AO}\\) 上，且 \\(\\overline{AQ} < \\overline{QO}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(Q\\) 在 \\(\\overline{AO}\\) 上，且 \\(\\overline{AQ} > \\overline{QO}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(Q\\) 在 \\(\\overline{OB}\\) 上，且 \\(\\overline{OQ} < \\overline{QB}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(Q\\) 在 \\(\\overline{OB}\\) 上，且 \\(\\overline{OQ} > \\overline{QB}\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "\\(P\\) 在 \\(A(-2)\\) 左側代表 \\(p < -2\\)，其倒數 \\(q = \\frac{1}{p}\\) 必滿足 \\(-\\frac{1}{2} < q < 0\\)。因此 \\(Q\\) 在 \\(\\overline{AO}\\) 上且更靠近原點 \\(O\\)，故 \\(\\overline{AQ} > \\overline{QO}\\)，選 (B)。",
+      "images": [
+        {
+          "id": "math-113-q19_fig11",
+          "role": "stem",
+          "path": "assets/images/math/113/q19_fig11.webp",
+          "sha256": "eccad8eba91a8a03b737f58691ff5a595c762f953a5d6a37f76addbd009c8175",
+          "width": 891,
+          "height": 249
+        }
+      ]
+    },
+    {
+      "id": "math-113-20",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 20,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:triangles-parallel"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "四邊形 \\(ABCD\\) 中，\\(E\\)、\\(F\\) 兩點在 \\(\\overline{BC}\\) 上，\\(G\\) 點在 \\(\\overline{AD}\\) 上，各點位置如圖(十二)所示。連接 \\(\\overline{GE}\\)、\\(\\overline{GF}\\) 後，根據圖(十二)中標示的角與角度，判斷下列關係何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\angle 1 + \\angle 2 < \\angle 3 + \\angle 4\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\angle 1 + \\angle 2 > \\angle 3 + \\angle 4\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\angle 1 + \\angle 4 < \\angle 2 + \\angle 3\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\angle 1 + \\angle 4 > \\angle 2 + \\angle 3\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "在四邊形 \\(ABEG\\) 中，\\(\\angle GEB + \\angle 3 = 360^\\circ - 100^\\circ - 85^\\circ = 175^\\circ\\)，代入 \\(\\angle GEB = 180^\\circ - \\angle 1\\) 得 \\(\\angle 1 - \\angle 3 = 5^\\circ\\)；在四邊形 \\(GDCF\\) 中，\\(\\angle GFC + \\angle 4 = 360^\\circ - 105^\\circ - 70^\\circ = 185^\\circ\\)，代入 \\(\\angle GFC = 180^\\circ - \\angle 2\\) 得 \\(\\angle 4 - \\angle 2 = 5^\\circ\\)。兩式相加得 \\((\\angle 1 + \\angle 4) - (\\angle 2 + \\angle 3) = 10^\\circ > 0\\)，故 \\(\\angle 1 + \\angle 4 > \\angle 2 + \\angle 3\\)，選 (D)。",
+      "images": [
+        {
+          "id": "math-113-q20_fig12",
+          "role": "stem",
+          "path": "assets/images/math/113/q20_fig12.webp",
+          "sha256": "ffe6f59793f52e866b363b52b6cc67233c590d47e08b62c0eca7cda442897b59",
+          "width": 791,
+          "height": 633
+        }
+      ]
+    },
+    {
+      "id": "math-113-21",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 21,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:similarity-circles"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(十三)，\\(\\widehat{AC}\\)、\\(\\widehat{BD}\\) 皆為半圓，\\(\\widehat{AC}\\) 與 \\(\\widehat{BD}\\) 相交於 \\(E\\) 點，其中 \\(A\\)、\\(B\\)、\\(C\\)、\\(D\\) 在同一直線上，且 \\(B\\) 為 \\(\\overline{AC}\\) 的中點。若 \\(\\widehat{CE} = 58^\\circ\\)，則 \\(\\widehat{BE}\\) 的度數為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(58\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(60\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(62\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(64\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "\\(B\\) 為半圓 \\(\\widehat{AC}\\) 的圓心，故 \\(\\angle EBC = \\widehat{CE} = 58^\\circ\\)。設半圓 \\(\\widehat{BD}\\) 的圓心為 \\(M\\)，因 \\(\\overline{MB} = \\overline{ME}\\)，得 \\(\\angle MEB = \\angle MBE = 58^\\circ\\)，故圓心角 \\(\\angle BME = 180^\\circ - 2 \\times 58^\\circ = 64^\\circ\\)，即 \\(\\widehat{BE} = 64^\\circ\\)，選 (D)。",
+      "images": [
+        {
+          "id": "math-113-q21_fig13",
+          "role": "stem",
+          "path": "assets/images/math/113/q21_fig13.webp",
+          "sha256": "a89952194c0e4ec0f57be9e70438b2cb69d99d23f8faf9aee8529c4746cf9f64",
+          "width": 675,
+          "height": 391
+        }
+      ]
+    },
+    {
+      "id": "math-113-22",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 22,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:triangles-parallel"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(十四)，\\(\\triangle ABC\\) 內部有一點 \\(D\\)，且 \\(\\triangle DAB\\)、\\(\\triangle DBC\\)、\\(\\triangle DCA\\) 的面積分別為 \\(5\\)、\\(4\\)、\\(3\\)。若 \\(\\triangle ABC\\) 的重心為 \\(G\\)，則下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\triangle GBC\\) 與 \\(\\triangle DBC\\) 的面積相同，且 \\(\\overline{DG}\\) 與 \\(\\overline{BC}\\) 平行"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\triangle GBC\\) 與 \\(\\triangle DBC\\) 的面積相同，且 \\(\\overline{DG}\\) 與 \\(\\overline{BC}\\) 不平行"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\triangle GCA\\) 與 \\(\\triangle DCA\\) 的面積相同，且 \\(\\overline{DG}\\) 與 \\(\\overline{AC}\\) 平行"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\triangle GCA\\) 與 \\(\\triangle DCA\\) 的面積相同，且 \\(\\overline{DG}\\) 與 \\(\\overline{AC}\\) 不平行"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "重心 \\(G\\) 將 \\(\\triangle ABC\\) 分成三個面積相等的三角形，每塊面積為 \\(\\frac{5 + 4 + 3}{3} = 4\\)，故 \\(\\triangle GBC\\) 與 \\(\\triangle DBC\\) 面積皆為 \\(4\\)。因同底 \\(\\overline{BC}\\) 且皆在 \\(\\overline{BC}\\) 同側，兩點到 \\(\\overline{BC}\\) 距離相等，所以 \\(\\overline{DG} \\parallel \\overline{BC}\\)，選 (A)。",
+      "images": [
+        {
+          "id": "math-113-q22_fig14",
+          "role": "stem",
+          "path": "assets/images/math/113/q22_fig14.webp",
+          "sha256": "a61c33b7cfcf2c7bd4c2f36c81e2504e483c49a87a8d6a8a70a5a3935587b985",
+          "width": 558,
+          "height": 457
+        }
+      ]
+    },
+    {
+      "id": "math-113-23",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 23,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:similarity-circles"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(十五)，等腰梯形紙片 \\(ABCD\\) 中，\\(\\overline{AD} \\parallel \\overline{BC}\\)，\\(\\overline{AB} = \\overline{DC}\\)，\\(\\angle B = \\angle C\\)，且 \\(E\\) 點在 \\(\\overline{BC}\\) 上，\\(\\overline{DE} \\parallel \\overline{AB}\\)。今以 \\(\\overline{DE}\\) 為摺線將 \\(C\\) 點向左摺後，\\(C\\) 點恰落在 \\(\\overline{AB}\\) 上，如圖(十六)所示。若 \\(\\overline{CE} = 2\\)，\\(\\overline{DE} = 4\\)，則圖(十六)的 \\(\\overline{BC}\\) 與 \\(\\overline{AC}\\) 的長度比為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1 : 2\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(1 : 3\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2 : 3\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(3 : 5\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "因 \\(\\overline{DE} \\parallel \\overline{AB}\\) 得四邊形 \\(ABED\\) 為平行四邊形，故 \\(\\overline{AB} = \\overline{DE} = 4\\)，且 \\(\\angle DEC = \\angle B = \\angle C\\)，所以 \\(\\triangle DEC\\) 為等腰三角形（\\(\\overline{DC} = \\overline{DE} = 4\\)）。摺疊後 \\(\\angle DC'E = \\angle C = \\angle B\\) 且 \\(\\angle DEC' = \\angle DEC = \\angle B\\)，由三角形內角和推得 \\(\\angle EC'B = \\angle B\\)，故 \\(\\triangle BC'E\\) 為等腰三角形（\\(\\overline{BE} = \\overline{C'E} = \\overline{CE} = 2\\)），且 \\(\\triangle BC'E \\sim \\triangle CDE\\)。由 \\(\\frac{\\overline{BC'}}{\\overline{CE}} = \\frac{\\overline{BE}}{\\overline{DE}} = \\frac{2}{4}\\) 得 \\(\\overline{BC'} = 1\\)，故 \\(\\overline{AC'} = 4 - 1 = 3\\)，比值為 \\(1 : 3\\)，選 (B)。",
+      "images": [
+        {
+          "id": "math-113-q23_fig15_16",
+          "role": "stem",
+          "path": "assets/images/math/113/q23_fig15_16.webp",
+          "sha256": "5120ee6d70582c98f1c1213b32b3d544cfab8e40dd1b4800599dc1eb19b0e05c",
+          "width": 1045,
+          "height": 491
+        }
+      ]
+    },
+    {
+      "id": "math-113-24-s1",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 24,
+      "sectionNumber": 1,
+      "groupId": "math-113-g24",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:polynomials-quadratics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "以下為甲、乙兩個關於成年女性理想體重的敘述：\n\n(甲) 有的女性使用算法 ① 與算法 ② 算出的理想體重會相同\n(乙) 有的女性使用算法 ② 與算法 ③ 算出的理想體重會相同\n\n對於甲、乙兩個敘述，下列判斷何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲、乙皆正確"
+        },
+        {
+          "key": "B",
+          "textMd": "甲、乙皆錯誤"
+        },
+        {
+          "key": "C",
+          "textMd": "甲正確，乙錯誤"
+        },
+        {
+          "key": "D",
+          "textMd": "甲錯誤，乙正確"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "設女性身高為 \\(h\\) 公尺，令 \\(x = 100h\\) 公分。三算法依序為 \\(0.0022x^2\\)、\\(0.6x - 42\\)、\\(0.5x - 27\\)。檢驗甲：\\(0.0022x^2 - 0.6x + 42 = 0\\) 之判別式 \\((-0.6)^2 - 4(0.0022)(42) = 0.36 - 0.3696 < 0\\)，無實數解，甲錯誤。檢驗乙：\\(0.6x - 42 = 0.5x - 27 \\Rightarrow x = 150\\)（身高 \\(1.5\\) 公尺），乙正確。選 (D)。"
+    },
+    {
+      "id": "math-113-25-s2",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 25,
+      "sectionNumber": 1,
+      "groupId": "math-113-g24",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:linear-inequalities"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "無論我們使用哪一種算法計算理想體重，都可將個人的實際體重歸類為表(二)的其中一種類別。\n\n**表(二)**\n\n| 實際體重 | 類別 |\n|---|---|\n| 大於理想體重的 120% | 肥胖 |\n| 介於理想體重的 110%～120% | 過重 |\n| 介於理想體重的 90%～110% | 正常 |\n| 介於理想體重的 80%～90% | 過輕 |\n| 小於理想體重的 80% | 消瘦 |\n\n當身高 \\(1.8\\) 公尺的成年男性使用算法 ② 計算理想體重並根據表(二)歸類，實際體重介於 \\(70 \\times 90\\%\\) 公斤至 \\(70 \\times 110\\%\\) 公斤之間會被歸類為正常。若將上述身高 \\(1.8\\) 公尺且實際體重被歸類為正常的成年男性，重新以算法 ③ 計算理想體重並根據表(二)歸類，則所有可能被歸類的類別為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "正常"
+        },
+        {
+          "key": "B",
+          "textMd": "正常、過重"
+        },
+        {
+          "key": "C",
+          "textMd": "正常、過輕"
+        },
+        {
+          "key": "D",
+          "textMd": "正常、過重、過輕"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "算法 ② 之正常體重區間為 \\([63, 77]\\) 公斤。改用算法 ③ 計算理想體重為 \\((180 - 170) \\times 0.6 + 62 = 68\\) 公斤，其正常區間為 \\([61.2, 74.8]\\) 公斤，過重區間上限為 \\(68 \\times 120\\% = 81.6\\) 公斤。因此 \\([63, 77]\\) 橫跨「正常」與「過重」兩類，故選 (B)。"
+    },
+    {
+      "id": "math-113-nc2-1",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 1,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "free_response",
+      "chapterId": "math:non-choice",
+      "topicTags": [
+        "math:non-choice:modeling-proof"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "「健康飲食餐盤」是一種以圖畫呈現飲食指南的方式，圖畫中各類食物區塊的面積比，表示一個人每日所應攝取各類食物的份量比。某研究機構對於一般人如何搭配「穀類」、「蛋白質」、「蔬菜」、「水果」這四大類食物的攝取份量，以「健康標語」說明這四大類食物所應攝取份量的關係如圖(十七)，並繪製了「健康飲食餐盤」如圖(十八)。\n\n請根據上述資訊回答下列問題，完整寫出你的解題過程並詳細解釋：\n\n(1) 請根據圖(十七)的「健康標語」，判斷一個人每日所應攝取的「水果」和「蛋白質」份量之間的大小關係。\n(2) 將圖(十八)的「健康飲食餐盤」簡化為一個矩形，且其中四大類食物的區塊皆為矩形，如圖(十九)所示。若要符合圖(十七)的「健康標語」，在紙上畫出圖(十九)的圖形，其中餐盤長為 \\(16\\) 公分，寬為 \\(10\\) 公分，則 \\(a\\)、\\(b\\) 是否可能同時為正整數？",
+      "options": [],
+      "answer": "rubric_self_assessed",
+      "explanationMd": "(1) 依標語 ③「蔬菜＋水果＝總份量一半」，故「穀類＋蛋白質＝總份量一半」；又依標語 ②「蔬菜＝穀類」，因此水果與蛋白質份量相等。(2) 餐盤總面積 \\(16 \\times 10 = 160\\)，依 ③ 得 \\((16 - b) \\times 10 = 80 \\Rightarrow b = 8\\)。此時水果面積 \\(10a\\)、蔬菜面積 \\(10(8 - a)\\)，依 ① 蔬菜大於水果得 \\(10(8 - a) > 10a \\Rightarrow a < 4\\)。只要取 \\(a \\in \\{1, 2, 3\\}\\) 且 \\(b = 8\\) 即可滿足所有條件（例如 \\(a = 3, b = 8\\) 時，水果 \\(30\\)、蔬菜 \\(50\\)、穀類 \\(50\\)、蛋白質 \\(30\\)），故可能同時為正整數。",
+      "images": [
+        {
+          "id": "math-113-nc1_fig17_18",
+          "role": "stem",
+          "path": "assets/images/math/113/nc1_fig17_18.webp",
+          "sha256": "fb6a287597620c8f4bdd411ad85d55087d307b5bfc9fea6b950cf06df83c38db",
+          "width": 1658,
+          "height": 624
+        },
+        {
+          "id": "math-113-nc1_fig19",
+          "role": "stem",
+          "path": "assets/images/math/113/nc1_fig19.webp",
+          "sha256": "f52e81d7cd14cc3746fadc5b5d183906771f498f9f1374e7a7a02fd7704dd226",
+          "width": 783,
+          "height": 604
+        }
+      ],
+      "payload": {
+        "scoringMode": "rubricLevels",
+        "referenceAnswer": "(1) 水果與蛋白質份量相同。設總量為 1，由③得 蔬菜+水果=1/2 且 穀類+蛋白質=1/2，由②得 蔬菜=穀類，兩式相減得 水果=蛋白質。\n(2) 可能同時為正整數。總面積 16×10=160，由③得 (16-b)×10=80，解得 b=8。由①得 蔬菜寬度 (8-a) > 水果寬度 a，即 a<4。取 a=1,2,3 任一正整數與 b=8 皆符合三項標語（如 a=3, b=8）。",
+        "rubric": {
+          "maxLevel": 3,
+          "levels": [
+            {
+              "level": 0,
+              "descriptionMd": "未作答或與題意無關，無法推論水果與蛋白質之關係或列出餐盤面積關係式。"
+            },
+            {
+              "level": 1,
+              "descriptionMd": "僅能正確回答第 (1) 小題「一樣多」並提出部分說明，或僅正確求出 \\(b = 8\\) 但未完成後續分析。"
+            },
+            {
+              "level": 2,
+              "descriptionMd": "正確說明第 (1) 小題，且第 (2) 小題算出 \\(b = 8\\) 與 \\(a < 4\\)，但說明不夠完整或未舉出合法正整數實例。"
+            },
+            {
+              "level": 3,
+              "descriptionMd": "完整說明水果與蛋白質相等之理由，正確求得 \\(b = 8\\) 與 \\(0 < a < 4\\) 並具體指出 \\(a, b\\) 可能同時為正整數（附實例說明）。"
+            }
+          ],
+          "axes": [
+            {
+              "id": "strategy",
+              "labelMd": "解題策略：運用等量關係推論份量，並以面積與不等式建構矩形邊長條件。"
+            },
+            {
+              "id": "expression",
+              "labelMd": "表達過程：代數推導清楚完整、結論明確並驗證各條件相容性。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "math-113-nc2-2",
+      "subject": "math",
+      "year": 113,
+      "questionNumber": 2,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "free_response",
+      "chapterId": "math:non-choice",
+      "topicTags": [
+        "math:non-choice:modeling-proof"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "某教室內的桌子皆為同一款多功能桌，\\(4\\) 張此款桌子可緊密拼接成中間有圓形鏤空的大圓桌，上視圖如圖(二十)所示，其外圍及鏤空邊界為一大一小的同心圓，其中大圓的半徑為 \\(80\\) 公分，小圓的半徑為 \\(20\\) 公分，且任兩張相鄰桌子接縫的延長線皆通過圓心。\n\n為了有效運用教室空間，老師考慮了圖(二十一)及圖(二十二)兩種拼接此款桌子的方式。\n\n這兩種方式皆是將 \\(2\\) 張桌子的一邊完全貼合進行拼接。\\(A\\)、\\(B\\) 兩點為圖(二十一)中距離最遠的兩個桌角，\\(C\\)、\\(D\\) 兩點為圖(二十二)中距離最遠的兩個桌角，且 \\(\\overline{CD}\\) 與 \\(2\\) 張桌子的接縫 \\(\\overline{EF}\\) 相交於 \\(G\\) 點，\\(G\\) 為 \\(\\overline{EF}\\) 中點。\n\n請根據上述資訊及圖(二十一)、圖(二十二)中的標示回答下列問題，完整寫出你的解題過程並詳細解釋：\n\n(1) \\(\\overline{GF}\\) 的長度為多少公分？\n(2) 判斷 \\(\\overline{CD}\\) 與 \\(\\overline{AB}\\) 的長度何者較大？請說明理由。",
+      "options": [],
+      "answer": "rubric_self_assessed",
+      "explanationMd": "(1) 接縫 \\(\\overline{EF}\\) 為單張桌子直邊長，等於大圓半徑減小圓半徑：\\(80 - 20 = 60\\) 公分。因 \\(G\\) 為 \\(\\overline{EF}\\) 中點，故 \\(\\overline{GF} = 60 \\div 2 = 30\\) 公分。(2) 圖(二十一)之 \\(\\overline{AB}\\) 為大圓直徑 \\(2 \\times 80 = 160\\) 公分。圖(二十二)中，設原同心圓圓心為 \\(O\\)，則 \\(O\\)、\\(F\\)、\\(G\\)、\\(E\\) 共線，\\(\\overline{OG} = \\overline{OF} + \\overline{FG} = 20 + 30 = 50\\) 公分，且 \\(\\angle COG = 90^\\circ\\)。在直角 \\(\\triangle COG\\) 中，斜邊 \\(\\overline{CG} = \\sqrt{80^2 + 50^2} = \\sqrt{8900} > 80\\)，對稱得 \\(\\overline{CD} = 2\\overline{CG} > 160 = \\overline{AB}\\)，故 \\(\\overline{CD}\\) 較大。",
+      "images": [
+        {
+          "id": "math-113-nc2_fig20",
+          "role": "stem",
+          "path": "assets/images/math/113/nc2_fig20.webp",
+          "sha256": "1f757ece45251835a051a8803433f5b31c8933222f54642b68a123a7bc04e7c0",
+          "width": 508,
+          "height": 583
+        },
+        {
+          "id": "math-113-nc2_fig21_22",
+          "role": "stem",
+          "path": "assets/images/math/113/nc2_fig21_22.webp",
+          "sha256": "fb5ce687db1e8c62caabe90a4a268d46c16c85111b16141f32a484f82c3a8ae0",
+          "width": 1516,
+          "height": 391
+        }
+      ],
+      "payload": {
+        "scoringMode": "rubricLevels",
+        "referenceAnswer": "(1) 30 公分。EF = 大圓半徑 - 小圓半徑 = 80 - 20 = 60 公分，G 為 EF 中點，故 GF = 30 公分。\n(2) CD 較大。圖(二十一) AB 為大圓直徑 = 160 公分；圖(二十二) 設原圓心為 O，OF = 20 公分、OG = 20 + 30 = 50 公分、OC = 80 公分且 ∠COG = 90°，由畢氏定理 CG = √(80² + 50²) = √8900 > 80，故 CD = 2CG > 160 = AB。",
+        "rubric": {
+          "maxLevel": 3,
+          "levels": [
+            {
+              "level": 0,
+              "descriptionMd": "未作答或與題意無關，無法利用半徑資訊推算桌子直邊長。"
+            },
+            {
+              "level": 1,
+              "descriptionMd": "正確算出 \\(\\overline{GF} = 30\\) 公分，或正確指出 \\(\\overline{AB} = 160\\) 公分但未完成比較推論。"
+            },
+            {
+              "level": 2,
+              "descriptionMd": "正確算出 \\(\\overline{GF} = 30\\) 與 \\(\\overline{AB} = 160\\)，並運用直角三角形或畢氏定理比較 \\(\\overline{CD}\\)，但對稱性或理由說明略有闕漏。"
+            },
+            {
+              "level": 3,
+              "descriptionMd": "完整求得 \\(\\overline{GF} = 30\\) 公分，並清楚結合直角 \\(\\triangle COG\\) 邊長關係與對稱性證明 \\(\\overline{CD} = 2\\overline{CG} > 160 = \\overline{AB}\\)。"
+            }
+          ],
+          "axes": [
+            {
+              "id": "strategy",
+              "labelMd": "解題策略：還原原同心圓圓心並辨識直角三角形與對稱結構以比較距離。"
+            },
+            {
+              "id": "expression",
+              "labelMd": "表達過程：幾何推論步驟清晰、計算正確且明確比較大小。"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

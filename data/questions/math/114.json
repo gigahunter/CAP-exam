@@ -519,9 +519,9 @@
           "id": "math-114-q12_triangles",
           "role": "stem",
           "path": "assets/images/math/114/q12_triangles.webp",
-          "sha256": "d96dc43e7339c367cae9f88962b9042ac2f47b754e61e85559e4a3b7eab9ff66",
-          "width": 1275,
-          "height": 499
+          "sha256": "848076af0fae115878a149913348488a928b3a16d463818237b6deabbb11459d",
+          "width": 1267,
+          "height": 475
         }
       ]
     },
@@ -693,9 +693,9 @@
           "id": "math-114-q16_triangle",
           "role": "stem",
           "path": "assets/images/math/114/q16_triangle.webp",
-          "sha256": "015e2a440269fa1c7c5b32a9330fd9233f9f3e82cbb834278773d680d0e7d174",
-          "width": 591,
-          "height": 533
+          "sha256": "f3f9327ec629e6001c6ad459766073d0dfdcc1042632884181fc053b40fe2fe4",
+          "width": 585,
+          "height": 600
         }
       ]
     },
@@ -949,9 +949,9 @@
           "id": "math-114-q22_centroid",
           "role": "stem",
           "path": "assets/images/math/114/q22_centroid.webp",
-          "sha256": "c57bfaa788ea4d3a0b6b59fa176a724796d9126a0acbedf81b355c034ec0042c",
-          "width": 632,
-          "height": 600
+          "sha256": "7f65f75018168e17ca3698a97e50b88efa13931b3f96e94f6accae58ba3068f1",
+          "width": 642,
+          "height": 558
         }
       ]
     },
@@ -1160,9 +1160,9 @@
           "id": "math-114-nc2_fig18",
           "role": "stem",
           "path": "assets/images/math/114/nc2_fig18.webp",
-          "sha256": "680d3773127f4e2be2f732ca35744827c55a127f95a4cb9bd03a5ddbceed5c0a",
-          "width": 1900,
-          "height": 741
+          "sha256": "7a8964acacb5316be1af6b7a2e6b3c4bdb78e6b90c0410c096badcbd6b41a30b",
+          "width": 1833,
+          "height": 830
         }
       ],
       "payload": {

@@ -1,0 +1,1744 @@
+{
+  "schemaVersion": 2,
+  "subject": "chinese",
+  "year": 113,
+  "tctePaperCode": null,
+  "curriculumGeneration": "108",
+  "provenance": {
+    "sourceUrl": "https://cap.rcpet.edu.tw/exam/113/113exam.html",
+    "retrievedAt": "2026-12-29",
+    "note": "正試題本依 2026-12-29 查閱 113doubt.html 確認 22 題提出疑義全數維持原公布答案（無異動）。所有 explanationMd 為自寫解析，未參考試題說明 PDF。"
+  },
+  "groups": [
+    {
+      "id": "chinese-113-g25",
+      "subject": "chinese",
+      "year": 113,
+      "title": "張惠菁〈冬城〉（題25–26）",
+      "contextMd": "最近經常想起愛丁堡。\n\n可能是冬天到了的緣故，我就想起那個寒冷的城市。但想起愛丁堡時，記憶幾乎都局限在從宿舍到圖書館的一段路。其他的地方，有時連路名都想不起來了。我在那個城市住了三年多，但從離開的那天起，有關它的記憶卻迅速風乾縮小，失去細節的厚度。\n\n在愛丁堡的期間，最常走的一段路，是從宿舍到國家圖書館。有時也會為了特定的資料，改去大學總圖或神學院圖書館。我喜歡圖書館，尤其老圖書館厚重的木頭桌椅，沉靜的氣氛和古書味。但每天最盼望的還是我給自己訂下的休息時間——下午三四點時到對街的大象咖啡館喝咖啡，吃杏仁牛角麵包，看報紙。那家咖啡館有一面窗正對著峭壁上的愛丁堡古城。從溫暖嘈雜的咖啡館，遠望冷峻的城堡，好像一種提醒。城堡的歷史以千年計，峭壁以萬年計，眼下我以時日計算的時間，不過是零頭。\n\n二十幾歲的時候，人和城市的關係是有目的性的，有了目的就偏頗。你去到一個地方，心裡清楚它不是終點，只是為了完成些什麼，然後又收拾行李往別處去。例如留學，每個留學生的心裡都有一張時間表，底限是完成學業回家的時間——而那往往和獎學金的年限有關。懷著這張時間表生活，每一天都不是獨立的日子，「現在」不只是現在，是朝向日後而存在，日子長長地投影在未來。\n\n那是一種生活在他方。只是當時不覺得匆忙，往後回想，才看出其中的風塵僕僕。那時我們都還不知道，攜帶著單一的目標去生活是件挂一漏萬的事。二十來歲時銳意求知，要到稍晚才學會，那個尖銳的姿態，同時也是狹窄的。\n\n—— 張惠菁〈冬城〉",
+      "questionIds": [
+        "chinese-113-25-s1",
+        "chinese-113-26-s2"
+      ]
+    },
+    {
+      "id": "chinese-113-g27",
+      "subject": "chinese",
+      "year": 113,
+      "title": "《格理弗遊記》的諷刺與翻譯（題27–28）",
+      "contextMd": "綏夫特《格理弗遊記》（舊譯《格列佛遊記》或《大小人國遊記》）在中文世界裡幾乎是人盡皆知的兒童奇幻文學，但在英文世界裡它其實是一部用來諷刺人性、英國時政與權貴的作品。原書有四冊，但許多中譯本只有第一、二冊的《小人國》、《大人國》，使人無法窺其全貌。\n\n在原始版本中，小人國國王將三種不同顏色的細絲線：藍、紅、綠，賞賜給表演類似凌波舞舞技最佳的三個人。其實不同顏色的絲線，是分別影射當時三種頒予爵士的勳章：藍色綬帶的嘉德勳章、紅色綬帶的巴斯勳章、綠色綬帶的薊勳章。因為凌波舞高手的筋骨要很柔軟，綏夫特用來影射沒有骨氣的人才能得到寵愛、成為高官。但也因為暗示過於明顯，出版商擔心會得罪當道，所以在出版時將絲線的顏色改為紫、黃、白。顏色一改，寓意就煙消雲散。\n\n此外，早期的中文版有誤譯之處。如原書中應指「醫學」一詞，卻被譯者翻成「格物學」。所學的內容一變，主人翁船醫的身分也就變了，在長途航行中該如何發揮所學令人有些困惑。由此可見，翻譯時被誤解的內容，有時會有極大的影響。\n\n—— 改寫自中央研究院「研之有物」網站",
+      "questionIds": [
+        "chinese-113-27-s1",
+        "chinese-113-28-s2"
+      ]
+    },
+    {
+      "id": "chinese-113-g29",
+      "subject": "chinese",
+      "year": 113,
+      "title": "地球超載日與糧食系統（題29–30）",
+      "contextMd": "1990年代初研究人員設計出一套評估方法，是為了計算出當年度的「地球超載日」。今年（2022年）的「地球超載日」在7月28日，代表在這一天，我們已經耗盡當年度地球的永續資源，在剩餘的時間裡，都將以透支的方式消耗地球資源。據此，養活全世界的人口要1.75個地球的資源才夠。每個國家帶給地球的負擔也大不同，如果每個人的生活方式都跟美國人一樣，那2022年地球超載日會落在3月13日。\n\n根據這套方法往回推算1971年，地球超載日是12月25日，之後就一路提前。2000年地球超載日落在9月，2018年起提前到7月。2020年因Covid-19疫情爆發，地球超載日曾往後延了三週，但隔年就恢復到疫情前的情況。\n\n非政府組織世界自然基金會與全球生態足跡網將矛頭指向食品生產系統及其龐大的生態足跡：整體來說，地球上超過一半的生物承載力是用來養活人類。很大一部分的糧食和原物料是用於畜牧，人們再吃掉這些動物。富裕國家應減少肉品消費，如果可以將肉品消費量減半，地球超載日就可以延後17天。由於全世界1/3的食物被浪費掉，所以限制食物浪費可將超載日延後13天。\n\n—— 改寫自「地球超載日」網站",
+      "questionIds": [
+        "chinese-113-29-s1",
+        "chinese-113-30-s2"
+      ]
+    },
+    {
+      "id": "chinese-113-g31",
+      "subject": "chinese",
+      "year": 113,
+      "title": "故宮「鎮院國寶」展覽概述（題31–32）",
+      "contextMd": "### 「鎮院國寶」展覽概述\n\n范寬（約950-1032年）〈谿山行旅〉、郭熙（約1023-1087年）〈早春圖〉、李唐（約1049-1130年）〈萬壑松風〉素有故宮「鎮院三寶」之譽，2012年由文化部核定公告為國寶級古物。這三件巨幅立軸，分別代表了北宋「巨碑式」山水畫的典範，雖非全然模仿真境，卻是通過對自然的靜觀與體悟，重新組織而成的理想山水典型。據畫上紀年推算，時代最近的〈萬壑松風〉，距今已經897年。因成畫年代久遠且畫作的絹本質材脆弱，為保護珍貴古物，減少被光線照射的時間，每次展覽至少須間隔三年以上，且展期不超過42天。2021年故宮特別規劃推出「鎮院國寶」展覽，距離前次三寶合體展出已相隔十年。",
+      "images": [
+        {
+          "id": "chinese-113-g31_exhibit",
+          "role": "context",
+          "path": "assets/images/chinese/113/g31_exhibit.webp",
+          "sha256": "eac9431da366f2f5af9418dbedc6950a634461f665eef575ab6f2696980c66af",
+          "width": 2007,
+          "height": 1008
+        }
+      ],
+      "questionIds": [
+        "chinese-113-31-s1",
+        "chinese-113-32-s2"
+      ]
+    },
+    {
+      "id": "chinese-113-g33",
+      "subject": "chinese",
+      "year": 113,
+      "title": "深偽技術與生成對抗網路（題33–35）",
+      "contextMd": "2018年流傳一段影片，片中美國前總統歐巴馬竟語出驚人地說：「川普總統完全是個笨蛋！」儘管片中歐巴馬臉部表情、肢體語言都像極了他，但卻不是本尊。影片隨後出現演員皮爾，原來這是他模仿的影片，藉由深偽技術，竟可變成歐巴馬談話的片段。美國媒體製作這段影片的目的在提醒大眾，此類影片極可能成為操縱輿論的利器。當它漸趨氾濫時，散布者的罪惡感也會相對減少，最大的危機就是造成民眾對社會產生不信任感，逐步地破壞民主制度。\n\n深偽技術能製作的除了影像，也包括文字與聲音。一般人說的「人工智慧」，是一個很大的架構，其中一個領域是「機器學習」。而深偽技術是屬於「機器學習」裡的「深度學習」，它是以深度神經網路為架構，對資料表徵進行學習的演算法。\n\n深度學習技術在偽造影像的生成與辨識，是運用「生成對抗網路」，由「生成器」和「辨識器」兩個神經網路組成。生成器就像是演算法透過大量資料去學習狗的模樣，直到可以畫出狗。辨識器則是可以分辨畫的狗和照片的狗。這兩個模型結合後，就像是一邊有一個人畫狗，另一邊有一個老師說這跟真的狗差很多，所以畫的人要再修改。直到有一天這個人畫的狗能騙過老師，而老師在一次次判斷中也越來越厲害。<u>偽造影像的生成與辨識，就是生成器和辨識器之間的競賽。</u>\n\n深偽技術是近年新興的科技，若將它運用於影視作品，可節省製作電影或遊戲的時間，有正面的效益。但也有人利用合成的假影像操弄資訊，進而詐騙牟利、毀人聲譽，製造社會的動盪，讓這項技術引發爭議。\n\n—— 改寫自〈臺灣團隊研究辨識Deep Fake影片　深偽技術的正邪之戰開打〉",
+      "questionIds": [
+        "chinese-113-33-s1",
+        "chinese-113-34-s2",
+        "chinese-113-35-s3"
+      ]
+    },
+    {
+      "id": "chinese-113-g36",
+      "subject": "chinese",
+      "year": 113,
+      "title": "鍾肇政《魯冰花》節錄（題36–37）",
+      "contextMd": "以下小說節錄自鍾肇政《魯冰花》，主角古阿明是來自貧困茶農家庭的小學生。\n\n古阿明昨天在茶園裡畫的作品，郭雲天認為是近一個月以來最好的一幅，也是最使他滿意的一幅。\n\n古阿明畫的是茶蟲。那真是個奇異的幻想世界。在一面圖案化的綠色畫面上，各種各樣的大小茶蟲畫得猙獰可怖。此外還有幾個人物——古阿明曾向郭雲天說那三個人是姊姊，小弟弟和他自己。茶蟲有的在拼命地啃茶葉，有的在吃畫面上的一個人物手裡捧著的飯，有的在吃另一個人物的衣服。古阿明那小小的心靈裡的憤恨與恐懼，靠著他那獨特的，大膽的筆觸，毫無遺漏地表露出來。\n\n郭雲天只有暗嘆的份兒，幾乎沒有提供意見的餘地，因為古阿明一開始作畫，就好像已忘了周遭的一切，連他所尊敬的師長在身旁也都似乎渾然忘卻，手不停揮地畫下去。直到畫好後，郭雲天才得到機會提出他的修改意見。他指示他哪裡的顏色還不夠鮮明，哪一筆線條還要加強。\n\n事實上，郭雲天的意見也不多。他不忍破壞掉那純潔的心靈裡所流露出來的，敏銳得就如電流一般的感覺。甚至他明知畫裡的一條蟲在生卵是錯誤的，也還是讓他保持原來的面目。他認為與其改正過來，倒毋寧這個樣子較合他的年歲。",
+      "questionIds": [
+        "chinese-113-36-s1",
+        "chinese-113-37-s2"
+      ]
+    },
+    {
+      "id": "chinese-113-g38",
+      "subject": "chinese",
+      "year": 113,
+      "title": "呂祖謙〈東萊集〉與左宗棠讀書論（題38–39）",
+      "contextMd": "【甲】\n\n人讀聖人書二三十年，一旦遇事，便與里巷人無異，或有一聽老成語，便能終身服膺。豈老成之言過於六經哉？只緣讀書不作有用看故也。大抵看史見治則以為治，見亂則以為亂，見一事則止知一事，何取？觀史如身在其中，見事之利害、時之禍患，必掩卷自思，使我遇此等事，當作何處之——如此觀史，學問亦可以進，智識亦可以高，方為有益。\n\n—— 改寫自呂祖謙《東萊集》\n\n【乙】\n\n讀書時，須細看古人處一事，接一物，是如何思量？如何氣象？及自己處事接物時，又細心將古人比擬。設若古人當此，其措置之法，當是如何？我自己任性為之，又當如何？然後自己過錯始見，古人道理始出。斷不可以古人之書，與自己處事接物為兩事。\n\n—— 《左宗棠全集》",
+      "questionIds": [
+        "chinese-113-38-s1",
+        "chinese-113-39-s2"
+      ]
+    },
+    {
+      "id": "chinese-113-g40",
+      "subject": "chinese",
+      "year": 113,
+      "title": "《列女傳》江乙之母（題40–42）",
+      "contextMd": "楚人江乙為郢大夫。有入王宮中盜者，令尹以罪乙，請於王而黜之。其母往言於王曰：「妾夜亡布八匹，令尹盜之。」王謂母曰：「令尹信盜之，寡人不為其富貴而不行法焉。若不盜而誣之，楚國有常法。」母曰：「令尹不身盜之也，乃使人盜之。」王曰：「其使人盜奈何？」對曰：「昔孫叔敖之為令尹也，道不拾遺，門不閉關，而盜賊自息。今令尹之治也，耳目不明，盜賊公行，是故使盜得盜妾之布，是與使人盜何以異也？」王曰：「令尹在上，寇盜在下，令尹不知有何罪焉？」\n\n母曰：「昔日妾之子為郢大夫，有盜王宮中之物者，妾子坐而黜，妾子亦豈知之哉？然終坐之。令尹獨何人，而不以是為過也？昔者周武王有言曰：『百姓有過，在予一人。』上不明則下不治，相不賢則國不寧。王其察之。」\n\n—— 改寫自《列女傳》",
+      "questionIds": [
+        "chinese-113-40-s1",
+        "chinese-113-41-s2",
+        "chinese-113-42-s3"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "chinese-113-1",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 1,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:exposition-argument"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "這則粉絲專頁貼文的用意，最可能是下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "徵求粉絲專頁新小編"
+        },
+        {
+          "key": "B",
+          "textMd": "預告直播促銷的期程"
+        },
+        {
+          "key": "C",
+          "textMd": "暗示秋刀魚產季將近"
+        },
+        {
+          "key": "D",
+          "textMd": "宣布調漲秋刀魚價格"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "貼文圖片標示「新售價 50／條，秋刀魚還是加薪了」，文字也幽默說明「只好幫它加薪了，一條50元喔」，可知目的在於公告秋刀魚漲價，故選 (D)。",
+      "images": [
+        {
+          "id": "chinese-113-q01_post",
+          "role": "stem",
+          "path": "assets/images/chinese/113/q01_post.webp",
+          "sha256": "527dea7600ba55d36b835ddf07ccbf07555c2c688fdf14d4638b9d1230caef01",
+          "width": 1882,
+          "height": 649
+        }
+      ]
+    },
+    {
+      "id": "chinese-113-2",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 2,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:characters-words",
+      "topicTags": [
+        "chinese:characters-words:forms-sounds"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "下列文句，何者用字完全正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "那張字畫的真跡被竊後，至今不知所衷"
+        },
+        {
+          "key": "B",
+          "textMd": "他只知言襲前人作法，完全不懂得變通"
+        },
+        {
+          "key": "C",
+          "textMd": "你去失誤招領處詢問，也許能找回錢包"
+        },
+        {
+          "key": "D",
+          "textMd": "樹欲靜而風不止，為人子女盡孝要及時"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "(A)「不知所衷」應作「不知所終」；(B)「言襲」應作「沿襲」；(C)「失誤招領」應作「失物招領」；(D)用字完全正確，故選 (D)。"
+    },
+    {
+      "id": "chinese-113-3",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 3,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:syntax-rhetoric",
+      "topicTags": [
+        "chinese:syntax-rhetoric:rhetoric-application"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "下列文句中的謙詞，何者使用最恰當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "足球賽後，亞軍隊伍向冠軍隊伍道賀：「承讓了，恭喜！」"
+        },
+        {
+          "key": "B",
+          "textMd": "同樂會時，班長自告奮勇：「如果大家不嫌棄，我就獻醜了。」"
+        },
+        {
+          "key": "C",
+          "textMd": "主席在會議的結語：「感謝各位提供的淺見，我們會審慎評估。」"
+        },
+        {
+          "key": "D",
+          "textMd": "對宴會的主人說：「謝謝你準備的薄酌，讓大家吃得非常滿足。」"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "「獻醜」用於自己表演或獻技前的自謙，(B)使用正確。(A)「承讓」為勝方對敗方的謙詞；(C)「淺見」應自稱而非稱他人意見；(D)「薄酌」為主人自謙詞，賓客稱讚應用敬詞，故選 (B)。"
+    },
+    {
+      "id": "chinese-113-4",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 4,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:exposition-argument"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "某些問卷使用了否定詞，受訪者有時不易理解內容，感到混淆。根據下列問卷題目，阿寶的立場與其選擇相符的是哪一個？\n\n| | 問卷題目 | 阿寶的立場 | 阿寶的選擇 |\n|---|---|---|---|\n| (A) | 您是否同意廢除最低工資的設立？ | 最低工資要受到保障 | 同意 |\n| (B) | 您是否同意禁止種植基因改造植物？ | 反對基因改造 | 同意 |\n| (C) | 您是否同意政府不應全面禁止動物實驗？ | 人類福祉應優先於其他動物 | 不同意 |\n| (D) | 您是否同意政府不可為了國家建設而提高稅率？ | 不想多繳稅 | 不同意 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "(A)"
+        },
+        {
+          "key": "B",
+          "textMd": "(B)"
+        },
+        {
+          "key": "C",
+          "textMd": "(C)"
+        },
+        {
+          "key": "D",
+          "textMd": "(D)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "(A)保障最低工資應選「不同意廢除」；(B)反對基改與「同意禁止種植」完全一致；(C)人類優先應贊成不全面禁止，應選「同意」；(D)不想多繳稅應贊成不可提高稅率，應選「同意」。故選 (B)。"
+    },
+    {
+      "id": "chinese-113-5",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 5,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:exposition-argument"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "右側是某書店開幕的廣告文案。根據內容，下列敘述何者<u>錯誤</u>？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "融合節慶的元素"
+        },
+        {
+          "key": "B",
+          "textMd": "邀請民眾蒞店同樂"
+        },
+        {
+          "key": "C",
+          "textMd": "說明終身學習的重要"
+        },
+        {
+          "key": "D",
+          "textMd": "點出書店開幕日晚上營業"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "文案提及「九月中秋夜」、「玉兔罷工」、「嫦娥」，融合中秋節慶並邀請民眾於夜晚蒞臨同樂（喝咖啡、聽歌、翻書、跳舞、看月亮），但未論及「終身學習的重要」，故選 (C)。",
+      "images": [
+        {
+          "id": "chinese-113-q05_ad",
+          "role": "stem",
+          "path": "assets/images/chinese/113/q05_ad.webp",
+          "sha256": "e2fa9322e4e1dc67408a9764e0445dec37ba916ec5546e7733717d04119d92ef",
+          "width": 1191,
+          "height": 975
+        }
+      ]
+    },
+    {
+      "id": "chinese-113-6",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 6,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:characters-words",
+      "topicTags": [
+        "chinese:characters-words:meanings-idioms"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "下列詞語中的「落」字，何者與「月落星沉」的「落」字意義相同？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "下「落」不明"
+        },
+        {
+          "key": "B",
+          "textMd": "草木疏「落」"
+        },
+        {
+          "key": "C",
+          "textMd": "丟三「落」四"
+        },
+        {
+          "key": "D",
+          "textMd": "水「落」石出"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "「月落星沉」的「落」指下降、落下。(A)所在處；(B)稀少、凋零；(C)遺漏；(D)水位下降，意義相同，故選 (D)。"
+    },
+    {
+      "id": "chinese-113-7",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 7,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:narrative-lyric"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "「人生，其實像一條從寬闊的平原走進森林的路。在平原上同伴可以結夥而行，歡樂地前推後擠、相濡以沫。一旦進入森林，草叢和荊棘擋路，情形就變了，各人專心走各人的路，尋找各人的方向。」這段文字的觀點與下列何者相去<u>最遠</u>？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "人生總有坎坷，不會永遠是平順坦途"
+        },
+        {
+          "key": "B",
+          "textMd": "不論結伴或是獨行，皆應樂觀面對人生"
+        },
+        {
+          "key": "C",
+          "textMd": "天下無不散的筵席，朋友總有分離的時候"
+        },
+        {
+          "key": "D",
+          "textMd": "人的選擇不同，每個人都得自己去創造未來"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "引文描述人生從結伴同行的平順階段，走入各自尋路的荊棘階段，但並未強調「皆應樂觀面對人生」，故 (B) 與原意相去最遠。"
+    },
+    {
+      "id": "chinese-113-8",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 8,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:characters-words",
+      "topicTags": [
+        "chinese:characters-words:forms-sounds"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "下列文句「」中的字，何者讀音正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "在賣場集滿點數就可「兌」換商品：ㄩㄝˋ"
+        },
+        {
+          "key": "B",
+          "textMd": "一望無「垠」的海面上漂流著幾艘小船：ㄍㄣ"
+        },
+        {
+          "key": "C",
+          "textMd": "這場音樂會的門票開賣不久就售「罄」：ㄑㄧㄥˋ"
+        },
+        {
+          "key": "D",
+          "textMd": "櫃檯上的花瓶插了一束紫色的「桔」梗花：ㄓㄜˊ"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "(A)「兌」讀 ㄉㄨㄟˋ；(B)「垠」讀 ㄧㄣˊ；(C)「罄」讀 ㄑㄧㄥˋ，正確；(D)「桔」梗花讀 ㄐㄧㄝˊ。故選 (C)。"
+    },
+    {
+      "id": "chinese-113-9",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 9,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:exposition-argument"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "「由國家出資的遠征計畫，經費較高，卻少有重大發現。官方的主事者常攜帶大批補給裝備，而非輕裝簡從。且受制於政治考量，無法自行選拔合適的成員。反觀私人支持的遠征隊較能達成目標，主事者專心致志，可主導成員的挑選，每個人都有擅長的領域。」根據本文，私人支持的遠征隊較能達成目標的原因<u>不包含</u>下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "政治考量較少"
+        },
+        {
+          "key": "B",
+          "textMd": "補給裝備較多"
+        },
+        {
+          "key": "C",
+          "textMd": "主事者權限較大"
+        },
+        {
+          "key": "D",
+          "textMd": "計畫成員較專業"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "文中明確指出「攜帶大批補給裝備」是官方遠征計畫的做法，而非私人遠征隊的優勢，故選 (B)。"
+    },
+    {
+      "id": "chinese-113-10",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 10,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:characters-words",
+      "topicTags": [
+        "chinese:characters-words:forms-sounds"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "〈瑯琊臺刻石〉是秦代的篆刻文字，其特點在於：用筆圓轉，結構勻稱，筆畫粗細均勻。根據字體特徵，下列何者最可能是〈瑯琊臺刻石〉？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "(A)"
+        },
+        {
+          "key": "B",
+          "textMd": "(B)"
+        },
+        {
+          "key": "C",
+          "textMd": "(C)"
+        },
+        {
+          "key": "D",
+          "textMd": "(D)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "(A)為秦代小篆，線條圓轉、結構勻稱且粗細均勻；(B)為金文（大篆），筆畫多肥厚波折；(C)為戰國竹簡文字（偏隸變）；(D)為甲骨文，瘦硬方折。故選 (A)。",
+      "images": [
+        {
+          "id": "chinese-113-q10_opt_a",
+          "role": "option",
+          "path": "assets/images/chinese/113/q10_opt_a.webp",
+          "sha256": "b051d9d127e6885bc4613578a8642753a1188677f97293f4b6b499972df026c8",
+          "width": 402,
+          "height": 558,
+          "optionKey": "A"
+        },
+        {
+          "id": "chinese-113-q10_opt_b",
+          "role": "option",
+          "path": "assets/images/chinese/113/q10_opt_b.webp",
+          "sha256": "3b6eee7f6cbf9d393090ecb2bfbb8f74a76d0b0ffdb412b4edb8d245fd868976",
+          "width": 404,
+          "height": 558,
+          "optionKey": "B"
+        },
+        {
+          "id": "chinese-113-q10_opt_c",
+          "role": "option",
+          "path": "assets/images/chinese/113/q10_opt_c.webp",
+          "sha256": "3da3404b5cc917c25d6118504ec6043249db637cfe9c5b5446b8de1c6ca5074e",
+          "width": 406,
+          "height": 558,
+          "optionKey": "C"
+        },
+        {
+          "id": "chinese-113-q10_opt_d",
+          "role": "option",
+          "path": "assets/images/chinese/113/q10_opt_d.webp",
+          "sha256": "4607d6111fb233bda60527ff296ecff85e38db01839d536fc0293cd8fed25d12",
+          "width": 395,
+          "height": 558,
+          "optionKey": "D"
+        }
+      ]
+    },
+    {
+      "id": "chinese-113-11",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 11,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:characters-words",
+      "topicTags": [
+        "chinese:characters-words:meanings-idioms"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "下列各項比賽優勝的獎牌題辭，何者搭配最恰當？\n\n| | 比賽項目 | 題辭 |\n|---|---|---|\n| (A) | 演說 | 妙筆生花 |\n| (B) | 作文 | 新鶯出谷 |\n| (C) | 書法 | 鐵畫銀鉤 |\n| (D) | 歌唱 | 口若懸河 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "(A)"
+        },
+        {
+          "key": "B",
+          "textMd": "(B)"
+        },
+        {
+          "key": "C",
+          "textMd": "(C)"
+        },
+        {
+          "key": "D",
+          "textMd": "(D)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "「鐵畫銀鉤」形容書法筆力剛勁柔美，搭配正確。(A)「妙筆生花」用於寫作；(B)「新鶯出谷」用於歌唱；(D)「口若懸河」用於演說。故選 (C)。"
+    },
+    {
+      "id": "chinese-113-12",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 12,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:classical-chinese",
+      "topicTags": [
+        "chinese:classical-chinese:poetry-culture"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "「老農家貧在山住，耕種山田三四畝。苗疏稅多不得食，輸入官倉化為土。歲暮鋤犁傍空室，呼兒登山收橡實。西江賈客珠百斛，船中養犬長食肉。」關於這首詩的說明，下列敘述何者最恰當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "就形式而言，是一首七言律詩"
+        },
+        {
+          "key": "B",
+          "textMd": "就類別而言，是一首山居躬耕的閒適詩"
+        },
+        {
+          "key": "C",
+          "textMd": "就內涵而言，描繪農民於繁重稅賦下艱困的生活"
+        },
+        {
+          "key": "D",
+          "textMd": "就技巧而言，以農家與商賈對比，凸顯人情的可貴"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "全詩為八句七言樂府（古體詩，非律詩），藉「苗疏稅多不得食」與商賈「船中養犬長食肉」的強烈對比，反映農民受重稅剝削的艱苦生活，屬社會寫實詩，故選 (C)。"
+    },
+    {
+      "id": "chinese-113-13",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 13,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:exposition-argument"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "「遺忘就像舞臺打燈後的暗處，漆黑越大片，就越能凸顯光照的明亮。遺忘幫我們揀選人生最值得珍惜的過往片段。因此，遺忘是無須哀悼的，忘的越多，就越應該把眼光投向光照的所在，那才是值得留戀的人事代謝。」下列何者最接近本文作者的觀點？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "生命中的人事代謝無須遺忘"
+        },
+        {
+          "key": "B",
+          "textMd": "遺忘如同舞臺上光照的所在"
+        },
+        {
+          "key": "C",
+          "textMd": "不被遺忘的事物才最值得珍惜"
+        },
+        {
+          "key": "D",
+          "textMd": "遺忘越多越能看見人生光明面"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "作者認為「遺忘幫我們揀選人生最值得珍惜的過往片段」，因此「光照的所在」（沒被遺忘、留下來的片段）才是值得珍惜留戀的事物，故選 (C)。"
+    },
+    {
+      "id": "chinese-113-14",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 14,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:classical-chinese",
+      "topicTags": [
+        "chinese:classical-chinese:poetry-culture"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "「玉慘花愁出鳳城，蓮花樓下柳青青。尊前一唱〈陽關曲〉，別個人人第五程？\n\n尋好夢，夢難成。有誰知我此時情？枕前淚共階前雨，隔個窗兒滴到明。」關於這闋詞的分析，下列敘述何者<u>錯誤</u>？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "首句情景交融，「慘」、「愁」二字點出別情"
+        },
+        {
+          "key": "B",
+          "textMd": "下闋首句點出「我」為了追尋理想而遠離佳人"
+        },
+        {
+          "key": "C",
+          "textMd": "末尾二句暗示「我」滿懷離情別緒，一夜未眠"
+        },
+        {
+          "key": "D",
+          "textMd": "上闋描寫分別時的情景，下闋描寫別後的思情"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "下闋首句「尋好夢，夢難成」抒發別後難以入眠、盼望於夢中重逢的思念之情，並未提到「追尋理想」，故選 (B)。"
+    },
+    {
+      "id": "chinese-113-15",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 15,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:exposition-argument"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "「溝通包含了三要素：內容、語調、非語言行為。若某人說話時的語調、手勢、表情，和他所說的內容不一致或情境模糊時，人們比較容易受到語調和非語言行為的影響。」下列情境，何者最符合這段文字的內容？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "說話用字過度簡潔，會讓人覺得沒有禮貌"
+        },
+        {
+          "key": "B",
+          "textMd": "同樣的內容，由嚴肅的老師說出來比較具有說服力"
+        },
+        {
+          "key": "C",
+          "textMd": "朋友收到禮物時臭著臉說「謝謝」，會覺得他其實並不開心"
+        },
+        {
+          "key": "D",
+          "textMd": "聽廣播時，因看不到主持人的表情、手勢，無法判斷內容的真實性"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "(C)語言內容（「謝謝」）與非語言行為（臭著臉）不一致，聽者因而更相信表情所傳達的情緒，完全契合引文敘述，故選 (C)。"
+    },
+    {
+      "id": "chinese-113-16",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 16,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:characters-words",
+      "topicTags": [
+        "chinese:characters-words:meanings-idioms"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "下列文句中的詞語，何者使用最恰當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "飲食應注重營養均衡，五穀不分才健康"
+        },
+        {
+          "key": "B",
+          "textMd": "這房子經歷風災依然堅固，真是不愧屋漏"
+        },
+        {
+          "key": "C",
+          "textMd": "使用儀器以蠡測海後，他終於得到準確數據"
+        },
+        {
+          "key": "D",
+          "textMd": "對於行將就木之人，世間的一切已無須牽掛"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "「行將就木」指人年老接近死亡，(D)使用恰當。(A)「五穀不分」比喻缺乏生活常識；(B)「不愧屋漏」指獨處時亦問心無愧；(C)「以蠡測海」比喻見識短淺。故選 (D)。"
+    },
+    {
+      "id": "chinese-113-17",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 17,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:classical-chinese",
+      "topicTags": [
+        "chinese:classical-chinese:prose"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "下列選項中的文字，旨在強調求學必須先立定志向。依據文意判斷，何者斷句最恰當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "夫學者之欲至於聖賢猶射者，之求中夫正鵠也。不以聖賢為準的而學者是，不立正鵠而射者也。"
+        },
+        {
+          "key": "B",
+          "textMd": "夫學者之欲至於聖賢，猶射者之求中夫正鵠也。不以聖賢為準的而學者，是不立正鵠而射者也。"
+        },
+        {
+          "key": "C",
+          "textMd": "夫學者之欲，至於聖賢猶射者之求中。夫正鵠也，不以聖賢為準的，而學者是不立正鵠而射者也。"
+        },
+        {
+          "key": "D",
+          "textMd": "夫學者之欲至，於聖賢猶射者之求。中夫正鵠也不以聖賢為準，的而學者是不，立正鵠而射者也。"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "全句為兩組對偶排比：「夫學者之欲至於聖賢，猶射者之求中夫正鵠也」；「不以聖賢為準的而學者，是不立正鵠而射者也」，語意完整清晰，故選 (B)。"
+    },
+    {
+      "id": "chinese-113-18",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 18,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:classical-chinese",
+      "topicTags": [
+        "chinese:classical-chinese:prose"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "漢靈帝時，陳留 蔡邕，以數上書陳奏，忤上旨意，又內寵惡之，慮不免，乃亡命江海，遠跡吳郡。吳有燒桐以爨¹ 者，邕聞火烈聲，曰：「此良材也。」因請之，削之以琴，果有美音。而其尾焦，因名「焦尾琴」。\n\n> 注釋：1. 爨：音ㄘㄨㄢˋ，升火煮食。\n\n根據這則故事，下列敘述何者最恰當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "焦尾琴因蔡邕識材而製成"
+        },
+        {
+          "key": "B",
+          "textMd": "吳人向來以燒桐製琴聞名"
+        },
+        {
+          "key": "C",
+          "textMd": "焦尾琴製成後經火烤而音色優美"
+        },
+        {
+          "key": "D",
+          "textMd": "蔡邕因忤逆上意而遭流放至吳郡"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "蔡邕聽到梧桐木燃燒的爆裂聲便辨識出是製琴良材，向吳人索取並削製成焦尾琴，故選 (A)。(B)吳人原拿桐木當柴燒；(C)先燒後製；(D)係自行逃亡而非遭流放。"
+    },
+    {
+      "id": "chinese-113-19",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 19,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:classical-chinese",
+      "topicTags": [
+        "chinese:classical-chinese:prose"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "「蝸以涎見覓，蟬以聲見黏，螢以光見獲。故愛身者，不貴赫赫之名。」這句話的涵義與下列何者最接近？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "人過留名，雁過留聲"
+        },
+        {
+          "key": "B",
+          "textMd": "所榮者善行，所恥者惡名"
+        },
+        {
+          "key": "C",
+          "textMd": "名不可簡而成，譽不可巧而立"
+        },
+        {
+          "key": "D",
+          "textMd": "樹大招風風損樹，人為名高傷喪身"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "引文以蝸牛、蟬、螢火蟲因自身特徵顯露而遭捕捉為喻，說明盛名容易招致災禍，與「樹大招風風損樹，人為名高傷喪身」最接近，故選 (D)。"
+    },
+    {
+      "id": "chinese-113-20",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 20,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:characters-words",
+      "topicTags": [
+        "chinese:characters-words:forms-sounds"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "在象形字上附加符號表示抽象概念，是指事的造字方法之一。下列何者屬於這種造字方法？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "(A)"
+        },
+        {
+          "key": "B",
+          "textMd": "(B)"
+        },
+        {
+          "key": "C",
+          "textMd": "(C)"
+        },
+        {
+          "key": "D",
+          "textMd": "(D)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "(A)「本」在象形字「木」下部加一短橫指出樹根位置，屬指事字。(B)「功」為形聲；(C)「炎」為會意；(D)「雨」為象形。故選 (A)。",
+      "images": [
+        {
+          "id": "chinese-113-q20_table",
+          "role": "stem",
+          "path": "assets/images/chinese/113/q20_table.webp",
+          "sha256": "39fb55294558f2211f9504ae8ca98b01e93051c962cdd40d30e53cfd40c46629",
+          "width": 762,
+          "height": 733
+        }
+      ]
+    },
+    {
+      "id": "chinese-113-21",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 21,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:classical-chinese",
+      "topicTags": [
+        "chinese:classical-chinese:prose"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "鞠武〈報燕太子丹書〉曰：「臣聞快於意者虧於行，甘於心者傷於性。今太子欲滅悁悁¹ 之恥，除久久之恨，此實臣所當糜軀碎首而不避也。私以為智者不冀僥倖以要功，明者不苟從志以順心。事必成，然後舉；身必安，而後行。故發無失舉之尤，動無蹉跌² 之愧也。太子貴匹夫之勇，信一劍之任，而欲望功，臣以為疏。」關於這段文字的寫作分析，下列敘述何者最恰當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "分析個中利害關係，鼓勵太子須建功立業"
+        },
+        {
+          "key": "B",
+          "textMd": "採取先抑後揚筆法，肯定太子能獨當一面"
+        },
+        {
+          "key": "C",
+          "textMd": "以工整句式加強文氣，勸諫太子應謀定而後動"
+        },
+        {
+          "key": "D",
+          "textMd": "列舉前人失敗的事例，提醒太子不宜心存僥倖"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "文中運用多組對偶句（「快於意者虧於行，甘於心者傷於性」、「事必成，然後舉；身必安，而後行」等），勸諫太子勿憑匹夫之勇輕率行事，應審慎謀畫而後行動，故選 (C)。"
+    },
+    {
+      "id": "chinese-113-22",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 22,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:classical-chinese",
+      "topicTags": [
+        "chinese:classical-chinese:prose"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "賈人某，至直隸界，忽大雨雹，伏禾中。聞空中云：「此張不量田，勿傷其稼。」天霽，他田偃壞，張田獨無恙。蓋張氏積粟甚富，每春間貧民皆就貸焉。償時多寡不較，悉納之，未嘗執概取盈，故鄉人名之「不量」。\n\n根據本文，「張田獨無恙」的原因最可能是下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "張氏行善積德，得到護佑"
+        },
+        {
+          "key": "B",
+          "textMd": "貧民虔誠祈願，感動上天"
+        },
+        {
+          "key": "C",
+          "textMd": "張氏田產甚多無法丈量，看不出損失"
+        },
+        {
+          "key": "D",
+          "textMd": "賈人福澤深厚，連帶使張田倖免於難"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "張氏春借貧民糧食、秋收償還時不計多寡（「不量」），樂善好施，因此天降冰雹時神明特別指示「勿傷其稼」，故選 (A)。"
+    },
+    {
+      "id": "chinese-113-23",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 23,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:exposition-argument"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "目前因鰲鼓溼地水位升高，使黑面琵鷺棲息處距離賞鳥亭長達300多公尺。往年低水位時，會浮出大片沙洲，黑面琵鷺棲息在賞鳥亭前約50公尺處。今年若要觀賞牠們，務必攜帶高倍望遠鏡。\n\n賞鳥期從11月1日到明年2月18日，期間逢假日8時至16時將實施管制，進入溼地的車輛從原本可自由進出南、北閘門，改為北閘門進，南閘門出。\n\n根據本文，下列關於鰲鼓溼地賞鳥的敘述，何者最恰當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "水位越低時，越需要使用高倍望遠鏡觀察"
+        },
+        {
+          "key": "B",
+          "textMd": "黑面琵鷺的棲地會隨著賞鳥亭的位置改變"
+        },
+        {
+          "key": "C",
+          "textMd": "賞鳥期間進入溼地的車輛全天候均須管制"
+        },
+        {
+          "key": "D",
+          "textMd": "非假日到溼地賞鳥，車輛可從南閘門進入"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "管制僅限於「賞鳥期逢假日 8 時至 16 時」，非假日車輛仍可自由進出南、北閘門，故選 (D)。(A)高水位才需高倍望遠鏡；(B)隨水位高低改變；(C)僅假日 8–16 時管制。"
+    },
+    {
+      "id": "chinese-113-24",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 24,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:classical-chinese",
+      "topicTags": [
+        "chinese:classical-chinese:prose"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "「夫繭，捨而不治，則腐蠹而棄。使女工繅¹ 之，以為美錦，國君服而朝之。身者，繭也，捨而不治，則智行腐蠹。使賢者教之，以為世士，則天下諸侯莫敢不敬。」關於本文的分析，下列敘述何者最恰當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "以繭為喻，說明教化對修身的重要"
+        },
+        {
+          "key": "B",
+          "textMd": "以身著美錦，暗指上位者奢靡誤國"
+        },
+        {
+          "key": "C",
+          "textMd": "以女工與賢者對照，強調環境的影響"
+        },
+        {
+          "key": "D",
+          "textMd": "以腐蠹的蠶繭，嘲諷國政的敗壞衰頹"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "引文將人的身心比喻為蠶繭，放任不理就會腐朽，經過賢者教化則能成為傑出之士，藉此強調教育與修身的重要性，故選 (A)。"
+    },
+    {
+      "id": "chinese-113-25-s1",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 25,
+      "sectionNumber": 1,
+      "groupId": "chinese-113-g25",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:narrative-lyric"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "關於文中的「我」，下列敘述何者最恰當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "在愛丁堡的期間是帶有目的性的停留"
+        },
+        {
+          "key": "B",
+          "textMd": "認為去大象咖啡館是一種偏頗的決定"
+        },
+        {
+          "key": "C",
+          "textMd": "因沉浸在老圖書館的氛圍裡而忘卻時間"
+        },
+        {
+          "key": "D",
+          "textMd": "討厭愛丁堡的寒冷而不願回想留學時光"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "第四段明言「二十幾歲的時候，人和城市的關係是有目的性的……例如留學，每個留學生的心裡都有一張時間表」，可見作者當年停留愛丁堡帶著明確目的，故選 (A)。"
+    },
+    {
+      "id": "chinese-113-26-s2",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 26,
+      "sectionNumber": 1,
+      "groupId": "chinese-113-g25",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:narrative-lyric"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "文末「那個尖銳的姿態，同時也是狹窄的。」這句話的意思，最可能是下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "粗心大意，挂一漏萬的情況一再出現"
+        },
+        {
+          "key": "B",
+          "textMd": "年少時個性尖銳，只想處處與人爭鋒"
+        },
+        {
+          "key": "C",
+          "textMd": "器量狹小，容不下別人一丁點的錯誤"
+        },
+        {
+          "key": "D",
+          "textMd": "眼前只有單一的目標，視野不夠開闊"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "前文指出「攜帶著單一的目標去生活是件挂一漏萬的事」，回頭反思二十歲「銳意求知」卻只專注單一目標，因而錯過城市的豐富風景與細節，故「尖銳」同時意味視野「狹窄」，選 (D)。"
+    },
+    {
+      "id": "chinese-113-27-s1",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 27,
+      "sectionNumber": 1,
+      "groupId": "chinese-113-g27",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:exposition-argument"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據本文，出版社把原書絲線的顏色改掉，造成的影響最可能是下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "失去原本的隱喻，使讀者無法感受作者諷刺的用意"
+        },
+        {
+          "key": "B",
+          "textMd": "混淆勳章的配色，使讀者誤解不同貴族的代表顏色"
+        },
+        {
+          "key": "C",
+          "textMd": "過度渲染舞蹈的功能，以為是貴族階層流行的風尚"
+        },
+        {
+          "key": "D",
+          "textMd": "刻意淡化階級的對立，營造出社會繁榮和諧的假象"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "原文說明藍、紅、綠絲線分別影射當時三種爵士勳章綬帶，「顏色一改，寓意就煙消雲散」，即失去了原本諷刺權貴的隱喻，故選 (A)。"
+    },
+    {
+      "id": "chinese-113-28-s2",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 28,
+      "sectionNumber": 1,
+      "groupId": "chinese-113-g27",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:exposition-argument"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據本文，關於綏夫特《格理弗遊記》的敘述，下列何者最恰當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "作者致力於創作兒童奇幻文學作品"
+        },
+        {
+          "key": "B",
+          "textMd": "作者以虛構的情節反映現實的醜惡"
+        },
+        {
+          "key": "C",
+          "textMd": "早期中文譯者將原書的四冊內容濃縮為兩冊"
+        },
+        {
+          "key": "D",
+          "textMd": "早期譯者用「格物學」一詞是為免得罪當道"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "首段即指出《格理弗遊記》「其實是一部用來諷刺人性、英國時政與權貴的作品」，即藉虛構奇幻情節針砭現實，故選 (B)。"
+    },
+    {
+      "id": "chinese-113-29-s1",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 29,
+      "sectionNumber": 1,
+      "groupId": "chinese-113-g29",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:exposition-argument"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據本文，關於人類對地球資源的消耗，下列敘述何者最恰當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "1990年之前，人類並未透支地球資源"
+        },
+        {
+          "key": "B",
+          "textMd": "2022年人類耗用的地球資源是前一年的1.75倍"
+        },
+        {
+          "key": "C",
+          "textMd": "每年的地球超載日之後，全球資源就會消耗殆盡"
+        },
+        {
+          "key": "D",
+          "textMd": "美國人的生活方式比多數國家的人對地球造成更大的負擔"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "2022年全球平均超載日在7月28日，若全員生活方式如美國人則提前至3月13日，顯見美國人的生活方式對地球負擔遠高於全球多數國家，故選 (D)。"
+    },
+    {
+      "id": "chinese-113-30-s2",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 30,
+      "sectionNumber": 1,
+      "groupId": "chinese-113-g29",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:exposition-argument"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據本文，下列何者最可能使地球超載日延後？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "提升畜牧業整體產量"
+        },
+        {
+          "key": "B",
+          "textMd": "加強野生動物保育工作"
+        },
+        {
+          "key": "C",
+          "textMd": "增加飲食中蔬食的比例"
+        },
+        {
+          "key": "D",
+          "textMd": "嚴防Covid-19疫情再爆發"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "文中指出畜牧耗費大量糧食與原物料，「將肉品消費量減半，地球超載日就可以延後17天」，對應增加蔬食比例、減少肉食，故選 (C)。"
+    },
+    {
+      "id": "chinese-113-31-s1",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 31,
+      "sectionNumber": 1,
+      "groupId": "chinese-113-g31",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:exposition-argument"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據展覽概述，下列推論何者最恰當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "北宋時期的畫作可繪於絲織品上"
+        },
+        {
+          "key": "B",
+          "textMd": "范寬、郭熙、李唐三人係師出同門"
+        },
+        {
+          "key": "C",
+          "textMd": "北宋山水畫的典範首重全然描繪實景"
+        },
+        {
+          "key": "D",
+          "textMd": "三者中〈萬壑松風〉的成畫年代最早"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "概述提到這三幅北宋巨幅立軸「成畫年代久遠且畫作的絹本質材脆弱」，絹本即為絲織品，可推論北宋畫作可繪於絲織品上，故選 (A)。"
+    },
+    {
+      "id": "chinese-113-32-s2",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 32,
+      "sectionNumber": 1,
+      "groupId": "chinese-113-g31",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:exposition-argument"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "右圖是阿燦根據資料繪製的美術作業，同學小群核對後發現有疏失處，最可能是下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "展出的起迄日期有誤"
+        },
+        {
+          "key": "B",
+          "textMd": "應該標明是首次合體展覽"
+        },
+        {
+          "key": "C",
+          "textMd": "沒有按照畫家出生年分先後排序"
+        },
+        {
+          "key": "D",
+          "textMd": "未得官方核定不宜以「國寶」稱之"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "阿燦標示的展期「2021 年 10/06（三）至 12/16（四）」橫跨超過 70 天，違反展覽概述中「展期不超過 42 天」的規定，故選 (A)。",
+      "images": [
+        {
+          "id": "chinese-113-q32_poster",
+          "role": "stem",
+          "path": "assets/images/chinese/113/q32_poster.webp",
+          "sha256": "4c8ff2f05cb2c08b50104e96cd75d6fd00573ff32100e4fcb96b43ba919ea765",
+          "width": 982,
+          "height": 707
+        }
+      ]
+    },
+    {
+      "id": "chinese-113-33-s1",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 33,
+      "sectionNumber": 1,
+      "groupId": "chinese-113-g33",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:exposition-argument"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據本文，下列圖表何者最適合用來呈現「人工智慧」、「機器學習」、「深度學習」三者之間的關係？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "(A)"
+        },
+        {
+          "key": "B",
+          "textMd": "(B)"
+        },
+        {
+          "key": "C",
+          "textMd": "(C)"
+        },
+        {
+          "key": "D",
+          "textMd": "(D)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "第二段說明「人工智慧」最大，其內涵領域為「機器學習」，而「深度學習」又屬於「機器學習」之內，屬三層包含關係，同心圓圖 (B) 最能正確表示，故選 (B)。",
+      "images": [
+        {
+          "id": "chinese-113-q33_opt_a",
+          "role": "option",
+          "path": "assets/images/chinese/113/q33_opt_a.webp",
+          "sha256": "9f31e9ed11c40c253f55c5a68f0c001d9e3e1a7794d80926ff59911579640fba",
+          "width": 483,
+          "height": 416,
+          "optionKey": "A"
+        },
+        {
+          "id": "chinese-113-q33_opt_b",
+          "role": "option",
+          "path": "assets/images/chinese/113/q33_opt_b.webp",
+          "sha256": "a437a1063633f610ed5aaac1a484813dd3475ed8e0e8ae75313cdd2a29893a1d",
+          "width": 424,
+          "height": 416,
+          "optionKey": "B"
+        },
+        {
+          "id": "chinese-113-q33_opt_c",
+          "role": "option",
+          "path": "assets/images/chinese/113/q33_opt_c.webp",
+          "sha256": "362c321e45afb3a6e7c229744bf5c9f627ef81ee6ac90d694b75b6facc72bf76",
+          "width": 499,
+          "height": 416,
+          "optionKey": "C"
+        },
+        {
+          "id": "chinese-113-q33_opt_d",
+          "role": "option",
+          "path": "assets/images/chinese/113/q33_opt_d.webp",
+          "sha256": "e235ed7a45aeaf012bebceb3997da2bd1ff98301843226f0a8256decbc3342b4",
+          "width": 491,
+          "height": 433,
+          "optionKey": "D"
+        }
+      ]
+    },
+    {
+      "id": "chinese-113-34-s2",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 34,
+      "sectionNumber": 1,
+      "groupId": "chinese-113-g33",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:exposition-argument"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據畫線處的文句，下列關係的說明，何者最接近文中「偽造影像的生成」與「偽造影像的辨識」兩者之間的競爭？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "就像是光源和影子，透過光源的運用可使影子出現各種變化"
+        },
+        {
+          "key": "B",
+          "textMd": "就像是投影機和螢幕，投影機投射的影像須藉螢幕顯示出來"
+        },
+        {
+          "key": "C",
+          "textMd": "就像是自來水和水龍頭，當水龍頭開得越大，自來水的出水量就越大"
+        },
+        {
+          "key": "D",
+          "textMd": "就像是駭客與防毒軟體，當駭客發展出新病毒，防毒軟體就會再更新"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "生成器與辨識器彼此對抗、互促精進：一方偽造更逼真，另一方辨識能力隨之增強，與「駭客與防毒軟體」不斷攻防演進的關係最接近，故選 (D)。"
+    },
+    {
+      "id": "chinese-113-35-s3",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 35,
+      "sectionNumber": 1,
+      "groupId": "chinese-113-g33",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:exposition-argument"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據本文，下列關於深偽技術或深偽影片的敘述，何者最恰當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "美國媒體藉由皮爾模仿的深偽影片操縱民主"
+        },
+        {
+          "key": "B",
+          "textMd": "演員可以透過深偽技術增進自己的表演技巧"
+        },
+        {
+          "key": "C",
+          "textMd": "氾濫的深偽影片將導致民眾對社會的信任度下降"
+        },
+        {
+          "key": "D",
+          "textMd": "深偽技術的爭議在人類的創意會被人工智慧取代"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "首段明確指出深偽影片一旦氾濫，「最大的危機就是造成民眾對社會產生不信任感，逐步地破壞民主制度」，故選 (C)。"
+    },
+    {
+      "id": "chinese-113-36-s1",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 36,
+      "sectionNumber": 1,
+      "groupId": "chinese-113-g36",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:narrative-lyric"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據本文，古阿明想透過畫作表達的意義，最可能是下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "以茶蟲代表大自然對人類開發的反撲"
+        },
+        {
+          "key": "B",
+          "textMd": "以茶蟲象徵政府官員對老百姓的監控"
+        },
+        {
+          "key": "C",
+          "textMd": "茶蟲不僅啃食茶葉，也啃食了古阿明一家日常生活所需"
+        },
+        {
+          "key": "D",
+          "textMd": "茶蟲為了生存無所不吃，就像古阿明為了學畫多方嘗試"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "畫中茶蟲不僅啃食茶葉，還吃著人物手裡捧著的飯與身上穿的衣服，象徵茶蟲侵害貧困茶農家庭的溫飽與生活所需，故選 (C)。"
+    },
+    {
+      "id": "chinese-113-37-s2",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 37,
+      "sectionNumber": 1,
+      "groupId": "chinese-113-g36",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:narrative-lyric"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據本文，郭雲天對古阿明的畫作意見不多，原因最可能是下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "希望古阿明能自己發現缺失"
+        },
+        {
+          "key": "B",
+          "textMd": "想要保留古阿明特有的創意"
+        },
+        {
+          "key": "C",
+          "textMd": "古阿明作畫時太專注，給意見也聽不進去"
+        },
+        {
+          "key": "D",
+          "textMd": "古阿明的畫作太完美，無法再提更多建議"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "末段明言郭雲天「不忍破壞掉那純潔的心靈裡所流露出來的，敏銳得就如電流一般的感覺」，連蟲生卵的知識性錯誤也刻意保留，意在守護古阿明難能可貴的童真與創意，故選 (B)。"
+    },
+    {
+      "id": "chinese-113-38-s1",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 38,
+      "sectionNumber": 1,
+      "groupId": "chinese-113-g38",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "chinese:classical-chinese",
+      "topicTags": [
+        "chinese:classical-chinese:prose"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "下列關於甲、乙二文文句的說明，何者最恰當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "「一旦遇事，便與里巷人無異」是因書讀得不夠多"
+        },
+        {
+          "key": "B",
+          "textMd": "「見一事則止知一事」意謂對事情的理解不夠全面"
+        },
+        {
+          "key": "C",
+          "textMd": "「如何氣象」其意是思索今人當前所處的環境氛圍"
+        },
+        {
+          "key": "D",
+          "textMd": "「我自己任性為之」意謂今人比古人更加不受拘束"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "「見一事則止知一事」指讀史只看表面單一事件，無法融會貫通、設身處地思考利害禍患，意謂理解流於片面不夠全面，故選 (B)。"
+    },
+    {
+      "id": "chinese-113-39-s2",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 39,
+      "sectionNumber": 1,
+      "groupId": "chinese-113-g38",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "chinese:classical-chinese",
+      "topicTags": [
+        "chinese:classical-chinese:prose"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "關於甲、乙二文的說明與比較，下列何者最恰當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲文認為耳熟能詳的淺近道理，更勝於聖賢之言"
+        },
+        {
+          "key": "B",
+          "textMd": "乙文以古人處事的標準，評斷自身舉措是否合宜"
+        },
+        {
+          "key": "C",
+          "textMd": "二者都認為讀書應活用，不應拘泥於古人的看法"
+        },
+        {
+          "key": "D",
+          "textMd": "二者都覺得古人讀書講究方法，比今人更有效率"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "乙文主張遇事應細心將古人作為與自己比較，「設若古人當此，其措置之法，當是如何？我自己任性為之，又當如何？然後自己過錯始見」，正是以古人為參照評斷自身舉措，故選 (B)。"
+    },
+    {
+      "id": "chinese-113-40-s1",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 40,
+      "sectionNumber": 1,
+      "groupId": "chinese-113-g40",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "chinese:classical-chinese",
+      "topicTags": [
+        "chinese:classical-chinese:prose"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據本文，下列文句「」中的字義，何者說明最恰當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "妾夜「亡」布八匹：損壞"
+        },
+        {
+          "key": "B",
+          "textMd": "令尹「信」盜之：隨意"
+        },
+        {
+          "key": "C",
+          "textMd": "妾子「坐」而黜：受罰"
+        },
+        {
+          "key": "D",
+          "textMd": "王「其」察之：難道"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "(C)「坐」為因事獲罪受罰，正確。(A)「亡」為遺失；(B)「信」為確實；(D)「其」為表示祈使、希望的語氣詞。故選 (C)。"
+    },
+    {
+      "id": "chinese-113-41-s2",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 41,
+      "sectionNumber": 1,
+      "groupId": "chinese-113-g40",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "chinese:classical-chinese",
+      "topicTags": [
+        "chinese:classical-chinese:prose"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據本文，下列關於令尹與楚王的敘述何者最恰當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "令尹打算偷盜布匹再將罪責嫁禍給他人"
+        },
+        {
+          "key": "B",
+          "textMd": "令尹主張楚國盜賊橫行是須正視的問題"
+        },
+        {
+          "key": "C",
+          "textMd": "楚王覺得宮中之物被盜應是令尹的責任"
+        },
+        {
+          "key": "D",
+          "textMd": "楚王認為不論身分地位都應該遵守法律"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "楚王回應江母「令尹信盜之，寡人不為其富貴而不行法焉」，表明無論是否富貴，皆應依法處置，故選 (D)。"
+    },
+    {
+      "id": "chinese-113-42-s3",
+      "subject": "chinese",
+      "year": 113,
+      "questionNumber": 42,
+      "sectionNumber": 1,
+      "groupId": "chinese-113-g40",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "chinese:classical-chinese",
+      "topicTags": [
+        "chinese:classical-chinese:prose"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據本文，江母見楚王的目的最可能是下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "想要替兒子江乙頂罪"
+        },
+        {
+          "key": "B",
+          "textMd": "表達江乙被懲處的不公"
+        },
+        {
+          "key": "C",
+          "textMd": "向楚王告發郢大夫的罪行"
+        },
+        {
+          "key": "D",
+          "textMd": "建議楚王再用孫叔敖為令尹"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "江母以「遺失布匹」設喻，逼問楚王為何不知情之江乙被罷黜，地位更高的令尹卻對國內盜賊公行毫無責任，旨在替兒子伸冤，揭露執法標準不一的不公，故選 (B)。"
+    }
+  ]
+}

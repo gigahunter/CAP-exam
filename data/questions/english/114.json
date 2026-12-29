@@ -53,9 +53,9 @@
           "id": "english-114-g24_zonemap",
           "role": "context",
           "path": "assets/images/english/114/g24_zonemap.webp",
-          "sha256": "16bbc7866ed6131d9e3ca1e26f070ac280bb5ff970f26e0b143139e7a7134024",
-          "width": 749,
-          "height": 766
+          "sha256": "1e401c1d6c7661ed63f7d066e6af69afc20febe5b6de604c31c9282ba4d8f8fe",
+          "width": 712,
+          "height": 710
         }
       ],
       "questionIds": [
@@ -86,9 +86,9 @@
           "id": "english-114-g29_comics_p1",
           "role": "context",
           "path": "assets/images/english/114/g29_comics_p1.webp",
-          "sha256": "800228f985ac789a06a9f345d306e905a51a077b7b3b9871eb2b691bd80fe91a",
-          "width": 1916,
-          "height": 2807
+          "sha256": "06b750bd4598d537808d9b0f898866c1b5f5a0694208f0a6355f13eec06e583b",
+          "width": 1989,
+          "height": 2912
         },
         {
           "id": "english-114-g29_comics_p2",

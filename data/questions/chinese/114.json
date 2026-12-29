@@ -224,9 +224,9 @@
           "id": "chinese-114-q03_scripts",
           "role": "stem",
           "path": "assets/images/chinese/114/q03_scripts.webp",
-          "sha256": "14cd18294aa5e96eb3afc9be23970e934cbb54001e5db80be9c8e5fb4eaafeeb",
-          "width": 1137,
-          "height": 346
+          "sha256": "84a9d7c3d930ef1cf2c8201e11e7430ed91b83087a225c4a5129a16b8b5b4d6c",
+          "width": 1131,
+          "height": 379
         }
       ]
     },
@@ -1580,9 +1580,9 @@
               "id": "chinese-114-q38_opt_a",
               "role": "option",
               "path": "assets/images/chinese/114/q38_opt_a.webp",
-              "sha256": "93c3313f2436702789c8b06a4d05eba7c5780ce948045d9383ee8c7f7f2735bd",
-              "width": 637,
-              "height": 346,
+              "sha256": "32ce12e95ec7e58fcd1d9736313ffe22b7fa9a7142a36afbf4a8d3b51806869c",
+              "width": 711,
+              "height": 345,
               "optionKey": "A"
             }
           ]
@@ -1595,9 +1595,9 @@
               "id": "chinese-114-q38_opt_b",
               "role": "option",
               "path": "assets/images/chinese/114/q38_opt_b.webp",
-              "sha256": "15353b7b44b447d20d291bb33930cafe835cfc0b5c5ef8fd0d68570886d7464b",
-              "width": 612,
-              "height": 346,
+              "sha256": "a59729fbab0e0758d952cce09a39576dedd36aa5bf01b9ee485ac88208bf4ddf",
+              "width": 710,
+              "height": 345,
               "optionKey": "B"
             }
           ]
@@ -1610,9 +1610,9 @@
               "id": "chinese-114-q38_opt_c",
               "role": "option",
               "path": "assets/images/chinese/114/q38_opt_c.webp",
-              "sha256": "7528d5ab18e6f27afd4a87c38f6cbc932a2098604caf849a2b0380e273751c87",
-              "width": 508,
-              "height": 433,
+              "sha256": "3449795bc37e1cee6a86ed7037fc2b0dfef6ac8ae88265ca3e5475c0b4c8b218",
+              "width": 547,
+              "height": 346,
               "optionKey": "C"
             }
           ]
@@ -1625,9 +1625,9 @@
               "id": "chinese-114-q38_opt_d",
               "role": "option",
               "path": "assets/images/chinese/114/q38_opt_d.webp",
-              "sha256": "4a9492fb2b89501160218821d129664f66f644ab50a348295394f6ede7726c2b",
-              "width": 620,
-              "height": 433,
+              "sha256": "73c2a7bf3f55ab8d690b34fd6d4be531daffeb11a576faebce82d47729d1fdf8",
+              "width": 689,
+              "height": 346,
               "optionKey": "D"
             }
           ]

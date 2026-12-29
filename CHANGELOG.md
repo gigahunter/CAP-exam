@@ -14,6 +14,33 @@
 
 ---
 
+## [v2026.12.29.2] - 2026-12-29
+
+### Added
+
+- 完成 113 屆國中教育會考五計分科建檔（共 237 題、25 個題組、117 張 300 DPI 純白底 WebP 附圖，不含音檔與紅線文件）：
+  - `chinese`：42 題、8 題組、13 張 WebP。
+  - `english`：64 題（閱讀 `1..43` `sectionNumber: 1` 四選一＋聽力 `101..121` `sectionNumber: 2` 三選一 A/B/C，附 `【播放內容】` 聽打稿且不含題側 `audios` 欄位）、8 題組、16 張 WebP。
+  - `math`：27 題（選擇 `1..25`＋非選 `math-113-nc2-1`/`math-113-nc2-2` 採 `rubricLevels` 兩軸 `0..3` 評分規準）、1 題組、20 張 WebP。
+  - `social`：54 題、4 題組、27 張 WebP。
+  - `nature`：50 題、4 題組、41 張 WebP。
+- 納入 6 份 113 官方白名單試題本 PDF（含自 `113_Listening.zip` 單獨解出之 `english-113-listening-paper.pdf`）與 5 份 CI-only `data/answer-keys/{subject}/113.json`。
+- 核實 `113doubt.html` 疑義釋覆結果（22 題提出疑義，全數維持原公布答案，無一律給分或更正）。
+- 實測核實 `113_Listening.zip`（26,847,918 bytes，有效 `PK\x03\x04`，經 Drive `confirm=t` 下載，含 `113P_Listening.pdf` 與 27 個官方 MP3 音檔，音檔絕不入倉），並更新 `data/listening/availability.json` 之 113 條目（移除「待確認」）。
+- 寫入 113 稽核紀錄於 `tools/key_audit_log.csv` 與 `tools/transcript_audit_log.csv`（使用者授權 AI 二次核對，`auditor=ai-second-pass(user-delegated)`、`ai_assisted=true`，待後續人工可選抽查）。
+
+### Fixed
+
+- 修正 `english-113-29-s2`：經視覺核對原卷 `english-113-paper_page_07.png`，將 `english-113-g28` 底線移回前句 `"without <u>it</u>?"`（指代 `the horse`）並修正詳解結論為 `(B)`。
+- 修正 `math/113.json` 兩非選題 `rubric.axes[].key` 欄位誤植為契約規定之 `rubric.axes[].id`。
+- 全面視覺盤點並依精確 PDF 座標格線／向量外框重裁 **89 張 WebP**（114 屆 58 張，含 `chinese/114/q38_opt_a~d`、`nature/114/q06_opt_a~d`；113 屆 31 張，含 `chinese/113/q20_table`、`math/113/q04_opt_a~d`、`nature/113/q36_opt_a~d`、`social/113/q28_fig15`），同步更新對應題庫 JSON 之 `sha256`、`width`、`height`。
+
+### Changed
+
+- 更新 `data/subjects.json`（五科 `availableYears` 納入 `[113, 114]`）與 `manifest.json`（`bundleVersion: "2026.12.29.2"`、`minAppSchemaVersion: 11`）。
+
+---
+
 ## [v2026.12.29.1] - 2026-12-29
 
 ### Added

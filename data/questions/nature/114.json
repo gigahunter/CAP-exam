@@ -32,9 +32,9 @@
           "id": "nature-114-g45_filter",
           "role": "context",
           "path": "assets/images/nature/114/g45_filter.webp",
-          "sha256": "d210ecc106d85fc9e39ab8f869faaa4a244ccf727b01e67b68906e652e1b8ddf",
-          "width": 591,
-          "height": 516
+          "sha256": "9862102b1d442ed95328adca70fd7d41d1fccdebf38ed3da38fd86ee3e4af3c1",
+          "width": 612,
+          "height": 585
         }
       ],
       "questionIds": [
@@ -53,9 +53,9 @@
           "id": "nature-114-g47_pulley",
           "role": "context",
           "path": "assets/images/nature/114/g47_pulley.webp",
-          "sha256": "9fa2eb00f59aa6116a5cdb8df0c3aa31086b24301cab8ea3dcb8de6105af0d9b",
-          "width": 1266,
-          "height": 649
+          "sha256": "20160135946fe97db807e03c85e99ef104a20078e6e39cd7ad71f9f96a68c638",
+          "width": 1274,
+          "height": 658
         }
       ],
       "questionIds": [
@@ -162,9 +162,9 @@
           "id": "nature-114-q02_tools",
           "role": "stem",
           "path": "assets/images/nature/114/q02_tools.webp",
-          "sha256": "32fcb30a058c9274eac5aded7a25e8bf51a0726c17e06b42c2e1ab6396a9c744",
-          "width": 1783,
-          "height": 458
+          "sha256": "ed50883cd09f7327a320b4219ee5d9151105197c57953b72b5eb2df9599dcd80",
+          "width": 1769,
+          "height": 542
         }
       ]
     },
@@ -280,9 +280,9 @@
           "id": "nature-114-q05_front",
           "role": "stem",
           "path": "assets/images/nature/114/q05_front.webp",
-          "sha256": "703260a1780acb6cce12363139b744b7c576872b897602cf1c44fa0f5f193031",
-          "width": 658,
-          "height": 549
+          "sha256": "cdfec429cf70c1deb15560e5e8e73fbbf66a1db893d14be1aa3e534c5ae07abe",
+          "width": 699,
+          "height": 518
         }
       ]
     },
@@ -326,36 +326,36 @@
           "id": "nature-114-q06_opt_a",
           "role": "option",
           "path": "assets/images/nature/114/q06_opt_a.webp",
-          "sha256": "db7727b03d0cc9535ffa47b60cc9fb8fbfcf214797bb49480b5f6386309165f9",
-          "width": 458,
-          "height": 458,
+          "sha256": "b2a4094806be4959d39b255414b8c9a26803138a52a81bc697dc491cd7bb9ea6",
+          "width": 494,
+          "height": 471,
           "optionKey": "A"
         },
         {
           "id": "nature-114-q06_opt_b",
           "role": "option",
           "path": "assets/images/nature/114/q06_opt_b.webp",
-          "sha256": "1cc7f35181c0ebdab1524ac43eb36c97051656a8a87cab9080ec61ad990bc010",
-          "width": 458,
-          "height": 458,
+          "sha256": "6f75268a8ea2b556614aa02fc557f9967ad46a2d6bd17c9a2b404497b6d930dc",
+          "width": 474,
+          "height": 471,
           "optionKey": "B"
         },
         {
           "id": "nature-114-q06_opt_c",
           "role": "option",
           "path": "assets/images/nature/114/q06_opt_c.webp",
-          "sha256": "2d4a2a5b2cd70077aaf3525665c54c654ceef4714df62c1496cdeb6a1c4652c8",
-          "width": 458,
-          "height": 458,
+          "sha256": "5157c4dfcdf19829d9b60d2aca5ac476d7a56f15eabfcf852968bf38288060eb",
+          "width": 527,
+          "height": 471,
           "optionKey": "C"
         },
         {
           "id": "nature-114-q06_opt_d",
           "role": "option",
           "path": "assets/images/nature/114/q06_opt_d.webp",
-          "sha256": "ef6ac3c16125625fe84555b0d3896bbca0bf68d7325341f5a7b69ef426c51fe2",
-          "width": 458,
-          "height": 458,
+          "sha256": "dac65b591940fba85c8ae858e6806049792c52badf1bc561e398e65bb5bd55da",
+          "width": 457,
+          "height": 471,
           "optionKey": "D"
         }
       ]
@@ -400,9 +400,9 @@
           "id": "nature-114-q07_egg",
           "role": "stem",
           "path": "assets/images/nature/114/q07_egg.webp",
-          "sha256": "62a0413ba058b07831f001f845d0c526f4cbedef147f8026cc3ccf572adb3c2a",
-          "width": 466,
-          "height": 816
+          "sha256": "ee9c33cb62e2e6c6bca105c6ccef69212caf1ebf7743cd761726f23621c55c24",
+          "width": 450,
+          "height": 850
         }
       ]
     },
@@ -446,9 +446,9 @@
           "id": "nature-114-q08_asparagus",
           "role": "stem",
           "path": "assets/images/nature/114/q08_asparagus.webp",
-          "sha256": "b4f2dda98119663508f1398c75828e50f24aa7b6b515d6bdd15fd1523a61e860",
-          "width": 424,
-          "height": 541
+          "sha256": "b985a305977291193b2656d7b53c7d7a8996d044abf7ef206ec8ef2562cb9cdb",
+          "width": 341,
+          "height": 605
         }
       ]
     },
@@ -492,9 +492,9 @@
           "id": "nature-114-q09_pencil",
           "role": "stem",
           "path": "assets/images/nature/114/q09_pencil.webp",
-          "sha256": "e1b1cf3e5c61891271777a9d4a2af5a0c36f87cdc169e05f3b7fa22f9f2132e1",
-          "width": 507,
-          "height": 358
+          "sha256": "662442e543989e815bad7cc66c4c4c6a986096032d8a5fb5ba38e55787d26e1d",
+          "width": 532,
+          "height": 410
         }
       ]
     },
@@ -538,9 +538,9 @@
           "id": "nature-114-q10_charges",
           "role": "stem",
           "path": "assets/images/nature/114/q10_charges.webp",
-          "sha256": "e5027e4dc61721464536fa4a6d8382f1b629a94a7dfaf22d08f871c347793381",
-          "width": 616,
-          "height": 466
+          "sha256": "b67a06de229b662113dacf87ba8988bdd00a67716e5d0c7a5837c92b0f967652",
+          "width": 597,
+          "height": 516
         }
       ]
     },
@@ -728,9 +728,9 @@
           "id": "nature-114-q15_plates",
           "role": "stem",
           "path": "assets/images/nature/114/q15_plates.webp",
-          "sha256": "6d793228e9477aa78cbb90e7c3c30fc6d54ac89f4ea44f5441e792ca78dd82d5",
-          "width": 833,
-          "height": 533
+          "sha256": "b2bed1f74d39094e3132400a32c7ac3214ce58ad5e75c125459c95d7048cfe1a",
+          "width": 877,
+          "height": 570
         }
       ]
     },
@@ -938,9 +938,9 @@
           "id": "nature-114-q20_glucose",
           "role": "stem",
           "path": "assets/images/nature/114/q20_glucose.webp",
-          "sha256": "5f7985124231e7a347c66ae0c4d3c9e9bc142e77e4b403204d324b648bd8e760",
-          "width": 774,
-          "height": 583
+          "sha256": "4b6cb933083d6b9f61975ed1b8b762ff05dade336b44fca3ff0fac3320f2f33b",
+          "width": 762,
+          "height": 618
         }
       ]
     },
@@ -984,9 +984,9 @@
           "id": "nature-114-q21_plastic",
           "role": "stem",
           "path": "assets/images/nature/114/q21_plastic.webp",
-          "sha256": "ec5d7b22c71aec70f02557210aec34ae964ee06a95715bb9cca300df342bfd40",
-          "width": 1707,
-          "height": 566
+          "sha256": "03c85ee8b4267962161c36b4e4d49e4a6f06080623f1838fba201e7f0ba2a16d",
+          "width": 1729,
+          "height": 664
         }
       ]
     },
@@ -1030,9 +1030,9 @@
           "id": "nature-114-q22_stem",
           "role": "stem",
           "path": "assets/images/nature/114/q22_stem.webp",
-          "sha256": "c5a17cf1851b25f25b58623c5a6ade88ebd2e07b529bdf23c9d536a17d78c5ea",
-          "width": 391,
-          "height": 324
+          "sha256": "884c182eb4783e4f68bbd18e84a0abfdeec11d3cca40d8990c51d60a8b821511",
+          "width": 408,
+          "height": 412
         }
       ]
     },
@@ -1060,9 +1060,9 @@
               "id": "nature-114-q23_opt_a",
               "role": "option",
               "path": "assets/images/nature/114/q23_opt_a.webp",
-              "sha256": "8ea0f39371a7d6ede897a01f55d3f778656d5a9ecee11dca63756e3844f092e4",
-              "width": 475,
-              "height": 324,
+              "sha256": "c78cc0a409aae1c92ca3e5bca0ce2d19dda579c6c91e4f0835c3dd5d4b00c0af",
+              "width": 461,
+              "height": 312,
               "optionKey": "A"
             }
           ]
@@ -1075,9 +1075,9 @@
               "id": "nature-114-q23_opt_b",
               "role": "option",
               "path": "assets/images/nature/114/q23_opt_b.webp",
-              "sha256": "165c07777ada534d7fbe4673ffc972cabde6b23e507eda061d54787f2389ebc6",
-              "width": 474,
-              "height": 324,
+              "sha256": "8d71661b753f3510e9e5708065ab547aad1bbdeb56384eb2d6faa771426ec3d1",
+              "width": 461,
+              "height": 312,
               "optionKey": "B"
             }
           ]
@@ -1090,9 +1090,9 @@
               "id": "nature-114-q23_opt_c",
               "role": "option",
               "path": "assets/images/nature/114/q23_opt_c.webp",
-              "sha256": "6f4a0985a3852ff733c9dc31c2bb656ad43e751a7cda6a8694b7ad46aa74523d",
-              "width": 474,
-              "height": 324,
+              "sha256": "97b8bc4f1a387b92daf2931a6def0eadc5631f6a3e78a6e1c5f1134b7c2d3ff3",
+              "width": 461,
+              "height": 312,
               "optionKey": "C"
             }
           ]
@@ -1105,9 +1105,9 @@
               "id": "nature-114-q23_opt_d",
               "role": "option",
               "path": "assets/images/nature/114/q23_opt_d.webp",
-              "sha256": "ee8a7d160ba9faa8877677ee5f7bd3d7c1e103f657530df9cb8e605878864941",
-              "width": 475,
-              "height": 324,
+              "sha256": "18ee1dde1e7b57cb0e18c0b629f85d8b4910dcc6ad30291f2f9121d992c71b5c",
+              "width": 461,
+              "height": 312,
               "optionKey": "D"
             }
           ]
@@ -1310,9 +1310,9 @@
           "id": "nature-114-q28_tubes",
           "role": "stem",
           "path": "assets/images/nature/114/q28_tubes.webp",
-          "sha256": "91fe75b6278c42733110c3168321bf8d6a016ab875dc74c0605468ddf4ea6118",
-          "width": 1675,
-          "height": 674
+          "sha256": "51801dd3db202fa49f92d348ce873dbe07fcd2d46afd916fd8d6781c83c45dae",
+          "width": 1658,
+          "height": 793
         }
       ]
     },
@@ -1356,9 +1356,9 @@
           "id": "nature-114-q29_tubes",
           "role": "stem",
           "path": "assets/images/nature/114/q29_tubes.webp",
-          "sha256": "6c3e416b8825f92f830df1069b1e3a8db163e15d2c5107fbd4ce8442309a2c6a",
-          "width": 699,
-          "height": 458
+          "sha256": "f707dcc3a696de27b44289799e1ace44a3c6a5aa7a611acb108fd754684b6091",
+          "width": 732,
+          "height": 441
         }
       ]
     },
@@ -1402,9 +1402,9 @@
           "id": "nature-114-q30_fish",
           "role": "stem",
           "path": "assets/images/nature/114/q30_fish.webp",
-          "sha256": "89007e410fa5f639f142e64452554fb000c140cbf23e39ae15c3b0978a65a9c8",
-          "width": 674,
-          "height": 575
+          "sha256": "829c5c9cb1ae72cbeebd6cbf7104694dd1e81b68bdd615281f189d0eda0335d2",
+          "width": 624,
+          "height": 627
         }
       ]
     },
@@ -1574,17 +1574,17 @@
           "id": "nature-114-q33_rig",
           "role": "stem",
           "path": "assets/images/nature/114/q33_rig.webp",
-          "sha256": "9a915f19bbb6358ea22f3bae7aeb674984216ca5515d8f1e1619f50507a081da",
-          "width": 441,
-          "height": 458
+          "sha256": "4549464d150559b8b4715f9de27bf68ef15e66ef1e24b29485d18ce23667d535",
+          "width": 517,
+          "height": 506
         },
         {
           "id": "nature-114-q33_map",
           "role": "stem",
           "path": "assets/images/nature/114/q33_map.webp",
-          "sha256": "fbf5b2524b78917010c840f3e52108083e09447d7dc2051f21ffc827c61cbeed",
-          "width": 466,
-          "height": 416
+          "sha256": "adfe12ad15c8fcced7fbf9043ace7ea1a10ea224d919089d140e16202084ee4f",
+          "width": 493,
+          "height": 479
         }
       ]
     },
@@ -1664,9 +1664,9 @@
           "id": "nature-114-q35_division",
           "role": "stem",
           "path": "assets/images/nature/114/q35_division.webp",
-          "sha256": "0428c015c6b1d7ad3a5a641ae781242a1d8953f167a03ecf79faf8d4934d4a95",
-          "width": 674,
-          "height": 566
+          "sha256": "7b64907eeeb2b04deefb599aefe2f25c2e66ba2fc8cb21e5855a14d9f8328a68",
+          "width": 658,
+          "height": 651
         }
       ]
     },
@@ -1746,9 +1746,9 @@
           "id": "nature-114-q37_planets",
           "role": "stem",
           "path": "assets/images/nature/114/q37_planets.webp",
-          "sha256": "458b5ce795258a6509464ad173b97756d17afd7dfe4332e06425d80cb5480efb",
-          "width": 1299,
-          "height": 375
+          "sha256": "99961e83fb234876e0fd278b7d90699859187220d4707e67c7ce7f61363a5898",
+          "width": 1323,
+          "height": 475
         }
       ]
     },
@@ -1828,9 +1828,9 @@
           "id": "nature-114-q39_vt",
           "role": "stem",
           "path": "assets/images/nature/114/q39_vt.webp",
-          "sha256": "7e075e9d1e1831e7a4c9779180988b0823d15d58c84143bcbcb4eaa41bf56b72",
-          "width": 666,
-          "height": 558
+          "sha256": "87d80a08eb4cc131cd22c560c74e13ca1deb6263abcabe4439a3ffafb72f3583",
+          "width": 591,
+          "height": 606
         }
       ]
     },
@@ -1874,9 +1874,9 @@
           "id": "nature-114-q40_flasks",
           "role": "stem",
           "path": "assets/images/nature/114/q40_flasks.webp",
-          "sha256": "085f95e458e276a12f13c4ab7c302cb750478b8f7622a4851da5e66d0ed1185e",
-          "width": 732,
-          "height": 583
+          "sha256": "185b525119b22fdd3336da671e5206d7f36ca61e33ace04c471476fad3662bc5",
+          "width": 671,
+          "height": 635
         }
       ]
     },
@@ -1920,9 +1920,9 @@
           "id": "nature-114-q41_fuel",
           "role": "stem",
           "path": "assets/images/nature/114/q41_fuel.webp",
-          "sha256": "68e51e3b40ac38115a677f2501d6643aa2b6545bcf94223761b4f1e064a9fc1e",
-          "width": 966,
-          "height": 675
+          "sha256": "3281910c2bbb4ad0bbe05506860517946f9392e9d7cab7a918f6980688a7ed98",
+          "width": 957,
+          "height": 749
         }
       ]
     },
@@ -2212,9 +2212,9 @@
               "id": "nature-114-q49_opt_a",
               "role": "option",
               "path": "assets/images/nature/114/q49_opt_a.webp",
-              "sha256": "f49533c6c1ea8d99dfac3ccd23e71e8dbf15827e7bcc0e6a1312983e6d0daa3b",
-              "width": 449,
-              "height": 399,
+              "sha256": "20a8aed5b202e05fc6a4381d3d9bc345b62b2838853853892ea5fda707f443aa",
+              "width": 412,
+              "height": 348,
               "optionKey": "A"
             }
           ]
@@ -2227,9 +2227,9 @@
               "id": "nature-114-q49_opt_b",
               "role": "option",
               "path": "assets/images/nature/114/q49_opt_b.webp",
-              "sha256": "4628b0504da0b57a07276824b521fa5d43232a3310b376eb2ff8954072b3c53b",
-              "width": 449,
-              "height": 399,
+              "sha256": "46db11d5118ec221b9e900b91f071f4e745b8a0b39a0c8ab5fbc8da8ffc962b2",
+              "width": 413,
+              "height": 348,
               "optionKey": "B"
             }
           ]
@@ -2242,9 +2242,9 @@
               "id": "nature-114-q49_opt_c",
               "role": "option",
               "path": "assets/images/nature/114/q49_opt_c.webp",
-              "sha256": "6c8da3563fcca2833f73aa103d962042503948c02f953d97fc7af3dc50b9ea12",
-              "width": 449,
-              "height": 399,
+              "sha256": "5872dd527ab56c1c9b43301c6b0f421d493018a436091475176e976fa481b44e",
+              "width": 412,
+              "height": 348,
               "optionKey": "C"
             }
           ]
@@ -2257,9 +2257,9 @@
               "id": "nature-114-q49_opt_d",
               "role": "option",
               "path": "assets/images/nature/114/q49_opt_d.webp",
-              "sha256": "ba8f5c63d622b194df1d7cf49f6ba5961a965d89942b8109076b5e34c56d93e1",
-              "width": 449,
-              "height": 399,
+              "sha256": "3c6b586f66058b086cd4004e3e195e658077a29d048fbcd79e12037395174c46",
+              "width": 412,
+              "height": 348,
               "optionKey": "D"
             }
           ]

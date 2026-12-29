@@ -21,9 +21,9 @@
           "id": "social-114-g43_statue",
           "role": "context",
           "path": "assets/images/social/114/g43_statue.webp",
-          "sha256": "c5ee822c38d2cfe8703af3470026c0bc71c33e91ae2fb605b9ee95dc441997fe",
-          "width": 549,
-          "height": 941
+          "sha256": "ac5212ac968577791d2d396e5be82f974824ecf02f014fb9116591c9877317db",
+          "width": 587,
+          "height": 837
         }
       ],
       "questionIds": [
@@ -55,9 +55,9 @@
           "id": "social-114-g49_tombstone",
           "role": "context",
           "path": "assets/images/social/114/g49_tombstone.webp",
-          "sha256": "15873defccc10a193aae2527572b9503af99108508c260cc08f26091960d4078",
-          "width": 533,
-          "height": 616
+          "sha256": "6b9f0a7e8f896ff2a4f22a3d706704b87e67ae6339ee5c1c46bc8485e60ac77d",
+          "width": 671,
+          "height": 662
         }
       ],
       "questionIds": [
@@ -77,9 +77,9 @@
           "id": "social-114-g52_antarctica",
           "role": "context",
           "path": "assets/images/social/114/g52_antarctica.webp",
-          "sha256": "daf618e41377073e70d6cd901390b74d65bb4346585980c6b50bccaad0df5a21",
-          "width": 1024,
-          "height": 899
+          "sha256": "4d43ba125777527f9c340f50d48ae027fa741abbc2744c6bb9d698bbb71014a1",
+          "width": 987,
+          "height": 921
         }
       ],
       "questionIds": [
@@ -238,9 +238,9 @@
           "id": "social-114-q04_map",
           "role": "stem",
           "path": "assets/images/social/114/q04_map.webp",
-          "sha256": "ee3f6630f6a4765ce77b8ad68deff2552f54b1781799d2cbd1effda6d2e724dd",
-          "width": 758,
-          "height": 991
+          "sha256": "10a49385babf95c075f80998b94167c6a4f5a031b6e1baedb92de67a5e221979",
+          "width": 737,
+          "height": 994
         }
       ]
     },
@@ -320,9 +320,9 @@
           "id": "social-114-q06_map",
           "role": "stem",
           "path": "assets/images/social/114/q06_map.webp",
-          "sha256": "f43407c2f71ec5b2fc5b40517f9bf5e8c65ffa3636f859316f11214c50c7d5f9",
-          "width": 800,
-          "height": 557
+          "sha256": "f21348cf7c3e9b94d26274f0ed02fa75b627c815d1cc7cb2e236c9be195f4ea5",
+          "width": 795,
+          "height": 616
         }
       ]
     },
@@ -474,9 +474,9 @@
           "id": "social-114-q10_woodcut",
           "role": "stem",
           "path": "assets/images/social/114/q10_woodcut.webp",
-          "sha256": "535dd8c8bc6432b3ed7ecc4952b50446ef1504a8e0b7414203bfdc6ab91b692d",
-          "width": 758,
-          "height": 983
+          "sha256": "d6655a55789330a354d352cc7591d9951213af6319ee147cfaa49485ffc98b97",
+          "width": 797,
+          "height": 1045
         }
       ]
     },
@@ -884,9 +884,9 @@
           "id": "social-114-q20_sugar_maps",
           "role": "stem",
           "path": "assets/images/social/114/q20_sugar_maps.webp",
-          "sha256": "30fc7d04ed0afcb27599a2bfe5d60f8bc5fb5a2b324c35582a4a363db9aebb2e",
-          "width": 966,
-          "height": 766
+          "sha256": "8c572544814395d09a882ff59038836bd8a70c4799bff7ac54cf4760f4975f6d",
+          "width": 906,
+          "height": 712
         }
       ]
     },
@@ -966,9 +966,9 @@
           "id": "social-114-q22_news",
           "role": "stem",
           "path": "assets/images/social/114/q22_news.webp",
-          "sha256": "cac5f290b6549d48fc22f2d130bcd610740722fb9325fc9df224654e38d6997b",
-          "width": 1025,
-          "height": 741
+          "sha256": "0dfe1fb64f1b620251597584794096d550c3945d3666b4df207b1f0ba202c737",
+          "width": 837,
+          "height": 841
         }
       ]
     },
@@ -1012,9 +1012,9 @@
           "id": "social-114-q23_europe",
           "role": "stem",
           "path": "assets/images/social/114/q23_europe.webp",
-          "sha256": "b8eed5d1b05c4326cbced16061df8c633802194457d34355e410c0e891302e30",
-          "width": 816,
-          "height": 858
+          "sha256": "0840aece33e6867846109c16a0bb6d36feb62d6996b28a5e4a6b24ae04fc442e",
+          "width": 797,
+          "height": 838
         }
       ]
     },
@@ -1176,9 +1176,9 @@
           "id": "social-114-q27_canal",
           "role": "stem",
           "path": "assets/images/social/114/q27_canal.webp",
-          "sha256": "81a54408a6714812c9611399248eab933b0151457494b657c28815d15aa80b9a",
-          "width": 766,
-          "height": 582
+          "sha256": "407642160bc55c788a6b8f44ecb96e7ad8c5a8c1b3a68b87980fb486eb259649",
+          "width": 722,
+          "height": 583
         }
       ]
     },
@@ -1384,9 +1384,9 @@
           "id": "social-114-q31_monument",
           "role": "stem",
           "path": "assets/images/social/114/q31_monument.webp",
-          "sha256": "a73e0ba19ca38d0cec847bbe5e5c898acb76bbb73570139bf81e072a45031038",
-          "width": 1016,
-          "height": 882
+          "sha256": "44e74e393d245ab69091fd83795cc731cbc8e0e18a61a2eb955c67444ebc795b",
+          "width": 1027,
+          "height": 953
         }
       ]
     },
@@ -1574,9 +1574,9 @@
           "id": "social-114-q36_court",
           "role": "stem",
           "path": "assets/images/social/114/q36_court.webp",
-          "sha256": "10c13e998ba0aade56e66be9710f7f162539753ff82b60fec71f99150e42233d",
-          "width": 916,
-          "height": 657
+          "sha256": "fbc095b22d954e9bcae9412b932c7304af3541310c17c0bc502ec180b2335ea2",
+          "width": 802,
+          "height": 725
         }
       ]
     },
@@ -1728,9 +1728,9 @@
           "id": "social-114-q40_kaliningrad",
           "role": "stem",
           "path": "assets/images/social/114/q40_kaliningrad.webp",
-          "sha256": "fb621147cf87bad1514c5d2896e4ad11a3f9e8d0aa5c58a1470c1032db431c6d",
-          "width": 1150,
-          "height": 816
+          "sha256": "1c7e257044241cac8e1fbac7f58d21b7b8fd916848d9c8b2a017760a9afcd1be",
+          "width": 1139,
+          "height": 966
         }
       ]
     },
