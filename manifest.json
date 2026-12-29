@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "bundleVersion": "2026.12.29.6",
-  "generatedAt": "2026-12-29T16:27:05Z",
+  "bundleVersion": "2026.12.30.1",
+  "generatedAt": "2026-12-29T23:43:54Z",
   "minAppSchemaVersion": 11,
   "subjects": [
     {
@@ -4552,36 +4552,36 @@
       "kind": "questions",
       "subject": "english",
       "year": 111,
-      "sha256": "e00c33d173cbc31887a94fdd8720833479ffa5338e6a43521408df9f9124e4b8",
-      "bytes": 91749
+      "sha256": "80f6dcb5411203d4f8225f597a976252cb291af4aedadf5e28de8e9d13fb5272",
+      "bytes": 100077
     },
     "data/questions/english/112.json": {
       "kind": "questions",
       "subject": "english",
       "year": 112,
-      "sha256": "03547e0638b4c69af13814b21a9eba1ce5842c5c1ed66af9b3687b6687e70a0b",
-      "bytes": 91426
+      "sha256": "6dd4cb05d12e91de0374bb138e4154b2cfac8d59d88c1a4d58464ffb26b638f0",
+      "bytes": 99759
     },
     "data/questions/english/113.json": {
       "kind": "questions",
       "subject": "english",
       "year": 113,
-      "sha256": "34a043d9231b8ca462e8499fdbbae2411d61a91baeeebc8fb0e305036dd64501",
-      "bytes": 88007
+      "sha256": "38f30bbb43b69f2b4a889df9705ec0838183709cfbb276d559864c77b140336d",
+      "bytes": 96336
     },
     "data/questions/english/114.json": {
       "kind": "questions",
       "subject": "english",
       "year": 114,
-      "sha256": "f48578a208e5925b3b3609b5cf69acb4b528a997ae047598deefe601457cc5be",
-      "bytes": 87858
+      "sha256": "ad1f3944b3e1733444ea2ce7c5056cc2e9e5f2b3ce73fb2706bac532a657b993",
+      "bytes": 96186
     },
     "data/questions/english/115.json": {
       "kind": "questions",
       "subject": "english",
       "year": 115,
-      "sha256": "f15a1297fc1c3dabca32c3b5a58f381fddfbbf44322b9167b14b8fb624261c7e",
-      "bytes": 90278
+      "sha256": "97ae747e0f9d8689af3d635d9322f8569c15d47e01a7c53c08336433438a7f59",
+      "bytes": 98606
     },
     "data/questions/math/111.json": {
       "kind": "questions",
@@ -4698,6 +4698,846 @@
       "subject": "chinese",
       "sha256": "adf608bfe1074b70d1315e09037753e96174e4ff0a9cfc2fc025384b42a2543e",
       "bytes": 6839
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-111-101.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 111,
+      "sha256": "ce3cd92b2f74ee7eca5517f6647c908654430548529079782c7e5e85885b46bf",
+      "bytes": 76369
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-111-102.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 111,
+      "sha256": "73c4b9a25a8221a7787504ddb283f4b3002013bd4170b6551e9dd3f290c13f3d",
+      "bytes": 69300
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-111-103.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 111,
+      "sha256": "d9c297d5e51f69b6a1ac83b780d6918b6a22d40ce28e6ab7b979193fc38a60be",
+      "bytes": 73894
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-111-104.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 111,
+      "sha256": "4b790a80737745b41a95fbd822fd9122eb2f91396722a8b4f065ea740243f17a",
+      "bytes": 67215
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-111-105.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 111,
+      "sha256": "1c38b916092f63a5e8bc379de603655f4b341e9d2a4e6183785c4ff44ff2783a",
+      "bytes": 66750
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-111-106.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 111,
+      "sha256": "e3d3e79e617c9f6b375e0044c115383cef6a81bf9efc1479ff7e15219332dd0f",
+      "bytes": 98254
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-111-107.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 111,
+      "sha256": "c408a8627aa99cf5e81e6f680f655e8d7c2b4797486abe1b63e5ffacb35e9dcf",
+      "bytes": 59667
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-111-108.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 111,
+      "sha256": "bb03b5cf20274a5c474c71f5aa0e6d07e8e56717ef10840a639354d7ac74d79d",
+      "bytes": 122073
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-111-109.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 111,
+      "sha256": "0ba12b0498a18e19cbf22a1028063af92032398ac1f9c5a5e88e742b8faa865a",
+      "bytes": 80964
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-111-110.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 111,
+      "sha256": "cdf7db4f5fe4c5b73ac2905eeab6c9d694dfee66c119ef2428ae475ebde2e497",
+      "bytes": 76423
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-111-111.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 111,
+      "sha256": "da8cc7d87290509fae60547531b0004e390d0335cdf6964b7710aa18c231c916",
+      "bytes": 186032
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-111-112.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 111,
+      "sha256": "754612ecfd1bb15af2930b773ff72c67bcca2745d7500bcf80e42d44855d0bbf",
+      "bytes": 400168
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-111-113.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 111,
+      "sha256": "406e0e889941d342cf7179ad33b6aeaa59d49f140a08dbabbaa51455801451af",
+      "bytes": 629097
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-111-114.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 111,
+      "sha256": "efbbc51b83535e4d5474df227babb56d673c0bc37483ad0c96e6663d2a8b793d",
+      "bytes": 807200
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-111-115.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 111,
+      "sha256": "1cbda1ce7ec79d611ba5906e7e89204538594d0530c5fcecc516b9bd6297d996",
+      "bytes": 540603
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-111-116.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 111,
+      "sha256": "590f9d7f856a3ceaf4e8db6457626a6b2648c8279951d11807673a7d38029ded",
+      "bytes": 644548
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-111-117.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 111,
+      "sha256": "11912555561e306d0d00f793cd40e96a27bcdb6e9a7fd591321ad8fb086fa919",
+      "bytes": 587178
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-111-118.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 111,
+      "sha256": "d12f952adb5482be5a82712329055b9767baf4c4067ff0f8c4ec59de727add69",
+      "bytes": 738775
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-111-119.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 111,
+      "sha256": "39e360fdd12b369c087701dfcb29b0a52803eb1f40bd711cbe819247782cbc90",
+      "bytes": 851734
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-111-120.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 111,
+      "sha256": "504876b862536f786fd41ccdcd3ad20bff55fcc1ca7bd497409d6962cb7418f5",
+      "bytes": 662724
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-111-121.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 111,
+      "sha256": "0d546435ca76d5fea06f8bd386c049daa80ea640e70a5b51ba4e9cd7d20a9f4d",
+      "bytes": 862829
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-112-101.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 112,
+      "sha256": "89f661ad7fe857f8d017fc875e20c4e232240618b8e5da6ec0d39231237afc26",
+      "bytes": 161707
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-112-102.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 112,
+      "sha256": "32fcdfd7f6e815326e519798a9d888f10a9a5a3257590d9f072f91126c9aa07e",
+      "bytes": 120583
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-112-103.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 112,
+      "sha256": "36d10d41a111796704b6a40e43dcb81ac1d797da3f1686d9f98f2175f991da22",
+      "bytes": 95416
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-112-104.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 112,
+      "sha256": "cd471934598fe26d69662ea5dc63c5b04edeb7e057a4de763bf45e36a0600c7a",
+      "bytes": 76136
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-112-105.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 112,
+      "sha256": "2353c71c3b7ee399b647486b9174dfb585591c155570e44ee779deee7607dbdd",
+      "bytes": 72130
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-112-106.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 112,
+      "sha256": "ffc3ce52424c011cb77340827a5eeb4aea0b39c7a04cc4b40acf98df917e9f37",
+      "bytes": 121480
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-112-107.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 112,
+      "sha256": "8f987f053312a2948676381ea11c2c0425e23c596f83ee6da0f214cd306772e8",
+      "bytes": 102355
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-112-108.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 112,
+      "sha256": "c9485fab2ba1a15de31ddff651295d450280a17fa2cc62f38d94485e72184120",
+      "bytes": 116450
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-112-109.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 112,
+      "sha256": "79fe444d0c335db5f30830841ccc53ac0e42ba7cc90c546cdc9cf99da7d1d2e1",
+      "bytes": 174230
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-112-110.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 112,
+      "sha256": "918a301077e4570b9ae8493b0b430411fc2f3728ba423fe09e57457c20c1d2d1",
+      "bytes": 114242
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-112-111.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 112,
+      "sha256": "d3c933172cb558988c4a7ead1f1743571cefd7d386eea7c9a9d5aa159c881ceb",
+      "bytes": 81857
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-112-112.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 112,
+      "sha256": "aacc409262865c6c01aefd57de3e79b0d8e244da5946885188642c4feded0e81",
+      "bytes": 395264
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-112-113.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 112,
+      "sha256": "59af1c2e87b70e8dcdcb05f96e40f5b01b0ae26ec5f777a457c8a3ac4f8737c2",
+      "bytes": 444864
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-112-114.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 112,
+      "sha256": "428e2441c978f94ca075e7ba9c31ba91731d8b22daddac8f4f4a754ef7782f73",
+      "bytes": 519972
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-112-115.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 112,
+      "sha256": "ea273c1316051dc72483f1972a1bb59a506b5d78a123588e7915d3af040485e2",
+      "bytes": 528534
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-112-116.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 112,
+      "sha256": "4d2b814ea23876979de39a6bab7154f3b09b7c6d3e77c54685e3588758f5564a",
+      "bytes": 707678
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-112-117.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 112,
+      "sha256": "f4d42127d2d3111c911946680409a2461014c29d2ace49f32690d074ab38bc6a",
+      "bytes": 851767
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-112-118.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 112,
+      "sha256": "aa7899fdaad0ff2d446ffaf364b32c8dffaae0d2aba92c031f8e0dff5d69812f",
+      "bytes": 713636
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-112-119.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 112,
+      "sha256": "ccbc4a62b18dbd3c01e6c74f7f957436ddb9f7d8d2ad1f59ab8eb06673bcdcca",
+      "bytes": 714205
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-112-120.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 112,
+      "sha256": "996693474ddba5b2313101f5bec2a6f92d61bceab367edead2fdb0feaa471d0a",
+      "bytes": 661561
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-112-121.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 112,
+      "sha256": "437d207dd255866d9e306b8bb92d6e743c28e33b03ae00e28cc38de122572d97",
+      "bytes": 561512
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-113-101.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 113,
+      "sha256": "f88fb54e7811d08ca07f5229e4e23344af5eb679c8d2bd1b93bfb6f036b43643",
+      "bytes": 65259
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-113-102.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 113,
+      "sha256": "1a58628f679b571d9df3ca7329ec41e0e3d41e6c2eb5f4269b83e9b060ef46cc",
+      "bytes": 157933
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-113-103.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 113,
+      "sha256": "636ae4d180e109fc2b1f410709b39dcbf62432689c5a13b4c7f824c93e779ad7",
+      "bytes": 140554
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-113-104.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 113,
+      "sha256": "b7be1ad0e8b33458e26972ccad6f377b37666ccd1acaaf037db0851ea4231d3c",
+      "bytes": 55869
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-113-105.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 113,
+      "sha256": "ebd6dbb52dcfd7b03eeb5d5ec4fb9951e2cc43ed4b014de4567f5596e3244555",
+      "bytes": 68158
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-113-106.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 113,
+      "sha256": "625d5f00f82d26636aa4a364aacd6877e51e76d99f6000cfec47c9a63dd6580f",
+      "bytes": 78009
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-113-107.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 113,
+      "sha256": "a9f97f964a3060d8cb14d35d944e413f8762aa19e86e518334b8028f6714c8e0",
+      "bytes": 78048
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-113-108.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 113,
+      "sha256": "cff4a125524359654a033399efcb712917a5bc55a52d196c22edeeaee1347045",
+      "bytes": 89899
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-113-109.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 113,
+      "sha256": "f642faf33c0946d26576937ff150df6fd0693bb4e19cabece15bb2728c169751",
+      "bytes": 128331
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-113-110.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 113,
+      "sha256": "69130e72ee730a51df2fea3cc04ad04301c10e66516f8b0b7c4e3d2146c0d8c7",
+      "bytes": 74665
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-113-111.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 113,
+      "sha256": "c6e0a059d35a3cb4164e6c609a422186b7a070d393cbdd33e7262ef3d0f20a0a",
+      "bytes": 73845
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-113-112.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 113,
+      "sha256": "ed451c13b8e6509061b2eb6f4f175ac7b5dcd97ebdbd9b9d36613794771cde57",
+      "bytes": 537679
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-113-113.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 113,
+      "sha256": "f437154f163847b37e7b72261a1820a446b2d5fa2b4cc7d5579f8a0a234176ac",
+      "bytes": 787011
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-113-114.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 113,
+      "sha256": "e32f973108dd26ffe4748faac261177e40880e8624bb7c1a21f6303f707b62ad",
+      "bytes": 777560
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-113-115.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 113,
+      "sha256": "7fe10302b17cd92fc2e8e3bb9460ef81d0079be4b3575b5a20f1aa2a439a4b4d",
+      "bytes": 632152
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-113-116.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 113,
+      "sha256": "d4564e2a55ba84bbc8fe1200d522759a5b02444c3be49126ad694c93fb8d0771",
+      "bytes": 617055
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-113-117.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 113,
+      "sha256": "e27b0b19c1cc9115f56f356d879e1a3fca4985455a72fe7abf81ea79358a06ef",
+      "bytes": 533866
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-113-118.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 113,
+      "sha256": "79f00e5993e19ae25497b2b5daf3d613b9d5b8f3086fb59588e0c7fde8d2d2dd",
+      "bytes": 862300
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-113-119.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 113,
+      "sha256": "f44a54606b0491edd8f2d7e3272eeb07dba3371d1ddb4c03e03c1da52d29499a",
+      "bytes": 420295
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-113-120.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 113,
+      "sha256": "ef289f3f08234e8c2263534ce0f588984218610a89cd903928a41b5b113bc448",
+      "bytes": 651907
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-113-121.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 113,
+      "sha256": "bc68ee389d391913b6483639a4a066133160e52725ed17d6b423b60870eb3b1d",
+      "bytes": 668173
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-114-101.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 114,
+      "sha256": "6017d77ec010f0c5d8d9a663d73b7893a9d40aa1fd4dbbeb66d4874a726835bf",
+      "bytes": 73066
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-114-102.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 114,
+      "sha256": "20a53bb4e35ed010f85f7316ae828c526f532f566ca8f30bf175d27f7ef56ccb",
+      "bytes": 86501
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-114-103.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 114,
+      "sha256": "10dca26e7a2d4b73c6c44c50335659a343cca6a69da7949ba2e296bb114fb847",
+      "bytes": 156911
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-114-104.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 114,
+      "sha256": "812615379d8801349cf660e07739081d46b1abd86315eca2631c35041dcb8820",
+      "bytes": 52100
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-114-105.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 114,
+      "sha256": "7a7f5bf68336da28d90f742f8d3f0c1f7d84c2117c0d370e534fdc8fe86a8a44",
+      "bytes": 68747
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-114-106.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 114,
+      "sha256": "460f6b12e3c8c57408760196a1ddd0b4f1a1ea9187ce262addac220e3103d74c",
+      "bytes": 78857
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-114-107.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 114,
+      "sha256": "71305b96837dd7d836c4c0e4f5ab43c57cef5362b1a386070ea77d9d76f47a41",
+      "bytes": 65561
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-114-108.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 114,
+      "sha256": "a1d2a7bea3adb634edee54abed6d5c756473995fb88d316ada29f817ccaaef92",
+      "bytes": 117397
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-114-109.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 114,
+      "sha256": "8c1c1f7af81590f2ce5cd5a89ca99a8f0e936a063e59ce3db77ee586e7860de5",
+      "bytes": 70094
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-114-110.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 114,
+      "sha256": "454097c0a154c3e276c6421e2b001aeba786cedf8ff9d2fc0d4dd46b7cee3c0a",
+      "bytes": 94725
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-114-111.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 114,
+      "sha256": "2c46aa63431dd6307db3db338312f65aef32c6db3436c32b86230a425cc87623",
+      "bytes": 89502
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-114-112.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 114,
+      "sha256": "a779ad06227e45bde9bdff7454e985867e5da18e1c955d10c0999293afe2edf6",
+      "bytes": 903754
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-114-113.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 114,
+      "sha256": "8287b85d5d2e8dd55bd08740af820481056338657d2bbd1237004198bf5bc626",
+      "bytes": 396494
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-114-114.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 114,
+      "sha256": "4e351fcd8248b215cc5690a05353f001b8baf59e2fde2d7cf3f08c6164ec6f9e",
+      "bytes": 514531
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-114-115.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 114,
+      "sha256": "46f09b33affd0a080b5ce7c0b01a37164be293692b17ec254e2760b1965cdb2c",
+      "bytes": 478500
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-114-116.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 114,
+      "sha256": "c5e4c0ae31d91be66d2610c028e96d4245740c8a99cff15be277e619c5925231",
+      "bytes": 468887
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-114-117.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 114,
+      "sha256": "e6e8153fd3bf0d02d15cef12cdf8ccbd44928eb59a525c0e4f0bf07a0247afbb",
+      "bytes": 671343
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-114-118.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 114,
+      "sha256": "df66edec18547ff6ab081955629cace12b81abb25a3e560434929770a4e34444",
+      "bytes": 879714
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-114-119.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 114,
+      "sha256": "476a67c65d576585e7dacc2ea70b92a9dc9387a316a0305f65ee1259dff30c6c",
+      "bytes": 872348
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-114-120.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 114,
+      "sha256": "ee015aadaf1a0708f7fe4994815e5ec8e3f68982469f2310835de5c636cdbb69",
+      "bytes": 704530
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-114-121.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 114,
+      "sha256": "bdc3c27a4787af7ab748a4d59ff5d434973014c9aa4f34d7bc7d1c8fa6142a60",
+      "bytes": 665022
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-115-101.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 115,
+      "sha256": "8555b3f914723d734b173353e5e3b4bc5021aeca49b6a7b0cc068951bd708bff",
+      "bytes": 75813
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-115-102.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 115,
+      "sha256": "7167b4c188b43d8aecfc8bbae722b64790a02d8bc0bd7b8595711eb6e3c35f7f",
+      "bytes": 81172
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-115-103.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 115,
+      "sha256": "8d1e14ade57c78d938b29412285dd81ca291829b2d07734adbe8bcc3249248f1",
+      "bytes": 82577
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-115-104.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 115,
+      "sha256": "a0877ad6565bea2f22524235a274854dd8222b1aea88cac226ac091a2784efce",
+      "bytes": 55734
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-115-105.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 115,
+      "sha256": "a18243463648865b0bab71ae130242ac411fc19983fa9a6185b7abb00cc63b79",
+      "bytes": 60067
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-115-106.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 115,
+      "sha256": "927be99ed396953ce029a821f37a2db82e1c650cf88ffbd9579979de03d33e84",
+      "bytes": 44391
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-115-107.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 115,
+      "sha256": "88f281d8ceeeca74b1f2eac463bd4f86b7764017a92aa8766b3eff11dcfbc1ed",
+      "bytes": 59376
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-115-108.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 115,
+      "sha256": "9339712ccd370cb9aa928233cb8affc78c24198e6217e0bd8199b19b9dcb9e89",
+      "bytes": 104231
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-115-109.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 115,
+      "sha256": "1e85b71a67559bfb31bf7c6d38bd62fcbb1eed1b1ac61a6051d506b668e27298",
+      "bytes": 92414
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-115-110.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 115,
+      "sha256": "781f724bee96ea4f216e6ce21e7df223bd7e8cc38e7842dc4ce70949475514bc",
+      "bytes": 111468
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-115-111.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 115,
+      "sha256": "7fd7149c98e970c8120cd162f6187a5ad1f3bf501d01191c3b95a615d9fcacd8",
+      "bytes": 90031
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-115-112.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 115,
+      "sha256": "1b306c72ba2052af597567da88627507dc9178f8f9c944cf20b6cfd12929e976",
+      "bytes": 380257
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-115-113.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 115,
+      "sha256": "5c2d584b6388fda5559f743e3746514389b3b5dba3cc00c64c502ed620b0b433",
+      "bytes": 738643
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-115-114.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 115,
+      "sha256": "f41719397c9e777681aebf38c64f3da00fc7fa50ce16889b970c25bde77d6859",
+      "bytes": 704714
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-115-115.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 115,
+      "sha256": "95bcd3c98bde4be30b40f8c2f05636f8567757deeb662fdc3ee9bf1a186cc4c7",
+      "bytes": 657770
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-115-116.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 115,
+      "sha256": "c9a8c95f438b51f618feaa78464dfa2b1c6e65f52b52c4ab1894fb40c084c219",
+      "bytes": 592834
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-115-117.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 115,
+      "sha256": "9c51f6b731949ef0dc4c1b4a16194915adeff0793290a9139d51d61cc5d75524",
+      "bytes": 571024
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-115-118.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 115,
+      "sha256": "078101972fdf258381c951027380161932ecab8991affe80d080e0bfbe604f83",
+      "bytes": 726519
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-115-119.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 115,
+      "sha256": "436d064341eea3d7b598a25d410c482952eb3f80afb30c0d392257b76bead4f2",
+      "bytes": 694300
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-115-120.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 115,
+      "sha256": "4ad45ddd77d0e002c87a4503071fa7e2643114ff0e1a69db746544c763f2aebd",
+      "bytes": 729070
+    },
+    "cap-audio-2026.12.30.1/audio-official-english-115-121.m4a": {
+      "kind": "audio",
+      "source": "official",
+      "subject": "english",
+      "year": 115,
+      "sha256": "3125233ae31a6553f8ab88cc09c85f756135133d7d2d753bd82518f30c27cf89",
+      "bytes": 916231
     }
   }
 }

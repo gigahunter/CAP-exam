@@ -1779,7 +1779,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "句意為「男子在惡劣天氣中駕船航行」，(A) 為晴天、(B) 為男子落海，(C) 為男子在風雨大浪中駕船，故選 (C)。"
+      "explanationMd": "句意為「男子在惡劣天氣中駕船航行」，(A) 為晴天、(B) 為男子落海，(C) 為男子在風雨大浪中駕船，故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-115-101",
+          "ownerType": "question",
+          "ownerId": "english-115-101",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-115-101.m4a",
+          "sha256": "8555b3f914723d734b173353e5e3b4bc5021aeca49b6a7b0cc068951bd708bff",
+          "bytes": 75813,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-115-102",
@@ -1844,7 +1855,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "句意為「77 號公寓門上有個鈴鐺」，(A) 為 17 號、(B) 為信箱、(C) 為 77 號且掛有鈴鐺，故選 (C)。"
+      "explanationMd": "句意為「77 號公寓門上有個鈴鐺」，(A) 為 17 號、(B) 為信箱、(C) 為 77 號且掛有鈴鐺，故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-115-102",
+          "ownerType": "question",
+          "ownerId": "english-115-102",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-115-102.m4a",
+          "sha256": "7167b4c188b43d8aecfc8bbae722b64790a02d8bc0bd7b8595711eb6e3c35f7f",
+          "bytes": 81172,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-115-103",
@@ -1909,7 +1931,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "句意為「小女孩和她的狗都在享用餐點」，(A) 只有女孩吃、(B) 兩者在想食物、(C) 女孩與狗都在進食，故選 (C)。"
+      "explanationMd": "句意為「小女孩和她的狗都在享用餐點」，(A) 只有女孩吃、(B) 兩者在想食物、(C) 女孩與狗都在進食，故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-115-103",
+          "ownerType": "question",
+          "ownerId": "english-115-103",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-115-103.m4a",
+          "sha256": "8d1e14ade57c78d938b29412285dd81ca291829b2d07734adbe8bcc3249248f1",
+          "bytes": 82577,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-115-104",
@@ -1941,7 +1974,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "問句詢問「你最喜歡哪個節日？」，最適合回應為「Halloween is my favorite.」（萬聖節是我的最愛），故選 (B)。"
+      "explanationMd": "問句詢問「你最喜歡哪個節日？」，最適合回應為「Halloween is my favorite.」（萬聖節是我的最愛），故選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-115-104",
+          "ownerType": "question",
+          "ownerId": "english-115-104",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-115-104.m4a",
+          "sha256": "a0877ad6565bea2f22524235a274854dd8222b1aea88cac226ac091a2784efce",
+          "bytes": 55734,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-115-105",
@@ -1973,7 +2017,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "對方邀約「要一起看電影嗎？」，自然肯定回應為「Sure, why not?」（好啊，何樂不為？），故選 (B)。"
+      "explanationMd": "對方邀約「要一起看電影嗎？」，自然肯定回應為「Sure, why not?」（好啊，何樂不為？），故選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-115-105",
+          "ownerType": "question",
+          "ownerId": "english-115-105",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-115-105.m4a",
+          "sha256": "a18243463648865b0bab71ae130242ac411fc19983fa9a6185b7abb00cc63b79",
+          "bytes": 60067,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-115-106",
@@ -2005,7 +2060,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "詢問「晚餐派對要帶什麼去？」，回應建議帶巧克力蛋糕最恰當，故選 (C)。"
+      "explanationMd": "詢問「晚餐派對要帶什麼去？」，回應建議帶巧克力蛋糕最恰當，故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-115-106",
+          "ownerType": "question",
+          "ownerId": "english-115-106",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-115-106.m4a",
+          "sha256": "927be99ed396953ce029a821f37a2db82e1c650cf88ffbd9579979de03d33e84",
+          "bytes": 44391,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-115-107",
@@ -2037,7 +2103,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "對方說要去睡覺、明早見，最適合回應「All right. Good night.」（好的，晚安），故選 (A)。"
+      "explanationMd": "對方說要去睡覺、明早見，最適合回應「All right. Good night.」（好的，晚安），故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-115-107",
+          "ownerType": "question",
+          "ownerId": "english-115-107",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-115-107.m4a",
+          "sha256": "88f281d8ceeeca74b1f2eac463bd4f86b7764017a92aa8766b3eff11dcfbc1ed",
+          "bytes": 59376,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-115-108",
@@ -2069,7 +2146,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "詢問「這把雨傘是你的嗎？」，適當否認回應為「No, it’s not mine.」（不，那不是我的），故選 (A)。"
+      "explanationMd": "詢問「這把雨傘是你的嗎？」，適當否認回應為「No, it’s not mine.」（不，那不是我的），故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-115-108",
+          "ownerType": "question",
+          "ownerId": "english-115-108",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-115-108.m4a",
+          "sha256": "9339712ccd370cb9aa928233cb8affc78c24198e6217e0bd8199b19b9dcb9e89",
+          "bytes": 104231,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-115-109",
@@ -2101,7 +2189,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "對方致謝表示很喜歡送的相機，應禮貌回應「I’m glad you like it.」（很高興你喜歡），故選 (A)。"
+      "explanationMd": "對方致謝表示很喜歡送的相機，應禮貌回應「I’m glad you like it.」（很高興你喜歡），故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-115-109",
+          "ownerType": "question",
+          "ownerId": "english-115-109",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-115-109.m4a",
+          "sha256": "1e85b71a67559bfb31bf7c6d38bd62fcbb1eed1b1ac61a6051d506b668e27298",
+          "bytes": 92414,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-115-110",
@@ -2133,7 +2232,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "對方歷經數月終於完成城市藝術節畫作，應給予鼓勵「You should be proud of yourself.」（你應該為自己感到驕傲），故選 (B)。"
+      "explanationMd": "對方歷經數月終於完成城市藝術節畫作，應給予鼓勵「You should be proud of yourself.」（你應該為自己感到驕傲），故選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-115-110",
+          "ownerType": "question",
+          "ownerId": "english-115-110",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-115-110.m4a",
+          "sha256": "781f724bee96ea4f216e6ce21e7df223bd7e8cc38e7842dc4ce70949475514bc",
+          "bytes": 111468,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-115-111",
@@ -2165,7 +2275,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "對方稱讚「有沒有人說過你長得像電影裡那位帥醫生？」，貼切回應為「Actually, you’re the first one.」（其實你是第一個說的），故選 (B)。"
+      "explanationMd": "對方稱讚「有沒有人說過你長得像電影裡那位帥醫生？」，貼切回應為「Actually, you’re the first one.」（其實你是第一個說的），故選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-115-111",
+          "ownerType": "question",
+          "ownerId": "english-115-111",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-115-111.m4a",
+          "sha256": "7fd7149c98e970c8120cd162f6187a5ad1f3bf501d01191c3b95a615d9fcacd8",
+          "bytes": 90031,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-115-112",
@@ -2197,7 +2318,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "男孩通知打掃時間結束，因下雨老師宣布體育課改在體育館（gym）上課而非操場，要大家趕快去體育館，故選 (A)。"
+      "explanationMd": "男孩通知打掃時間結束，因下雨老師宣布體育課改在體育館（gym）上課而非操場，要大家趕快去體育館，故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-115-112",
+          "ownerType": "question",
+          "ownerId": "english-115-112",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-115-112.m4a",
+          "sha256": "1b306c72ba2052af597567da88627507dc9178f8f9c944cf20b6cfd12929e976",
+          "bytes": 380257,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-115-113",
@@ -2229,7 +2361,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "女子最後妥協「All right, all right.」，同意由男子排隊買票「今天」看電影，故選 (A)。"
+      "explanationMd": "女子最後妥協「All right, all right.」，同意由男子排隊買票「今天」看電影，故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-115-113",
+          "ownerType": "question",
+          "ownerId": "english-115-113",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-115-113.m4a",
+          "sha256": "5c2d584b6388fda5559f743e3746514389b3b5dba3cc00c64c502ed620b0b433",
+          "bytes": 738643,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-115-114",
@@ -2261,7 +2404,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "廣播提醒大家抽空去醫院找醫生檢查眼睛健康（have the doctor check your eyes），故選 (B)。"
+      "explanationMd": "廣播提醒大家抽空去醫院找醫生檢查眼睛健康（have the doctor check your eyes），故選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-115-114",
+          "ownerType": "question",
+          "ownerId": "english-115-114",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-115-114.m4a",
+          "sha256": "f41719397c9e777681aebf38c64f3da00fc7fa50ce16889b970c25bde77d6859",
+          "bytes": 704714,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-115-115",
@@ -2293,7 +2447,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "男孩不想提考試、女孩說連新手機都泡湯、舊手機可能也不保，可見兩人都考得很差，故選 (A)。"
+      "explanationMd": "男孩不想提考試、女孩說連新手機都泡湯、舊手機可能也不保，可見兩人都考得很差，故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-115-115",
+          "ownerType": "question",
+          "ownerId": "english-115-115",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-115-115.m4a",
+          "sha256": "95bcd3c98bde4be30b40f8c2f05636f8567757deeb662fdc3ee9bf1a186cc4c7",
+          "bytes": 657770,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-115-116",
@@ -2325,7 +2490,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "男子並未覺得大城市生活令人興奮，只說「那不是家」且想家，可知他並不真正享受在 Lake City 的生活，故選 (C)。"
+      "explanationMd": "男子並未覺得大城市生活令人興奮，只說「那不是家」且想家，可知他並不真正享受在 Lake City 的生活，故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-115-116",
+          "ownerType": "question",
+          "ownerId": "english-115-116",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-115-116.m4a",
+          "sha256": "c9a8c95f438b51f618feaa78464dfa2b1c6e65f52b52c4ab1894fb40c084c219",
+          "bytes": 592834,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-115-117",
@@ -2357,7 +2533,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "薯條油到像在游泳（食物差），老闆對狗跳上桌咬麵包毫無作為（服務差），可知「for the birds」意指食物和服務都很糟，故選 (B)。"
+      "explanationMd": "薯條油到像在游泳（食物差），老闆對狗跳上桌咬麵包毫無作為（服務差），可知「for the birds」意指食物和服務都很糟，故選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-115-117",
+          "ownerType": "question",
+          "ownerId": "english-115-117",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-115-117.m4a",
+          "sha256": "9c51f6b731949ef0dc4c1b4a16194915adeff0793290a9139d51d61cc5d75524",
+          "bytes": 571024,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-115-118",
@@ -2389,7 +2576,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "女子認為自己有更好的事要做（煮大餐、陪貓玩），而且不在乎非朋友的話，打算什麼都不做，故選 (A)。"
+      "explanationMd": "女子認為自己有更好的事要做（煮大餐、陪貓玩），而且不在乎非朋友的話，打算什麼都不做，故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-115-118",
+          "ownerType": "question",
+          "ownerId": "english-115-118",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-115-118.m4a",
+          "sha256": "078101972fdf258381c951027380161932ecab8991affe80d080e0bfbe604f83",
+          "bytes": 726519,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-115-119",
@@ -2421,7 +2619,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "媽媽說上次帶去的書整趟都躺在包包裡（在飛機看電影、在飯店滑手機），可見她認為他根本不會讀，故選 (A)。"
+      "explanationMd": "媽媽說上次帶去的書整趟都躺在包包裡（在飛機看電影、在飯店滑手機），可見她認為他根本不會讀，故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-115-119",
+          "ownerType": "question",
+          "ownerId": "english-115-119",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-115-119.m4a",
+          "sha256": "436d064341eea3d7b598a25d410c482952eb3f80afb30c0d392257b76bead4f2",
+          "bytes": 694300,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-115-120",
@@ -2453,7 +2662,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "最後哥哥改口「偶爾雙腳離地似乎沒那麼糟」，決定讓妹妹騎腳踏車載他，故選 (B)。"
+      "explanationMd": "最後哥哥改口「偶爾雙腳離地似乎沒那麼糟」，決定讓妹妹騎腳踏車載他，故選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-115-120",
+          "ownerType": "question",
+          "ownerId": "english-115-120",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-115-120.m4a",
+          "sha256": "4ad45ddd77d0e002c87a4503071fa7e2643114ff0e1a69db746544c763f2aebd",
+          "bytes": 729070,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-115-121",
@@ -2485,7 +2705,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "三位受訪者都正面支持鐵路地下化計畫（「finally somebody’s doing something」「waited so long」「everyone will love it」），故選 (A)。"
+      "explanationMd": "三位受訪者都正面支持鐵路地下化計畫（「finally somebody’s doing something」「waited so long」「everyone will love it」），故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-115-121",
+          "ownerType": "question",
+          "ownerId": "english-115-121",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-115-121.m4a",
+          "sha256": "3125233ae31a6553f8ab88cc09c85f756135133d7d2d753bd82518f30c27cf89",
+          "bytes": 916231,
+          "source": "official"
+        }
+      ]
     }
   ]
 }

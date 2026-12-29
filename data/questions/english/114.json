@@ -1777,7 +1777,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "播放內容為「女孩正在拍狐狸的照片（taking a picture of the foxes）」。圖 (A) 拿相機拍狐狸，(B) 為畫畫，(C) 為拍青蛙，選 (A)。"
+      "explanationMd": "播放內容為「女孩正在拍狐狸的照片（taking a picture of the foxes）」。圖 (A) 拿相機拍狐狸，(B) 為畫畫，(C) 為拍青蛙，選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-114-101",
+          "ownerType": "question",
+          "ownerId": "english-114-101",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-114-101.m4a",
+          "sha256": "6017d77ec010f0c5d8d9a663d73b7893a9d40aa1fd4dbbeb66d4874a726835bf",
+          "bytes": 73066,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-114-102",
@@ -1842,7 +1853,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "播放內容為「女孩在電腦前一邊吃爆米花一邊看電影」。(A) 在電影院，(B) 在喝飲料，(C) 在電腦前吃爆米花，選 (C)。"
+      "explanationMd": "播放內容為「女孩在電腦前一邊吃爆米花一邊看電影」。(A) 在電影院，(B) 在喝飲料，(C) 在電腦前吃爆米花，選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-114-102",
+          "ownerType": "question",
+          "ownerId": "english-114-102",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-114-102.m4a",
+          "sha256": "20a53bb4e35ed010f85f7316ae828c526f532f566ca8f30bf175d27f7ef56ccb",
+          "bytes": 86501,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-114-103",
@@ -1907,7 +1929,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "播放內容為「颱風將經過島嶼北部，6:30 登陸，中午前離開」。(A) 走南部，(B) 下午 3:30 離開，(C) 經過北部並於 11:30 AM 離開，選 (C)。"
+      "explanationMd": "播放內容為「颱風將經過島嶼北部，6:30 登陸，中午前離開」。(A) 走南部，(B) 下午 3:30 離開，(C) 經過北部並於 11:30 AM 離開，選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-114-103",
+          "ownerType": "question",
+          "ownerId": "english-114-103",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-114-103.m4a",
+          "sha256": "10dca26e7a2d4b73c6c44c50335659a343cca6a69da7949ba2e296bb114fb847",
+          "bytes": 156911,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-114-104",
@@ -1939,7 +1972,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "問句詢問通常如何去上班（交通方式），回應 Usually by metro. 最恰當，選 (B)。"
+      "explanationMd": "問句詢問通常如何去上班（交通方式），回應 Usually by metro. 最恰當，選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-114-104",
+          "ownerType": "question",
+          "ownerId": "english-114-104",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-114-104.m4a",
+          "sha256": "812615379d8801349cf660e07739081d46b1abd86315eca2631c35041dcb8820",
+          "bytes": 52100,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-114-105",
@@ -1971,7 +2015,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "問句詢問應將鉛筆放在哪裡，回應 Just leave them on the table. 最恰當，選 (A)。"
+      "explanationMd": "問句詢問應將鉛筆放在哪裡，回應 Just leave them on the table. 最恰當，選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-114-105",
+          "ownerType": "question",
+          "ownerId": "english-114-105",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-114-105.m4a",
+          "sha256": "7a7f5bf68336da28d90f742f8d3f0c1f7d84c2117c0d370e534fdc8fe86a8a44",
+          "bytes": 68747,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-114-106",
@@ -2003,7 +2058,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "問句詢問廚房裡是什麼東西聞起來這麼香，回應 Your favorite apple pie. 最恰當，選 (B)。"
+      "explanationMd": "問句詢問廚房裡是什麼東西聞起來這麼香，回應 Your favorite apple pie. 最恰當，選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-114-106",
+          "ownerType": "question",
+          "ownerId": "english-114-106",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-114-106.m4a",
+          "sha256": "460f6b12e3c8c57408760196a1ddd0b4f1a1ea9187ce262addac220e3103d74c",
+          "bytes": 78857,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-114-107",
@@ -2035,7 +2101,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "對方問「想不想聽我的瘋狂點子」，最適合回答 Sure, what is it?，選 (A)。"
+      "explanationMd": "對方問「想不想聽我的瘋狂點子」，最適合回答 Sure, what is it?，選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-114-107",
+          "ownerType": "question",
+          "ownerId": "english-114-107",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-114-107.m4a",
+          "sha256": "71305b96837dd7d836c4c0e4f5ab43c57cef5362b1a386070ea77d9d76f47a41",
+          "bytes": 65561,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-114-108",
@@ -2067,7 +2144,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "對方說錯過末班公車只好走路回家，回應 Don’t worry. I can give you a ride.（載你一程）最自然，選 (B)。"
+      "explanationMd": "對方說錯過末班公車只好走路回家，回應 Don’t worry. I can give you a ride.（載你一程）最自然，選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-114-108",
+          "ownerType": "question",
+          "ownerId": "english-114-108",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-114-108.m4a",
+          "sha256": "a1d2a7bea3adb634edee54abed6d5c756473995fb88d316ada29f817ccaaef92",
+          "bytes": 117397,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-114-109",
@@ -2099,7 +2187,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "對方問「你不要吃晚餐嗎？已經七點了」，回應 No, I’m not really hungry. 最合理，選 (C)。"
+      "explanationMd": "對方問「你不要吃晚餐嗎？已經七點了」，回應 No, I’m not really hungry. 最合理，選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-114-109",
+          "ownerType": "question",
+          "ownerId": "english-114-109",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-114-109.m4a",
+          "sha256": "8c1c1f7af81590f2ce5cd5a89ca99a8f0e936a063e59ce3db77ee586e7860de5",
+          "bytes": 70094,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-114-110",
@@ -2131,7 +2230,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "對方問鋼琴老師是誰，回應 I taught myself.（我自學的）最恰當，選 (A)。"
+      "explanationMd": "對方問鋼琴老師是誰，回應 I taught myself.（我自學的）最恰當，選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-114-110",
+          "ownerType": "question",
+          "ownerId": "english-114-110",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-114-110.m4a",
+          "sha256": "454097c0a154c3e276c6421e2b001aeba786cedf8ff9d2fc0d4dd46b7cee3c0a",
+          "bytes": 94725,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-114-111",
@@ -2163,7 +2273,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "對方詢問在哪裡可以找到 Dr. Holland，回應 No, have you tried calling him? 最合理，選 (B)。"
+      "explanationMd": "對方詢問在哪裡可以找到 Dr. Holland，回應 No, have you tried calling him? 最合理，選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-114-111",
+          "ownerType": "question",
+          "ownerId": "english-114-111",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-114-111.m4a",
+          "sha256": "2c46aa63431dd6307db3db338312f65aef32c6db3436c32b86230a425cc87623",
+          "bytes": 89502,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-114-112",
@@ -2195,7 +2316,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "兩人先後否決做卡片與去新餐廳訂位，最後一致同意在家煮一頓豐盛晚餐（cook a nice dinner for him），選 (B)。"
+      "explanationMd": "兩人先後否決做卡片與去新餐廳訂位，最後一致同意在家煮一頓豐盛晚餐（cook a nice dinner for him），選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-114-112",
+          "ownerType": "question",
+          "ownerId": "english-114-112",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-114-112.m4a",
+          "sha256": "a779ad06227e45bde9bdff7454e985867e5da18e1c955d10c0999293afe2edf6",
+          "bytes": 903754,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-114-113",
@@ -2227,7 +2359,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "男子先要 cookies, milk, ice cream，隨即取消冰淇淋（maybe no ice cream this time），最後加上 tomatoes，故需要餅乾、牛奶與番茄，選 (A)。"
+      "explanationMd": "男子先要 cookies, milk, ice cream，隨即取消冰淇淋（maybe no ice cream this time），最後加上 tomatoes，故需要餅乾、牛奶與番茄，選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-114-113",
+          "ownerType": "question",
+          "ownerId": "english-114-113",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-114-113.m4a",
+          "sha256": "8287b85d5d2e8dd55bd08740af820481056338657d2bbd1237004198bf5bc626",
+          "bytes": 396494,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-114-114",
@@ -2259,7 +2402,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "男子提醒用冷水洗滌與吊掛晾乾，女子要求襯衫（shirt）裝盒，且男子指引二樓有禮品店，故兩人在服飾店（clothes shop），選 (C)。"
+      "explanationMd": "男子提醒用冷水洗滌與吊掛晾乾，女子要求襯衫（shirt）裝盒，且男子指引二樓有禮品店，故兩人在服飾店（clothes shop），選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-114-114",
+          "ownerType": "question",
+          "ownerId": "english-114-114",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-114-114.m4a",
+          "sha256": "4e351fcd8248b215cc5690a05353f001b8baf59e2fde2d7cf3f08c6164ec6f9e",
+          "bytes": 514531,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-114-115",
@@ -2291,7 +2445,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "男子開車轉彎沒注意到過馬路的路人，幸好對方即時閃開沒撞到，故 close call 意指「差點撞到人、驚險一刻」，選 (A)。"
+      "explanationMd": "男子開車轉彎沒注意到過馬路的路人，幸好對方即時閃開沒撞到，故 close call 意指「差點撞到人、驚險一刻」，選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-114-115",
+          "ownerType": "question",
+          "ownerId": "english-114-115",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-114-115.m4a",
+          "sha256": "46f09b33affd0a080b5ce7c0b01a37164be293692b17ec254e2760b1965cdb2c",
+          "bytes": 478500,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-114-116",
@@ -2323,7 +2488,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "Scott（男子）的班級烤了派並買了水果做果汁；女子班級彩繪杯盤（not selling food）；Lily 班級準備遊戲，故賣食物的是男子班級，選 (A)。"
+      "explanationMd": "Scott（男子）的班級烤了派並買了水果做果汁；女子班級彩繪杯盤（not selling food）；Lily 班級準備遊戲，故賣食物的是男子班級，選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-114-116",
+          "ownerType": "question",
+          "ownerId": "english-114-116",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-114-116.m4a",
+          "sha256": "c5e4c0ae31d91be66d2610c028e96d4245740c8a99cff15be277e619c5925231",
+          "bytes": 468887,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-114-117",
@@ -2355,7 +2531,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "女子說今天是幫男子慶生，不該讓他待在廚房洗盤子，並催促他出去玩（Now go and have fun），可見她希望壽星好好享受生日，選 (B)。"
+      "explanationMd": "女子說今天是幫男子慶生，不該讓他待在廚房洗盤子，並催促他出去玩（Now go and have fun），可見她希望壽星好好享受生日，選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-114-117",
+          "ownerType": "question",
+          "ownerId": "english-114-117",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-114-117.m4a",
+          "sha256": "e6e8153fd3bf0d02d15cef12cdf8ccbd44928eb59a525c0e4f0bf07a0247afbb",
+          "bytes": 671343,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-114-118",
@@ -2387,7 +2574,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "女子在面試時謊稱自己會說中文（其實只會說小籠包與謝謝），因擔心被發現惹上麻煩而決定婉拒工作，選 (C)。"
+      "explanationMd": "女子在面試時謊稱自己會說中文（其實只會說小籠包與謝謝），因擔心被發現惹上麻煩而決定婉拒工作，選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-114-118",
+          "ownerType": "question",
+          "ownerId": "english-114-118",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-114-118.m4a",
+          "sha256": "df66edec18547ff6ab081955629cace12b81abb25a3e560434929770a4e34444",
+          "bytes": 879714,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-114-119",
@@ -2419,7 +2617,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "女子向男子說明臺灣聽到垃圾車音樂就出門倒垃圾的收運方式（stops for only five minutes），選 (B)。"
+      "explanationMd": "女子向男子說明臺灣聽到垃圾車音樂就出門倒垃圾的收運方式（stops for only five minutes），選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-114-119",
+          "ownerType": "question",
+          "ownerId": "english-114-119",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-114-119.m4a",
+          "sha256": "476a67c65d576585e7dacc2ea70b92a9dc9387a316a0305f65ee1259dff30c6c",
+          "bytes": 872348,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-114-120",
@@ -2451,7 +2660,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "女子過去五年已經聽過 Alan 說無數次要搬去美國，因此根本不相信他真的會搬走，選 (B)。"
+      "explanationMd": "女子過去五年已經聽過 Alan 說無數次要搬去美國，因此根本不相信他真的會搬走，選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-114-120",
+          "ownerType": "question",
+          "ownerId": "english-114-120",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-114-120.m4a",
+          "sha256": "ee015aadaf1a0708f7fe4994815e5ec8e3f68982469f2310835de5c636cdbb69",
+          "bytes": 704530,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-114-121",
@@ -2483,7 +2703,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "廣播公告因大雨比賽須暫停較長時間，預計一小時後停雨並另行通知復賽；(A) 誤（非 soon），(B) 誤（買點心才送免費飲料），故選 (C)。"
+      "explanationMd": "廣播公告因大雨比賽須暫停較長時間，預計一小時後停雨並另行通知復賽；(A) 誤（非 soon），(B) 誤（買點心才送免費飲料），故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-114-121",
+          "ownerType": "question",
+          "ownerId": "english-114-121",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-114-121.m4a",
+          "sha256": "bdc3c27a4787af7ab748a4d59ff5d434973014c9aa4f34d7bc7d1c8fa6142a60",
+          "bytes": 665022,
+          "source": "official"
+        }
+      ]
     }
   ]
 }

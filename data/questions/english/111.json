@@ -1844,6 +1844,17 @@
           "height": 635,
           "optionKey": "C"
         }
+      ],
+      "audios": [
+        {
+          "id": "audio-official-english-111-101",
+          "ownerType": "question",
+          "ownerId": "english-111-101",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-111-101.m4a",
+          "sha256": "ce3cd92b2f74ee7eca5517f6647c908654430548529079782c7e5e85885b46bf",
+          "bytes": 76369,
+          "source": "official"
+        }
       ]
     },
     {
@@ -1904,6 +1915,17 @@
           "width": 649,
           "height": 650,
           "optionKey": "C"
+        }
+      ],
+      "audios": [
+        {
+          "id": "audio-official-english-111-102",
+          "ownerType": "question",
+          "ownerId": "english-111-102",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-111-102.m4a",
+          "sha256": "73c4b9a25a8221a7787504ddb283f4b3002013bd4170b6551e9dd3f290c13f3d",
+          "bytes": 69300,
+          "source": "official"
         }
       ]
     },
@@ -1966,6 +1988,17 @@
           "height": 650,
           "optionKey": "C"
         }
+      ],
+      "audios": [
+        {
+          "id": "audio-official-english-111-103",
+          "ownerType": "question",
+          "ownerId": "english-111-103",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-111-103.m4a",
+          "sha256": "d9c297d5e51f69b6a1ac83b780d6918b6a22d40ce28e6ab7b979193fc38a60be",
+          "bytes": 73894,
+          "source": "official"
+        }
       ]
     },
     {
@@ -1998,7 +2031,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "對方詢問「我可以吃最後一塊披薩嗎？」，最自然答應的回應為「當然，拿去吃吧」（Sure, have it.），故選 (B)。"
+      "explanationMd": "對方詢問「我可以吃最後一塊披薩嗎？」，最自然答應的回應為「當然，拿去吃吧」（Sure, have it.），故選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-111-104",
+          "ownerType": "question",
+          "ownerId": "english-111-104",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-111-104.m4a",
+          "sha256": "4b790a80737745b41a95fbd822fd9122eb2f91396722a8b4f065ea740243f17a",
+          "bytes": 67215,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-111-105",
@@ -2030,7 +2074,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "對方問路「請問洗手間往哪邊走？」，最合適回應為指明方向「喔，就在那邊」（Oh, it’s just over there.），故選 (C)。"
+      "explanationMd": "對方問路「請問洗手間往哪邊走？」，最合適回應為指明方向「喔，就在那邊」（Oh, it’s just over there.），故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-111-105",
+          "ownerType": "question",
+          "ownerId": "english-111-105",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-111-105.m4a",
+          "sha256": "1c38b916092f63a5e8bc379de603655f4b341e9d2a4e6183785c4ff44ff2783a",
+          "bytes": 66750,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-111-106",
@@ -2062,7 +2117,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "對方說外面很冷並提議「我們回去拿外套吧」，最自然的同意回應為「好主意」（That’s a good idea.），故選 (B)。"
+      "explanationMd": "對方說外面很冷並提議「我們回去拿外套吧」，最自然的同意回應為「好主意」（That’s a good idea.），故選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-111-106",
+          "ownerType": "question",
+          "ownerId": "english-111-106",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-111-106.m4a",
+          "sha256": "e3d3e79e617c9f6b375e0044c115383cef6a81bf9efc1479ff7e15219332dd0f",
+          "bytes": 98254,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-111-107",
@@ -2094,7 +2160,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "問句詢問頻率（How often...），應以頻率副詞片語回答「幾乎每個月」（Almost every month.），故選 (A)。"
+      "explanationMd": "問句詢問頻率（How often...），應以頻率副詞片語回答「幾乎每個月」（Almost every month.），故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-111-107",
+          "ownerType": "question",
+          "ownerId": "english-111-107",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-111-107.m4a",
+          "sha256": "c408a8627aa99cf5e81e6f680f655e8d7c2b4797486abe1b63e5ffacb35e9dcf",
+          "bytes": 59667,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-111-108",
@@ -2126,7 +2203,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "問句詢問「晚餐時坐在 Amanda 旁邊的男生是誰？」，對應回答身分「那是她先生」（That was her husband.），故選 (B)。"
+      "explanationMd": "問句詢問「晚餐時坐在 Amanda 旁邊的男生是誰？」，對應回答身分「那是她先生」（That was her husband.），故選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-111-108",
+          "ownerType": "question",
+          "ownerId": "english-111-108",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-111-108.m4a",
+          "sha256": "bb03b5cf20274a5c474c71f5aa0e6d07e8e56717ef10840a639354d7ac74d79d",
+          "bytes": 122073,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-111-109",
@@ -2158,7 +2246,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "問句詢問派對「幾點開始？」（What time...），應以具體時間回答「中午」（At noon.），故選 (A)。"
+      "explanationMd": "問句詢問派對「幾點開始？」（What time...），應以具體時間回答「中午」（At noon.），故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-111-109",
+          "ownerType": "question",
+          "ownerId": "english-111-109",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-111-109.m4a",
+          "sha256": "0ba12b0498a18e19cbf22a1028063af92032398ac1f9c5a5e88e742b8faa865a",
+          "bytes": 80964,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-111-110",
@@ -2190,7 +2289,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "對方關心你整個早上都沒說話「你還好嗎？」，最合適回應為「不太好，我又頭痛了」（Not really, I have a headache again.），故選 (B)。"
+      "explanationMd": "對方關心你整個早上都沒說話「你還好嗎？」，最合適回應為「不太好，我又頭痛了」（Not really, I have a headache again.），故選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-111-110",
+          "ownerType": "question",
+          "ownerId": "english-111-110",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-111-110.m4a",
+          "sha256": "cdf7db4f5fe4c5b73ac2905eeab6c9d694dfee66c119ef2428ae475ebde2e497",
+          "bytes": 76423,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-111-111",
@@ -2222,7 +2332,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "對方問你有沒有跟 Miranda 說到話並提到她找你整個下午，最適合回應為「我也一直在找她」（I was looking for her, too.），故選 (C)。"
+      "explanationMd": "對方問你有沒有跟 Miranda 說到話並提到她找你整個下午，最適合回應為「我也一直在找她」（I was looking for her, too.），故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-111-111",
+          "ownerType": "question",
+          "ownerId": "english-111-111",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-111-111.m4a",
+          "sha256": "da8cc7d87290509fae60547531b0004e390d0335cdf6964b7710aa18c231c916",
+          "bytes": 186032,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-111-112",
@@ -2254,7 +2375,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "百貨公司廣播宣布二樓鞋區正在特賣，男女鞋半價、童鞋 500 元，故選 (A)。"
+      "explanationMd": "百貨公司廣播宣布二樓鞋區正在特賣，男女鞋半價、童鞋 500 元，故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-111-112",
+          "ownerType": "question",
+          "ownerId": "english-111-112",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-111-112.m4a",
+          "sha256": "754612ecfd1bb15af2930b773ff72c67bcca2745d7500bcf80e42d44855d0bbf",
+          "bytes": 400168,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-111-113",
@@ -2286,7 +2418,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "男子在電話中表示還在等公車，約 10 至 15 分鐘後才能抵達餐廳，可知他目前在公車站牌旁，故選 (B)。"
+      "explanationMd": "男子在電話中表示還在等公車，約 10 至 15 分鐘後才能抵達餐廳，可知他目前在公車站牌旁，故選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-111-113",
+          "ownerType": "question",
+          "ownerId": "english-111-113",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-111-113.m4a",
+          "sha256": "406e0e889941d342cf7179ad33b6aeaa59d49f140a08dbabbaa51455801451af",
+          "bytes": 629097,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-111-114",
@@ -2318,7 +2461,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "店員是女子的大書迷，稱讚她所有書籍並詢問下一本書內容及請她簽書，可知女子是一名作家，故選 (A)。"
+      "explanationMd": "店員是女子的大書迷，稱讚她所有書籍並詢問下一本書內容及請她簽書，可知女子是一名作家，故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-111-114",
+          "ownerType": "question",
+          "ownerId": "english-111-114",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-111-114.m4a",
+          "sha256": "efbbc51b83535e4d5474df227babb56d673c0bc37483ad0c96e6663d2a8b793d",
+          "bytes": 807200,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-111-115",
@@ -2350,7 +2504,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "女生覺得天天吃自己的午餐很膩、男生也抱怨自己總吃同樣的三明治與餅乾，兩人最後高興交換午餐，顯示他們都不太喜歡自己的午餐，故選 (A)。"
+      "explanationMd": "女生覺得天天吃自己的午餐很膩、男生也抱怨自己總吃同樣的三明治與餅乾，兩人最後高興交換午餐，顯示他們都不太喜歡自己的午餐，故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-111-115",
+          "ownerType": "question",
+          "ownerId": "english-111-115",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-111-115.m4a",
+          "sha256": "1cbda1ce7ec79d611ba5906e7e89204538594d0530c5fcecc516b9bd6297d996",
+          "bytes": 540603,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-111-116",
@@ -2382,7 +2547,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "近中午了而 Anderson 太太竟是店裡今天第一個客人，生意非常冷清，顯示男子店裡的生意不好，故選 (A)。"
+      "explanationMd": "近中午了而 Anderson 太太竟是店裡今天第一個客人，生意非常冷清，顯示男子店裡的生意不好，故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-111-116",
+          "ownerType": "question",
+          "ownerId": "english-111-116",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-111-116.m4a",
+          "sha256": "590f9d7f856a3ceaf4e8db6457626a6b2648c8279951d11807673a7d38029ded",
+          "bytes": 644548,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-111-117",
@@ -2414,7 +2590,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "講者宣布現在開始午餐休息（11:30–12:30），便當已備妥於 503 會議室，請大家前往領取並就座用餐，故選 (A)。"
+      "explanationMd": "講者宣布現在開始午餐休息（11:30–12:30），便當已備妥於 503 會議室，請大家前往領取並就座用餐，故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-111-117",
+          "ownerType": "question",
+          "ownerId": "english-111-117",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-111-117.m4a",
+          "sha256": "11912555561e306d0d00f793cd40e96a27bcdb6e9a7fd591321ad8fb086fa919",
+          "bytes": 587178,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-111-118",
@@ -2446,7 +2633,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "消防局人員提醒買新鮮砍下的聖誕樹、掛燈前先檢查、絕不在樹旁放蠟燭、枯黃後移出屋外，重點在如何讓聖誕樹遠離火災，故選 (C)。"
+      "explanationMd": "消防局人員提醒買新鮮砍下的聖誕樹、掛燈前先檢查、絕不在樹旁放蠟燭、枯黃後移出屋外，重點在如何讓聖誕樹遠離火災，故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-111-118",
+          "ownerType": "question",
+          "ownerId": "english-111-118",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-111-118.m4a",
+          "sha256": "d12f952adb5482be5a82712329055b9767baf4c4067ff0f8c4ec59de727add69",
+          "bytes": 738775,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-111-119",
@@ -2478,7 +2676,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "兩人騎機車長途旅行後腰痠腿痛，自嘲十多年沒這樣騎了、現在這個年紀吃不消，故這句話意指他們不再年輕，故選 (A)。"
+      "explanationMd": "兩人騎機車長途旅行後腰痠腿痛，自嘲十多年沒這樣騎了、現在這個年紀吃不消，故這句話意指他們不再年輕，故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-111-119",
+          "ownerType": "question",
+          "ownerId": "english-111-119",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-111-119.m4a",
+          "sha256": "39e360fdd12b369c087701dfcb29b0a52803eb1f40bd711cbe819247782cbc90",
+          "bytes": 851734,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-111-120",
@@ -2510,7 +2719,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "女子以為演出《Dark Mountain》的是 Jason Smith，經男子提醒才知道那是另一位年輕早逝的演員 Hank Biden，故選 (C)。"
+      "explanationMd": "女子以為演出《Dark Mountain》的是 Jason Smith，經男子提醒才知道那是另一位年輕早逝的演員 Hank Biden，故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-111-120",
+          "ownerType": "question",
+          "ownerId": "english-111-120",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-111-120.m4a",
+          "sha256": "504876b862536f786fd41ccdcd3ad20bff55fcc1ca7bd497409d6962cb7418f5",
+          "bytes": 662724,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-111-121",
@@ -2542,7 +2762,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "因電影只剩 7:30 場次（且男方已先買好票），距離開演近三小時，兩人決定先吃早一點的晚餐再去逛新書店，故選 (A)。"
+      "explanationMd": "因電影只剩 7:30 場次（且男方已先買好票），距離開演近三小時，兩人決定先吃早一點的晚餐再去逛新書店，故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-111-121",
+          "ownerType": "question",
+          "ownerId": "english-111-121",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-111-121.m4a",
+          "sha256": "0d546435ca76d5fea06f8bd386c049daa80ea640e70a5b51ba4e9cd7d20a9f4d",
+          "bytes": 862829,
+          "source": "official"
+        }
+      ]
     }
   ]
 }

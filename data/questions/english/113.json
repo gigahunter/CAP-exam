@@ -1753,6 +1753,17 @@
           "height": 644,
           "optionKey": "C"
         }
+      ],
+      "audios": [
+        {
+          "id": "audio-official-english-113-101",
+          "ownerType": "question",
+          "ownerId": "english-113-101",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-113-101.m4a",
+          "sha256": "f88fb54e7811d08ca07f5229e4e23344af5eb679c8d2bd1b93bfb6f036b43643",
+          "bytes": 65259,
+          "source": "official"
+        }
       ]
     },
     {
@@ -1813,6 +1824,17 @@
           "width": 642,
           "height": 641,
           "optionKey": "C"
+        }
+      ],
+      "audios": [
+        {
+          "id": "audio-official-english-113-102",
+          "ownerType": "question",
+          "ownerId": "english-113-102",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-113-102.m4a",
+          "sha256": "1a58628f679b571d9df3ca7329ec41e0e3d41e6c2eb5f4269b83e9b060ef46cc",
+          "bytes": 157933,
+          "source": "official"
         }
       ]
     },
@@ -1875,6 +1897,17 @@
           "height": 492,
           "optionKey": "C"
         }
+      ],
+      "audios": [
+        {
+          "id": "audio-official-english-113-103",
+          "ownerType": "question",
+          "ownerId": "english-113-103",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-113-103.m4a",
+          "sha256": "636ae4d180e109fc2b1f410709b39dcbf62432689c5a13b4c7f824c93e779ad7",
+          "bytes": 140554,
+          "source": "official"
+        }
       ]
     },
     {
@@ -1907,7 +1940,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "問句詢問是否有兄弟姊妹，最適合回應「沒有，我是獨生子女」（No, I’m the only child.），故選 (C)。"
+      "explanationMd": "問句詢問是否有兄弟姊妹，最適合回應「沒有，我是獨生子女」（No, I’m the only child.），故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-113-104",
+          "ownerType": "question",
+          "ownerId": "english-113-104",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-113-104.m4a",
+          "sha256": "b7be1ad0e8b33458e26972ccad6f377b37666ccd1acaaf037db0851ea4231d3c",
+          "bytes": 55869,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-113-105",
@@ -1939,7 +1983,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "對方催促電影十分鐘後開演，最適合回應「別擔心，我們不會遲到」（Don’t worry. We won’t be late.），故選 (A)。"
+      "explanationMd": "對方催促電影十分鐘後開演，最適合回應「別擔心，我們不會遲到」（Don’t worry. We won’t be late.），故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-113-105",
+          "ownerType": "question",
+          "ownerId": "english-113-105",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-113-105.m4a",
+          "sha256": "ebd6dbb52dcfd7b03eeb5d5ec4fb9951e2cc43ed4b014de4567f5596e3244555",
+          "bytes": 68158,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-113-106",
@@ -1971,7 +2026,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "詢問右腿怎麼了，最適合說明原因「我被狗咬了」（I was bitten by a dog.），故選 (C)。"
+      "explanationMd": "詢問右腿怎麼了，最適合說明原因「我被狗咬了」（I was bitten by a dog.），故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-113-106",
+          "ownerType": "question",
+          "ownerId": "english-113-106",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-113-106.m4a",
+          "sha256": "625d5f00f82d26636aa4a364aacd6877e51e76d99f6000cfec47c9a63dd6580f",
+          "bytes": 78009,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-113-107",
@@ -2003,7 +2069,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "詢問是否也要再點一塊起司蛋糕，最適合回應「不用了，我吃不下了」（No, I can’t eat any more.），故選 (A)。"
+      "explanationMd": "詢問是否也要再點一塊起司蛋糕，最適合回應「不用了，我吃不下了」（No, I can’t eat any more.），故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-113-107",
+          "ownerType": "question",
+          "ownerId": "english-113-107",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-113-107.m4a",
+          "sha256": "a9f97f964a3060d8cb14d35d944e413f8762aa19e86e518334b8028f6714c8e0",
+          "bytes": 78048,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-113-108",
@@ -2035,7 +2112,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "詢問狗的外觀特徵，應描述體型、顏色與尾巴特徵（It’s small, gray, and has a long tail.），故選 (B)。"
+      "explanationMd": "詢問狗的外觀特徵，應描述體型、顏色與尾巴特徵（It’s small, gray, and has a long tail.），故選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-113-108",
+          "ownerType": "question",
+          "ownerId": "english-113-108",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-113-108.m4a",
+          "sha256": "cff4a125524359654a033399efcb712917a5bc55a52d196c22edeeaee1347045",
+          "bytes": 89899,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-113-109",
@@ -2067,7 +2155,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "詢問上次見到 Bill 是什麼時候，回答距離現在的時間「大約一年了」（It’s been about a year.），故選 (A)。"
+      "explanationMd": "詢問上次見到 Bill 是什麼時候，回答距離現在的時間「大約一年了」（It’s been about a year.），故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-113-109",
+          "ownerType": "question",
+          "ownerId": "english-113-109",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-113-109.m4a",
+          "sha256": "f642faf33c0946d26576937ff150df6fd0693bb4e19cabece15bb2728c169751",
+          "bytes": 128331,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-113-110",
@@ -2099,7 +2198,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "詢問今年決定去哪裡度假，回應「我在日本和法國之間猶豫不決」最切題，故選 (C)。"
+      "explanationMd": "詢問今年決定去哪裡度假，回應「我在日本和法國之間猶豫不決」最切題，故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-113-110",
+          "ownerType": "question",
+          "ownerId": "english-113-110",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-113-110.m4a",
+          "sha256": "69130e72ee730a51df2fea3cc04ad04301c10e66516f8b0b7c4e3d2146c0d8c7",
+          "bytes": 74665,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-113-111",
@@ -2131,7 +2241,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "詢問爺爺送了什麼禮物，回答「我想要的電玩遊戲」（The video game I wanted.），故選 (B)。"
+      "explanationMd": "詢問爺爺送了什麼禮物，回答「我想要的電玩遊戲」（The video game I wanted.），故選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-113-111",
+          "ownerType": "question",
+          "ownerId": "english-113-111",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-113-111.m4a",
+          "sha256": "c6e0a059d35a3cb4164e6c609a422186b7a070d393cbdd33e7262ef3d0f20a0a",
+          "bytes": 73845,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-113-112",
@@ -2163,7 +2284,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "女子確認後提醒男子「要先打開機器開關」（turned the machine on），故選 (A)。"
+      "explanationMd": "女子確認後提醒男子「要先打開機器開關」（turned the machine on），故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-113-112",
+          "ownerType": "question",
+          "ownerId": "english-113-112",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-113-112.m4a",
+          "sha256": "ed451c13b8e6509061b2eb6f4f175ac7b5dcd97ebdbd9b9d36613794771cde57",
+          "bytes": 537679,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-113-113",
@@ -2195,7 +2327,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "男子嫌天氣太熱不想走路，最後說 40 分鐘可以接受，即搭乘 941 號公車，故選 (B)。"
+      "explanationMd": "男子嫌天氣太熱不想走路，最後說 40 分鐘可以接受，即搭乘 941 號公車，故選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-113-113",
+          "ownerType": "question",
+          "ownerId": "english-113-113",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-113-113.m4a",
+          "sha256": "f437154f163847b37e7b72261a1820a446b2d5fa2b4cc7d5579f8a0a234176ac",
+          "bytes": 787011,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-113-114",
@@ -2227,7 +2370,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "男子誤把西街（West Street）上有開幕廣告看板的地方當成戲院，實際戲院在南街寵物店旁，故他現在在 West Street，選 (B)。"
+      "explanationMd": "男子誤把西街（West Street）上有開幕廣告看板的地方當成戲院，實際戲院在南街寵物店旁，故他現在在 West Street，選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-113-114",
+          "ownerType": "question",
+          "ownerId": "english-113-114",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-113-114.m4a",
+          "sha256": "e32f973108dd26ffe4748faac261177e40880e8624bb7c1a21f6303f707b62ad",
+          "bytes": 777560,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-113-115",
@@ -2259,7 +2413,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "兩人主要在談論男子收集鉛筆的「嗜好」（hobby），故選 (A)。"
+      "explanationMd": "兩人主要在談論男子收集鉛筆的「嗜好」（hobby），故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-113-115",
+          "ownerType": "question",
+          "ownerId": "english-113-115",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-113-115.m4a",
+          "sha256": "7fe10302b17cd92fc2e8e3bb9460ef81d0079be4b3575b5a20f1aa2a439a4b4d",
+          "bytes": 632152,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-113-116",
@@ -2291,7 +2456,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "女子前面說「I didn’t pay a cent」，店家老闆是她國小同學招待這餐，慣用語 on the house 意為「免費招待」，故選 (A)。"
+      "explanationMd": "女子前面說「I didn’t pay a cent」，店家老闆是她國小同學招待這餐，慣用語 on the house 意為「免費招待」，故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-113-116",
+          "ownerType": "question",
+          "ownerId": "english-113-116",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-113-116.m4a",
+          "sha256": "d4564e2a55ba84bbc8fe1200d522759a5b02444c3be49126ad694c93fb8d0771",
+          "bytes": 617055,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-113-117",
@@ -2323,7 +2499,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "女子主要分享今年受邀參加 Ping-Ping 家過農曆年吃年夜飯的經驗，故選 (C)。"
+      "explanationMd": "女子主要分享今年受邀參加 Ping-Ping 家過農曆年吃年夜飯的經驗，故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-113-117",
+          "ownerType": "question",
+          "ownerId": "english-113-117",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-113-117.m4a",
+          "sha256": "e27b0b19c1cc9115f56f356d879e1a3fca4985455a72fe7abf81ea79358a06ef",
+          "bytes": 533866,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-113-118",
@@ -2384,6 +2571,17 @@
           "height": 616,
           "optionKey": "C"
         }
+      ],
+      "audios": [
+        {
+          "id": "audio-official-english-113-118",
+          "ownerType": "question",
+          "ownerId": "english-113-118",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-113-118.m4a",
+          "sha256": "79f00e5993e19ae25497b2b5daf3d613b9d5b8f3086fb59588e0c7fde8d2d2dd",
+          "bytes": 862300,
+          "source": "official"
+        }
       ]
     },
     {
@@ -2416,7 +2614,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "廣播呼籲「請勿擋住車門，否則列車無法離站」（don’t hold the doors open, or the train cannot leave），即不要阻礙列車發車，故選 (A)。"
+      "explanationMd": "廣播呼籲「請勿擋住車門，否則列車無法離站」（don’t hold the doors open, or the train cannot leave），即不要阻礙列車發車，故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-113-119",
+          "ownerType": "question",
+          "ownerId": "english-113-119",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-113-119.m4a",
+          "sha256": "f44a54606b0491edd8f2d7e3272eeb07dba3371d1ddb4c03e03c1da52d29499a",
+          "bytes": 420295,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-113-120",
@@ -2448,7 +2657,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "女子說很後悔沒去派對，男子嘆氣接話「I’m sorry that I did」（我才後悔我有去），暗示食物很難吃、他並不喜歡，故選 (B)。"
+      "explanationMd": "女子說很後悔沒去派對，男子嘆氣接話「I’m sorry that I did」（我才後悔我有去），暗示食物很難吃、他並不喜歡，故選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-113-120",
+          "ownerType": "question",
+          "ownerId": "english-113-120",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-113-120.m4a",
+          "sha256": "ef289f3f08234e8c2263534ce0f588984218610a89cd903928a41b5b113bc448",
+          "bytes": 651907,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-113-121",
@@ -2480,7 +2700,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "男子上週已經面試過，現在焦慮公司遲未通知、是否覺得他不夠好，即擔心能否錄取該工作，故選 (C)。"
+      "explanationMd": "男子上週已經面試過，現在焦慮公司遲未通知、是否覺得他不夠好，即擔心能否錄取該工作，故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-113-121",
+          "ownerType": "question",
+          "ownerId": "english-113-121",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-113-121.m4a",
+          "sha256": "bc68ee389d391913b6483639a4a066133160e52725ed17d6b423b60870eb3b1d",
+          "bytes": 668173,
+          "source": "official"
+        }
+      ]
     }
   ]
 }

@@ -1793,6 +1793,17 @@
           "height": 635,
           "optionKey": "C"
         }
+      ],
+      "audios": [
+        {
+          "id": "audio-official-english-112-101",
+          "ownerType": "question",
+          "ownerId": "english-112-101",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-112-101.m4a",
+          "sha256": "89f661ad7fe857f8d017fc875e20c4e232240618b8e5da6ec0d39231237afc26",
+          "bytes": 161707,
+          "source": "official"
+        }
       ]
     },
     {
@@ -1853,6 +1864,17 @@
           "width": 633,
           "height": 633,
           "optionKey": "C"
+        }
+      ],
+      "audios": [
+        {
+          "id": "audio-official-english-112-102",
+          "ownerType": "question",
+          "ownerId": "english-112-102",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-112-102.m4a",
+          "sha256": "32fcdfd7f6e815326e519798a9d888f10a9a5a3257590d9f072f91126c9aa07e",
+          "bytes": 120583,
+          "source": "official"
         }
       ]
     },
@@ -1915,6 +1937,17 @@
           "height": 633,
           "optionKey": "C"
         }
+      ],
+      "audios": [
+        {
+          "id": "audio-official-english-112-103",
+          "ownerType": "question",
+          "ownerId": "english-112-103",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-112-103.m4a",
+          "sha256": "36d10d41a111796704b6a40e43dcb81ac1d797da3f1686d9f98f2175f991da22",
+          "bytes": 95416,
+          "source": "official"
+        }
       ]
     },
     {
@@ -1947,7 +1980,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "問句詢問「我們還有幾顆蛋？」（How many eggs），最適合回應「冰箱裡有五顆」（There are five in the refrigerator.），故選 (C)。"
+      "explanationMd": "問句詢問「我們還有幾顆蛋？」（How many eggs），最適合回應「冰箱裡有五顆」（There are five in the refrigerator.），故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-112-104",
+          "ownerType": "question",
+          "ownerId": "english-112-104",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-112-104.m4a",
+          "sha256": "cd471934598fe26d69662ea5dc63c5b04edeb7e057a4de763bf45e36a0600c7a",
+          "bytes": 76136,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-112-105",
@@ -1979,7 +2023,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "對方禮貌提醒「捷運裡不能吃東西」，最適合的回應是致歉並表示不知情（Oh, sorry. I didn’t know that.），故選 (C)。"
+      "explanationMd": "對方禮貌提醒「捷運裡不能吃東西」，最適合的回應是致歉並表示不知情（Oh, sorry. I didn’t know that.），故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-112-105",
+          "ownerType": "question",
+          "ownerId": "english-112-105",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-112-105.m4a",
+          "sha256": "2353c71c3b7ee399b647486b9174dfb585591c155570e44ee779deee7607dbdd",
+          "bytes": 72130,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-112-106",
@@ -2011,7 +2066,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "問句詢問「你週末喜歡做什麼？」，最適合回應週末休閒活動「我通常去游泳」（I usually go swimming.），故選 (B)。"
+      "explanationMd": "問句詢問「你週末喜歡做什麼？」，最適合回應週末休閒活動「我通常去游泳」（I usually go swimming.），故選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-112-106",
+          "ownerType": "question",
+          "ownerId": "english-112-106",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-112-106.m4a",
+          "sha256": "ffc3ce52424c011cb77340827a5eeb4aea0b39c7a04cc4b40acf98df917e9f37",
+          "bytes": 121480,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-112-107",
@@ -2043,7 +2109,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "對方詢問受邀參加派對的她怎麼說，最適合回應「她答應了」（She said yes.），故選 (A)。"
+      "explanationMd": "對方詢問受邀參加派對的她怎麼說，最適合回應「她答應了」（She said yes.），故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-112-107",
+          "ownerType": "question",
+          "ownerId": "english-112-107",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-112-107.m4a",
+          "sha256": "8f987f053312a2948676381ea11c2c0425e23c596f83ee6da0f214cd306772e8",
+          "bytes": 102355,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-112-108",
@@ -2075,7 +2152,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "問候語詢問「你最近過得如何？」（How have you been?），最適合回應「很好，謝謝」（Good, thanks.），故選 (B)。"
+      "explanationMd": "問候語詢問「你最近過得如何？」（How have you been?），最適合回應「很好，謝謝」（Good, thanks.），故選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-112-108",
+          "ownerType": "question",
+          "ownerId": "english-112-108",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-112-108.m4a",
+          "sha256": "c9485fab2ba1a15de31ddff651295d450280a17fa2cc62f38d94485e72184120",
+          "bytes": 116450,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-112-109",
@@ -2107,7 +2195,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "對方說正在找 John Smith，最適合回應「請稍等一下，我去幫你叫他」（Wait a minute, please. I’ll get him for you.），故選 (C)。"
+      "explanationMd": "對方說正在找 John Smith，最適合回應「請稍等一下，我去幫你叫他」（Wait a minute, please. I’ll get him for you.），故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-112-109",
+          "ownerType": "question",
+          "ownerId": "english-112-109",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-112-109.m4a",
+          "sha256": "79fe444d0c335db5f30830841ccc53ac0e42ba7cc90c546cdc9cf99da7d1d2e1",
+          "bytes": 174230,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-112-110",
@@ -2139,7 +2238,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "問句詢問「這首歌叫什麼名字？」，最適合回應「嗯，我不記得了」（Well, I don’t remember.），故選 (B)。"
+      "explanationMd": "問句詢問「這首歌叫什麼名字？」，最適合回應「嗯，我不記得了」（Well, I don’t remember.），故選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-112-110",
+          "ownerType": "question",
+          "ownerId": "english-112-110",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-112-110.m4a",
+          "sha256": "918a301077e4570b9ae8493b0b430411fc2f3728ba423fe09e57457c20c1d2d1",
+          "bytes": 114242,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-112-111",
@@ -2171,7 +2281,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "服務人員詢問看菜單時是否要先來點飲料，最自然得體的點餐回應是「好的，請給我一杯咖啡」（Yes, I’ll have a coffee, please.），故選 (C)。"
+      "explanationMd": "服務人員詢問看菜單時是否要先來點飲料，最自然得體的點餐回應是「好的，請給我一杯咖啡」（Yes, I’ll have a coffee, please.），故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-112-111",
+          "ownerType": "question",
+          "ownerId": "english-112-111",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-112-111.m4a",
+          "sha256": "d3c933172cb558988c4a7ead1f1743571cefd7d386eea7c9a9d5aa159c881ceb",
+          "bytes": 81857,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-112-112",
@@ -2203,7 +2324,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "女生問男孩剛剛老師說了什麼，且提到要去他家讀書並需要問他爸媽，可知兩人是同班同學（The girl’s classmate），故選 (C)。"
+      "explanationMd": "女生問男孩剛剛老師說了什麼，且提到要去他家讀書並需要問他爸媽，可知兩人是同班同學（The girl’s classmate），故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-112-112",
+          "ownerType": "question",
+          "ownerId": "english-112-112",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-112-112.m4a",
+          "sha256": "aacc409262865c6c01aefd57de3e79b0d8e244da5946885188642c4feded0e81",
+          "bytes": 395264,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-112-113",
@@ -2235,7 +2367,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "女子明確說明今天沒有穿合適的鞋子（don’t have the right shoes），即沒穿運動鞋，故選 (B)。"
+      "explanationMd": "女子明確說明今天沒有穿合適的鞋子（don’t have the right shoes），即沒穿運動鞋，故選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-112-113",
+          "ownerType": "question",
+          "ownerId": "english-112-113",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-112-113.m4a",
+          "sha256": "59af1c2e87b70e8dcdcb05f96e40f5b01b0ae26ec5f777a457c8a3ac4f8737c2",
+          "bytes": 444864,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-112-114",
@@ -2267,7 +2410,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "地震廣播要求學生躲到桌下、保護頭部並提防掉落物，目的在保護自身安全（To keep themselves safe），故選 (A)。"
+      "explanationMd": "地震廣播要求學生躲到桌下、保護頭部並提防掉落物，目的在保護自身安全（To keep themselves safe），故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-112-114",
+          "ownerType": "question",
+          "ownerId": "english-112-114",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-112-114.m4a",
+          "sha256": "428e2441c978f94ca075e7ba9c31ba91731d8b22daddac8f4f4a754ef7782f73",
+          "bytes": 519972,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-112-115",
@@ -2299,7 +2453,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "女子說演出到最後只剩兩位觀眾（only two people），男子聽聞後覺得很遺憾並道歉，顯示她的演出不太成功，故選 (A)。"
+      "explanationMd": "女子說演出到最後只剩兩位觀眾（only two people），男子聽聞後覺得很遺憾並道歉，顯示她的演出不太成功，故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-112-115",
+          "ownerType": "question",
+          "ownerId": "english-112-115",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-112-115.m4a",
+          "sha256": "ea273c1316051dc72483f1972a1bb59a506b5d78a123588e7915d3af040485e2",
+          "bytes": 528534,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-112-116",
@@ -2331,7 +2496,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "女子說「我懂，我也經歷過」（I’ve been there），下一句也證實她曾經上過安德森老師的課並覺得問題很難，故選 (A)。"
+      "explanationMd": "女子說「我懂，我也經歷過」（I’ve been there），下一句也證實她曾經上過安德森老師的課並覺得問題很難，故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-112-116",
+          "ownerType": "question",
+          "ownerId": "english-112-116",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-112-116.m4a",
+          "sha256": "4d2b814ea23876979de39a6bab7154f3b09b7c6d3e77c54685e3588758f5564a",
+          "bytes": 707678,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-112-117",
@@ -2363,7 +2539,18 @@
         }
       ],
       "answer": "B",
-      "explanationMd": "女子委婉指出去年的南瓜派其實最後是被鄰居的狗和鳥吃掉，暗示沒人喜歡它的味道，因此今年想直接用買的，故選 (B)。"
+      "explanationMd": "女子委婉指出去年的南瓜派其實最後是被鄰居的狗和鳥吃掉，暗示沒人喜歡它的味道，因此今年想直接用買的，故選 (B)。",
+      "audios": [
+        {
+          "id": "audio-official-english-112-117",
+          "ownerType": "question",
+          "ownerId": "english-112-117",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-112-117.m4a",
+          "sha256": "f4d42127d2d3111c911946680409a2461014c29d2ace49f32690d074ab38bc6a",
+          "bytes": 851767,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-112-118",
@@ -2424,6 +2611,17 @@
           "height": 587,
           "optionKey": "C"
         }
+      ],
+      "audios": [
+        {
+          "id": "audio-official-english-112-118",
+          "ownerType": "question",
+          "ownerId": "english-112-118",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-112-118.m4a",
+          "sha256": "aa7899fdaad0ff2d446ffaf364b32c8dffaae0d2aba92c031f8e0dff5d69812f",
+          "bytes": 713636,
+          "source": "official"
+        }
       ]
     },
     {
@@ -2456,7 +2654,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "對話提到「中間座位」及「電影還有十分鐘開始」（before the movie starts），可知兩人正待在電影院（In a movie theater），故選 (C)。"
+      "explanationMd": "對話提到「中間座位」及「電影還有十分鐘開始」（before the movie starts），可知兩人正待在電影院（In a movie theater），故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-112-119",
+          "ownerType": "question",
+          "ownerId": "english-112-119",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-112-119.m4a",
+          "sha256": "ccbc4a62b18dbd3c01e6c74f7f957436ddb9f7d8d2ad1f59ab8eb06673bcdcca",
+          "bytes": 714205,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-112-120",
@@ -2488,7 +2697,18 @@
         }
       ],
       "answer": "C",
-      "explanationMd": "女子提醒看畫不要只拍十秒就走，建議從不同角度觀察顏色與形狀，並查詢背後故事以更了解畫作，主旨為「欣賞與理解畫作的小技巧」（Tips for understanding a painting），故選 (C)。"
+      "explanationMd": "女子提醒看畫不要只拍十秒就走，建議從不同角度觀察顏色與形狀，並查詢背後故事以更了解畫作，主旨為「欣賞與理解畫作的小技巧」（Tips for understanding a painting），故選 (C)。",
+      "audios": [
+        {
+          "id": "audio-official-english-112-120",
+          "ownerType": "question",
+          "ownerId": "english-112-120",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-112-120.m4a",
+          "sha256": "996693474ddba5b2313101f5bec2a6f92d61bceab367edead2fdb0feaa471d0a",
+          "bytes": 661561,
+          "source": "official"
+        }
+      ]
     },
     {
       "id": "english-112-121",
@@ -2520,7 +2740,18 @@
         }
       ],
       "answer": "A",
-      "explanationMd": "上次敲門對方沒應門，最後男子說「我們該想別的辦法處理」，表示兩人目前還沒有想到具體做法（They have no idea at the moment），故選 (A)。"
+      "explanationMd": "上次敲門對方沒應門，最後男子說「我們該想別的辦法處理」，表示兩人目前還沒有想到具體做法（They have no idea at the moment），故選 (A)。",
+      "audios": [
+        {
+          "id": "audio-official-english-112-121",
+          "ownerType": "question",
+          "ownerId": "english-112-121",
+          "path": "cap-audio-2026.12.30.1/audio-official-english-112-121.m4a",
+          "sha256": "437d207dd255866d9e306b8bb92d6e743c28e33b03ae00e28cc38de122572d97",
+          "bytes": 561512,
+          "source": "official"
+        }
+      ]
     }
   ]
 }

@@ -1,1 +1,130 @@
 subject,year,question_id,source_file,output_file,status,duration_sec,bytes,sha256,spot_listen_verified,note
+english,111,english-111-101,111/clean/q01.mp3,audio-official-english-111-101.m4a,included,16.95,76369,ce3cd92b2f74ee7eca5517f6647c908654430548529079782c7e5e85885b46bf,pass(ai-audio),含題號播報＋兩次播音＋停頓＋作答靜音（read_file 音訊實測）
+english,111,english-111-102,111/clean/q02.mp3,audio-official-english-111-102.m4a,included,15.96,69300,73c4b9a25a8221a7787504ddb283f4b3002013bd4170b6551e9dd3f290c13f3d,pending,
+english,111,english-111-103,111/clean/q03.mp3,audio-official-english-111-103.m4a,included,16.59,73894,d9c297d5e51f69b6a1ac83b780d6918b6a22d40ce28e6ab7b979193fc38a60be,pending,
+english,111,english-111-104,111/clean/q04.mp3,audio-official-english-111-104.m4a,included,15.80,67215,4b790a80737745b41a95fbd822fd9122eb2f91396722a8b4f065ea740243f17a,pending,
+english,111,english-111-105,111/clean/q05.mp3,audio-official-english-111-105.m4a,included,15.12,66750,1c38b916092f63a5e8bc379de603655f4b341e9d2a4e6183785c4ff44ff2783a,pending,
+english,111,english-111-106,111/clean/q06.mp3,audio-official-english-111-106.m4a,included,17.63,98254,e3d3e79e617c9f6b375e0044c115383cef6a81bf9efc1479ff7e15219332dd0f,pending,
+english,111,english-111-107,111/clean/q07.mp3,audio-official-english-111-107.m4a,included,14.76,59667,c408a8627aa99cf5e81e6f680f655e8d7c2b4797486abe1b63e5ffacb35e9dcf,pending,
+english,111,english-111-108,111/clean/q08.mp3,audio-official-english-111-108.m4a,included,15.65,122073,bb03b5cf20274a5c474c71f5aa0e6d07e8e56717ef10840a639354d7ac74d79d,pending,
+english,111,english-111-109,111/clean/q09.mp3,audio-official-english-111-109.m4a,included,15.44,80964,0ba12b0498a18e19cbf22a1028063af92032398ac1f9c5a5e88e742b8faa865a,pending,
+english,111,english-111-110,111/clean/q10.mp3,audio-official-english-111-110.m4a,included,17.01,76423,cdf7db4f5fe4c5b73ac2905eeab6c9d694dfee66c119ef2428ae475ebde2e497,pending,
+english,111,english-111-111,111/clean/q11.mp3,audio-official-english-111-111.m4a,included,22.99,186032,da8cc7d87290509fae60547531b0004e390d0335cdf6964b7710aa18c231c916,pending,
+english,111,english-111-112,111/clean/q12.mp3,audio-official-english-111-112.m4a,included,61.54,400168,754612ecfd1bb15af2930b773ff72c67bcca2745d7500bcf80e42d44855d0bbf,pass(ai-audio),含題號播報＋兩次播音＋停頓＋作答靜音（read_file 音訊實測）
+english,111,english-111-113,111/clean/q13.mp3,audio-official-english-111-113.m4a,included,81.68,629097,406e0e889941d342cf7179ad33b6aeaa59d49f140a08dbabbaa51455801451af,pending,
+english,111,english-111-114,111/clean/q14.mp3,audio-official-english-111-114.m4a,included,102.74,807200,efbbc51b83535e4d5474df227babb56d673c0bc37483ad0c96e6663d2a8b793d,pending,
+english,111,english-111-115,111/clean/q15.mp3,audio-official-english-111-115.m4a,included,78.45,540603,1cbda1ce7ec79d611ba5906e7e89204538594d0530c5fcecc516b9bd6297d996,pending,
+english,111,english-111-116,111/clean/q16.mp3,audio-official-english-111-116.m4a,included,91.51,644548,590f9d7f856a3ceaf4e8db6457626a6b2648c8279951d11807673a7d38029ded,pending,
+english,111,english-111-117,111/clean/q17.mp3,audio-official-english-111-117.m4a,included,85.19,587178,11912555561e306d0d00f793cd40e96a27bcdb6e9a7fd591321ad8fb086fa919,pending,
+english,111,english-111-118,111/clean/q18.mp3,audio-official-english-111-118.m4a,included,103.21,738775,d12f952adb5482be5a82712329055b9767baf4c4067ff0f8c4ec59de727add69,pending,
+english,111,english-111-119,111/clean/q19.mp3,audio-official-english-111-119.m4a,included,105.46,851734,39e360fdd12b369c087701dfcb29b0a52803eb1f40bd711cbe819247782cbc90,pending,
+english,111,english-111-120,111/clean/q20.mp3,audio-official-english-111-120.m4a,included,95.27,662724,504876b862536f786fd41ccdcd3ad20bff55fcc1ca7bd497409d6962cb7418f5,pending,
+english,111,english-111-121,111/clean/q21.mp3,audio-official-english-111-121.m4a,included,105.98,862829,0d546435ca76d5fea06f8bd386c049daa80ea640e70a5b51ba4e9cd7d20a9f4d,pending,
+english,112,,112/01 ╜╨└╦¼d╕╒├DÑ╗.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 01，D-07）
+english,112,,112/02 ╝╜¡╡╢}⌐l.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 02，D-07）
+english,112,,112/03 ▓─ñ@│íñ└.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 03，D-07）
+english,112,,112/07 ▓─ñG│íñ└.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 07，D-07）
+english,112,,112/16 ▓─ñT│íñ└.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 16，D-07）
+english,112,,112/27 ┼ÑñO╕╒├D╝╜¡╡º╣▓ª.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 27，D-07）
+english,112,english-112-101,112/clean/q01.mp3,audio-official-english-112-101.m4a,included,20.77,161707,89f661ad7fe857f8d017fc875e20c4e232240618b8e5da6ec0d39231237afc26,pass(ai-audio),含題號播報＋兩次播音＋停頓＋作答靜音（read_file 音訊實測）
+english,112,english-112-102,112/clean/q02.mp3,audio-official-english-112-102.m4a,included,14.76,120583,32fcdfd7f6e815326e519798a9d888f10a9a5a3257590d9f072f91126c9aa07e,pending,
+english,112,english-112-103,112/clean/q03.mp3,audio-official-english-112-103.m4a,included,19.20,95416,36d10d41a111796704b6a40e43dcb81ac1d797da3f1686d9f98f2175f991da22,pending,
+english,112,english-112-104,112/clean/q04.mp3,audio-official-english-112-104.m4a,included,16.74,76136,cd471934598fe26d69662ea5dc63c5b04edeb7e057a4de763bf45e36a0600c7a,pending,
+english,112,english-112-105,112/clean/q05.mp3,audio-official-english-112-105.m4a,included,16.17,72130,2353c71c3b7ee399b647486b9174dfb585591c155570e44ee779deee7607dbdd,pending,
+english,112,english-112-106,112/clean/q06.mp3,audio-official-english-112-106.m4a,included,15.39,121480,ffc3ce52424c011cb77340827a5eeb4aea0b39c7a04cc4b40acf98df917e9f37,pending,
+english,112,english-112-107,112/clean/q07.mp3,audio-official-english-112-107.m4a,included,20.87,102355,8f987f053312a2948676381ea11c2c0425e23c596f83ee6da0f214cd306772e8,pending,
+english,112,english-112-108,112/clean/q08.mp3,audio-official-english-112-108.m4a,included,18.00,116450,c9485fab2ba1a15de31ddff651295d450280a17fa2cc62f38d94485e72184120,pending,
+english,112,english-112-109,112/clean/q09.mp3,audio-official-english-112-109.m4a,included,21.34,174230,79fe444d0c335db5f30830841ccc53ac0e42ba7cc90c546cdc9cf99da7d1d2e1,pending,
+english,112,english-112-110,112/clean/q10.mp3,audio-official-english-112-110.m4a,included,23.17,114242,918a301077e4570b9ae8493b0b430411fc2f3728ba423fe09e57457c20c1d2d1,pending,
+english,112,english-112-111,112/clean/q11.mp3,audio-official-english-112-111.m4a,included,17.71,81857,d3c933172cb558988c4a7ead1f1743571cefd7d386eea7c9a9d5aa159c881ceb,pending,
+english,112,english-112-112,112/clean/q12.mp3,audio-official-english-112-112.m4a,included,70.22,395264,aacc409262865c6c01aefd57de3e79b0d8e244da5946885188642c4feded0e81,pass(ai-audio),含題號播報＋兩次播音＋停頓＋作答靜音（read_file 音訊實測）
+english,112,english-112-113,112/clean/q13.mp3,audio-official-english-112-113.m4a,included,57.29,444864,59af1c2e87b70e8dcdcb05f96e40f5b01b0ae26ec5f777a457c8a3ac4f8737c2,pending,
+english,112,english-112-114,112/clean/q14.mp3,audio-official-english-112-114.m4a,included,76.98,519972,428e2441c978f94ca075e7ba9c31ba91731d8b22daddac8f4f4a754ef7782f73,pending,
+english,112,english-112-115,112/clean/q15.mp3,audio-official-english-112-115.m4a,included,78.34,528534,ea273c1316051dc72483f1972a1bb59a506b5d78a123588e7915d3af040485e2,pending,
+english,112,english-112-116,112/clean/q16.mp3,audio-official-english-112-116.m4a,included,99.81,707678,4d2b814ea23876979de39a6bab7154f3b09b7c6d3e77c54685e3588758f5564a,pending,
+english,112,english-112-117,112/clean/q17.mp3,audio-official-english-112-117.m4a,included,117.16,851767,f4d42127d2d3111c911946680409a2461014c29d2ace49f32690d074ab38bc6a,pending,
+english,112,english-112-118,112/clean/q18.mp3,audio-official-english-112-118.m4a,included,103.26,713636,aa7899fdaad0ff2d446ffaf364b32c8dffaae0d2aba92c031f8e0dff5d69812f,pending,
+english,112,english-112-119,112/clean/q19.mp3,audio-official-english-112-119.m4a,included,90.15,714205,ccbc4a62b18dbd3c01e6c74f7f957436ddb9f7d8d2ad1f59ab8eb06673bcdcca,pending,
+english,112,english-112-120,112/clean/q20.mp3,audio-official-english-112-120.m4a,included,98.43,661561,996693474ddba5b2313101f5bec2a6f92d61bceab367edead2fdb0feaa471d0a,pending,
+english,112,english-112-121,112/clean/q21.mp3,audio-official-english-112-121.m4a,included,81.53,561512,437d207dd255866d9e306b8bb92d6e743c28e33b03ae00e28cc38de122572d97,pending,
+english,113,,113/01 檢查試題本.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 01，D-07）
+english,113,,113/02 播音開始.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 02，D-07）
+english,113,,113/03 第一部分.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 03，D-07）
+english,113,,113/07 第二部分.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 07，D-07）
+english,113,,113/16 第三部分.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 16，D-07）
+english,113,,113/27 聽力試題播音完畢.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 27，D-07）
+english,113,english-113-101,113/04 第1題.mp3,audio-official-english-113-101.m4a,included,15.44,65259,f88fb54e7811d08ca07f5229e4e23344af5eb679c8d2bd1b93bfb6f036b43643,pass(ai-audio),含題號播報＋兩次播音＋停頓＋作答靜音（read_file 音訊實測）
+english,113,english-113-102,113/05 第2題.mp3,audio-official-english-113-102.m4a,included,19.36,157933,1a58628f679b571d9df3ca7329ec41e0e3d41e6c2eb5f4269b83e9b060ef46cc,pending,
+english,113,english-113-103,113/06 第3題.mp3,audio-official-english-113-103.m4a,included,24.84,140554,636ae4d180e109fc2b1f410709b39dcbf62432689c5a13b4c7f824c93e779ad7,pending,
+english,113,english-113-104,113/08 第4題.mp3,audio-official-english-113-104.m4a,included,14.34,55869,b7be1ad0e8b33458e26972ccad6f377b37666ccd1acaaf037db0851ea4231d3c,pending,
+english,113,english-113-105,113/09 第5題.mp3,audio-official-english-113-105.m4a,included,15.91,68158,ebd6dbb52dcfd7b03eeb5d5ec4fb9951e2cc43ed4b014de4567f5596e3244555,pass(ai-audio),含題號播報＋兩次播音＋停頓＋作答靜音（read_file 音訊實測）
+english,113,english-113-106,113/10 第6題.mp3,audio-official-english-113-106.m4a,included,16.48,78009,625d5f00f82d26636aa4a364aacd6877e51e76d99f6000cfec47c9a63dd6580f,pending,
+english,113,english-113-107,113/11 第7題.mp3,audio-official-english-113-107.m4a,included,17.11,78048,a9f97f964a3060d8cb14d35d944e413f8762aa19e86e518334b8028f6714c8e0,pending,
+english,113,english-113-108,113/12 第8題.mp3,audio-official-english-113-108.m4a,included,18.52,89899,cff4a125524359654a033399efcb712917a5bc55a52d196c22edeeaee1347045,pending,
+english,113,english-113-109,113/13 第9題.mp3,audio-official-english-113-109.m4a,included,15.75,128331,f642faf33c0946d26576937ff150df6fd0693bb4e19cabece15bb2728c169751,pending,
+english,113,english-113-110,113/14 第10題.mp3,audio-official-english-113-110.m4a,included,16.17,74665,69130e72ee730a51df2fea3cc04ad04301c10e66516f8b0b7c4e3d2146c0d8c7,pending,
+english,113,english-113-111,113/15 第11題.mp3,audio-official-english-113-111.m4a,included,16.72,73845,c6e0a059d35a3cb4164e6c609a422186b7a070d393cbdd33e7262ef3d0f20a0a,pending,
+english,113,english-113-112,113/17 第12題.mp3,audio-official-english-113-112.m4a,included,78.73,537679,ed451c13b8e6509061b2eb6f4f175ac7b5dcd97ebdbd9b9d36613794771cde57,pass(ai-audio),含題號播報＋兩次播音＋停頓＋作答靜音（read_file 音訊實測）
+english,113,english-113-113,113/18 第13題.mp3,audio-official-english-113-113.m4a,included,121.97,787011,f437154f163847b37e7b72261a1820a446b2d5fa2b4cc7d5579f8a0a234176ac,pending,
+english,113,english-113-114,113/19 第14題.mp3,audio-official-english-113-114.m4a,included,114.44,777560,e32f973108dd26ffe4748faac261177e40880e8624bb7c1a21f6303f707b62ad,pending,
+english,113,english-113-115,113/20 第15題.mp3,audio-official-english-113-115.m4a,included,100.18,632152,7fe10302b17cd92fc2e8e3bb9460ef81d0079be4b3575b5a20f1aa2a439a4b4d,pending,
+english,113,english-113-116,113/21 第16題.mp3,audio-official-english-113-116.m4a,included,89.57,617055,d4564e2a55ba84bbc8fe1200d522759a5b02444c3be49126ad694c93fb8d0771,pending,
+english,113,english-113-117,113/22 第17題.mp3,audio-official-english-113-117.m4a,included,78.49,533866,e27b0b19c1cc9115f56f356d879e1a3fca4985455a72fe7abf81ea79358a06ef,pending,
+english,113,english-113-118,113/23 第18題.mp3,audio-official-english-113-118.m4a,included,119.85,862300,79f00e5993e19ae25497b2b5daf3d613b9d5b8f3086fb59588e0c7fde8d2d2dd,pass(ai-audio),含題號播報＋兩次播音＋停頓＋作答靜音（read_file 音訊實測）
+english,113,english-113-119,113/24 第19題.mp3,audio-official-english-113-119.m4a,included,63.82,420295,f44a54606b0491edd8f2d7e3272eeb07dba3371d1ddb4c03e03c1da52d29499a,pending,
+english,113,english-113-120,113/25 第20題.mp3,audio-official-english-113-120.m4a,included,97.15,651907,ef289f3f08234e8c2263534ce0f588984218610a89cd903928a41b5b113bc448,pending,
+english,113,english-113-121,113/26 第21題.mp3,audio-official-english-113-121.m4a,included,95.84,668173,bc68ee389d391913b6483639a4a066133160e52725ed17d6b423b60870eb3b1d,pending,
+english,114,,114/01 檢查試題本.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 01，D-07）
+english,114,,114/02 播音開始.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 02，D-07）
+english,114,,114/03 第一部分.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 03，D-07）
+english,114,,114/07 第二部分.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 07，D-07）
+english,114,,114/16 第三部分.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 16，D-07）
+english,114,,114/27 聽力試題播音完畢.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 27，D-07）
+english,114,english-114-101,114/04 第1題.mp3,audio-official-english-114-101.m4a,included,17.68,73066,6017d77ec010f0c5d8d9a663d73b7893a9d40aa1fd4dbbeb66d4874a726835bf,pass(ai-audio),含題號播報＋兩次播音＋停頓＋作答靜音（read_file 音訊實測）
+english,114,english-114-102,114/05 第2題.mp3,audio-official-english-114-102.m4a,included,18.36,86501,20a53bb4e35ed010f85f7316ae828c526f532f566ca8f30bf175d27f7ef56ccb,pending,
+english,114,english-114-103,114/06 第3題.mp3,audio-official-english-114-103.m4a,included,28.40,156911,10dca26e7a2d4b73c6c44c50335659a343cca6a69da7949ba2e296bb114fb847,pending,
+english,114,english-114-104,114/08 第4題.mp3,audio-official-english-114-104.m4a,included,15.10,52100,812615379d8801349cf660e07739081d46b1abd86315eca2631c35041dcb8820,pending,
+english,114,english-114-105,114/09 第5題.mp3,audio-official-english-114-105.m4a,included,17.21,68747,7a7f5bf68336da28d90f742f8d3f0c1f7d84c2117c0d370e534fdc8fe86a8a44,pending,
+english,114,english-114-106,114/10 第6題.mp3,audio-official-english-114-106.m4a,included,17.97,78857,460f6b12e3c8c57408760196a1ddd0b4f1a1ea9187ce262addac220e3103d74c,pending,
+english,114,english-114-107,114/11 第7題.mp3,audio-official-english-114-107.m4a,included,16.85,65561,71305b96837dd7d836c4c0e4f5ab43c57cef5362b1a386070ea77d9d76f47a41,pending,
+english,114,english-114-108,114/12 第8題.mp3,audio-official-english-114-108.m4a,included,23.14,117397,a1d2a7bea3adb634edee54abed6d5c756473995fb88d316ada29f817ccaaef92,pending,
+english,114,english-114-109,114/13 第9題.mp3,audio-official-english-114-109.m4a,included,16.80,70094,8c1c1f7af81590f2ce5cd5a89ca99a8f0e936a063e59ce3db77ee586e7860de5,pending,
+english,114,english-114-110,114/14 第10題.mp3,audio-official-english-114-110.m4a,included,20.38,94725,454097c0a154c3e276c6421e2b001aeba786cedf8ff9d2fc0d4dd46b7cee3c0a,pending,
+english,114,english-114-111,114/15 第11題.mp3,audio-official-english-114-111.m4a,included,19.80,89502,2c46aa63431dd6307db3db338312f65aef32c6db3436c32b86230a425cc87623,pending,
+english,114,english-114-112,114/17 第12題.mp3,audio-official-english-114-112.m4a,included,112.72,903754,a779ad06227e45bde9bdff7454e985867e5da18e1c955d10c0999293afe2edf6,pass(ai-audio),含題號播報＋兩次播音＋停頓＋作答靜音（read_file 音訊實測）
+english,114,english-114-113,114/18 第13題.mp3,audio-official-english-114-113.m4a,included,62.93,396494,8287b85d5d2e8dd55bd08740af820481056338657d2bbd1237004198bf5bc626,pending,
+english,114,english-114-114,114/19 第14題.mp3,audio-official-english-114-114.m4a,included,75.91,514531,4e351fcd8248b215cc5690a05353f001b8baf59e2fde2d7cf3f08c6164ec6f9e,pending,
+english,114,english-114-115,114/20 第15題.mp3,audio-official-english-114-115.m4a,included,73.06,478500,46f09b33affd0a080b5ce7c0b01a37164be293692b17ec254e2760b1965cdb2c,pending,
+english,114,english-114-116,114/21 第16題.mp3,audio-official-english-114-116.m4a,included,71.63,468887,c5e4c0ae31d91be66d2610c028e96d4245740c8a99cff15be277e619c5925231,pending,
+english,114,english-114-117,114/22 第17題.mp3,audio-official-english-114-117.m4a,included,97.38,671343,e6e8153fd3bf0d02d15cef12cdf8ccbd44928eb59a525c0e4f0bf07a0247afbb,pending,
+english,114,english-114-118,114/23 第18題.mp3,audio-official-english-114-118.m4a,included,123.56,879714,df66edec18547ff6ab081955629cace12b81abb25a3e560434929770a4e34444,pending,
+english,114,english-114-119,114/24 第19題.mp3,audio-official-english-114-119.m4a,included,121.23,872348,476a67c65d576585e7dacc2ea70b92a9dc9387a316a0305f65ee1259dff30c6c,pending,
+english,114,english-114-120,114/25 第20題.mp3,audio-official-english-114-120.m4a,included,87.77,704530,ee015aadaf1a0708f7fe4994815e5ec8e3f68982469f2310835de5c636cdbb69,pending,
+english,114,english-114-121,114/26 第21題.mp3,audio-official-english-114-121.m4a,included,95.95,665022,bdc3c27a4787af7ab748a4d59ff5d434973014c9aa4f34d7bc7d1c8fa6142a60,pending,
+english,115,,115/01.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 01，D-07）
+english,115,,115/02.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 02，D-07）
+english,115,,115/03.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 03，D-07）
+english,115,,115/07.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 07，D-07）
+english,115,,115/16.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 16，D-07）
+english,115,,115/27.mp3,,discarded_intro_transition,,,,n/a,捨棄官方說明／轉場檔（前綴 27，D-07）
+english,115,english-115-101,115/04_q01.mp3,audio-official-english-115-101.m4a,included,18.05,75813,8555b3f914723d734b173353e5e3b4bc5021aeca49b6a7b0cc068951bd708bff,pass(ai-audio),含題號播報＋兩次播音＋停頓＋作答靜音（read_file 音訊實測）
+english,115,english-115-102,115/05_q02.mp3,audio-official-english-115-102.m4a,included,18.68,81172,7167b4c188b43d8aecfc8bbae722b64790a02d8bc0bd7b8595711eb6e3c35f7f,pending,
+english,115,english-115-103,115/06_q03.mp3,audio-official-english-115-103.m4a,included,18.89,82577,8d1e14ade57c78d938b29412285dd81ca291829b2d07734adbe8bcc3249248f1,pending,
+english,115,english-115-104,115/08_q04.mp3,audio-official-english-115-104.m4a,included,15.52,55734,a0877ad6565bea2f22524235a274854dd8222b1aea88cac226ac091a2784efce,pending,
+english,115,english-115-105,115/09_q05.mp3,audio-official-english-115-105.m4a,included,14.55,60067,a18243463648865b0bab71ae130242ac411fc19983fa9a6185b7abb00cc63b79,pending,
+english,115,english-115-106,115/10_q06.mp3,audio-official-english-115-106.m4a,included,14.21,44391,927be99ed396953ce029a821f37a2db82e1c650cf88ffbd9579979de03d33e84,pending,
+english,115,english-115-107,115/11_q07.mp3,audio-official-english-115-107.m4a,included,16.12,59376,88f281d8ceeeca74b1f2eac463bd4f86b7764017a92aa8766b3eff11dcfbc1ed,pending,
+english,115,english-115-108,115/12_q08.mp3,audio-official-english-115-108.m4a,included,20.58,104231,9339712ccd370cb9aa928233cb8affc78c24198e6217e0bd8199b19b9dcb9e89,pending,
+english,115,english-115-109,115/13_q09.mp3,audio-official-english-115-109.m4a,included,20.77,92414,1e85b71a67559bfb31bf7c6d38bd62fcbb1eed1b1ac61a6051d506b668e27298,pending,
+english,115,english-115-110,115/14_q10.mp3,audio-official-english-115-110.m4a,included,22.36,111468,781f724bee96ea4f216e6ce21e7df223bd7e8cc38e7842dc4ce70949475514bc,pending,
+english,115,english-115-111,115/15_q11.mp3,audio-official-english-115-111.m4a,included,19.80,90031,7fd7149c98e970c8120cd162f6187a5ad1f3bf501d01191c3b95a615d9fcacd8,pending,
+english,115,english-115-112,115/17_q12.mp3,audio-official-english-115-112.m4a,included,60.71,380257,1b306c72ba2052af597567da88627507dc9178f8f9c944cf20b6cfd12929e976,pass(ai-audio),含題號播報＋兩次播音＋停頓＋作答靜音（read_file 音訊實測）
+english,115,english-115-113,115/18_q13.mp3,audio-official-english-115-113.m4a,included,103.37,738643,5c2d584b6388fda5559f743e3746514389b3b5dba3cc00c64c502ed620b0b433,pending,
+english,115,english-115-114,115/19_q14.mp3,audio-official-english-115-114.m4a,included,100.31,704714,f41719397c9e777681aebf38c64f3da00fc7fa50ce16889b970c25bde77d6859,pending,
+english,115,english-115-115,115/20_q15.mp3,audio-official-english-115-115.m4a,included,93.86,657770,95bcd3c98bde4be30b40f8c2f05636f8567757deeb662fdc3ee9bf1a186cc4c7,pending,
+english,115,english-115-116,115/21_q16.mp3,audio-official-english-115-116.m4a,included,87.14,592834,c9a8c95f438b51f618feaa78464dfa2b1c6e65f52b52c4ab1894fb40c084c219,pending,
+english,115,english-115-117,115/22_q17.mp3,audio-official-english-115-117.m4a,included,84.58,571024,9c51f6b731949ef0dc4c1b4a16194915adeff0793290a9139d51d61cc5d75524,pending,
+english,115,english-115-118,115/23_q18.mp3,audio-official-english-115-118.m4a,included,103.76,726519,078101972fdf258381c951027380161932ecab8991affe80d080e0bfbe604f83,pending,
+english,115,english-115-119,115/24_q19.mp3,audio-official-english-115-119.m4a,included,100.39,694300,436d064341eea3d7b598a25d410c482952eb3f80afb30c0d392257b76bead4f2,pending,
+english,115,english-115-120,115/25_q20.mp3,audio-official-english-115-120.m4a,included,103.92,729070,4ad45ddd77d0e002c87a4503071fa7e2643114ff0e1a69db746544c763f2aebd,pending,
+english,115,english-115-121,115/26_q21.mp3,audio-official-english-115-121.m4a,included,126.98,916231,3125233ae31a6553f8ab88cc09c85f756135133d7d2d753bd82518f30c27cf89,pending,
