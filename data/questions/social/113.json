@@ -44,9 +44,9 @@
           "id": "social-113-g49_fig23",
           "role": "context",
           "path": "assets/images/social/113/g49_fig23.webp",
-          "sha256": "fdbce0c5d01fcc36d5864a7444c290cd891a94fd02b537f9ad783041a67548f7",
-          "width": 1899,
-          "height": 632
+          "sha256": "acbc6b3071a6c3834134939386b265fe5f4e7d97562331a058dc9013be049b06",
+          "width": 1900,
+          "height": 658
         }
       ],
       "questionIds": [
@@ -227,8 +227,8 @@
           "id": "social-113-q04_fig2",
           "role": "stem",
           "path": "assets/images/social/113/q04_fig2.webp",
-          "sha256": "16be60527ffaa201ba8fef79ce4666e8aa2b73a1fd375d650da9fad8fd84ca60",
-          "width": 791,
+          "sha256": "9eedabc73df37dfb5376e759cfeeae5ed92816f813fb72c39f4b0ea24af63913",
+          "width": 774,
           "height": 658
         }
       ]
@@ -929,9 +929,9 @@
           "id": "social-113-q20_fig11",
           "role": "stem",
           "path": "assets/images/social/113/q20_fig11.webp",
-          "sha256": "20b98d48c564d708a342f8e5803521a195095d3a22a6540a1c163c655d4a40d7",
-          "width": 1200,
-          "height": 549
+          "sha256": "cef2e5a5e78a255c7efedbbc809057244853a4cb92399ca7a37747d2be0c2d97",
+          "width": 1237,
+          "height": 649
         }
       ]
     },
@@ -1011,9 +1011,9 @@
           "id": "social-113-q22_fig12",
           "role": "stem",
           "path": "assets/images/social/113/q22_fig12.webp",
-          "sha256": "7db86fdfcce47db277752fbbf66806e7aab900f4a8918631d6c9646d67d4083d",
-          "width": 716,
-          "height": 491
+          "sha256": "27b34916215e44ecf32d0287443c6faa6a5516dd44f28aaf70cf1d2ecdc56adc",
+          "width": 695,
+          "height": 537
         }
       ]
     },
@@ -1503,9 +1503,9 @@
           "id": "social-113-q34_fig18_19",
           "role": "stem",
           "path": "assets/images/social/113/q34_fig18_19.webp",
-          "sha256": "594a1417ba631c409473937536448ee7952ebf7278422762c17f51a27a46e376",
+          "sha256": "bc3a32a4eaf68ff99b05da52d09bf61e97d7891d400fbc8b71f889859d8e5830",
           "width": 1900,
-          "height": 624
+          "height": 630
         }
       ]
     },
@@ -1749,9 +1749,9 @@
           "id": "social-113-q40_fig22",
           "role": "stem",
           "path": "assets/images/social/113/q40_fig22.webp",
-          "sha256": "6f645eb5175ed7d574bc55e7d9385562ba48ad223ac951818497a9d4234e7180",
+          "sha256": "ee8f1956ac6dd6367637fb1e678dfed3c1c1ccfb420608d406e5de47216f15b3",
           "width": 525,
-          "height": 491
+          "height": 485
         }
       ]
     },

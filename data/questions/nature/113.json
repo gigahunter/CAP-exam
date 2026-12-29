@@ -42,9 +42,9 @@
           "id": "nature-113-g44_fig23",
           "role": "context",
           "path": "assets/images/nature/113/g44_fig23.webp",
-          "sha256": "14eca8cecb9f005dd178fcc817b0f513842eba3866caa2181830c01f4be5c029",
-          "width": 933,
-          "height": 725
+          "sha256": "cf4fc8aea6f2e9d6f89d976c712898a18570153eead30ecdbb57d0142275eada",
+          "width": 887,
+          "height": 712
         }
       ],
       "questionIds": [
@@ -137,9 +137,9 @@
           "id": "nature-113-q01_fig1",
           "role": "stem",
           "path": "assets/images/nature/113/q01_fig1.webp",
-          "sha256": "184eeb9addea4ea665e63df14622656be9c421e3c072706021b95ae02d2f94d5",
-          "width": 666,
-          "height": 433
+          "sha256": "b0d0f5381648e986f3c75a1c74e2a86b05a0938d673110806df04fa52793acb6",
+          "width": 649,
+          "height": 537
         }
       ]
     },
@@ -265,9 +265,9 @@
           "id": "nature-113-q04_fig3",
           "role": "stem",
           "path": "assets/images/nature/113/q04_fig3.webp",
-          "sha256": "ec7199609ebd4904bd1818a9198675fb28b8f1e2a069d031c7b03a506afbb0e3",
-          "width": 366,
-          "height": 608
+          "sha256": "2167e5440a4214fd00a70d224fc17d929255a5d72501c143a15e35e235846438",
+          "width": 341,
+          "height": 637
         }
       ]
     },
@@ -347,9 +347,9 @@
           "id": "nature-113-q06_fig4_5",
           "role": "stem",
           "path": "assets/images/nature/113/q06_fig4_5.webp",
-          "sha256": "6f1caf7d93121c035959090ade7388c4fc6c2ef5a506e31e72bd322d607d61e4",
-          "width": 807,
-          "height": 925
+          "sha256": "8a737662a826cea2f428a4874cec214c2d364639fd92c4b35da182d183bc1949",
+          "width": 802,
+          "height": 820
         }
       ]
     },
@@ -437,36 +437,36 @@
           "id": "nature-113-q08_opt_a",
           "role": "option",
           "path": "assets/images/nature/113/q08_opt_a.webp",
-          "sha256": "5bf0b26eeaf34f5320bbe91f1961224089ed902d7cff2d861c8750a372d575cd",
-          "width": 482,
-          "height": 424,
+          "sha256": "9e20a0311b53c9013b38261efd460aaa3abf01dfd391a6b2651c6a93e97ff120",
+          "width": 479,
+          "height": 355,
           "optionKey": "A"
         },
         {
           "id": "nature-113-q08_opt_b",
           "role": "option",
           "path": "assets/images/nature/113/q08_opt_b.webp",
-          "sha256": "4a47364e744942ed1b89f809462963f30b04fea6ec6799fce53f952c4322a7ff",
-          "width": 482,
-          "height": 424,
+          "sha256": "d8efbe49e7fe02be35ac67072c4ea3d65d52173e30b381c7cd3f66d1c86c13b6",
+          "width": 483,
+          "height": 355,
           "optionKey": "B"
         },
         {
           "id": "nature-113-q08_opt_c",
           "role": "option",
           "path": "assets/images/nature/113/q08_opt_c.webp",
-          "sha256": "9cc5d62a0a60b08785f2c14429409c0cf9314eac2520f961e118e820ccfc0bc0",
+          "sha256": "bf35cb40f2365b11938dd38ff307620a88d4c7b205fcb45db7b2a1fd018e6cb7",
           "width": 483,
-          "height": 424,
+          "height": 355,
           "optionKey": "C"
         },
         {
           "id": "nature-113-q08_opt_d",
           "role": "option",
           "path": "assets/images/nature/113/q08_opt_d.webp",
-          "sha256": "775149a0c5f8e1791304d81a5b567bf01b78fdbece97cb2277fbc7a460ed46a4",
-          "width": 491,
-          "height": 424,
+          "sha256": "3779baf872da1baad3ddb15f37246a52ed48a60a5300f321b3a2aaa949c0cd55",
+          "width": 496,
+          "height": 355,
           "optionKey": "D"
         }
       ]
@@ -519,9 +519,9 @@
           "id": "nature-113-q09_tbl1",
           "role": "stem",
           "path": "assets/images/nature/113/q09_tbl1.webp",
-          "sha256": "d3ceed67a284931adbb5d4cee4417383864c7c01935322e1f945d68279dfab21",
-          "width": 1125,
-          "height": 391
+          "sha256": "e491075bde65e5db2bd2f8bf7d1e4d7b0706f0a401b3223e3b905e63579dd623",
+          "width": 1116,
+          "height": 362
         }
       ]
     },
@@ -573,36 +573,36 @@
           "id": "nature-113-q10_opt_a",
           "role": "option",
           "path": "assets/images/nature/113/q10_opt_a.webp",
-          "sha256": "a1f1e5d004d50c1be1665a1a7e341f72058fcaf7aac05796750368432fec594b",
-          "width": 491,
-          "height": 450,
+          "sha256": "a3a178ecdef7aa700f524058cba0c4aedaf96dfb9762d4b90e0a82684687f7cc",
+          "width": 475,
+          "height": 499,
           "optionKey": "A"
         },
         {
           "id": "nature-113-q10_opt_b",
           "role": "option",
           "path": "assets/images/nature/113/q10_opt_b.webp",
-          "sha256": "1cc9692b8d50e1f1bf5390ddcde6679537f1c5995a0173bdff46230869ca7250",
-          "width": 499,
-          "height": 450,
+          "sha256": "3be59bf0a9b36dd43479dd5c83896c07c3767790c422ff26a866c9dfd79b5fa1",
+          "width": 474,
+          "height": 499,
           "optionKey": "B"
         },
         {
           "id": "nature-113-q10_opt_c",
           "role": "option",
           "path": "assets/images/nature/113/q10_opt_c.webp",
-          "sha256": "f8862446c8918a66ea31ff182502c69c115bf474449ca449820ba612ff46c805",
-          "width": 499,
-          "height": 450,
+          "sha256": "7bf4b8c06d06e87b257d20c3a4b3b8428ff807b94ced76e0777244f8a3a83ae3",
+          "width": 474,
+          "height": 499,
           "optionKey": "C"
         },
         {
           "id": "nature-113-q10_opt_d",
           "role": "option",
           "path": "assets/images/nature/113/q10_opt_d.webp",
-          "sha256": "4cd28c424b02a25987af8336f449016a24c5f46b3fed9b2560b2356ac9a7663e",
-          "width": 491,
-          "height": 450,
+          "sha256": "404b5bc62f6aedc439d8c46f40c718d2fe2b3f094def332c3b0acaafc2496c94",
+          "width": 475,
+          "height": 499,
           "optionKey": "D"
         }
       ]
@@ -1447,9 +1447,9 @@
           "id": "nature-113-q31_fig17",
           "role": "stem",
           "path": "assets/images/nature/113/q31_fig17.webp",
-          "sha256": "a07a484d3ff43d76899b3bbdeca3efabd9dfae5e7e3eda12449423e61d4dfabe",
-          "width": 633,
-          "height": 649
+          "sha256": "e9031dbcc5420b00d92c244a0534199da52683f22ef07c4821c613f9abba5b49",
+          "width": 624,
+          "height": 660
         }
       ]
     },
@@ -1575,9 +1575,9 @@
           "id": "nature-113-q34_fig19",
           "role": "stem",
           "path": "assets/images/nature/113/q34_fig19.webp",
-          "sha256": "64e01a7a9a4ae0c62dc0646a93ac0ff87ff41f77fd15ecd94663982965b3a2cc",
-          "width": 583,
-          "height": 391
+          "sha256": "0c6ff8a641c0e6a03c173640444282c2e5a3774dfdbf5f608d61e7e1308052e8",
+          "width": 597,
+          "height": 421
         }
       ]
     },

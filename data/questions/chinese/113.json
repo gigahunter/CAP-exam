@@ -1382,9 +1382,9 @@
           "id": "chinese-113-q33_opt_a",
           "role": "option",
           "path": "assets/images/chinese/113/q33_opt_a.webp",
-          "sha256": "9f31e9ed11c40c253f55c5a68f0c001d9e3e1a7794d80926ff59911579640fba",
-          "width": 483,
-          "height": 416,
+          "sha256": "80670e9a418c7ea34daede539e78a24812d88482379d5b82f18bbc4e5dbe2aea",
+          "width": 487,
+          "height": 437,
           "optionKey": "A"
         },
         {
@@ -1400,18 +1400,18 @@
           "id": "chinese-113-q33_opt_c",
           "role": "option",
           "path": "assets/images/chinese/113/q33_opt_c.webp",
-          "sha256": "362c321e45afb3a6e7c229744bf5c9f627ef81ee6ac90d694b75b6facc72bf76",
-          "width": 499,
-          "height": 416,
+          "sha256": "d94b1c24b74e85d90f8b5f5b6ba7196091f7972252e5801e42ee9c6e6f9c4eb9",
+          "width": 483,
+          "height": 462,
           "optionKey": "C"
         },
         {
           "id": "chinese-113-q33_opt_d",
           "role": "option",
           "path": "assets/images/chinese/113/q33_opt_d.webp",
-          "sha256": "e235ed7a45aeaf012bebceb3997da2bd1ff98301843226f0a8256decbc3342b4",
-          "width": 491,
-          "height": 433,
+          "sha256": "939ee3453653b716c3314b926177372ddd01262d628c10f9600501bf1ce27916",
+          "width": 483,
+          "height": 471,
           "optionKey": "D"
         }
       ]

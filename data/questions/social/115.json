@@ -1,0 +1,2297 @@
+{
+  "schemaVersion": 2,
+  "subject": "social",
+  "year": 115,
+  "tctePaperCode": null,
+  "curriculumGeneration": "108",
+  "provenance": {
+    "sourceUrl": "https://cap.rcpet.edu.tw/exam/115/115exam.html",
+    "retrievedAt": "2026-12-29",
+    "note": "正試題本依 2026-12-29 查閱 115doubt.html 確認 24 題提出疑義全數維持原公布答案（無異動、無送分題）。所有 explanationMd 為自寫解析，未參考試題說明 PDF。"
+  },
+  "groups": [
+    {
+      "id": "social-115-g44",
+      "subject": "social",
+      "year": 115,
+      "title": "「五腳基」建築型式（題44–45）",
+      "contextMd": "「五腳基」為類似騎樓的建築型式，其源自歐洲國家殖民新加坡時，規定連棟店屋的一樓臨街部分，必須設置寬五呎且具有頂蓋的步行通道，作為公共空間供人行走，如圖(十三)。此種建築型式也常見於中國的某一地區，源於該地區因地形因素可耕地較少，糧食不足，部分人口外移至南洋。有些移民家族在南洋經商致富後，返回家鄉興建洋樓時將此種建築型式融入其中，至今這些洋樓成為特定時空環境下的重要紀錄。",
+      "images": [
+        {
+          "id": "social-115-g44_fig13",
+          "role": "context",
+          "path": "assets/images/social/115/g44_fig13.webp",
+          "sha256": "de41cd25d3a286566d27086f2397ee5429905bf21263fc54c61f454c67d75ed2",
+          "width": 354,
+          "height": 579
+        }
+      ],
+      "questionIds": [
+        "social-115-44-s1",
+        "social-115-45-s2"
+      ]
+    },
+    {
+      "id": "social-115-g46",
+      "subject": "social",
+      "year": 115,
+      "title": "社群訊息與統計數據查證（題46–48）",
+      "contextMd": "立法院在2019年通過《司法院釋字第七四八號解釋施行法》，合法保障同性婚姻。\n\n某日阿華收到一則網路訊息，他擔心訊息中提及的疾病傳染情況惡化，覺得應該讓身邊的朋友知道這個情況，所以將相關訊息發送至各通訊群組，希望廣為流傳，如圖(十四)所示。\n\n> **珍愛好友群組（6）**\n> - **阿華：** 天哪！臺灣的愛滋病感染者飆破四萬人了。／同性婚姻合法化後，導致罹患愛滋病的人數大幅增加。\n> - **大宏：** 天啊！政府真是亂來！\n> - **康康：** 這個法律太糟糕了。\n> - **小明：** 真的是這樣嗎？\n\n小明在群組上收到這則訊息，想確認訊息的真實性，於是上網查詢我國政府公開的統計資料，如表(八)。除此之外，小明也上網查詢其他各國的狀況，得知聯合國將愛滋病毒盛行率定義為15至49歲人口中感染愛滋病毒的人口比率，表(九)是其中部分國家的統計資料。\n\n**表(八)**\n\n| 年分 | 新增感染者個案數(人) | 累積感染者個案數(人) |\n|---|---|---|\n| 2017 | 2,519 | 35,935 |\n| 2018 | 1,993 | 37,919 |\n| 2019 | 1,756 | 39,669 |\n| 2020 | 1,392 | 41,033 |\n| 2021 | 1,247 | 42,263 |\n\n**表(九)**\n\n| 國家 | 中華民國 | 新加坡 | 泰國 | 越南 |\n|---|---|---|---|---|\n| 盛行率(%) | 0.3 | 0.2 | 1.1 | 0.3 |\n\n| 國家 | 馬來西亞 | 西班牙 | 法國 | 美國 |\n|---|---|---|---|---|\n| 盛行率(%) | 0.4 | 0.3 | 0.3 | 0.3 |",
+      "images": [
+        {
+          "id": "social-115-g46_fig14",
+          "role": "context",
+          "path": "assets/images/social/115/g46_fig14.webp",
+          "sha256": "fb38e00437d8ddb75356633944a7dcca94d9339e4ed0ffa5897a2ef32333be7c",
+          "width": 737,
+          "height": 929
+        }
+      ],
+      "questionIds": [
+        "social-115-46-s1",
+        "social-115-47-s2",
+        "social-115-48-s3"
+      ]
+    },
+    {
+      "id": "social-115-g49",
+      "subject": "social",
+      "year": 115,
+      "title": "臺灣糖業發展與轉型（題49–51）",
+      "contextMd": "自古以來人們就知道要從農作物找出有甜味的東西，製成糖來食用。因環境的不同，各地用來製糖的作物也有差異，如甜菜、楓樹等，但公認最適合製糖的是甘蔗。臺灣、印尼、菲律賓、斐濟和古巴，都曾以蔗糖為重要出口貨物。\n\n日治時期，臺灣蔗田種植面積廣大，當時政府為了增加產量，鼓勵設置新式製糖工廠，並公告製糖會社的「原料採取區域」，圖(十五)為1928年時的分布。戰後糖廠成為國營事業，其收入對當時國內的產業發展有極大助益，而為了提高產能，甚至有糖廠主管於1950年寫詞創作廠歌，每天播放以激勵員工士氣，歌詞內容如圖(十六)。\n\n> **圖(十六) 廠歌歌詞：**\n> 碧海泱泱 現出平疇沃壤／蔗田千萬甲 處處削苗忙／盡人力 加生產／但願甘蔗年年早登場／萬戶喜洋洋／煙突巍巍 機聲軋軋／日夜加工忙 爭取環球好市場／盡人力 加生產／要為家國民族增富強 增富強\n\n然而時過境遷，糖廠的產品不侷限於糖，也產製酒精、有機肥、飼料等，目前糖廠大多以進口粗糖再加工精製成細砂糖，部分糖廠也已轉型成觀光用途，朝向多元化發展。",
+      "images": [
+        {
+          "id": "social-115-g49_fig15",
+          "role": "context",
+          "path": "assets/images/social/115/g49_fig15.webp",
+          "sha256": "ca5654763b2e6f743110f05988e1d72c75d35ce90b4a76a6fc41d94dc52faf16",
+          "width": 417,
+          "height": 707
+        },
+        {
+          "id": "social-115-g49_fig16",
+          "role": "context",
+          "path": "assets/images/social/115/g49_fig16.webp",
+          "sha256": "40b65202aa4489c77cc830bf7fda6eebf4dfa2d09d179121abb5257cf4775852",
+          "width": 716,
+          "height": 707
+        }
+      ],
+      "questionIds": [
+        "social-115-49-s1",
+        "social-115-50-s2",
+        "social-115-51-s3"
+      ]
+    },
+    {
+      "id": "social-115-g52",
+      "subject": "social",
+      "year": 115,
+      "title": "上海賽馬場與租界歷史（題52–54）",
+      "contextMd": "1843年上海正式開港後不久，西方人就開始在上海租界內尋覓興建賽馬場的地點，舉辦賽馬活動。當時管理賽事的單位為上海跑馬總會，會員全由西方人組成。部分配合官方自強運動的中國商人家族，也想加入上海跑馬總會，卻總是被西方人拒絕。因此中國商人另行籌組萬國體育會，在租界外修建新的賽馬場，並於1911年開賽。\n\n賽馬除了作為運動賽事之外，更以販售馬票的方式開放下注，以高額獎金吸引民眾關注賽事。然而國民政府為籌措財源，於1933至1937年發行「航空公路建設獎券」，靠著更便宜的彩券、更高額的獎金，將馬票打得潰不成軍。\n\n1937年，租界外的賽馬場受到戰火破壞，租界內的賽馬場也在1941年後受到日本控制。日本為了宣傳自己是東亞民族的解放者，特地開放中國人自由使用租界內的賽馬場、足球場等體育設施，之後更進一步將租界交還日本扶植的中華民國南京政府，上海租界的歷史就此走入尾聲。",
+      "questionIds": [
+        "social-115-52-s1",
+        "social-115-53-s2",
+        "social-115-54-s3"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "social-115-1",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 1,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "topicTags": [
+        "social:geography-taiwan-east-asia:skills-taiwan"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "農業部統計，受發生於2024年7月下旬的某次災害影響，全臺農業損失估計高達33億元，其中以雲林縣、臺南市、嘉義縣的損失尤為慘重，三個行政區農損合計超過全臺農損的一半。根據上述災害發生時間及受影響地區判斷，此災害最可能為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "颱風帶來的豪大雨淹沒農田"
+        },
+        {
+          "key": "B",
+          "textMd": "強勁東北季風吹襲造成水稻倒伏"
+        },
+        {
+          "key": "C",
+          "textMd": "梅雨季節的連續降雨造成果樹浸水"
+        },
+        {
+          "key": "D",
+          "textMd": "強勁西南風越過山脈形成熱風使作物枯黃"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "7月下旬正值夏季颱風盛行期，且雲林、嘉義、臺南位於西南沿海農業區，最容易因颱風豪大雨淹沒農田而慘重損失，故選 (A)。"
+    },
+    {
+      "id": "social-115-2",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 2,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "topicTags": [
+        "social:geography-taiwan-east-asia:regions-world"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "日本於2019年4月起，擴大從越南、菲律賓、印尼、泰國、柬埔寨、中國、緬甸、尼泊爾和蒙古招募外籍移工，以補充其看護、餐飲和建築等行業嚴重短缺的勞動力。下列何者因同樣面臨勞動力短缺及外籍移工來源國高度重疊的關係，而受上述政策執行的衝擊最大？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "印度"
+        },
+        {
+          "key": "B",
+          "textMd": "美國"
+        },
+        {
+          "key": "C",
+          "textMd": "德國"
+        },
+        {
+          "key": "D",
+          "textMd": "臺灣"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "臺灣亦面臨少子化與勞動力短缺，且主要移工來源國（印尼、越南、菲律賓、泰國等）與日本高度重疊，故受日本擴大招募移工衝擊最大，故選 (D)。"
+    },
+    {
+      "id": "social-115-3",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 3,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "topicTags": [
+        "social:geography-taiwan-east-asia:regions-world"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(一)是某座農場的衛星影像及其農產品部分生產過程的介紹。根據圖中資訊判斷，該農場的農業活動最可能具有下列何種特色？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "作物多樣化的集約農業"
+        },
+        {
+          "key": "B",
+          "textMd": "單一作物的自給性農業"
+        },
+        {
+          "key": "C",
+          "textMd": "勞力密集的商業性農業"
+        },
+        {
+          "key": "D",
+          "textMd": "大規模機械化的粗放農業"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "座標 6.16°N, 38.20°E 位於衣索比亞（咖啡產區），日晒果實並以人工翻動、剝除果皮果肉後取得種子（咖啡豆）上市販售，屬於勞力密集的熱帶栽培業（商業性農業），故選 (C)。",
+      "images": [
+        {
+          "id": "social-115-q03_fig1",
+          "role": "stem",
+          "path": "assets/images/social/115/q03_fig1.webp",
+          "sha256": "b1325359442d8e44333227e55d4d803793de91bb01a751d64aa924e92fc29c7a",
+          "width": 999,
+          "height": 762
+        }
+      ]
+    },
+    {
+      "id": "social-115-4",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 4,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:history-taiwan",
+      "topicTags": [
+        "social:history-taiwan:early-qing"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "某一平埔族族群居住在雪山山脈與中央山脈之間的平原地區，他們利用竹筏穿梭於溪流與海岸間，進行漁獵及採集活動。依據上述判斷，該平埔族族群的生活空間最可能位於現今哪一行政區？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "宜蘭縣"
+        },
+        {
+          "key": "B",
+          "textMd": "苗栗縣"
+        },
+        {
+          "key": "C",
+          "textMd": "屏東縣"
+        },
+        {
+          "key": "D",
+          "textMd": "臺東縣"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "雪山山脈與中央山脈之間的平原為蘭陽平原，即噶瑪蘭族原居地，位於現今宜蘭縣，故選 (A)。"
+    },
+    {
+      "id": "social-115-5",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 5,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "topicTags": [
+        "social:geography-taiwan-east-asia:regions-world"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(二)為2019年世界多數國家都市化程度與該國人均國民所得的統計圖，圖中以此兩種統計值的世界平均值為基準，劃分成甲、乙、丙、丁四個區塊。根據各洲經濟及都市發展特色判斷，歐洲西半部的國家最可能位於圖中哪一區塊？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲"
+        },
+        {
+          "key": "B",
+          "textMd": "乙"
+        },
+        {
+          "key": "C",
+          "textMd": "丙"
+        },
+        {
+          "key": "D",
+          "textMd": "丁"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "西歐國家屬於高度已開發地區，都市化程度與人均國民所得皆高於世界平均，位於右上角「甲」區塊，故選 (A)。",
+      "images": [
+        {
+          "id": "social-115-q05_fig2",
+          "role": "stem",
+          "path": "assets/images/social/115/q05_fig2.webp",
+          "sha256": "0b750daa754c30b51304baf7b8ed6bbd56b303a67cae5f155016bddfef33230c",
+          "width": 908,
+          "height": 700
+        }
+      ]
+    },
+    {
+      "id": "social-115-6",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 6,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:history-china-world",
+      "topicTags": [
+        "social:history-china-world:world"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "羅馬帝國時期的作家普魯塔克在書中提到，西元前八世紀的某政權曾有「殺嬰」習俗，將不夠健壯的嬰兒放在山上等死。然而部分研究指出當時先天有缺陷的人仍受到照顧，所謂的「棄嬰山」可能只是處決罪犯之處，且文獻上也提到該政權曾選出身體有缺陷的國王。普魯塔克的說法，可能是基於當時人們熟知該政權過於重視軍事教育，所產生的錯誤印象。上述政權最可能是下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "埃及"
+        },
+        {
+          "key": "B",
+          "textMd": "蘇美"
+        },
+        {
+          "key": "C",
+          "textMd": "巴比倫"
+        },
+        {
+          "key": "D",
+          "textMd": "斯巴達"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "古希臘城邦「斯巴達」以嚴格重視軍事教育著稱，後世常有棄嬰傳聞，故選 (D)。"
+    },
+    {
+      "id": "social-115-7",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 7,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:history-china-world",
+      "topicTags": [
+        "social:history-china-world:world"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(三)是一幅漫畫，其內容最可能與下列何者有關？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "戈巴契夫的經濟改革成效有限"
+        },
+        {
+          "key": "B",
+          "textMd": "二次大戰結束後歐洲百廢待舉"
+        },
+        {
+          "key": "C",
+          "textMd": "徵稅問題導致波士頓茶葉事件"
+        },
+        {
+          "key": "D",
+          "textMd": "美國股市崩盤引發經濟大恐慌"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "漫畫標示「1931年」與「銀行倒閉的受害者」，反映 1929 年華爾街股災後爆發的經濟大恐慌與銀行倒閉潮，故選 (D)。",
+      "images": [
+        {
+          "id": "social-115-q07_fig3",
+          "role": "stem",
+          "path": "assets/images/social/115/q07_fig3.webp",
+          "sha256": "c56eae8cee0616ec3c08882f7239238a43e460fd7276cb442fe16712335f5b50",
+          "width": 828,
+          "height": 767
+        }
+      ]
+    },
+    {
+      "id": "social-115-8",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 8,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:history-taiwan",
+      "topicTags": [
+        "social:history-taiwan:japan-modern"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "「不安的情緒逐漸發酵，社會上出現『牙刷主義』一說：權貴們將資產轉至外國，並取得外國居留權，萬一局勢惡化，只要帶牙刷就能遠走高飛。政府為因應民心浮動、《中美共同防禦條約》不久後失效等危機，再次端出數年前『莊敬自強，處變不驚』口號，發起愛國捐獻、青年從軍報國，電臺日夜播放〈龍的傳人〉等愛國歌曲。」上述內容最可能與下列何者有關？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "美國在韓戰後協防臺灣海峽"
+        },
+        {
+          "key": "B",
+          "textMd": "美國宣布將與中華民國斷交"
+        },
+        {
+          "key": "C",
+          "textMd": "國共內戰使政府敗退至臺灣"
+        },
+        {
+          "key": "D",
+          "textMd": "臺灣受到同盟國軍機的空襲"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "1978年底美國宣布將於1979年與中華民國斷交並終止《中美共同防禦條約》，臺灣社會出現愛國捐獻、傳唱〈龍的傳人〉與移民潮，故選 (B)。"
+    },
+    {
+      "id": "social-115-9",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 9,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:history-taiwan",
+      "topicTags": [
+        "social:history-taiwan:early-qing"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "十七世紀中期，臺灣某地區原住民因能說西班牙語，且多人曾受洗為天主教徒，所以被荷蘭 聯合東印度公司認為是「具西班牙人特質」的族群。上述族群最可能分布在圖(四)甲、乙、丙、丁哪一區域？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲"
+        },
+        {
+          "key": "B",
+          "textMd": "乙"
+        },
+        {
+          "key": "C",
+          "textMd": "丙"
+        },
+        {
+          "key": "D",
+          "textMd": "丁"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "西班牙人曾於 1626–1642 年占領臺灣北部（雞籠、淡水），傳播天主教，對應圖(四)最北端的「甲」區域，故選 (A)。",
+      "images": [
+        {
+          "id": "social-115-q09_fig4",
+          "role": "stem",
+          "path": "assets/images/social/115/q09_fig4.webp",
+          "sha256": "828f917a670ecd1d588f8c5e89c8f3aa3d07bfb738e883cab36e1cc964faead9",
+          "width": 595,
+          "height": 879
+        }
+      ]
+    },
+    {
+      "id": "social-115-10",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 10,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:civics-politics-law",
+      "topicTags": [
+        "social:civics-politics-law:society-politics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "家住屏東的小萱在觀賞日本動畫時，發現劇中主角的考卷上每一道試題都畫上「✓」，但卻是拿到零分，與自己考卷全被畫上「✓」時拿到滿分是不一樣的情況。查詢資料後，小萱才知道在日本畫「✓」與畫「×」代表的都是有錯誤，而把答案畫上「○」才是代表答對的意思。上述內容最適合用來說明下列哪一現象？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "各國移民的習俗多元並存"
+        },
+        {
+          "key": "B",
+          "textMd": "社會制度隨著時間而變動"
+        },
+        {
+          "key": "C",
+          "textMd": "不同文化間存在些許差異"
+        },
+        {
+          "key": "D",
+          "textMd": "文化交流後產生位階高低"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "臺灣與日本對打勾「✓」與畫圈「○」的符號意義相反，呈現不同文化間的差異性，故選 (C)。"
+    },
+    {
+      "id": "social-115-11",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 11,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:civics-economics",
+      "topicTags": [
+        "social:civics-economics:choices-markets"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(五)是新奇科技購物網站更新前的網頁資訊，某日該網頁內容調整後，幾分鐘內商品突然銷售一空，甚至還多了數百筆的訂單等候補貨。下列何者最可能是造成上述情況的原因？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "供貨量變更為19臺"
+        },
+        {
+          "key": "B",
+          "textMd": "供貨量變更為999臺"
+        },
+        {
+          "key": "C",
+          "textMd": "售價變更為9,999元"
+        },
+        {
+          "key": "D",
+          "textMd": "售價變更為20,999元"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "售價從 19,999 元大幅降至 9,999 元，依需求法則會使需求量暴增、遠超原供貨量 99 臺而供不應求（售罄並等候補貨），故選 (C)。",
+      "images": [
+        {
+          "id": "social-115-q11_fig5",
+          "role": "stem",
+          "path": "assets/images/social/115/q11_fig5.webp",
+          "sha256": "152c11c705cdefb8e0a67b2f9f386470c20c386e578021b7dfdc63c06f8f84bc",
+          "width": 712,
+          "height": 408
+        }
+      ]
+    },
+    {
+      "id": "social-115-12",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 12,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:civics-economics",
+      "topicTags": [
+        "social:civics-economics:choices-markets"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "臭蟲又稱床蝨，因常躲在床墊中而得名，人類被叮咬後皮膚會紅腫且奇癢無比。臭蟲會隨人群移動而擴散，例如：2023年法國爆發臭蟲危機，因觀光客、商務旅客及國際移工的遷移，使得臭蟲經由藏在行李中，蔓延至許多國家。上述內容最主要在探討下列何項議題？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "國際移工引入帶來的文化衝突"
+        },
+        {
+          "key": "B",
+          "textMd": "區域糾紛擴大引發的民生困境"
+        },
+        {
+          "key": "C",
+          "textMd": "高度工業化與氣候變遷的關係"
+        },
+        {
+          "key": "D",
+          "textMd": "經濟全球化對人類生活的影響"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "跨國觀光、商務與移工流動加速反映經濟全球化，也連帶使病媒蟲跨國傳播影響各地生活，故選 (D)。"
+    },
+    {
+      "id": "social-115-13",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 13,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:civics-politics-law",
+      "topicTags": [
+        "social:civics-politics-law:law-rights"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "表(一)為二位我國某縣縣民的部分資料，根據我國法律規定判斷，關於此二位縣民的敘述，下列何者正確？\n\n**表(一)**\n\n| 姓名 | 陳小花 | 吳阿杰 |\n|---|---|---|\n| 年齡 | 25 歲 | 28 歲 |\n| 設籍時間 | 7 個月 | 5 個月 |\n| 現況 | 受監護宣告 | 被宣告褫奪公權 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "皆具備完全行為能力"
+        },
+        {
+          "key": "B",
+          "textMd": "皆曾受到刑事處罰判決"
+        },
+        {
+          "key": "C",
+          "textMd": "皆無法參選該縣公職人員"
+        },
+        {
+          "key": "D",
+          "textMd": "皆不具備該縣縣長投票資格"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "陳小花受監護宣告（無行為能力、無選舉權與被選舉權）；吳阿杰被宣告褫奪公權（喪失成為公職候選人資格，但仍具投票權）。故兩者皆無法參選該縣公職人員，故選 (C)。"
+    },
+    {
+      "id": "social-115-14",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 14,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:civics-politics-law",
+      "topicTags": [
+        "social:civics-politics-law:law-rights"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "小蔓一歲時親生父母離婚，之後與母親同住。四歲時，母親與阿德再婚，小蔓和他們兩人一起組成現在的家庭。若阿德婚後未曾進行任何法律程序改變家中成員關係，僅根據上述內容判斷，小蔓與阿德間的親屬關係應為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "姻親"
+        },
+        {
+          "key": "B",
+          "textMd": "配偶"
+        },
+        {
+          "key": "C",
+          "textMd": "旁系血親"
+        },
+        {
+          "key": "D",
+          "textMd": "直系血親"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "阿德為小蔓母親的配偶，且未辦理收養，小蔓與阿德屬於「血親之配偶」（直系姻親），故選 (A)。"
+    },
+    {
+      "id": "social-115-15",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 15,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:history-china-world",
+      "topicTags": [
+        "social:history-china-world:world"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "一處坐落於海拔2,430公尺山脊上的古城遺跡，是美洲三大古文明代表性的建築之一，其建築精妙之處是將打磨過的方形石塊疊砌起來，且在沒有使用砂漿的情況下使其能如拼圖般緊密結合。此外，建築中的梯形門窗和向內微傾斜的牆面等，皆可降低建築物在地震中倒塌的可能性。上述古城遺跡最可能位於圖(六)中何處？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲"
+        },
+        {
+          "key": "B",
+          "textMd": "乙"
+        },
+        {
+          "key": "C",
+          "textMd": "丙"
+        },
+        {
+          "key": "D",
+          "textMd": "丁"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "此為南美洲安地斯山脈的印加文明古城「馬丘比丘」，位於圖(六)南美西側安地斯山區「丙」，故選 (C)。",
+      "images": [
+        {
+          "id": "social-115-q15_fig6",
+          "role": "stem",
+          "path": "assets/images/social/115/q15_fig6.webp",
+          "sha256": "d3c3e977ada4623aac671f10b174856e7371d7ede4d7c5ecc2e194ea9856d76f",
+          "width": 592,
+          "height": 770
+        }
+      ]
+    },
+    {
+      "id": "social-115-16",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 16,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "topicTags": [
+        "social:geography-taiwan-east-asia:regions-world"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "表(二)顯示2016至2019年歐洲與亞洲之間，行經北極地區某條海運航線的航行次數統計。根據表中數字判斷，此種變化除了受到全球經濟持續成長所帶動的海運需求增加外，最可能還受下列何者的影響？\n\n**表(二)**\n\n| 年分 | 航行次數(次) |\n|---|---|\n| 2016 | 1,705 |\n| 2017 | 1,908 |\n| 2018 | 2,022 |\n| 2019 | 2,694 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "海冰融化大幅增加"
+        },
+        {
+          "key": "B",
+          "textMd": "全球生態保育意識興起"
+        },
+        {
+          "key": "C",
+          "textMd": "巴拿馬運河通行費調漲"
+        },
+        {
+          "key": "D",
+          "textMd": "《區域全面經濟夥伴協定》生效"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "全球暖化使北極海冰融化增加、通航時間拉長，歐亞北極航線（東北航道）航次逐年攀升，故選 (A)。"
+    },
+    {
+      "id": "social-115-17",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 17,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "topicTags": [
+        "social:geography-taiwan-east-asia:regions-world"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "報導指出：「在俄 烏戰爭爆發之前的3年裡，歐盟成員國平均每月從俄羅斯進口約1,520萬噸原油和石油產品，到了2023年3月，該值已下降至140萬噸。歐盟預計2027年切斷從俄羅斯的化石燃料進口，擺脫對其能源依賴。」下列何項措施無助於達成上述目標？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "制定公共場所更嚴格的暖氣供應標準"
+        },
+        {
+          "key": "B",
+          "textMd": "促使石油輸出國家組織維持減產政策"
+        },
+        {
+          "key": "C",
+          "textMd": "與其他第三國簽署天然氣的進口協議"
+        },
+        {
+          "key": "D",
+          "textMd": "積極發展綠能以增加替代性能源產量"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "OPEC 減產會減少全球非俄原油供給、推升油價，反而不利歐盟尋找替代來源並擺脫對俄羅斯能源的依賴，故選 (B)。"
+    },
+    {
+      "id": "social-115-18",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 18,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "topicTags": [
+        "social:geography-taiwan-east-asia:regions-world"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "中國 黃河是世界上含沙量最高的河流，但2024年1月，有遊客在陝西 壺口瀑布拍攝到「清流飛瀑」的壯觀景象，其實早在2020年就曾有報導指出，壺口的黃河河水變清了。事實上「黃河清」很罕見，歷史上的記載只有43次。黃河於2024年1月出現上述景象，最可能與下列何者關係較為密切？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "瀑布上游流經黃土高原，支流帶入大量泥沙"
+        },
+        {
+          "key": "B",
+          "textMd": "瀑布上游實施造林固沙政策，減少泥沙流入"
+        },
+        {
+          "key": "C",
+          "textMd": "瀑布下游恰逢雨季，大量降水使得流量增加"
+        },
+        {
+          "key": "D",
+          "textMd": "瀑布下游興築壩堤，以壩堤攔阻泥沙變良田"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "黃河中游黃土高原實施退耕還林、植樹造林等水土保持政策，使瀑布上游流入的泥沙大幅減少、河水轉清，故選 (B)。"
+    },
+    {
+      "id": "social-115-19",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 19,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:history-china-world",
+      "topicTags": [
+        "social:history-china-world:east-asia"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(七)摘錄自中國歷史上某一組織的文件，根據內容判斷，此組織最可能為下列何者？\n\n> 奉天命、奉佛法，誅殺洋人、消滅教匪，以保國家。每當神明附身，即能辨識對方是否為教匪，從未錯殺一人。\n\n*註：教匪：此處指西方宗教的傳教士和教徒。*",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "義和團"
+        },
+        {
+          "key": "B",
+          "textMd": "同盟會"
+        },
+        {
+          "key": "C",
+          "textMd": "滿洲國"
+        },
+        {
+          "key": "D",
+          "textMd": "中國共產黨"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "文件提及「神明附身」、「誅殺洋人、消滅教匪，以保國家」（扶清滅洋），為清末義和團的典型特徵，故選 (A)。",
+      "images": [
+        {
+          "id": "social-115-q19_fig7",
+          "role": "stem",
+          "path": "assets/images/social/115/q19_fig7.webp",
+          "sha256": "a6b0960976957e83a4f475f3d3ec8f732d75aaec3b2a1dc4075d73b79bd8e6cd",
+          "width": 803,
+          "height": 433
+        }
+      ]
+    },
+    {
+      "id": "social-115-20",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 20,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:history-china-world",
+      "topicTags": [
+        "social:history-china-world:east-asia"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "表(三)是中國歷史上三則與生活相關的資料：\n\n**表(三)**\n\n| | 內容 |\n|---|---|\n| 資料一 | 西元七世紀時，從中亞引進的馬匹最受歡迎，其高大、速度快，深受貴族和皇室喜愛。 |\n| 資料二 | 西元七世紀，羊肉的消費量大為提高。八世紀上半葉，隴右(今甘肅)飼養的羊隻，成長了二倍多。 |\n| 資料三 | 西元八世紀中期，貴族婦女騎馬出門，戴胡帽並展露出妝容。 |\n\n上述資料最可能與下列何者有關？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "商 周到秦 漢的族群交流"
+        },
+        {
+          "key": "B",
+          "textMd": "魏 晉到隋 唐的民族互動"
+        },
+        {
+          "key": "C",
+          "textMd": "宋朝到元朝的國際交流"
+        },
+        {
+          "key": "D",
+          "textMd": "明 清時期東亞世界的變遷"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "西元七至八世紀正值唐朝（隋唐時期），胡帽、中亞馬匹與羊肉風行反映魏晉南北朝以來至隋唐的胡漢民族互動與文化融合，故選 (B)。"
+    },
+    {
+      "id": "social-115-21",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 21,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:history-taiwan",
+      "topicTags": [
+        "social:history-taiwan:japan-modern"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(八)為臺灣某一官方資料中，所收錄當時四種公務人員制服樣式圖。根據內容判斷，此官方資料最可能是下列何者？\n\n*註：志：記錄地方事物的書籍。類纂：分類整理的檔案。*",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "《臺灣府志》"
+        },
+        {
+          "key": "B",
+          "textMd": "《熱蘭遮城日誌》"
+        },
+        {
+          "key": "C",
+          "textMd": "《中華民國行政院公報》"
+        },
+        {
+          "key": "D",
+          "textMd": "《臺灣總督府公文類纂》"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "圖中出現「電信郵便局職員」、「鐵道部職員」、「公學校校長」等詞彙，皆屬日治時期臺灣總督府體制下之稱謂，故選 (D)。",
+      "images": [
+        {
+          "id": "social-115-q21_fig8",
+          "role": "stem",
+          "path": "assets/images/social/115/q21_fig8.webp",
+          "sha256": "9b53608d5c656145999d1db5b87efe620462ed3cd19f24d9e38cd3f5f676c458",
+          "width": 695,
+          "height": 899
+        }
+      ]
+    },
+    {
+      "id": "social-115-22",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 22,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:history-china-world",
+      "topicTags": [
+        "social:history-china-world:world"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "十九世紀晚期美國政府取得一處亞洲殖民地，曾陷入要延續先前的殖民體系，或允許該地獨立的兩難。美國總統決定延續殖民體系，結合當時流行的學說，發表一段談話：「美國必須以現代教育和基督教文化，教化欠缺能力的殖民地人民，提升其素質。靠著神的恩典，盡我們所能做到最好。」上述談話，最能體現下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "因信得救"
+        },
+        {
+          "key": "B",
+          "textMd": "天賦人權"
+        },
+        {
+          "key": "C",
+          "textMd": "社會達爾文主義"
+        },
+        {
+          "key": "D",
+          "textMd": "極權政治的興起"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "十九世紀末帝國主義國家常援引「社會達爾文主義」與「白人的負擔」，合理化先進國家統治並「教化」落後殖民地人民，故選 (C)。"
+    },
+    {
+      "id": "social-115-23",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 23,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:civics-politics-law",
+      "topicTags": [
+        "social:civics-politics-law:law-rights"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "甲國面臨勞動力不足的窘境，因此該國政府研擬放寬外國籍人士申請永久居留的條件，並開放配偶、親屬可一同移入長期居留，希望提高外國籍勞工居住在該國提供勞動力的意願。藉由上述政策而取得在甲國永久居留資格者，與甲國國民在權利義務的異同，若從我國法律規定的角度分析，下列何項敘述最適當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "皆具有參與公民投票的資格"
+        },
+        {
+          "key": "B",
+          "textMd": "皆具有發表時事評論的自由"
+        },
+        {
+          "key": "C",
+          "textMd": "皆具有擔任民意代表的機會"
+        },
+        {
+          "key": "D",
+          "textMd": "皆具有接受國民教育的義務"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "依我國憲法與法律，言論自由（發表時事評論）屬於普遍人權，外籍永久居留者與國民皆享有；但公投權、被選舉權與受國民教育義務僅限本國國民，故選 (B)。"
+    },
+    {
+      "id": "social-115-24",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 24,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:civics-politics-law",
+      "topicTags": [
+        "social:civics-politics-law:law-rights"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(九)是三位好友在通訊軟體上的聊天內容，根據三人的對話判斷其身分，下列何者最可能是圖中提及三種職權範圍內都可處理的糾紛？\n\n- 小毛：「今年我起訴的案件數比去年多好多。」\n- 阿雄：「等我判決的案件也堆積如山。」\n- 小芳：「今年我們委員會替你們省了不少事，調解了許多糾紛。」",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲趁乙不注意時偷拿乙的皮包"
+        },
+        {
+          "key": "B",
+          "textMd": "甲遭乙騎車撞倒導致手腳擦傷"
+        },
+        {
+          "key": "C",
+          "textMd": "甲向乙借一百萬元卻逾期不還"
+        },
+        {
+          "key": "D",
+          "textMd": "甲不服乙開立的交通違規罰單"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "三人分別為檢察官（起訴）、法官（判決）與鄉鎮市區調解委員（調解）。(A)竊盜為非告訴乃論不能由調解委員會終結；(B)過失傷害屬告訴乃論之罪，可調解亦可起訴判決；(C)為純民事債務不涉及檢察官起訴；(D)為行政救濟，故選 (B)。",
+      "images": [
+        {
+          "id": "social-115-q24_fig9",
+          "role": "stem",
+          "path": "assets/images/social/115/q24_fig9.webp",
+          "sha256": "ac68617d39303b85327735131931fabc821f947b5f99dccd11264ff60a21b5df",
+          "width": 657,
+          "height": 733
+        }
+      ]
+    },
+    {
+      "id": "social-115-25",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 25,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:civics-economics",
+      "topicTags": [
+        "social:civics-economics:choices-markets"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "「我國原本由宏都拉斯進口大量白蝦，但2023年與該國斷交後，我國恢復對該國產品課徵關稅，部分進口業者的營運遭受衝擊，進口量大幅下滑。我國官員受訪時提及，2025年將開放貝里斯的白蝦零關稅進口至我國，以增加商品供應來源。」僅根據上述內容判斷，關於此二項進口政策變化產生的各別影響，下列何項推論最合理？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "受到對貝里斯政策的影響，我國市場上白蝦的售價下降"
+        },
+        {
+          "key": "B",
+          "textMd": "受到對貝里斯政策的影響，貝里斯的貿易出超金額下降"
+        },
+        {
+          "key": "C",
+          "textMd": "受到對宏都拉斯政策的影響，宏都拉斯的貿易出超金額上升"
+        },
+        {
+          "key": "D",
+          "textMd": "受到對宏都拉斯政策的影響，我國白蝦市場的競爭程度上升"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "開放貝里斯白蝦零關稅進口使國內白蝦市場供給增加，依供需法則均衡價格下降，故選 (A)。"
+    },
+    {
+      "id": "social-115-26",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 26,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:civics-politics-law",
+      "topicTags": [
+        "social:civics-politics-law:law-rights"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "在公民課的分組活動中，小華與同組同學打算以短劇的方式，呈現民眾解決民事紛爭的途徑及結果。表(四)是該組同學在討論時提出的各種情境，若小華負責編寫劇本，他應選擇下列何項組合才符合我國的法律規定？\n\n**表(四)**\n\n| | 項目 | 內容 |\n|---|---|---|\n| 途徑 | 甲 | 當事人至法院提告對方違反契約 |\n| 途徑 | 乙 | 被害人委任律師向法院提出自訴 |\n| 結果 | 丙 | 被告遭到法院判決處以罰金 |\n| 結果 | 丁 | 雙方在法院達成訴訟上和解 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲、丙"
+        },
+        {
+          "key": "B",
+          "textMd": "甲、丁"
+        },
+        {
+          "key": "C",
+          "textMd": "乙、丙"
+        },
+        {
+          "key": "D",
+          "textMd": "乙、丁"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "民事紛爭解決途徑為提起民事訴訟（甲：違反契約），可能結果為訴訟上和解（丁）；「自訴」與「罰金」皆屬刑事訴訟程序與刑罰，故選 (B)。"
+    },
+    {
+      "id": "social-115-27",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 27,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "topicTags": [
+        "social:geography-taiwan-east-asia:regions-world"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "因應國際趨勢，跨國企業近年將部分生產線從中國分散至其他國家。其中甲國2020年的人口金字塔顯示壯年人口比例近70%，且未來數十年仍占極高比例，再加上該國工資明顯低於中國，而成為跨國企業布局的主要選擇之一。依據上述資訊，甲國的人口金字塔最可能為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "social-115-q27_opt_a",
+              "role": "option",
+              "path": "assets/images/social/115/q27_opt_a.webp",
+              "sha256": "22a3213ff7210944a486374d36db2bb7987f8e7883dc94b0a11f95b1fa5f1ffc",
+              "width": 474,
+              "height": 628,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "social-115-q27_opt_b",
+              "role": "option",
+              "path": "assets/images/social/115/q27_opt_b.webp",
+              "sha256": "84a2974f2bd2849a1e5709db7f5f1fc336e348d0d15dd7e068975e7970495d38",
+              "width": 474,
+              "height": 628,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "social-115-q27_opt_c",
+              "role": "option",
+              "path": "assets/images/social/115/q27_opt_c.webp",
+              "sha256": "e9b947a61e33b01ddf9c113e5b1caa06d6ca21e7dfbc88427ac3ffc1f5a9c901",
+              "width": 474,
+              "height": 628,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "social-115-q27_opt_d",
+              "role": "option",
+              "path": "assets/images/social/115/q27_opt_d.webp",
+              "sha256": "e59a9353f19393e87e2760ebb0e2753c9b8d1137ddfdfb045249d277deaedef4",
+              "width": 487,
+              "height": 628,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "「2020年壯年人口近70%，且未來數十年仍占極高比例」，代表幼年層寬厚（後續能持續補充壯年勞動力）且老年層窄小，屬標準擴張型／靜止前期人口金字塔 (A)（例如越南/印度），故選 (A)。"
+    },
+    {
+      "id": "social-115-28",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 28,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "topicTags": [
+        "social:geography-taiwan-east-asia:skills-taiwan"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "「2018年1月23日17時32分(臺灣時間)，於阿拉斯加南方海域發生規模8.0的地震，震央在西經149.20度，北緯56.00度。該區域的海嘯警報中心研判可能引發海嘯，經初步推算，該地震所引發的海嘯，將不會影響臺灣。」根據震央位置判斷，上述海嘯警報中心應是下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "太平洋海嘯警報中心"
+        },
+        {
+          "key": "B",
+          "textMd": "印度洋海嘯警報中心"
+        },
+        {
+          "key": "C",
+          "textMd": "加勒比海海嘯警報中心"
+        },
+        {
+          "key": "D",
+          "textMd": "東北大西洋暨地中海及相連海域海嘯警報中心"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "西經 149.20°、北緯 56.00° 位於阿拉斯加南方北太平洋海域（阿拉斯加灣），屬太平洋海嘯警報中心監測範圍，故選 (A)。"
+    },
+    {
+      "id": "social-115-29",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 29,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "topicTags": [
+        "social:geography-taiwan-east-asia:skills-taiwan"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據學者研究，臺灣地名中的「坑」為閩南族群與客家族群通用來指稱溪谷的用字，常與「頭」、「尾」連用來辨別聚落在溪谷內的位置。例如閩南族群的地名「坑頭」，是指聚落位在溪流的上游；客家族群則是依開墾順序命名，拓墾通常由河谷下游往上游進行，最後開墾的聚落則以「坑尾」命名。下列哪一示意圖最符合上述兩族群坑頭及坑尾聚落位置的命名原則？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "social-115-q29_opt_a",
+              "role": "option",
+              "path": "assets/images/social/115/q29_opt_a.webp",
+              "sha256": "3ac7ac51093deed93050b35d8a065c5a784061b873ce2d4751828817eed17861",
+              "width": 485,
+              "height": 406,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "social-115-q29_opt_b",
+              "role": "option",
+              "path": "assets/images/social/115/q29_opt_b.webp",
+              "sha256": "31c53037e39fcf69654a28e604f9f34488b873ede022e6572d72efb6648d6f0d",
+              "width": 485,
+              "height": 406,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "social-115-q29_opt_c",
+              "role": "option",
+              "path": "assets/images/social/115/q29_opt_c.webp",
+              "sha256": "ecaa7e38be4cce954357ed64676e84382c9c4edb4a456197f6604ab651340e89",
+              "width": 485,
+              "height": 406,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "social-115-q29_opt_d",
+              "role": "option",
+              "path": "assets/images/social/115/q29_opt_d.webp",
+              "sha256": "362ff9cdfe6ea694a1c6be9211beb9133ec64ccc01cfb6c57a82f40204849b92",
+              "width": 485,
+              "height": 406,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "閩南「坑頭」在溪谷上游（等高線往高處凹入處、高海拔）；客家由下游往上游開墾，最後開墾的「坑尾」也在溪谷上游（高海拔）。圖 (B) 兩者皆位於海拔較高的河谷上游，故選 (B)。"
+    },
+    {
+      "id": "social-115-30",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 30,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:history-taiwan",
+      "topicTags": [
+        "social:history-taiwan:early-qing"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "以下為一份契約的內容：「立賣契人竹塹社 一均。因本社稅賦繁重，加上能捕到的鹿變少，經過內部共同討論，願將本社管轄的貓兒錠一處草地，由漢人郭弈榮承買，時價銀二十兩。該處土地由郭弈榮開築埤圳，招募佃戶，開墾後報官取得土地權利，並且每年仍補貼竹塹社的稅賦銀二十兩。」對於上述契約內容的理解，下列何者最適當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "官府的賦稅，影響原住民土地經營方式"
+        },
+        {
+          "key": "B",
+          "textMd": "竹塹社原住民，當時被官府歸類為生番"
+        },
+        {
+          "key": "C",
+          "textMd": "漢人承買土地，是為了捕獵更多的鹿隻"
+        },
+        {
+          "key": "D",
+          "textMd": "竹塹社受到漢人脅迫，舉社向東部遷徙"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "契約明言「因本社稅賦繁重，加上能捕到的鹿變少」，熟番竹塹社遂售出草地並約定漢人每年補貼稅賦，可見官府賦稅影響了原住民的土地經營方式，故選 (A)。"
+    },
+    {
+      "id": "social-115-31",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 31,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:history-china-world",
+      "topicTags": [
+        "social:history-china-world:world"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "「法國國王為課徵新稅以解決財政危機，決定重新恢復自1614年以來未再召開的諮詢機關，各界為此選出1,139名代表，來到凡爾賽宮進行稅制改革。代表們帶著來自全國各階層的陳情書，其內容遠遠超出財政危機的問題。」上述「諮詢機關」，最可能是下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "巴黎和會"
+        },
+        {
+          "key": "B",
+          "textMd": "三級會議"
+        },
+        {
+          "key": "C",
+          "textMd": "關稅同盟"
+        },
+        {
+          "key": "D",
+          "textMd": "聯合國大會"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "1789 年法王路易十六為解決財政危機重開自 1614 年停會的「三級會議」，成為法國大革命導火線，故選 (B)。"
+    },
+    {
+      "id": "social-115-32",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 32,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:history-taiwan",
+      "topicTags": [
+        "social:history-taiwan:japan-modern"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "一位檢察官在法庭陳述意見時提到：「本次的違法事件，就是臺灣人意圖謀反，目的是從帝國手中奪取臺灣。帝國目前對臺灣的統治，實在過於優厚，而臺灣人不知感恩，竟然要求設置臺灣議會。臺灣人如果反對現行統治方針，不願做日本國民，那就離開臺灣吧。」上述「統治方針」應是下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "實施軍事戒嚴"
+        },
+        {
+          "key": "B",
+          "textMd": "終止動員戡亂"
+        },
+        {
+          "key": "C",
+          "textMd": "貫徹民族自決"
+        },
+        {
+          "key": "D",
+          "textMd": "推行內地延長"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "「治警事件」發生於日治中期（1923年），當時臺灣總督府採「內地延長主義」，強調同化為日本國民，反對臺灣人設置獨立議會，故選 (D)。"
+    },
+    {
+      "id": "social-115-33",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 33,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:history-china-world",
+      "topicTags": [
+        "social:history-china-world:east-asia"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "以下是中國某時期重要人才選用方式的敘述：「脫穎而出者由皇帝親授官職，經過十餘年的歷練，就有機會執掌國政。當時人為此曾評論道：『就算是今日帶領數十萬大軍伐遼，從契丹人手中奪回燕雲十六州，其榮耀都比不上呢！』」上文「脫穎而出」的方式，最可能為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "通過科舉考試入仕"
+        },
+        {
+          "key": "B",
+          "textMd": "向天朝納貢受冊封"
+        },
+        {
+          "key": "C",
+          "textMd": "奉旨前往德國留學"
+        },
+        {
+          "key": "D",
+          "textMd": "依九品官人法獲評上品"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "「伐遼」、「契丹人」、「燕雲十六州」指宋代重文輕武背景，文臣經由「科舉考試」（殿試由皇帝親授官職）入仕備受推崇，故選 (A)。"
+    },
+    {
+      "id": "social-115-34",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 34,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:history-china-world",
+      "topicTags": [
+        "social:history-china-world:world"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(十)是某博物館所展出的文物。根據圖中內容判斷，此文物最可能於何時何地製作？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "西元前六世紀的西亞地區"
+        },
+        {
+          "key": "B",
+          "textMd": "西元前一世紀的南歐地區"
+        },
+        {
+          "key": "C",
+          "textMd": "西元九世紀的西歐地區"
+        },
+        {
+          "key": "D",
+          "textMd": "西元十四世紀的中南美洲地區"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "文物記載「四則福音書中的宗教故事」與「以拉丁文刻寫《新約聖經》的一段經文」，為中古西歐基督教文化典型產物（西元九世紀加洛林時期），故選 (C)。",
+      "images": [
+        {
+          "id": "social-115-q34_fig10",
+          "role": "stem",
+          "path": "assets/images/social/115/q34_fig10.webp",
+          "sha256": "d600b5a5774d8d3de754ea6bc6565cbd10f9e008ab6964ab435a079f6020fefd",
+          "width": 539,
+          "height": 841
+        }
+      ]
+    },
+    {
+      "id": "social-115-35",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 35,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:civics-politics-law",
+      "topicTags": [
+        "social:civics-politics-law:society-politics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "老師在課堂上講解權力分立的概念，說明如何透過分權制衡的機制，以避免政府濫權或侵害人民的權利，這種政府體制運作的原則，廣為多數民主國家所採用。下列何者的互動關係符合上述概念？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "總統任命執政黨的黨員擔任行政院院長"
+        },
+        {
+          "key": "B",
+          "textMd": "縣長推動觀光活動以籌措地方政府財源"
+        },
+        {
+          "key": "C",
+          "textMd": "行政院對於窒礙難行的法案提出覆議"
+        },
+        {
+          "key": "D",
+          "textMd": "民眾為表達對政策不滿上街遊行抗議"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "行政院（行政權）對立法院（立法權）通過但認為窒礙難行的法案提出「覆議」，屬於水平權力分立與制衡機制，故選 (C)。"
+    },
+    {
+      "id": "social-115-36",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 36,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:civics-politics-law",
+      "topicTags": [
+        "social:civics-politics-law:law-rights"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "臺北市為維護選舉時的市容景觀和秩序，制定《臺北市競選廣告物管理自治條例》，透過地方法規限制競選廣告的設置，違規者將被處以罰鍰，並限期移除廣告。但有人認為該法規的規範不夠明確，參選者仍可以形象廣告的方式刊登廣告，以致許多民眾覺得競選廣告並沒有減少，希望相關單位能予以修正。關於上述法規的敘述，下列何者最適當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "臺北市採行正向誘因，處理競選廣告違規問題"
+        },
+        {
+          "key": "B",
+          "textMd": "該條例若需修正，應由立法院依照規定三讀通過"
+        },
+        {
+          "key": "C",
+          "textMd": "違規受罰者若不服處分，可提起訴願進行權利救濟"
+        },
+        {
+          "key": "D",
+          "textMd": "政府透過刑事處罰手段，預防選舉期間發生犯罪行為"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "處以罰鍰屬於行政罰（行政處分），違規受罰者若不服可依行政救濟途徑先提起「訴願」；自治條例應由市議會修正，故選 (C)。"
+    },
+    {
+      "id": "social-115-37",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 37,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:civics-politics-law",
+      "topicTags": [
+        "social:civics-politics-law:society-politics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "甲團體常透過統計數據評鑑某中央政府機關的公職人員，並在社群媒體上公布報告，表(五)為其中一位公職人員的統計數據。有民眾認為這些數據僅能呈現工作量，無法看出工作品質，因此留言建議可以增列其他評鑑項目。根據上述內容判斷，增列下列哪一項目最有助於評鑑此種公職人員的表現？\n\n**表(五)**\n\n| 項目 | 數據 |\n|---|---|\n| 各項會議平均出席率 | 91.7% |\n| 法律修正案的提案件數 | 12 件 |\n| 預算審查參與率 | 80.3% |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "對不當施政的糾正案件數"
+        },
+        {
+          "key": "B",
+          "textMd": "各類訴訟案件的審理進度"
+        },
+        {
+          "key": "C",
+          "textMd": "公共工程預算的編列金額"
+        },
+        {
+          "key": "D",
+          "textMd": "對各部會首長的質詢內容"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "提案修法與審查預算為「立法委員」之職權，故增列質詢內容最有助於評鑑其問政品質，故選 (D)。"
+    },
+    {
+      "id": "social-115-38",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 38,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:civics-economics",
+      "topicTags": [
+        "social:civics-economics:choices-markets"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "有環保團體推出「掃了再買」APP，民眾只要使用這個APP掃描商品條碼，就能看到商品製造商有沒有因違反環保法規遭罰的紀錄。該團體希望藉此能提供消費者更充足的資訊，幫助他們在購物時判斷是否要購買，甚至改變原先的選擇，並期許生產者為其生產行為負起責任，而優良企業也能獲得消費者肯定。關於上述環保團體推出的手機APP，下列敘述何者最適當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "有助於增加消費者的購物支出"
+        },
+        {
+          "key": "B",
+          "textMd": "呈現出法律變革影響科技發展"
+        },
+        {
+          "key": "C",
+          "textMd": "揭露各企業曾經發生的民事紛爭"
+        },
+        {
+          "key": "D",
+          "textMd": "藉由影響個人偏好改變消費行為"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "揭露環保違規紀錄會影響消費者對品牌商品的偏好，進而改變購買決策（影響個人偏好因素），故選 (D)。"
+    },
+    {
+      "id": "social-115-39",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 39,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:history-taiwan",
+      "topicTags": [
+        "social:history-taiwan:early-qing"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "「官軍從鹿港登陸以後，很快就摧破賊巢、痛殲匪眾。只是現在『逆首』竄入內山，而內山情勢複雜，因此搜捕的工作必須加快。昨日又有官員建議，為了紀念這次事件，除了將諸羅改名嘉義外，臺灣二字也應該一併改名。我認為這就是放著修建城池、增設兵卒的正經事不管，只留心在沒用的地方，以後不許再提臺灣改名的事。」文中「逆首」最可能是下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "朱一貴"
+        },
+        {
+          "key": "B",
+          "textMd": "林爽文"
+        },
+        {
+          "key": "C",
+          "textMd": "余清芳"
+        },
+        {
+          "key": "D",
+          "textMd": "莫那魯道"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "清領時期乾隆年間平定「林爽文事件」後，因諸羅城民堅守協助有功，朝廷賜改名為「嘉義」，故選 (B)。"
+    },
+    {
+      "id": "social-115-40",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 40,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:history-china-world",
+      "topicTags": [
+        "social:history-china-world:world"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "某研究案根據1750至1850年代各國船隻的航海日誌，將航行軌跡繪製成圖(十一)。儘管船隻可能前往世界各地，但仍以各國殖民地或勢力範圍為主要目的地，例如圖中法國船隻，軌跡主要集中於北美和西印度群島的法國殖民地。圖中「甲」、「乙」最可能是下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲：英國、乙：荷蘭"
+        },
+        {
+          "key": "B",
+          "textMd": "甲：荷蘭、乙：西班牙"
+        },
+        {
+          "key": "C",
+          "textMd": "甲：葡萄牙、乙：英國"
+        },
+        {
+          "key": "D",
+          "textMd": "甲：西班牙、乙：葡萄牙"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "甲船隻密集往來北美、加勒比海、印度及澳紐，符合大英帝國殖民版圖；乙集中於南非好望角、印度洋與荷屬東印度群島（印尼），符合荷蘭，故選 (A)。",
+      "images": [
+        {
+          "id": "social-115-q40_fig11",
+          "role": "stem",
+          "path": "assets/images/social/115/q40_fig11.webp",
+          "sha256": "fe3629729855b503fdbd3a4ef27b1fd7a8a0a79287e9be96ea0cf7ceeaa2553c",
+          "width": 991,
+          "height": 1404
+        }
+      ]
+    },
+    {
+      "id": "social-115-41",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 41,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:civics-economics",
+      "topicTags": [
+        "social:civics-economics:choices-markets"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "甲國進口商小莫固定在每星期一、四，以相同乙幣價格，從乙國進口相同數量的某商品至國內販售，並在交易當天將甲幣兌換為乙幣完成付款，表(六)是他在2020年6月8日及6月22日的受訪內容。根據表中內容判斷，下列何者最可能是該年6月時，每一甲幣兌換乙幣的匯率變化？\n\n**表(六)**\n\n| 日期 | 受訪內容 |\n|---|---|\n| 6月8日 星期一 | 就匯率來說，6月初至今，每次花費的成本一次比一次低。 |\n| 6月22日 星期一 | 就匯率來說，今天所花費的成本是6月至今各次中最高的。 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "social-115-q41_opt_a",
+              "role": "option",
+              "path": "assets/images/social/115/q41_opt_a.webp",
+              "sha256": "32f250e26cb96a868ed0d2ba850617620ea66d81d289c29a89433479bb447a5c",
+              "width": 466,
+              "height": 472,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "social-115-q41_opt_b",
+              "role": "option",
+              "path": "assets/images/social/115/q41_opt_b.webp",
+              "sha256": "5526f1807edb1876038b26d1834d68e9aed4856779a25db762cf70af7d76f2b7",
+              "width": 466,
+              "height": 472,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "social-115-q41_opt_c",
+              "role": "option",
+              "path": "assets/images/social/115/q41_opt_c.webp",
+              "sha256": "d1692f3f65b41200fe1b91ef5efebff1dacc8f47f52fbde2ca95afa4c199f51a",
+              "width": 466,
+              "height": 472,
+              "optionKey": "C"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "textMd": "",
+          "images": [
+            {
+              "id": "social-115-q41_opt_d",
+              "role": "option",
+              "path": "assets/images/social/115/q41_opt_d.webp",
+              "sha256": "6468bae6845c1842c9d5c670ffac46977c5cb797ae0168bc47c60f67e8e0e4f7",
+              "width": 466,
+              "height": 472,
+              "optionKey": "D"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "匯率縱軸為「每一甲幣兌換乙幣數」，匯率越高代表甲幣升值（進口成本越低）。6/1→6/8 成本一次比一次低即曲線遞增；6/22 成本為 6 月至今最高即曲線降至 6/1～6/22 最低點，唯一符合為圖 (B)，故選 (B)。"
+    },
+    {
+      "id": "social-115-42",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 42,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "topicTags": [
+        "social:geography-taiwan-east-asia:regions-world"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "「2023年4月15日，北非的蘇丹爆發內戰，民間武裝集團突襲機場，衝突很快就從機場延燒到首都喀土穆，現今戰事已延燒到蘇丹全境，各國也開始撤離境內的外交人員及公民。」根據圖(十二)中的資訊判斷，上述內戰爆發的影響最可能是下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "若內戰惡化，難民將會大量湧入鄰國肯亞"
+        },
+        {
+          "key": "B",
+          "textMd": "蘇丹港若遭封鎖，將阻斷波斯灣的石油輸出"
+        },
+        {
+          "key": "C",
+          "textMd": "南部橄欖園若遭破壞，將使全球橄欖油價格飆升"
+        },
+        {
+          "key": "D",
+          "textMd": "若喀土穆被占領且鄰近大河遭控制，將影響埃及用水"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "由圖(十二)可見尼羅河由南向北經蘇丹首都喀土穆流入下游埃及，若上游水源遭控制將影響埃及用水，故選 (D)。",
+      "images": [
+        {
+          "id": "social-115-q42_fig12",
+          "role": "stem",
+          "path": "assets/images/social/115/q42_fig12.webp",
+          "sha256": "5ebac11993c689ab49c1dc17e7523b2e45a59005bb60680750e9cbbd81cf795c",
+          "width": 637,
+          "height": 820
+        }
+      ]
+    },
+    {
+      "id": "social-115-43",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 43,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:civics-politics-law",
+      "topicTags": [
+        "social:civics-politics-law:society-politics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "我國在2007年修正了《民法》中關於子女姓氏的規定，將原本子女從父姓的原則，修改為父母應以書面方式，約定子女從父姓或從母姓。表(七)是2012至2018年關於新生兒約定從母姓的統計數據。根據表中資料判斷，對於修法後新生兒姓氏的變化，下列何種說法最合理？\n\n**表(七)**\n\n| 年分 | 出生登記總人數(人) | 約定從母姓比例(%) |\n|---|---|---|\n| 2012 | 229,760 | 1.5 |\n| 2013 | 199,113 | 1.6 |\n| 2014 | 210,383 | 1.8 |\n| 2015 | 213,598 | 1.9 |\n| 2016 | 208,440 | 2.1 |\n| 2017 | 193,844 | 2.1 |\n| 2018 | 181,601 | 2.3 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "新生兒約定從母姓的比例顯示性別歧視日趨嚴重"
+        },
+        {
+          "key": "B",
+          "textMd": "選擇新生兒姓氏時仍會受到其他社會規範的影響"
+        },
+        {
+          "key": "C",
+          "textMd": "法律變遷促使多數人改變新生兒姓氏的選擇結果"
+        },
+        {
+          "key": "D",
+          "textMd": "基於傳宗接代需求約定從母姓的新生兒多為男嬰"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "雖然修法開放父母自由約定子女姓氏，但從母姓比例仍僅約 1.5%～2.3%，顯示傳統父系社會規範仍強烈影響多數家庭選擇，故選 (B)。"
+    },
+    {
+      "id": "social-115-44-s1",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 44,
+      "sectionNumber": 1,
+      "groupId": "social-115-g44",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "topicTags": [
+        "social:geography-taiwan-east-asia:regions-world"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "依據上文，建物設置「五腳基」的目的，最可能為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "防止蚊蟲及毒蛇的侵擾"
+        },
+        {
+          "key": "B",
+          "textMd": "因應冬季道路積雪行走不便"
+        },
+        {
+          "key": "C",
+          "textMd": "躲避強風發生時產生的沙塵暴"
+        },
+        {
+          "key": "D",
+          "textMd": "避免溼熱氣候下強烈日晒及雨淋"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "新加坡與中國東南沿海皆屬溼熱多雨氣候，有頂蓋的騎樓式廊道可遮擋強烈日晒與豪雨，故選 (D)。"
+    },
+    {
+      "id": "social-115-45-s2",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 45,
+      "sectionNumber": 1,
+      "groupId": "social-115-g44",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "topicTags": [
+        "social:geography-taiwan-east-asia:regions-world"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "上文中提及的洋樓，最主要分布於下列中國的哪一地區？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "西部的高山地區"
+        },
+        {
+          "key": "B",
+          "textMd": "北部的平原地區"
+        },
+        {
+          "key": "C",
+          "textMd": "東南部沿海地區"
+        },
+        {
+          "key": "D",
+          "textMd": "西北部綠洲地帶"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "中國東南沿海（如福建、廣東、金門等僑鄉）丘陵多、耕地少，歷史上大量人口下南洋經商致富後返鄉興建洋樓融入五腳基建築，故選 (C)。"
+    },
+    {
+      "id": "social-115-46-s1",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 46,
+      "sectionNumber": 1,
+      "groupId": "social-115-g46",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "social:civics-politics-law",
+      "topicTags": [
+        "social:civics-politics-law:society-politics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據圖(十四)中內容判斷，阿華廣傳訊息所達成的效果，最可能是下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "透過社群網路影響公共意見"
+        },
+        {
+          "key": "B",
+          "textMd": "善用大眾媒體爭取婚姻自由"
+        },
+        {
+          "key": "C",
+          "textMd": "利用網路科技提供醫學新知"
+        },
+        {
+          "key": "D",
+          "textMd": "成立民間團體推動法律變革"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "阿華在即時通訊群組轉傳未查證訊息後，立即引發群組內成員附和並批評政府法律，即透過社群網路影響公共意見，故選 (A)。"
+    },
+    {
+      "id": "social-115-47-s2",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 47,
+      "sectionNumber": 1,
+      "groupId": "social-115-g46",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "social:civics-politics-law",
+      "topicTags": [
+        "social:civics-politics-law:society-politics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據表(八)與表(九)的資訊判斷，關於圖(十四)中阿華所傳遞的訊息，下列何項解讀最適當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "內容符合事實，因我國通過修法之後導致累積感染者人數增加"
+        },
+        {
+          "key": "B",
+          "textMd": "內容符合事實，因我國的愛滋病毒盛行率比東南亞鄰近國家高"
+        },
+        {
+          "key": "C",
+          "textMd": "內容與事實不符，因我國統計數據顯示新增感染者人數逐年減少"
+        },
+        {
+          "key": "D",
+          "textMd": "內容與事實不符，因我國的愛滋病毒盛行率比歐、美先進國家低"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "表(八)顯示 2017–2021 年我國新增愛滋病毒感染者人數由 2,519 逐年下降至 1,247（尤其 2019 修法後持續大幅下降），並非如訊息所言因合法化而大幅增加，故選 (C)。"
+    },
+    {
+      "id": "social-115-48-s3",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 48,
+      "sectionNumber": 1,
+      "groupId": "social-115-g46",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "social:civics-politics-law",
+      "topicTags": [
+        "social:civics-politics-law:society-politics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據文中小明檢視網路訊息的過程判斷，顯示下列何者的重要性？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "對於跨越國界傳播的疾病，世界各國應共同合作防堵疫情"
+        },
+        {
+          "key": "B",
+          "textMd": "對於各種媒體傳播的資訊，閱聽大眾應具備媒體識讀能力"
+        },
+        {
+          "key": "C",
+          "textMd": "對於行政機關推動的政策，政府施政應秉持性別平等立場"
+        },
+        {
+          "key": "D",
+          "textMd": "對於網路串流平臺的作品，使用者應避免侵害智慧財產權"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "小明不盲信群組訊息，主動查證政府統計與國際數據以判斷真偽，充分展現「媒體識讀能力」的重要性，故選 (B)。"
+    },
+    {
+      "id": "social-115-49-s1",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 49,
+      "sectionNumber": 1,
+      "groupId": "social-115-g49",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "topicTags": [
+        "social:geography-taiwan-east-asia:skills-taiwan"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "上文中所述最適合製糖的作物，其主要生長環境最可能為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "年雨量小於500mm"
+        },
+        {
+          "key": "B",
+          "textMd": "最冷月均溫10°C以下"
+        },
+        {
+          "key": "C",
+          "textMd": "海拔1,000公尺以上的山坡地"
+        },
+        {
+          "key": "D",
+          "textMd": "南緯25度到北緯25度之間的地區"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "文中列出甘蔗重要產地「臺灣、印尼、菲律賓、斐濟和古巴」，皆位於低緯度熱帶至副熱帶地區（南緯 25° 至北緯 25° 之間），故選 (D)。"
+    },
+    {
+      "id": "social-115-50-s2",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 50,
+      "sectionNumber": 1,
+      "groupId": "social-115-g49",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "social:history-taiwan",
+      "topicTags": [
+        "social:history-taiwan:japan-modern"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "上文廠歌歌詞的創作背景及圖(十六)描繪的情景，與下列臺灣哪一產業發展階段的特色最相符？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "外銷食品加工產品扶植國內輕工業"
+        },
+        {
+          "key": "B",
+          "textMd": "設立加工出口區吸引大量外商投資"
+        },
+        {
+          "key": "C",
+          "textMd": "因應石油危機推動交通、能源等基礎建設"
+        },
+        {
+          "key": "D",
+          "textMd": "持續推動農業轉型升級並發展高科技產業"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "1950 年代臺灣以「農工並重／以農業培養工業」為主，透過國營糖廠外銷蔗糖等農產加工品賺取外匯，扶植國內輕工業（進口替代時期），故選 (A)。"
+    },
+    {
+      "id": "social-115-51-s3",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 51,
+      "sectionNumber": 1,
+      "groupId": "social-115-g49",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "social:civics-economics",
+      "topicTags": [
+        "social:civics-economics:choices-markets"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "上文提及糖廠的多元化發展，其最主要的目的為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "降低生產的運輸成本"
+        },
+        {
+          "key": "B",
+          "textMd": "減少粗糖的關稅成本"
+        },
+        {
+          "key": "C",
+          "textMd": "提高產業的附加價值"
+        },
+        {
+          "key": "D",
+          "textMd": "增加甘蔗的種植面積"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "糖廠從單純製糖延伸至酒精、有機肥、飼料及觀光產業，藉由多角化經營提升產品與服務的附加價值，故選 (C)。"
+    },
+    {
+      "id": "social-115-52-s1",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 52,
+      "sectionNumber": 1,
+      "groupId": "social-115-g52",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "social:history-china-world",
+      "topicTags": [
+        "social:history-china-world:east-asia"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "上述中國商人家族所經營的事業，最可能為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "調查戶口作為掌握稅收依據"
+        },
+        {
+          "key": "B",
+          "textMd": "投資鐵路興築與煤鐵礦開採"
+        },
+        {
+          "key": "C",
+          "textMd": "承辦國營企業，推行大躍進"
+        },
+        {
+          "key": "D",
+          "textMd": "設置市舶司，造船往來西洋"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "配合清末「自強運動」的民間商人事業，主要涉及礦務（煤鐵礦）與交通運輸（鐵路、輪船），故選 (B)。"
+    },
+    {
+      "id": "social-115-53-s2",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 53,
+      "sectionNumber": 1,
+      "groupId": "social-115-g52",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "social:history-china-world",
+      "topicTags": [
+        "social:history-china-world:east-asia"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "文中「航空公路建設獎券」的發行，最可能與下列何者有關？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "改革開放在沿海設經濟特區"
+        },
+        {
+          "key": "B",
+          "textMd": "北伐結束後十年建設的展開"
+        },
+        {
+          "key": "C",
+          "textMd": "庚子後新政推動的改革項目"
+        },
+        {
+          "key": "D",
+          "textMd": "因應能源危機推行十大建設"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "1933 至 1937 年正值國民政府北伐統一全國後的「黃金十年建設」時期，推行交通與航空基礎建設，故選 (B)。"
+    },
+    {
+      "id": "social-115-54-s3",
+      "subject": "social",
+      "year": 115,
+      "questionNumber": 54,
+      "sectionNumber": 1,
+      "groupId": "social-115-g52",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "social:history-china-world",
+      "topicTags": [
+        "social:history-china-world:east-asia"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "上文中國人得以自由使用租界內體育場館，最可能與下列何者有關？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲午戰爭結束，中國對日本割地賠款"
+        },
+        {
+          "key": "B",
+          "textMd": "一次大戰爆發，日本占領德國租借地"
+        },
+        {
+          "key": "C",
+          "textMd": "日 俄戰爭結束，日本驅逐俄羅斯勢力"
+        },
+        {
+          "key": "D",
+          "textMd": "太平洋戰爭爆發，日本向同盟國宣戰"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "1941 年底太平洋戰爭爆發，日本與英美等國宣戰後接管上海公共租界，並於 1943 年將租界名義上交還汪精衛南京政府，故選 (D)。"
+    }
+  ]
+}

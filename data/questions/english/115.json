@@ -1,0 +1,2491 @@
+{
+  "schemaVersion": 2,
+  "subject": "english",
+  "year": 115,
+  "tctePaperCode": null,
+  "curriculumGeneration": "108",
+  "provenance": {
+    "sourceUrl": "https://cap.rcpet.edu.tw/exam/115/115exam.html",
+    "retrievedAt": "2026-12-29",
+    "note": "正試題本依 2026-12-29 查閱 115doubt.html 確認 24 題提出疑義全數維持原公布答案（無異動、無送分題，英聽無疑義）：閱讀 1–43（sectionNumber=1，四選一）＋聽力 101–121（sectionNumber=2，官方原卷為三選一 A/B/C，聽打稿初稿係以 read_file 直接聆聽本機快取之 115P_Listening.zip 音檔逐題產製，ai_assisted=true，待 Task 3 人工複核；Phase 2 不填 audios 欄）。所有 explanationMd 為自寫解析，未參考試題說明 PDF。"
+  },
+  "groups": [
+    {
+      "id": "english-115-g20",
+      "subject": "english",
+      "year": 115,
+      "title": "The Best Fruit Tea You Can Make at Home (Q20–21)",
+      "contextMd": "### The Best Fruit Tea You Can Make at Home\n*(http://www.fruitteaDIY.com)*\n\n**Things to get ready:**\n3–4 teabags (green or black tea), half an apple, half a peach, half a pear, 20 mL lemon juice, 1,200 mL water, 30 g sugar\n\n**Note:** Most fruits are good for making fruit tea, but not papayas or bananas.\n\n**How to make fruit tea:**\n1. Boil a pot of water.\n2. Put the teabags into the pot of hot water for 2 to 3 minutes and take them out.\n3. Cut the fruit into small pieces.\n4. Put the pieces into the hot tea and wait for another 5 to 6 minutes. (Leave the fruit in the pot to make the tea taste better.)\n5. Put in sugar and lemon juice and stir for at least 10 seconds.\n\nNow enjoy the tea!\n\n*(stir：攪拌)*",
+      "images": [
+        {
+          "id": "english-115-g20_fruit_tea",
+          "role": "context",
+          "path": "assets/images/english/115/g20_fruit_tea.webp",
+          "sha256": "67b6af79db3ed1d4cb6b1c9ccc1aa4cb7479bf136f15910ab96859c9d3730134",
+          "width": 1980,
+          "height": 1742
+        }
+      ],
+      "questionIds": [
+        "english-115-20-s1",
+        "english-115-21-s2"
+      ]
+    },
+    {
+      "id": "english-115-g22",
+      "subject": "english",
+      "year": 115,
+      "title": "Hawkins Comics (Q22–23)",
+      "contextMd": "**Panel 1 — In 6th grade, I tried to get the students to pick me as student leader.**\nHawkins: “I’ll make class hours shorter. And we’ll have only three days of school a week...”\nStudents: “What? That’s not what a student leader can decide.” / “He doesn’t know anything.”\n\n**Panel 2 — I totally <u>bombed</u> it.**\nVotes: HAWKINS 2 / BRATT 25 / HAHN 13\nHawkins: “I was the best choice, but why didn’t people know that?”\n\n**Panel 3 — I became a salesperson when I was 23, and I believed I could be Number 1.**\nBoss: “You said you would sell 50 cars a month. But you sold only 1 car in two months.”\nHawkins: “Don’t worry. I’ll sell 149 cars next month.”\nBoss: “You said that a year ago.”\n\n**Panel 4 — I <u>bombed</u> it again.**\nBoss: “Hawkins, we don’t need your service anymore. Go pack your things...”\nHawkins: “Why?”",
+      "images": [
+        {
+          "id": "english-115-g22_comic",
+          "role": "context",
+          "path": "assets/images/english/115/g22_comic.webp",
+          "sha256": "8c7dcd1ee2034a2df77a13a0163c8b08e5158b7f486d86d639da1f15c8208096",
+          "width": 1980,
+          "height": 2126
+        }
+      ],
+      "questionIds": [
+        "english-115-22-s1",
+        "english-115-23-s2"
+      ]
+    },
+    {
+      "id": "english-115-g24",
+      "subject": "english",
+      "year": 115,
+      "title": "The Marigolds’ Home Brochure (Q24–26)",
+      "contextMd": "This is a brochure for the Marigolds’ Home.\n\n**Opening times:**\n- March to October: 10:00–17:00\n- November to February: 10:00–16:00\n- Closed on Mondays\n\n**Map Legend:**\n1. Main Gate　2. Butterfly Garden　3. Playground　4. Family Library　5. Main House　6. The Rabbit’s Temple　7. Sir Archie’s House　8. Farmyard　9. Rose Garden　🎁 Gift Shops　☕ Café\n\nTo make sure you enjoy your visit to The Marigolds’ Home, we’d like to ask you to follow the rules below:\n1. Pets are not allowed in any areas of the Marigolds’ Home.\n2. Eating and drinking are not allowed inside the buildings, except in the café.\n3. Picture-taking is not allowed inside Sir Archie’s House.\n4. Please take off your shoes before entering the Rabbit’s Temple.\n\n*Become a member and save 10% on tickets and 30% on all items in the gift shops. To join, visit www.themarigoldshome.com.*\n\n*(brochure：宣傳手冊)*",
+      "images": [
+        {
+          "id": "english-115-g24_brochure",
+          "role": "context",
+          "path": "assets/images/english/115/g24_brochure.webp",
+          "sha256": "1d1bc6a0abf5445816817e49a6a93cf56efa3621259aa6a255151b85f0a56d23",
+          "width": 1980,
+          "height": 2622
+        }
+      ],
+      "questionIds": [
+        "english-115-24-s1",
+        "english-115-25-s2",
+        "english-115-26-s3"
+      ]
+    },
+    {
+      "id": "english-115-g27",
+      "subject": "english",
+      "year": 115,
+      "title": "Beatrice Harrison and the Nightingales (Q27–28)",
+      "contextMd": "One summer evening when English cello player Beatrice Harrison was practicing in her garden, she was joined by a visitor she did not expect.\n\nThe visitor was a nightingale. The small brown bird sang together with Harrison’s cello music, and the birdsong sounded like the piece she was playing. For the next few evenings, her visitor kept coming back, sometimes with several of its friends. Harrison decided that more people should hear the little singers.\n\nSo, on May 19, 1924, Harrison worked with the BBC, the UK’s national TV and radio station, and played in her garden. At first, the artist was playing alone. Fifteen minutes before the end of her playing, the nightingales began to sing with the cello.\n\nThe nightingale show was popular with radio listeners. It was repeated the next week, and for the next twelve years Harrison played on the radio with her garden friends. During this time, she got 50,000 fan letters. People called her “the Nightingale Lady.”\n\n*Photo: Ms. Harrison with the cello*",
+      "images": [
+        {
+          "id": "english-115-g27_cello",
+          "role": "context",
+          "path": "assets/images/english/115/g27_cello.webp",
+          "sha256": "6770a228d252b8430a5b59d02de8c05f30f935d6a74f39b1dd339e3c3bb0dde9",
+          "width": 577,
+          "height": 669
+        }
+      ],
+      "questionIds": [
+        "english-115-27-s1",
+        "english-115-28-s2"
+      ]
+    },
+    {
+      "id": "english-115-g29",
+      "subject": "english",
+      "year": 115,
+      "title": "Farewell to Rose Lacey (Q29–31)",
+      "contextMd": "With heavy hearts, we are here to say goodbye to Rose Lacey, a wonderful writer who will be sadly missed.\n\nRose and I first met in 2010. I was at a party to pick up my wife when I heard Rose explaining to her and her friends why *Get Across* was a great movie. Her ideas were so interesting that I invited her to write some articles about movies for *Action! US*. Rose was very excited and agreed right away.\n\nOver the next ten years, Rose wrote more than 150 articles. Rose could always bring out something new from movies that we thought we knew so well. People often told me that Rose never failed to surprise them. Her articles often made them think whether they actually saw the same movie, but if they went to see it again, they experienced the movie in a whole new way.\n\nIn her short life of 40 years, Rose has made her mark on the world of movies with her articles for *Action! US*. We are lucky to have had her in our lives. She was a very special person.\n\n**Alex Jackson**\n*Head of Action! US*\n\n*(article：文章)*",
+      "questionIds": [
+        "english-115-29-s1",
+        "english-115-30-s2",
+        "english-115-31-s3"
+      ]
+    },
+    {
+      "id": "english-115-g32",
+      "subject": "english",
+      "year": 115,
+      "title": "Sea Glass: Glass Bottles’ Second Life (Q32–34)",
+      "contextMd": "### SEA GLASS: GLASS BOTTLES’ SECOND LIFE\n\nSea glass is made from the magic of the sea. It usually comes from glass bottles that are thrown into the water. Each piece of sea glass looks different, and sea glass is often seen on art pieces. The pictures below explain how sea glass is born.\n\n1. Glass bottles are thrown as garbage into the sea.\n2. When these bottles ride the waves of the sea, they hit each other or other garbage in the sea and break into small pieces of glass.\n3. Pieces of glass are pushed by sea water and move along the sea floor. The sharp pieces slowly become rounder and rounder.\n4. After tens or hundreds of years in the sea, the pieces of glass grow an ice-like white color on the outside and become sea glass.\n5. Sea glass is finally pushed up to the beach.\n6. Artists collect pieces of sea glass and put them into their works.\n\nHowever, people now seldom use glass to make bottles and bowls—paper bowls and cups have become more popular these days. This means there are fewer glass items in the sea, so less and less sea glass will be found in the future.\n\n*(title：標題)*",
+      "images": [
+        {
+          "id": "english-115-g32_seaglass",
+          "role": "context",
+          "path": "assets/images/english/115/g32_seaglass.webp",
+          "sha256": "367e764bdcd3f504ccf8863181bbbdc51033c0c46d266c8a3f9d4c856edfc563",
+          "width": 1980,
+          "height": 2905
+        }
+      ],
+      "questionIds": [
+        "english-115-32-s1",
+        "english-115-33-s2",
+        "english-115-34-s3"
+      ]
+    },
+    {
+      "id": "english-115-g35",
+      "subject": "english",
+      "year": 115,
+      "title": "The Future of Icelandic (Q35–39)",
+      "contextMd": "### The Future of Icelandic\n*Scandinavian News — by Anna Adams*\n\nIcelandic is a language that is spoken only in Iceland. It has a long history. But many Icelanders are worried that they’re losing Icelandic.\n\nThe reason for their worry is the **prevalence** of English in Iceland. “I use English when I talk to my housework robot, use my phone, and watch movies,” said Helgi Atlason, an engineer. There is a reason for that. Most of these products use English, and few companies care to change the language into Icelandic because there are only a small number of Icelandic speakers (314,000 people). Actually, you see English everywhere in Iceland.\n\nIcelanders also speak and hear more English than Icelandic these days because many foreigners who come to live and work in Iceland speak only English. “We can’t use Icelandic abroad, and we’re not using it much in Iceland, either. How do you expect our kids will want to learn it?” said Eirikur Wilson, a teacher.\n\nWill Iceland one day give up Icelandic for English? It may happen soon.\n\n---\n\n### Our Future with Icelandic\n*Scandinavian News — by Gunnar Eggertsson*\n\nMany people think Icelandic is a language in its sickbed and that it needs to be saved. I understand their worries, but does the future of our language really look that bad?\n\nAccording to Dr. David Clingingsmith, a language needs at least 35,000 speakers to be “safe” from becoming a dying language. There are now 314,000 Icelandic speakers. Also, every year Iceland spends 51.3 million Icelandic crowns (3.7 million US dollars) teaching Icelandic to machines: phones, computers, and robots. Icelandic is appearing more often in products. Most importantly, schools still teach Icelandic to children. Clearly, we are not giving up our first language.\n\nHowever, I’m not saying that Iceland has done enough for Icelandic. Our country can do a better job at getting more people to speak this beautiful language. One way to do so is to give more language courses to foreigners. With much more work, I’m sure Icelandic can grow and even reach farther into the world.\n\n*(Icelander：冰島人　product：商品　describe：形容)*",
+      "questionIds": [
+        "english-115-35-s1",
+        "english-115-36-s2",
+        "english-115-37-s3",
+        "english-115-38-s4",
+        "english-115-39-s5"
+      ]
+    },
+    {
+      "id": "english-115-g40",
+      "subject": "english",
+      "year": 115,
+      "title": "The Boiled Seeds (Q40–43)",
+      "contextMd": "A long time ago, there was an old king who had no child of his own. The king was worried that his land would fall into the wrong hands after his death, so he decided to pick a child in his land to take the high seat. One day, he called all the children to his castle and gave each of them a seed. “Come back on New Year’s Day and show me what you have grown,” he said to them, “and I will <u>  (40)  </u>.”\n\nEvery child brought their seeds home carefully. One of the children, Wong, planted his seed in a pot. He gave it water every day and made sure there was sun to help it grow. <u>  (41)  </u>.\n\nThen, Sung, the child of the richest family in the land, told people that a small plant was growing from his seed. He was <u>  (42)  </u>. Everyone excitedly said that he would be king. Soon, one after another, more and more children were also saying that they had something in their pots. But Wong still didn’t find anything in his.\n\nOn the big day, when Wong brought his pot to the castle, he saw all the other children carrying interesting plants. Some had flowers in the shape of a bird, and some had grasses of different colors. Everyone proudly showed their plants to the king, but the king looked unhappy until he saw Wong’s pot. “I boiled the seeds before I gave them out, so no plants could grow from them.” The king looked seriously at the children. “There is only one child who is <u>  (43)  </u> enough to be king.”\n\nTen years later, the king died. On his deathbed, he was not worried because he knew Wong would be a good king.",
+      "questionIds": [
+        "english-115-40-s1",
+        "english-115-41-s2",
+        "english-115-42-s3",
+        "english-115-43-s4"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "english-115-1",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 1,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Look at the picture. All of the students who are exercising are wearing ______.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "caps"
+        },
+        {
+          "key": "B",
+          "textMd": "glasses"
+        },
+        {
+          "key": "C",
+          "textMd": "jackets"
+        },
+        {
+          "key": "D",
+          "textMd": "pants"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "圖中正在運動的三位學生（打羽球兩人與跳繩一人）共通點是都戴著眼鏡（glasses）；戴帽子的是長椅上休息的學生，故選 (B)。",
+      "images": [
+        {
+          "id": "english-115-q01_students",
+          "role": "stem",
+          "path": "assets/images/english/115/q01_students.webp",
+          "sha256": "6d03420b7122af68087559c442f3733b7328e213243d6f51fa324279266877c0",
+          "width": 1085,
+          "height": 637
+        }
+      ]
+    },
+    {
+      "id": "english-115-2",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 2,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Rita ______ her dogs many times a day. That’s why they’re too fat.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "feeds"
+        },
+        {
+          "key": "B",
+          "textMd": "kisses"
+        },
+        {
+          "key": "C",
+          "textMd": "walks"
+        },
+        {
+          "key": "D",
+          "textMd": "washes"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "後句說「那就是牠們太胖的原因」，可見每天多次「餵食」（feeds），故選 (A)。"
+    },
+    {
+      "id": "english-115-3",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 3,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "You can ask Sophia anything about butterflies and bees. She has great ______ of insects.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "chances"
+        },
+        {
+          "key": "B",
+          "textMd": "knowledge"
+        },
+        {
+          "key": "C",
+          "textMd": "news"
+        },
+        {
+          "key": "D",
+          "textMd": "power"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "關於蝴蝶與蜜蜂什麼都能問她，代表她對昆蟲有豐富「知識」（knowledge），故選 (B)。"
+    },
+    {
+      "id": "english-115-4",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 4,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Adam slept ______ last night because he kept waking up from bad dreams.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "deeply"
+        },
+        {
+          "key": "B",
+          "textMd": "early"
+        },
+        {
+          "key": "C",
+          "textMd": "terribly"
+        },
+        {
+          "key": "D",
+          "textMd": "quickly"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "昨晚一直作惡夢驚醒，可見睡得「很糟糕」（terribly），故選 (C)。"
+    },
+    {
+      "id": "english-115-5",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 5,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Tara enjoys being with all kinds of animals; she even ______ a snake as a pet.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "drops"
+        },
+        {
+          "key": "B",
+          "textMd": "gives"
+        },
+        {
+          "key": "C",
+          "textMd": "keeps"
+        },
+        {
+          "key": "D",
+          "textMd": "makes"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "「飼養」寵物固定動詞搭配為 keep a pet，故選 (C)。"
+    },
+    {
+      "id": "english-115-6",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 6,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Little Eric chose the doll ______ big brown eyes because it was the cutest in the store.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "at"
+        },
+        {
+          "key": "B",
+          "textMd": "in"
+        },
+        {
+          "key": "C",
+          "textMd": "on"
+        },
+        {
+          "key": "D",
+          "textMd": "with"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "介系詞 with 表示「具有……特徵」，即「有大大的棕色眼睛的玩偶」，故選 (D)。"
+    },
+    {
+      "id": "english-115-7",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 7,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "After four hours of mountain climbing, Rosa’s legs got ______, so she took a rest on the top of the mountain.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "dirty"
+        },
+        {
+          "key": "B",
+          "textMd": "sick"
+        },
+        {
+          "key": "C",
+          "textMd": "sore"
+        },
+        {
+          "key": "D",
+          "textMd": "strong"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "爬山四小時後雙腿變得「痠痛」（sore），因此在山頂休息，故選 (C)。"
+    },
+    {
+      "id": "english-115-8",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 8,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:clauses-connectors"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Having three cups of coffee a day can’t be bad for our health, ______?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "can it"
+        },
+        {
+          "key": "B",
+          "textMd": "can they"
+        },
+        {
+          "key": "C",
+          "textMd": "is it"
+        },
+        {
+          "key": "D",
+          "textMd": "are they"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "前句為否定助動詞 can’t，主詞為動名詞片語 Having three cups of coffee a day（視為單數 it），附加問句採肯定形式 can it，故選 (A)。"
+    },
+    {
+      "id": "english-115-9",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 9,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "You can’t push that door open with only one hand. It’s too heavy. You have to use ______!",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "all"
+        },
+        {
+          "key": "B",
+          "textMd": "another"
+        },
+        {
+          "key": "C",
+          "textMd": "both"
+        },
+        {
+          "key": "D",
+          "textMd": "one"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "單手推不開門，因為有兩隻手，應用 both（兩者都）表示「雙手並用」，故選 (C)。"
+    },
+    {
+      "id": "english-115-10",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 10,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:clauses-connectors"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Alan works hard in his new job, and he wants to know ______ his boss feels about him.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "how"
+        },
+        {
+          "key": "B",
+          "textMd": "that"
+        },
+        {
+          "key": "C",
+          "textMd": "whether"
+        },
+        {
+          "key": "D",
+          "textMd": "why"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "「想知道老闆對他的感覺如何」，搭配 feel about sb. 詢問感受狀態使用疑問副詞 how，故選 (A)。"
+    },
+    {
+      "id": "english-115-11",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 11,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:clauses-connectors"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "I thought the girl ______ was Kate, but it was her sister, Candy. They sounded almost the same.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "answered the phone"
+        },
+        {
+          "key": "B",
+          "textMd": "she answered the phone"
+        },
+        {
+          "key": "C",
+          "textMd": "who answered the phone"
+        },
+        {
+          "key": "D",
+          "textMd": "and answered the phone"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "先行詞 the girl 後接關係子句修飾「接電話的女孩」，缺主格關係代名詞 who，故選 (C)。"
+    },
+    {
+      "id": "english-115-12",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 12,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Ken is going abroad with a woman he met online, though he doesn’t know ______ well.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "her"
+        },
+        {
+          "key": "B",
+          "textMd": "each other"
+        },
+        {
+          "key": "C",
+          "textMd": "any"
+        },
+        {
+          "key": "D",
+          "textMd": "another"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "指涉前文單數女性 a woman，受格代名詞用 her，故選 (A)。"
+    },
+    {
+      "id": "english-115-13",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 13,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Joe is happy he is not at the ______ of the class now. His grades are better than half of his classmates’ this school year.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "side"
+        },
+        {
+          "key": "B",
+          "textMd": "front"
+        },
+        {
+          "key": "C",
+          "textMd": "center"
+        },
+        {
+          "key": "D",
+          "textMd": "bottom"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "成績已經贏過班上一半同學，所以開心自己不再是班上「墊底」（at the bottom of the class），故選 (D)。"
+    },
+    {
+      "id": "english-115-14",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 14,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Look! There is not a cloud in the sky. I think the chances of getting some rain today are really ______.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "far"
+        },
+        {
+          "key": "B",
+          "textMd": "good"
+        },
+        {
+          "key": "C",
+          "textMd": "possible"
+        },
+        {
+          "key": "D",
+          "textMd": "small"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "萬里無雲，下雨的機率非常「低／小」（small），故選 (D)。"
+    },
+    {
+      "id": "english-115-15",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 15,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "On windy days, the flowers in my garden ______ like shy children with their heads down.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "bow"
+        },
+        {
+          "key": "B",
+          "textMd": "fall"
+        },
+        {
+          "key": "C",
+          "textMd": "rise"
+        },
+        {
+          "key": "D",
+          "textMd": "smell"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "像害羞低頭的孩子一樣「彎腰低頭」（bow），故選 (A)。"
+    },
+    {
+      "id": "english-115-16",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 16,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:tense-voice"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Mr. Olson went to the doctor when he found he ______ his hair. He hoped he would be able to keep his thick hair.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "was losing"
+        },
+        {
+          "key": "B",
+          "textMd": "is losing"
+        },
+        {
+          "key": "C",
+          "textMd": "will lose"
+        },
+        {
+          "key": "D",
+          "textMd": "has lost"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "主句動詞 went 與 found 皆為過去式，發現「正在掉髮」應搭配過去進行式 was losing，故選 (A)。"
+    },
+    {
+      "id": "english-115-17",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 17,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:tense-voice"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Do you know what Lindsey’s first job was? Before becoming a movie star, she ______ the floors at the supermarket.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "mops"
+        },
+        {
+          "key": "B",
+          "textMd": "is mopping"
+        },
+        {
+          "key": "C",
+          "textMd": "has mopped"
+        },
+        {
+          "key": "D",
+          "textMd": "mopped"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "談論成為電影明星以前的「第一份工作」，屬於過去事實，動詞用過去式 mopped，故選 (D)。"
+    },
+    {
+      "id": "english-115-18",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 18,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Our dog Lassie hides under the bed every time the moon comes out. She has been ______ for years, but we don’t know why.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "it"
+        },
+        {
+          "key": "B",
+          "textMd": "like this"
+        },
+        {
+          "key": "C",
+          "textMd": "like us"
+        },
+        {
+          "key": "D",
+          "textMd": "that"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "「她多年來一直是這樣（月亮一出來就躲到床下）」，用 like this 指涉前述行為狀態，故選 (B)。"
+    },
+    {
+      "id": "english-115-19",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 19,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:tense-voice"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Tom: Sam, could you help me in the kitchen now?\nSam: No, I ______ TV. It’s the most important game of the season.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "watch"
+        },
+        {
+          "key": "B",
+          "textMd": "watched"
+        },
+        {
+          "key": "C",
+          "textMd": "have watched"
+        },
+        {
+          "key": "D",
+          "textMd": "am watching"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "Tom 問「現在」能不能幫忙，Sam 回答「我現在正在看電視」，用現在進行式 am watching，故選 (D)。"
+    },
+    {
+      "id": "english-115-20-s1",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 20,
+      "sectionNumber": 1,
+      "groupId": "english-115-g20",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Amanda wants to make fruit tea by following *The Best Fruit Tea You Can Make at Home*. She has several kinds of fruit in the kitchen: apples, bananas, oranges, papayas, pears, and strawberries. Which are some of the fruits she can use to make the fruit tea?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Oranges, papayas and pears."
+        },
+        {
+          "key": "B",
+          "textMd": "Apples, bananas and oranges."
+        },
+        {
+          "key": "C",
+          "textMd": "Apples, oranges and strawberries."
+        },
+        {
+          "key": "D",
+          "textMd": "Bananas, papayas and strawberries."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "食譜備註明確寫出不可使用 papayas（木瓜）和 bananas（香蕉），排除 (A)(B)(D)，僅 (C) 皆可用，故選 (C)。"
+    },
+    {
+      "id": "english-115-21-s2",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 21,
+      "sectionNumber": 1,
+      "groupId": "english-115-g20",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "According to the reading, which is correct when we make the fruit tea?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Boiling water with sugar in it."
+        },
+        {
+          "key": "B",
+          "textMd": "Making sure to take out the fruit."
+        },
+        {
+          "key": "C",
+          "textMd": "Putting in the fruit and the lemon juice at the same time."
+        },
+        {
+          "key": "D",
+          "textMd": "Leaving the teabags in the pot of hot water for 2 to 3 minutes."
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "步驟 2 指示「將茶包放入熱水壺中 2 至 3 分鐘後取出」，(D) 完全相符，故選 (D)。"
+    },
+    {
+      "id": "english-115-22-s1",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 22,
+      "sectionNumber": 1,
+      "groupId": "english-115-g22",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "According to the comics, what kind of person is Hawkins?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "He sees good things in people."
+        },
+        {
+          "key": "B",
+          "textMd": "He never goes to work on time."
+        },
+        {
+          "key": "C",
+          "textMd": "He blindly follows other people."
+        },
+        {
+          "key": "D",
+          "textMd": "He talks about things he can’t do."
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "Hawkins 在競選班長與當業務時都誇口許下做不到的承諾（縮短上課時間、下個月賣 149 輛車），屬於只說大話卻辦不到的人，故選 (D)。"
+    },
+    {
+      "id": "english-115-23-s2",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 23,
+      "sectionNumber": 1,
+      "groupId": "english-115-g22",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What does it mean when we say someone **bombed** something?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "They gave it up."
+        },
+        {
+          "key": "B",
+          "textMd": "They failed at it."
+        },
+        {
+          "key": "C",
+          "textMd": "They were fine with it."
+        },
+        {
+          "key": "D",
+          "textMd": "They were careful about it."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "Hawkins 競選只拿 2 票落選、賣車業績不佳被開除，兩次都說「I bombed it」，可知 bombed 意指「徹底失敗」（failed at it），故選 (B)。"
+    },
+    {
+      "id": "english-115-24-s1",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 24,
+      "sectionNumber": 1,
+      "groupId": "english-115-g24",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Which question can the brochure answer?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Can I order tickets online?"
+        },
+        {
+          "key": "B",
+          "textMd": "How much are the tickets?"
+        },
+        {
+          "key": "C",
+          "textMd": "How can I get to the Marigolds’ Home?"
+        },
+        {
+          "key": "D",
+          "textMd": "When can I visit the Marigolds’ Home?"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "宣傳手冊右上角列有開放時間（3–10 月 10:00–17:00，11–2 月 10:00–16:00，週一休館），可回答「何時能造訪」，故選 (D)。"
+    },
+    {
+      "id": "english-115-25-s2",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 25,
+      "sectionNumber": 1,
+      "groupId": "english-115-g24",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What breaks the rules for visitors to the Marigolds’ Home?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Eating burgers in the Rose Garden."
+        },
+        {
+          "key": "B",
+          "textMd": "Taking pictures in the Main House."
+        },
+        {
+          "key": "C",
+          "textMd": "Entering the Rabbit’s Temple without shoes."
+        },
+        {
+          "key": "D",
+          "textMd": "Taking pet dogs for a walk on the playground."
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "規則 1 明定「園區任何區域皆禁止攜帶寵物」，在遊樂場遛狗違反規定，故選 (D)。"
+    },
+    {
+      "id": "english-115-26-s3",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 26,
+      "sectionNumber": 1,
+      "groupId": "english-115-g24",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "After shopping at the gift shop of the Main House, Lizzy walks out and sees the Family Library in front of her. She wants to visit the Rose Garden. How can she get there?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Turn left and walk past the Main House, then go straight and turn right at the corner."
+        },
+        {
+          "key": "B",
+          "textMd": "Turn left and walk past Sir Archie’s House, then turn right and walk past the Main House."
+        },
+        {
+          "key": "C",
+          "textMd": "Turn right and go straight to the Farmyard, then turn right and go straight, then turn left at the corner."
+        },
+        {
+          "key": "D",
+          "textMd": "Turn right and walk through the Butterfly Garden, then walk past the Rabbit’s Temple and the café."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "從 5 號 Main House 禮品店出來面朝北（看到 4 號 Family Library），右轉（往東）直走到 8 號 Farmyard，再右轉（往南）直走，最後左轉即達 9 號 Rose Garden，對應 (C)，故選 (C)。"
+    },
+    {
+      "id": "english-115-27-s1",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 27,
+      "sectionNumber": 1,
+      "groupId": "english-115-g27",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Why was Beatrice Harrison called the Nightingale Lady?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "She wrote songs about nightingales."
+        },
+        {
+          "key": "B",
+          "textMd": "She sang as beautifully as a nightingale did."
+        },
+        {
+          "key": "C",
+          "textMd": "She taught nightingales to sing in a radio show."
+        },
+        {
+          "key": "D",
+          "textMd": "She was famous for playing music with nightingales."
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "Harrison 與 BBC 合作廣播，連續 12 年在花園拉大提琴與夜鶯合奏並深受聽眾喜愛，故被稱為「夜鶯女士」，故選 (D)。"
+    },
+    {
+      "id": "english-115-28-s2",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 28,
+      "sectionNumber": 1,
+      "groupId": "english-115-g27",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Which is NOT used in the reading to mean the nightingale(s)?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Her visitor."
+        },
+        {
+          "key": "B",
+          "textMd": "The little singers."
+        },
+        {
+          "key": "C",
+          "textMd": "The artist."
+        },
+        {
+          "key": "D",
+          "textMd": "Her garden friends."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "文中「At first, the artist was playing alone.」指大提琴演奏家 Harrison 本人，並非指夜鶯，故選 (C)。"
+    },
+    {
+      "id": "english-115-29-s1",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 29,
+      "sectionNumber": 1,
+      "groupId": "english-115-g29",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Why does Alex Jackson write about Rose Lacey?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Because she died."
+        },
+        {
+          "key": "B",
+          "textMd": "Because she is very sick."
+        },
+        {
+          "key": "C",
+          "textMd": "Because she is moving away."
+        },
+        {
+          "key": "D",
+          "textMd": "Because she is leaving for another job."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "開頭說「With heavy hearts, we are here to say goodbye」以及「In her short life of 40 years」，可知是悼念她逝世，故選 (A)。"
+    },
+    {
+      "id": "english-115-30-s2",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 30,
+      "sectionNumber": 1,
+      "groupId": "english-115-g29",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "How did Rose Lacey and Alex Jackson get to know each other?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "They met at a party."
+        },
+        {
+          "key": "B",
+          "textMd": "They were relatives."
+        },
+        {
+          "key": "C",
+          "textMd": "They worked in the same office."
+        },
+        {
+          "key": "D",
+          "textMd": "They took a course on movies together."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "第二段明確提到「I was at a party to pick up my wife when I heard Rose explaining...」，兩人是在派對認識的，故選 (A)。"
+    },
+    {
+      "id": "english-115-31-s3",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 31,
+      "sectionNumber": 1,
+      "groupId": "english-115-g29",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What is special about Rose Lacey’s articles?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "They are important to movie makers."
+        },
+        {
+          "key": "B",
+          "textMd": "They talk about movies from a fresh angle."
+        },
+        {
+          "key": "C",
+          "textMd": "They give interesting information about actors."
+        },
+        {
+          "key": "D",
+          "textMd": "They are good examples of how to write stories."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "文中指出她總能從大家以為很熟的電影中寫出新意，讓讀者重看時獲得全新體驗（a whole new way），即從嶄新角度談電影，故選 (B)。"
+    },
+    {
+      "id": "english-115-32-s1",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 32,
+      "sectionNumber": 1,
+      "groupId": "english-115-g32",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Why does the title say “Glass Bottles’ Second Life”?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "People collect sea glass and use it to make new glass bottles."
+        },
+        {
+          "key": "B",
+          "textMd": "People collect sea glass at the beach and use it to make wishes."
+        },
+        {
+          "key": "C",
+          "textMd": "Glass bottles that are thrown into the sea become the homes of sea animals."
+        },
+        {
+          "key": "D",
+          "textMd": "Glass bottles that are thrown into the sea become sea glass which is used in art pieces."
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "被丟入海中的玻璃瓶經過數十至數百年磨圓形成海玻璃，最後被藝術家撿拾做成藝術品，如同獲得「第二生命」，故選 (D)。"
+    },
+    {
+      "id": "english-115-33-s2",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 33,
+      "sectionNumber": 1,
+      "groupId": "english-115-g32",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "According to the reading, how is sea glass made?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Sea glass becomes rounder after it is pushed up to the beach."
+        },
+        {
+          "key": "B",
+          "textMd": "Colder sea water helps pieces of glass become sea glass faster."
+        },
+        {
+          "key": "C",
+          "textMd": "Pieces of glass become white on the outside after many years in the sea."
+        },
+        {
+          "key": "D",
+          "textMd": "Glass bottles break into pieces when they are dug out from the sea floor."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "步驟 4 說明「經過數十或數百年在海中後，玻璃碎片表面會呈現冰一般的白色霧面成為海玻璃」，故選 (C)。"
+    },
+    {
+      "id": "english-115-34-s3",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 34,
+      "sectionNumber": 1,
+      "groupId": "english-115-g32",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "According to the reading, why will less sea glass be found in the future?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "People do not make as many glass items as before."
+        },
+        {
+          "key": "B",
+          "textMd": "People have learned not to throw garbage into the sea."
+        },
+        {
+          "key": "C",
+          "textMd": "Artists are using too much sea glass in their art pieces."
+        },
+        {
+          "key": "D",
+          "textMd": "Waves are not big enough to push sea glass up to the beach."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "文末指出如今人們很少用玻璃做瓶子和碗（改用紙碗紙杯），海中玻璃製品變少，未來海玻璃也會越來越少，故選 (A)。"
+    },
+    {
+      "id": "english-115-35-s1",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 35,
+      "sectionNumber": 1,
+      "groupId": "english-115-g35",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What does the **prevalence** of English mean?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "That English is very common."
+        },
+        {
+          "key": "B",
+          "textMd": "That English is not welcomed."
+        },
+        {
+          "key": "C",
+          "textMd": "That English is easy and simple."
+        },
+        {
+          "key": "D",
+          "textMd": "That English is not a national language."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "後文說「Actually, you see English everywhere in Iceland」，可見 prevalence 意指「普及、非常常見」，故選 (A)。"
+    },
+    {
+      "id": "english-115-36-s2",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 36,
+      "sectionNumber": 1,
+      "groupId": "english-115-g35",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "In the first reading, which is one of the ways that Anna Adams uses to make readers believe in her ideas?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Sharing her own life stories."
+        },
+        {
+          "key": "B",
+          "textMd": "Borrowing from people’s experience."
+        },
+        {
+          "key": "C",
+          "textMd": "Using examples from another language."
+        },
+        {
+          "key": "D",
+          "textMd": "Showing information from news reports."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "第一篇文章引用工程師 Helgi Atlason 與教師 Eirikur Wilson 的親身經驗與說法來支持論點，故選 (B)。"
+    },
+    {
+      "id": "english-115-37-s3",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 37,
+      "sectionNumber": 1,
+      "groupId": "english-115-g35",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Which words in the second reading are NOT used to describe Icelandic?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "A language in its sickbed."
+        },
+        {
+          "key": "B",
+          "textMd": "A dying language."
+        },
+        {
+          "key": "C",
+          "textMd": "Our first language."
+        },
+        {
+          "key": "D",
+          "textMd": "This beautiful language."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "第二篇引用學者指出需要至少 35,000 名使用者才能避免成為 a dying language，並強調冰島語有 314,000 名使用者，並非用來形容冰島語本身，故選 (B)。"
+    },
+    {
+      "id": "english-115-38-s4",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 38,
+      "sectionNumber": 1,
+      "groupId": "english-115-g35",
+      "groupOrder": 4,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Are Anna Adams and Gunnar Eggertsson worried about the future of Icelandic?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "No, they are not."
+        },
+        {
+          "key": "B",
+          "textMd": "Yes, they both are."
+        },
+        {
+          "key": "C",
+          "textMd": "Adams is, but Eggertsson is not."
+        },
+        {
+          "key": "D",
+          "textMd": "Adams is not, but Eggertsson is."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "Adams 認為冰島可能很快就會放棄冰島語（擔憂）；Eggertsson 反問「未來真的那麼糟嗎？」並舉出數據說明樂觀前景（不擔憂），故選 (C)。"
+    },
+    {
+      "id": "english-115-39-s5",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 39,
+      "sectionNumber": 1,
+      "groupId": "english-115-g35",
+      "groupOrder": 5,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Which idea do Anna Adams and Gunnar Eggertsson both talk about in the readings?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Whether Icelanders speak better English than Icelandic."
+        },
+        {
+          "key": "B",
+          "textMd": "Whether the number of Icelandic speakers is big enough."
+        },
+        {
+          "key": "C",
+          "textMd": "Whether school subjects should be taught only in Icelandic."
+        },
+        {
+          "key": "D",
+          "textMd": "Whether Iceland should allow more foreigners to work in Iceland."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "兩篇文章都提到冰島語使用者人數（314,000 人），並分別從悲觀（少數所以廠商不願支援）與樂觀（遠超安全門檻 35,000 人）角度討論此人數是否足夠，故選 (B)。"
+    },
+    {
+      "id": "english-115-40-s1",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 40,
+      "sectionNumber": 1,
+      "groupId": "english-115-g40",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:cloze-discourse"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "請選出最適合填入第 (40) 格的選項。",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "give you a piece of good land"
+        },
+        {
+          "key": "B",
+          "textMd": "choose a person to be the next king"
+        },
+        {
+          "key": "C",
+          "textMd": "put the beautiful ones in my castle"
+        },
+        {
+          "key": "D",
+          "textMd": "decide who will work in my garden"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "前文說明國王年老無子，決定選一名孩子繼承王位（take the high seat），故選 (B)「選出下任國王」。"
+    },
+    {
+      "id": "english-115-41-s2",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 41,
+      "sectionNumber": 1,
+      "groupId": "english-115-g40",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:cloze-discourse"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "請選出最適合填入第 (41) 格的選項。",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "But he lost his pot a few weeks later"
+        },
+        {
+          "key": "B",
+          "textMd": "Months passed but nothing grew from it"
+        },
+        {
+          "key": "C",
+          "textMd": "But soon the plant that grew from it died"
+        },
+        {
+          "key": "D",
+          "textMd": "The seed grew into a big tree in a short time"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "後段說「But Wong still didn’t find anything in his」（仍沒長出東西），且國王煮過種子不可能發芽，故選 (B)。"
+    },
+    {
+      "id": "english-115-42-s3",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 42,
+      "sectionNumber": 1,
+      "groupId": "english-115-g40",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:cloze-discourse"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "請選出最適合填入第 (42) 格的選項。",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "the last one to give up"
+        },
+        {
+          "key": "B",
+          "textMd": "the first one to share good news"
+        },
+        {
+          "key": "C",
+          "textMd": "the first one to bring his pot to the king"
+        },
+        {
+          "key": "D",
+          "textMd": "the only one to take good care of his plant"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "下句說「Soon, one after another, more and more children were also saying...」，可見 Sung 是第一個宣稱種子發芽分享好消息的人，故選 (B)。"
+    },
+    {
+      "id": "english-115-43-s4",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 43,
+      "sectionNumber": 1,
+      "groupId": "english-115-g40",
+      "groupOrder": 4,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:cloze-discourse"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "請選出最適合填入第 (43) 格的選項。",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "wise"
+        },
+        {
+          "key": "B",
+          "textMd": "strong"
+        },
+        {
+          "key": "C",
+          "textMd": "honest"
+        },
+        {
+          "key": "D",
+          "textMd": "popular"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "只有 Wong 沒調包種子、誠實端著空花盆來見國王，因此唯一夠「誠實」（honest）足以擔任國王，故選 (C)。"
+    },
+    {
+      "id": "english-115-101",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 101,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nThe man is sailing his boat in terrible weather.\n\n（請依據所聽到的句子，選出符合描述的圖片。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "english-115-l01_opt_a",
+              "role": "option",
+              "path": "assets/images/english/115/l01_opt_a.webp",
+              "sha256": "036a1b3a993b520422aaa323eb59fdb54c1dce5b5c2d3c27ca0eb0d9f78ab2da",
+              "width": 641,
+              "height": 641,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "english-115-l01_opt_b",
+              "role": "option",
+              "path": "assets/images/english/115/l01_opt_b.webp",
+              "sha256": "fa76be724ec78933cb33c872474e652cd2a12b8f00f1b8e111672ee5024accba",
+              "width": 640,
+              "height": 641,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "english-115-l01_opt_c",
+              "role": "option",
+              "path": "assets/images/english/115/l01_opt_c.webp",
+              "sha256": "1c972f498f5930eebf3f63a365016f81d74bdc7e8c1611b65fb3e0f291b1dc45",
+              "width": 639,
+              "height": 641,
+              "optionKey": "C"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "句意為「男子在惡劣天氣中駕船航行」，(A) 為晴天、(B) 為男子落海，(C) 為男子在風雨大浪中駕船，故選 (C)。"
+    },
+    {
+      "id": "english-115-102",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 102,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nThere is a bell on the door of apartment number 77.\n\n（請依據所聽到的句子，選出符合描述的圖片。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "english-115-l02_opt_a",
+              "role": "option",
+              "path": "assets/images/english/115/l02_opt_a.webp",
+              "sha256": "7c8c168371c326d0f1bc7c022df9ad20088ca9ab32615ba6d53f5f9a623d9188",
+              "width": 641,
+              "height": 641,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "english-115-l02_opt_b",
+              "role": "option",
+              "path": "assets/images/english/115/l02_opt_b.webp",
+              "sha256": "8d4b33a48d52698c9077d9e0c8b85f8856a326f09d56640a4c90f0aab956a5cf",
+              "width": 640,
+              "height": 641,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "english-115-l02_opt_c",
+              "role": "option",
+              "path": "assets/images/english/115/l02_opt_c.webp",
+              "sha256": "d2ab63241ae5b2316e8c17ce44f448d5910d1b8ab04125cbf76d3be392146850",
+              "width": 639,
+              "height": 641,
+              "optionKey": "C"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "句意為「77 號公寓門上有個鈴鐺」，(A) 為 17 號、(B) 為信箱、(C) 為 77 號且掛有鈴鐺，故選 (C)。"
+    },
+    {
+      "id": "english-115-103",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 103,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nThe little girl and her dog are both enjoying their meal.\n\n（請依據所聽到的句子，選出符合描述的圖片。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "english-115-l03_opt_a",
+              "role": "option",
+              "path": "assets/images/english/115/l03_opt_a.webp",
+              "sha256": "2406d132dcc4215e390bc490778b9e32e9658100be7b0016790a91fe9780b1de",
+              "width": 638,
+              "height": 638,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "english-115-l03_opt_b",
+              "role": "option",
+              "path": "assets/images/english/115/l03_opt_b.webp",
+              "sha256": "5e6a28cdfc14ee5328c61441d785a9380ae7579d864727a95cd8c50d73f3d176",
+              "width": 638,
+              "height": 638,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "english-115-l03_opt_c",
+              "role": "option",
+              "path": "assets/images/english/115/l03_opt_c.webp",
+              "sha256": "89f41dec83a434e07ffbddb91ae3f76f0dd3552ac97a4b2536a6b65ee9431464",
+              "width": 637,
+              "height": 638,
+              "optionKey": "C"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "句意為「小女孩和她的狗都在享用餐點」，(A) 只有女孩吃、(B) 兩者在想食物、(C) 女孩與狗都在進食，故選 (C)。"
+    },
+    {
+      "id": "english-115-104",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 104,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nWhat holiday do you like the best?\n\n（請依據所聽到的內容，選出一個最適合的回應。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Easter is coming."
+        },
+        {
+          "key": "B",
+          "textMd": "Halloween is my favorite."
+        },
+        {
+          "key": "C",
+          "textMd": "I’d like a watch for my birthday."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "問句詢問「你最喜歡哪個節日？」，最適合回應為「Halloween is my favorite.」（萬聖節是我的最愛），故選 (B)。"
+    },
+    {
+      "id": "english-115-105",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 105,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nDo you want to see a movie together?\n\n（請依據所聽到的內容，選出一個最適合的回應。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "I don’t, either."
+        },
+        {
+          "key": "B",
+          "textMd": "Sure, why not?"
+        },
+        {
+          "key": "C",
+          "textMd": "It is a great movie."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "對方邀約「要一起看電影嗎？」，自然肯定回應為「Sure, why not?」（好啊，何樂不為？），故選 (B)。"
+    },
+    {
+      "id": "english-115-106",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 106,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nWhat should we bring to the dinner party?\n\n（請依據所聽到的內容，選出一個最適合的回應。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Thank you for the pie."
+        },
+        {
+          "key": "B",
+          "textMd": "Who do you want to invite?"
+        },
+        {
+          "key": "C",
+          "textMd": "Some chocolate cake would be good."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "詢問「晚餐派對要帶什麼去？」，回應建議帶巧克力蛋糕最恰當，故選 (C)。"
+    },
+    {
+      "id": "english-115-107",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 107,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nI’m going to bed now. I’ll see you in the morning.\n\n（請依據所聽到的內容，選出一個最適合的回應。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "All right. Good night."
+        },
+        {
+          "key": "B",
+          "textMd": "Good morning to you, too."
+        },
+        {
+          "key": "C",
+          "textMd": "OK, be careful on the road."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "對方說要去睡覺、明早見，最適合回應「All right. Good night.」（好的，晚安），故選 (A)。"
+    },
+    {
+      "id": "english-115-108",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 108,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nExcuse me, is this your umbrella? It was under the table you were at.\n\n（請依據所聽到的內容，選出一個最適合的回應。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "No, it’s not mine."
+        },
+        {
+          "key": "B",
+          "textMd": "No, it’s not raining."
+        },
+        {
+          "key": "C",
+          "textMd": "No, it’s not my table."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "詢問「這把雨傘是你的嗎？」，適當否認回應為「No, it’s not mine.」（不，那不是我的），故選 (A)。"
+    },
+    {
+      "id": "english-115-109",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 109,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nThanks so much for the camera. It’s the best Christmas gift ever.\n\n（請依據所聽到的內容，選出一個最適合的回應。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "I’m glad you like it."
+        },
+        {
+          "key": "B",
+          "textMd": "How was your Christmas?"
+        },
+        {
+          "key": "C",
+          "textMd": "You look good in the photos."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "對方致謝表示很喜歡送的相機，應禮貌回應「I’m glad you like it.」（很高興你喜歡），故選 (A)。"
+    },
+    {
+      "id": "english-115-110",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 110,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nI finally finished my painting for the city art festival after so many months.\n\n（請依據所聽到的內容，選出一個最適合的回應。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "How much time do you need?"
+        },
+        {
+          "key": "B",
+          "textMd": "You should be proud of yourself."
+        },
+        {
+          "key": "C",
+          "textMd": "I’m surprised you haven’t started."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "對方歷經數月終於完成城市藝術節畫作，應給予鼓勵「You should be proud of yourself.」（你應該為自己感到驕傲），故選 (B)。"
+    },
+    {
+      "id": "english-115-111",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 111,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nHas anyone said you look like the handsome doctor in the movie *The Big Hospital*?\n\n（請依據所聽到的內容，選出一個最適合的回應。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Yes. Did you like it?"
+        },
+        {
+          "key": "B",
+          "textMd": "Actually, you’re the first one."
+        },
+        {
+          "key": "C",
+          "textMd": "No, I don’t want to be a doctor."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "對方稱讚「有沒有人說過你長得像電影裡那位帥醫生？」，貼切回應為「Actually, you’re the first one.」（其實你是第一個說的），故選 (B)。"
+    },
+    {
+      "id": "english-115-112",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 112,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nBoy: Hey everyone, cleaning time is over. Don’t forget to put your cleaning tools back. It’s raining now, so Mr. Lee says we’ll have PE class in the gym, not on the school playground. Hurry up!\n\nQuestion: What is the boy telling his class to do?\n\n（請依據所聽到的對話或短文內容，選出一個最適合的答案。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "To go to the gym."
+        },
+        {
+          "key": "B",
+          "textMd": "To clean their classroom."
+        },
+        {
+          "key": "C",
+          "textMd": "To meet at the playground."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "男孩通知打掃時間結束，因下雨老師宣布體育課改在體育館（gym）上課而非操場，要大家趕快去體育館，故選 (A)。"
+    },
+    {
+      "id": "english-115-113",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 113,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nWoman: This is crazy! I don’t want to wait in such a long line just to get tickets to a movie.\nMan: I didn’t expect so many people to be interested in this movie.\nWoman: Are you sure you want to see it today? Can we come some other time?\nMan: Oh, please. I’ll be super busy next week and won’t have time. And I don’t want to wait until it plays on TV. It’ll be more exciting to see this movie on the big screen.\nWoman: All right, all right.\nMan: I can wait. Why don’t you go look around the area? I’ll call you when I get the tickets.\nWoman: Good idea.\n\nQuestion: When do the man and woman decide to see the movie?\n\n（請依據所聽到的對話或短文內容，選出一個最適合的答案。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Today."
+        },
+        {
+          "key": "B",
+          "textMd": "Next week."
+        },
+        {
+          "key": "C",
+          "textMd": "When it plays on TV."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "女子最後妥協「All right, all right.」，同意由男子排隊買票「今天」看電影，故選 (A)。"
+    },
+    {
+      "id": "english-115-114",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 114,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nWoman: Between your work, your friends, and family, life can be very busy. But it is time for you to stop and ask yourself this: When was the last time you had the doctor check your eyes? Millions of people in our country have common eye problems and don’t even know it. Remember, your eyes are the windows to your health. Take time for yourself and plan a visit to the hospital. For more information, please visit www.nec.nch.gov.\n\nQuestion: What does the woman want people to do?\n\n（請依據所聽到的對話或短文內容，選出一個最適合的答案。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Use their time well."
+        },
+        {
+          "key": "B",
+          "textMd": "Check their eye health."
+        },
+        {
+          "key": "C",
+          "textMd": "Follow rules during a hospital visit."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "廣播提醒大家抽空去醫院找醫生檢查眼睛健康（have the doctor check your eyes），故選 (B)。"
+    },
+    {
+      "id": "english-115-115",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 115,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nGirl: Did you do well on the test yesterday?\nBoy: I don’t want to talk about it. You did well, didn’t you?\nGirl: Well, I...\nBoy: Oh, wait, no. Don’t tell me. I don’t want to feel worse about myself.\nGirl: Well, my dad said he would buy me a new cell phone if I got a good grade on the test. Now I can kiss that cell phone goodbye. Maybe I won’t even be able to keep my old cell phone when he knows about my grade.\nBoy: Life is hard.\nGirl: Tests are harder.\n\nQuestion: How did the boy and the girl do on the test yesterday?\n\n（請依據所聽到的對話或短文內容，選出一個最適合的答案。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "They both did badly."
+        },
+        {
+          "key": "B",
+          "textMd": "The boy did badly, but the girl did well."
+        },
+        {
+          "key": "C",
+          "textMd": "The boy did well, but the girl did badly."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "男孩不想提考試、女孩說連新手機都泡湯、舊手機可能也不保，可見兩人都考得很差，故選 (A)。"
+    },
+    {
+      "id": "english-115-116",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 116,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nWoman: Hey, I haven’t seen you for a while.\nMan: Yeah, I moved to Lake City for work. I just came back to see some friends.\nWoman: Lake City, huh? Life in the big city must be very exciting.\nMan: Well, I guess you could say that. Most people think so.\nWoman: But you don’t?\nMan: Well, Lake City is different.\nWoman: Different?\nMan: Yeah. It’s not home.\nWoman: And you miss home.\nMan: Yeah.\n\nQuestion: How does the man feel about his life in Lake City?\n\n（請依據所聽到的對話或短文內容，選出一個最適合的答案。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "He misses it."
+        },
+        {
+          "key": "B",
+          "textMd": "He feels excited about it."
+        },
+        {
+          "key": "C",
+          "textMd": "He doesn’t really enjoy it."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "男子並未覺得大城市生活令人興奮，只說「那不是家」且想家，可知他並不真正享受在 Lake City 的生活，故選 (C)。"
+    },
+    {
+      "id": "english-115-117",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 117,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nWoman: Have you tried the new restaurant?\nMan: Yeah, it’s very popular, and I waited over an hour to get in.\nWoman: How did you like it?\nMan: It was for the birds.\nWoman: Why do you say that?\nMan: My French fries were actually swimming in oil, so I left most of them. And the restaurant owner didn’t do anything after his dog jumped up on my table and had a bite of my bread.\nWoman: That’s the most interesting dining experience I’ve heard.\n\nQuestion: Why does the man say the new restaurant was “for the birds”?\n\n（請依據所聽到的對話或短文內容，選出一個最適合的答案。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "It gave very little food."
+        },
+        {
+          "key": "B",
+          "textMd": "Its food and service were bad."
+        },
+        {
+          "key": "C",
+          "textMd": "It allowed people to bring their pets."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "薯條油到像在游泳（食物差），老闆對狗跳上桌咬麵包毫無作為（服務差），可知「for the birds」意指食物和服務都很糟，故選 (B)。"
+    },
+    {
+      "id": "english-115-118",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 118,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nMan: Rita has written a lot of things about you on the Internet. Did you know that?\nWoman: Yeah, I’ve read them, and they are not true.\nMan: I know. What are you going to do? I’m on your side if you want to start a fight with her.\nWoman: Why should I? I have better things to do than thinking of ways to deal with her.\nMan: Like what?\nWoman: Like cook a big meal for myself and play with my cat.\nMan: Maybe you should at least talk to her and ask her to stop?\nWoman: Words only hurt when they come from someone I care about. Rita is not my friend.\n\nQuestion: What is the woman going to do to deal with Rita?\n\n（請依據所聽到的對話或短文內容，選出一個最適合的答案。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Nothing."
+        },
+        {
+          "key": "B",
+          "textMd": "Start a fight with her."
+        },
+        {
+          "key": "C",
+          "textMd": "Talk to her and ask her to stop."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "女子認為自己有更好的事要做（煮大餐、陪貓玩），而且不在乎非朋友的話，打算什麼都不做，故選 (A)。"
+    },
+    {
+      "id": "english-115-119",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 119,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nWoman: Lewis, the trip is tomorrow. Have you packed everything you need?\nBoy: I’ve got almost everything ready. Maybe one more pair of jeans and some books?\nWoman: Why are you bringing books with you? We’re going abroad on a vacation.\nBoy: I’m thinking of reading on the plane. And when we’re back in the hotel, I’ll read, too.\nWoman: You said the same thing last time, but you just watched movies on the plane. And in the hotel, you were too busy with your smartphone. The books you brought sat in your bag the whole time.\nBoy: I’ll read this time.\nWoman: Then bring just one.\n\nQuestion: What does the woman think when the boy said he was bringing books on a vacation?\n\n（請依據所聽到的對話或短文內容，選出一個最適合的答案。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "He will not read them."
+        },
+        {
+          "key": "B",
+          "textMd": "He is studying too hard."
+        },
+        {
+          "key": "C",
+          "textMd": "He knows how to enjoy his vacation."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "媽媽說上次帶去的書整趟都躺在包包裡（在飛機看電影、在飯店滑手機），可見她認為他根本不會讀，故選 (A)。"
+    },
+    {
+      "id": "english-115-120",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 120,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nGirl: Let’s go to the new ice cream shop.\nBoy: Yeah, but it’s so hot today. I don’t want to walk.\nGirl: I can ride my bike, and you can sit on the back.\nBoy: What? But people will see! I’m your big brother.\nGirl: So? Can you ride a bike?\nBoy: No. But your bike is small, and my legs are too long.\nGirl: I’m sure you can keep your feet off the ground.\nBoy: But I’ll look stupid!\nGirl: Or you could walk. It’s only 15 minutes away.\nBoy: You know what? I think it isn’t so bad to keep my feet off the ground for once.\n\nQuestion: How will the boy and the girl go to the ice cream shop?\n\n（請依據所聽到的對話或短文內容，選出一個最適合的答案。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "They will each ride their own bikes."
+        },
+        {
+          "key": "B",
+          "textMd": "The girl will give the boy a ride on her bike."
+        },
+        {
+          "key": "C",
+          "textMd": "The girl will ride a bike and the boy will walk."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "最後哥哥改口「偶爾雙腳離地似乎沒那麼糟」，決定讓妹妹騎腳踏車載他，故選 (B)。"
+    },
+    {
+      "id": "english-115-121",
+      "subject": "english",
+      "year": 115,
+      "questionNumber": 121,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nHost: Welcome back. Next on the news: Sunshine City has finally decided to move its trains underground. Let’s listen to what people say about the new plan.\nMan 1: You know, the trains share the streets with all the cars and buses. The traffic is always terrible. Finally, somebody’s doing something about it.\nWoman: I have waited so long for this change. Every day when I drive to work, I need to stop many times for trains to pass. It takes me so much time to get to work.\nMan 2: I think everyone will love it. When the trains start running underground, our driving time will be cut in half.\n\nQuestion: What do these three people think of Sunshine City’s new plan?\n\n（請依據所聽到的對話或短文內容，選出一個最適合的答案。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "They are happy about it."
+        },
+        {
+          "key": "B",
+          "textMd": "They don’t care about it."
+        },
+        {
+          "key": "C",
+          "textMd": "They think differently about it."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "三位受訪者都正面支持鐵路地下化計畫（「finally somebody’s doing something」「waited so long」「everyone will love it」），故選 (A)。"
+    }
+  ]
+}

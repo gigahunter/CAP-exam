@@ -14,6 +14,30 @@
 
 ---
 
+## [v2026.12.29.3] - 2026-12-29
+
+### Added
+
+- 完成 115 屆國中教育會考五計分科建檔（共 237 題、25 個題組、116 張經自動純白內緣檢查與逐張紅框 contact sheet 視覺核驗之 300 DPI 純白底 WebP 附圖，不含音檔與紅線文件）：
+  - `chinese`：42 題、8 題組、8 張 WebP。
+  - `english`：64 題（閱讀 `1..43` `sectionNumber: 1` 四選一＋聽力 `101..121` `sectionNumber: 2` 三選一 A/B/C，全數直接聆聽 `115P_Listening.zip` 音檔產製 `【播放內容】` 聽打稿且不含題側 `audios` 欄位）、8 題組、15 張 WebP。
+  - `math`：27 題（選擇 `1..25`＋非選 `math-115-nc2-1`/`math-115-nc2-2` 採 `rubricLevels` 兩軸 `0..3` 評分規準）、1 題組、14 張 WebP。
+  - `social`：54 題、4 題組、28 張 WebP。
+  - `nature`：50 題、4 題組、51 張 WebP。
+- 納入 6 份 115 官方白名單試題本 PDF（含自 `115P_Listening.zip` 驗證兩份相同副本唯一性後單獨解出之 `english-115-listening-paper.pdf`）與 5 份 CI-only `data/answer-keys/{subject}/115.json`。
+- 核實 `115doubt.html` 疑義釋覆結果（24 題提出疑義，決議所有疑義選擇題均維持原公布答案，無異動、無送分題；英語聽力與寫作測驗無疑義）。
+- 寫入 115 稽核紀錄於 `tools/key_audit_log.csv` 與 `tools/transcript_audit_log.csv`（使用者授權 AI 二次核對，`auditor=ai-second-pass(user-delegated)`、`ai_assisted=true`，待後續人工可選抽查；備註 `english-115-114` 網址 `www.nec.nch.gov`）。
+
+### Fixed
+
+- 同步發布 113／114 屆零死角清查精修之 **46 張 WebP**（含 `math/114/q11_cards.webp`、`social/113/g49_fig23.webp`、`nature/114/g49_moon.webp`、`nature/114/q31_circuits.webp`、`nature/113/q01_fig1.webp` 等）與對應題庫 JSON（`chinese/113`、`english/113`、`math/113`、`math/114`、`nature/113`、`nature/114`、`social/113`、`social/114`）之 `sha256`、`width`、`height`。
+
+### Changed
+
+- 更新 `data/subjects.json`（五科 `availableYears` 納入 `[113, 114, 115]`）與 `manifest.json`（`bundleVersion: "2026.12.29.3"`、`minAppSchemaVersion: 11`）。
+
+---
+
 ## [v2026.12.29.2] - 2026-12-29
 
 ### Added

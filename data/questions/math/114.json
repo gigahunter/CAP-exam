@@ -473,9 +473,9 @@
           "id": "math-114-q11_cards",
           "role": "stem",
           "path": "assets/images/math/114/q11_cards.webp",
-          "sha256": "f4d803cd1660f87395532a464fd321fd9acc4e3c103523a0ced8f00f3b73b405",
-          "width": 857,
-          "height": 337
+          "sha256": "6416288e04d30a360b41fa7866d55cec4e399ca54bc76176ab5e051f9138b992",
+          "width": 827,
+          "height": 403
         }
       ]
     },
@@ -949,9 +949,9 @@
           "id": "math-114-q22_centroid",
           "role": "stem",
           "path": "assets/images/math/114/q22_centroid.webp",
-          "sha256": "7f65f75018168e17ca3698a97e50b88efa13931b3f96e94f6accae58ba3068f1",
-          "width": 642,
-          "height": 558
+          "sha256": "d168cb2ec7050a186b506ef209db8d37e3c820c41a3205511eb649eb8ed4fc5c",
+          "width": 653,
+          "height": 570
         }
       ]
     },
@@ -995,9 +995,9 @@
           "id": "math-114-q23_circle",
           "role": "stem",
           "path": "assets/images/math/114/q23_circle.webp",
-          "sha256": "c00ea7332f5f42ec372aaa0809f40026bb0e2e27e391f04279c34bce24edf8e4",
-          "width": 625,
-          "height": 620
+          "sha256": "823fc60700b6718a1c523b6ffa7e3f9473c77795460b64e9ed0e35dd7536a701",
+          "width": 646,
+          "height": 616
         }
       ]
     },

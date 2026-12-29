@@ -1,0 +1,1174 @@
+{
+  "schemaVersion": 2,
+  "subject": "math",
+  "year": 115,
+  "tctePaperCode": null,
+  "curriculumGeneration": "108",
+  "provenance": {
+    "sourceUrl": "https://cap.rcpet.edu.tw/exam/115/115exam.html",
+    "retrievedAt": "2026-12-29",
+    "note": "正試題本依 2026-12-29 查閱 115doubt.html 確認 24 題提出疑義全數維持原公布答案（無異動、無送分題）：選擇題 1–25 與非選擇題 1–2（rubricLevels 兩軸 0–3 級分）。所有 explanationMd 與 rubric 為自寫內容，未參考試題說明 PDF。"
+  },
+  "groups": [
+    {
+      "id": "math-115-g23",
+      "subject": "math",
+      "year": 115,
+      "title": "汽車時速錶與輪胎轉速（題23–25）",
+      "contextMd": "汽車上會安裝圖(十二)的時速錶，其功能是指示汽車當時的速率，但其指示的速率並不一定等於汽車的實際速率。已知法規規範車輛出廠時，時速錶的指示速率（\\(V_{\\text{指}}\\)）必須永不小於車輛的實際速率（\\(V_{\\text{實}}\\)），且 \\(V_{\\text{指}}\\) 與 \\(V_{\\text{實}}\\) 應滿足下列關係：\n\n\\[V_{\\text{指}} - V_{\\text{實}} \\le \\frac{V_{\\text{實}}}{10} + 4\\]\n（皆以公里/小時為速率單位）\n\n而車輛的實際速率就是單位時間內車輛移動的距離，可以利用輪胎轉速與輪胎周長求出。輪胎轉速是指單位時間內輪胎旋轉多少圈，而輪胎周長等於輪胎旋轉一圈時車輛移動的距離，所以有下列關係式：\n\n- 實際速率＝輪胎轉速 × 輪胎周長\n\n上式的實際速率若要以公里/小時為單位，則輪胎轉速應以圈/小時為單位，輪胎周長應以公里為單位。\n\n所以當車輛上的儀器測出輪胎轉速，配合儀器內設定的輪胎周長，就能得到時速錶上的指示速率，關係式如下：\n\n- 指示速率＝儀器測出的輪胎轉速 × 儀器設定的輪胎周長\n\n*註：圈/小時為轉速單位，表示每小時轉多少圈。*",
+      "images": [
+        {
+          "id": "math-115-g23_fig12",
+          "role": "context",
+          "path": "assets/images/math/115/g23_fig12.webp",
+          "sha256": "8cb460742102f231f6ec3894c066785e2e58922cad38d17a652a54be59dbfb8f",
+          "width": 599,
+          "height": 516
+        }
+      ],
+      "questionIds": [
+        "math-115-23-s1",
+        "math-115-24-s2",
+        "math-115-25-s3"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "math-115-1",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 1,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:linear-inequalities"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "解二元一次聯立方程式 \\(\\begin{cases} x + 2y = 5 \\\\ 2x - 2y = 1 \\end{cases}\\)，得 \\(x\\) 值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-4\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-2\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(4\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "將兩式直接相加得 \\(3x = 6\\)，故 \\(x = 2\\)，故選 (C)。"
+    },
+    {
+      "id": "math-115-2",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 2,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:solids"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(一)，直角柱 \\(ABCDEF\\) 的底面為正三角形，圖中標示各頂點名稱。判斷此角柱中的 \\(\\angle ABC\\)、\\(\\angle BCF\\) 的度數分別為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\angle ABC = 90^\\circ\\)，\\(\\angle BCF = 90^\\circ\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\angle ABC = 60^\\circ\\)，\\(\\angle BCF = 60^\\circ\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\angle ABC = 90^\\circ\\)，\\(\\angle BCF = 60^\\circ\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\angle ABC = 60^\\circ\\)，\\(\\angle BCF = 90^\\circ\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "\\(\\angle ABC\\) 為正三角形底面的內角，故為 \\(60^\\circ\\)；\\(\\angle BCF\\) 為直角柱側面的內角，側面為矩形，故為 \\(90^\\circ\\)，故選 (D)。",
+      "images": [
+        {
+          "id": "math-115-q02_fig1",
+          "role": "stem",
+          "path": "assets/images/math/115/q02_fig1.webp",
+          "sha256": "3f5f2b2e9df6b586e67b95951952e6b298eed5a35f2ee614e66a894f81011b6f",
+          "width": 533,
+          "height": 862
+        }
+      ]
+    },
+    {
+      "id": "math-115-3",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 3,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:roots-sequences"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "若 \\(\\sqrt{504}\\) 的最簡根式為 \\(a\\sqrt{b}\\)，則 \\(a + b\\) 之值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(13\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(19\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(20\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(50\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "質因數分解：\\(504 = 2^3 \\times 3^2 \\times 7 = 6^2 \\times 14\\)，故 \\(\\sqrt{504} = 6\\sqrt{14}\\)，得 \\(a = 6, b = 14\\)，\\(a + b = 20\\)，故選 (C)。"
+    },
+    {
+      "id": "math-115-4",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 4,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:data-probability",
+      "topicTags": [
+        "math:data-probability:probability"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "已知甲袋中有三顆球，球上分別標記 \\(2\\)、\\(3\\)、\\(4\\)；乙袋中有三顆球，球上分別標記 \\(3\\)、\\(4\\)、\\(5\\)。阿翰打算從甲、乙兩袋中各抽出一球，若甲袋中每顆球被抽出的機會相等，乙袋中每顆球被抽出的機會相等，則抽出的兩球上的數字，總和為多少的機率最大？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(6\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(7\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(8\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(9\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "共 \\(3 \\times 3 = 9\\) 種等可能結果：總和為 5 有 1 種、6 有 2 種、7 有 3 種（(2,5)、(3,4)、(4,3)）、8 有 2 種、9 有 1 種，故總和為 7 的機率最大（\\(\\frac{1}{3}\\)），故選 (B)。"
+    },
+    {
+      "id": "math-115-5",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 5,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "算式 \\(2.45 \\times 98.7 - (-0.55) \\times 98.7\\) 之值介於下列哪兩個數之間？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(150\\)，\\(200\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(200\\)，\\(250\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(250\\)，\\(300\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(300\\)，\\(350\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "利用分配律提出 \\(98.7\\)：\\((2.45 + 0.55) \\times 98.7 = 3 \\times 98.7 = 296.1\\)，介於 \\(250\\) 與 \\(300\\) 之間，故選 (C)。"
+    },
+    {
+      "id": "math-115-6",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 6,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:data-probability",
+      "topicTags": [
+        "math:data-probability:statistics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "小彭的農園將收成的文旦根據每顆的重量分為小果、中果、大果，再根據每顆的品質分為良級、優級、特級，分類後各類別的總重量如表(一)所示。\n\n**表(一)**（單位：公斤）\n\n| | 良級 | 優級 | 特級 | 合計 |\n|---|---|---|---|---|\n| 小果 | 50 | 180 | 270 | 500 |\n| 中果 | 20 | 100 | 80 | 200 |\n| 大果 | 10 | 40 | 50 | 100 |\n| 合計 | 80 | 320 | 400 | 800 |\n\n因為被分類為良級或大果的文旦不受喜愛，所以小彭僅將其餘的文旦都包裝成禮盒販售，求包裝成禮盒販售的文旦總共有多少公斤？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(620\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(630\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(700\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(720\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "其餘文旦即「非良級且非大果」，包含小果優級 180、小果特級 270、中果優級 100、中果特級 80，合計 \\(180 + 270 + 100 + 80 = 630\\) 公斤，故選 (B)。"
+    },
+    {
+      "id": "math-115-7",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 7,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:polynomials-quadratics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "計算多項式 \\(4x^2 - 3x - 5\\) 除以 \\(x + 2\\) 後，所得商式與餘式兩者之和為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(4x + 6\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(4x + 10\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(-7x - 5\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(-11x - 1\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "長除法得 \\(4x^2 - 3x - 5 = (x + 2)(4x - 11) + 17\\)，商式為 \\(4x - 11\\)、餘式為 \\(17\\)，兩者之和為 \\((4x - 11) + 17 = 4x + 6\\)，故選 (A)。"
+    },
+    {
+      "id": "math-115-8",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 8,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "有一培養皿上均勻分布細菌，圖(二)是培養皿與其俯視圖，生物學家在培養皿上選定四個圓形區域，區域面積越大所含細菌數越多。若圖中甲、乙、丙三個區域細菌的數量分別為 \\(4.4 \\times 10^5\\) 個、\\(7.3 \\times 10^6\\) 個、\\(5.4 \\times 10^7\\) 個，則下列何者可能是丁區域細菌的數量？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(1.7 \\times 10^5\\) 個"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(1.7 \\times 10^6\\) 個"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(1.7 \\times 10^7\\) 個"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(1.7 \\times 10^8\\) 個"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "由俯視圖面積大小關係：甲 < 乙 < 丁 < 丙，故丁區域細菌數須介於 \\(7.3 \\times 10^6\\) 與 \\(5.4 \\times 10^7\\) 之間，符合者為 \\(1.7 \\times 10^7\\)，故選 (C)。",
+      "images": [
+        {
+          "id": "math-115-q08_fig2",
+          "role": "stem",
+          "path": "assets/images/math/115/q08_fig2.webp",
+          "sha256": "70c153a1234c412b476e46c3f17353b1745f0b975ec591f0582462e4864d9c7d",
+          "width": 1025,
+          "height": 650
+        }
+      ]
+    },
+    {
+      "id": "math-115-9",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 9,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:polynomials-quadratics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "已知一元二次方程式 \\(2x(x + 7) - 10(x + 7) = 0\\) 的兩根為 \\(a\\)、\\(b\\)，且 \\(a > b\\)，求 \\(a + 2b\\) 之值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-13\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-9\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(-4\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(-3\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "提出公因式得 \\((2x - 10)(x + 7) = 0\\)，兩根為 \\(5\\) 與 \\(-7\\)。因 \\(a > b\\)，得 \\(a = 5, b = -7\\)，則 \\(a + 2b = 5 + 2(-7) = -9\\)，故選 (B)。"
+    },
+    {
+      "id": "math-115-10",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 10,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:linear-inequalities"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "某書店舉辦優惠活動，購買的書原價合計滿 \\(1100\\) 元折扣 \\(200\\) 元，圖(三)為兄妹兩人的對話情形。\n\n- 哥哥：「我要買的書原價只有 720 元，沒辦法折扣。」\n- 妹妹：「我要買的書原價也不到 1100 元。我們一起買的話，就能折扣 200 元。」\n- 哥哥：「那就一起買吧！依我們要買的書原價的比，來分攤折扣後的總金額。」\n- 妹妹：「這樣的話，哥哥你要分攤 600 元。」\n\n根據圖中的對話計算，妹妹要買的書原價為多少元？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(360\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(380\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(460\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(480\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "哥哥原價 \\(720\\) 元，折後分攤 \\(600\\) 元，相當於省了 \\(120\\) 元（比例為總折扣 \\(200\\) 元的 \\(\\frac{120}{200} = \\frac{3}{5}\\)）。故妹妹原價占總原價的 \\(\\frac{2}{5}\\)，哥哥 : 妹妹 = \\(3 : 2\\)，因此妹妹原價 \\(= 720 \\times \\frac{2}{3} = 480\\) 元，故選 (D)。",
+      "images": [
+        {
+          "id": "math-115-q10_fig3",
+          "role": "stem",
+          "path": "assets/images/math/115/q10_fig3.webp",
+          "sha256": "dd3a874093db311a453e34ee79ebf32f2098aa7d997d71c7d2d121374694b6a2",
+          "width": 1925,
+          "height": 670
+        }
+      ]
+    },
+    {
+      "id": "math-115-11",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 11,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "\\(A(a)\\)、\\(B(b)\\)、\\(P(a + b)\\) 三點在數線上的位置如圖(四)所示。若要在數線上標示點 \\(Q(b - a)\\)，則關於 \\(Q\\) 點的位置，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "在 \\(B\\) 的右邊"
+        },
+        {
+          "key": "B",
+          "textMd": "介於 \\(A\\)、\\(B\\) 之間"
+        },
+        {
+          "key": "C",
+          "textMd": "介於 \\(P\\)、\\(A\\) 之間"
+        },
+        {
+          "key": "D",
+          "textMd": "在 \\(P\\) 的左邊"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "由圖知 \\(a + b < a < b\\)，故 \\(b < 0\\)（因為 \\(a + b < a\\)），且因此 \\(a < b < 0\\)（負得更多）。故 \\(-a > 0\\)，所以 \\(b - a = b + (-a) > b\\)，即 \\(Q\\) 點在 \\(B\\) 的右邊，故選 (A)。",
+      "images": [
+        {
+          "id": "math-115-q11_fig4",
+          "role": "stem",
+          "path": "assets/images/math/115/q11_fig4.webp",
+          "sha256": "f6eded88071f610c7adefc1880c8e96d42a9bef7d4a8240102e6437a3f6bef3c",
+          "width": 666,
+          "height": 241
+        }
+      ]
+    },
+    {
+      "id": "math-115-12",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 12,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:triangles-parallel"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "\\(\\triangle ABC\\) 的邊上有三點 \\(D\\)、\\(E\\)、\\(F\\)，各點位置如圖(五)所示。若 \\(\\overline{BE} = \\overline{AF}\\)，\\(\\angle BED = \\angle AFC\\)，\\(\\overline{ED} = \\overline{FC}\\)，則根據圖中標示的長度，求四邊形 \\(ADEF\\) 周長為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(20\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(22\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(24\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(25\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "由 SAS 全等條件得 \\(\\triangle BED \\cong \\triangle AFC\\)，故 \\(\\overline{BD} = \\overline{AC} = 9\\)、\\(\\overline{ED} = \\overline{FC}\\)。因此 \\(\\overline{AD} = \\overline{AB} - \\overline{BD} = 15 - 9 = 6\\)，且 \\(\\overline{EF} + \\overline{ED} = \\overline{EF} + \\overline{FC} = \\overline{EC} = \\overline{BC} - \\overline{BE} = 16 - \\overline{AF}\\)。故四邊形 \\(ADEF\\) 周長 \\(= \\overline{AD} + \\overline{DE} + \\overline{EF} + \\overline{FA} = 6 + (16 - \\overline{AF}) + \\overline{AF} = 22\\)，故選 (B)。",
+      "images": [
+        {
+          "id": "math-115-q12_fig5",
+          "role": "stem",
+          "path": "assets/images/math/115/q12_fig5.webp",
+          "sha256": "25c9e5f8ef32bb252dce08a94df84b07b8a621f9c86867a04075341d05775d73",
+          "width": 679,
+          "height": 571
+        }
+      ]
+    },
+    {
+      "id": "math-115-13",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 13,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:functions-graphs"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "若坐標平面上有一直線 \\(L\\) 與 \\(x\\) 軸平行，且 \\(L\\) 通過點 \\((-3, -1)\\)，則 \\(L\\) 的方程式為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(x = -3\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(y = -3\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(x = -1\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(y = -1\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "與 \\(x\\) 軸平行的水平直線方程式形式為 \\(y = k\\)，通過點 \\((-3, -1)\\) 故 \\(y = -1\\)，故選 (D)。"
+    },
+    {
+      "id": "math-115-14",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 14,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:functions-graphs"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "已知坐標平面上有二次函數 \\(y = -(x + 5)^2 - 20\\) 的圖形，甲、乙兩人提出以下看法：\n\n【甲】此函數圖形上某個點的 \\(y\\) 坐標為 \\(-15\\)\n\n【乙】此函數圖形上某個點的 \\(y\\) 坐標為 \\(25\\)\n\n對於甲、乙兩人的看法，下列判斷何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲、乙皆正確"
+        },
+        {
+          "key": "B",
+          "textMd": "甲、乙皆錯誤"
+        },
+        {
+          "key": "C",
+          "textMd": "甲正確，乙錯誤"
+        },
+        {
+          "key": "D",
+          "textMd": "甲錯誤，乙正確"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "因為 \\(-(x + 5)^2 \\le 0\\)，所以 \\(y = -(x + 5)^2 - 20 \\le -20\\)（最大值為 \\(-20\\)）。故 \\(-15\\) 與 \\(25\\) 皆大於最大值，兩者都不可能，甲、乙皆錯誤，故選 (B)。"
+    },
+    {
+      "id": "math-115-15",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 15,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:triangles-parallel"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(六)有一正六邊形 \\(ABCDEF\\) 與一正 \\(n\\) 邊形的部分圖形，其中 \\(G\\)、\\(E\\)、\\(H\\)、\\(I\\) 為正 \\(n\\) 邊形中連續的四個頂點，\\(F\\) 在 \\(\\overline{GE}\\) 上，\\(C\\)、\\(D\\)、\\(H\\)、\\(I\\) 四點共線。求 \\(n\\) 值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(8\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(10\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(12\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(15\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "正六邊形每內角為 \\(120^\\circ\\)，故 \\(\\angle FED = 120^\\circ\\)、\\(\\angle EDH = 180^\\circ - 120^\\circ = 60^\\circ\\)。設正 \\(n\\) 邊形的每一個外角為 \\(\\theta\\)，則其每一個內角為 \\(180^\\circ - \\theta\\)。在 \\(\\triangle DEH\\) 中，\\(\\angle DHE = 180^\\circ - \\angle EHI = \\theta\\)，故 \\(\\angle DEH = 180^\\circ - 60^\\circ - \\theta = 120^\\circ - \\theta\\)。在頂點 \\(E\\) 處，周角 \\(360^\\circ\\) 由 \\(\\angle FED\\)、\\(\\angle DEH\\) 與正 \\(n\\) 邊形內角 \\(\\angle FEH\\) 組成：\\(120^\\circ + (120^\\circ - \\theta) + (180^\\circ - \\theta) = 360^\\circ\\)，解得 \\(2\\theta = 60^\\circ \\Rightarrow \\theta = 30^\\circ\\)，故 \\(n = 360^\\circ \\div 30^\\circ = 12\\)，故選 (C)。",
+      "images": [
+        {
+          "id": "math-115-q15_fig6",
+          "role": "stem",
+          "path": "assets/images/math/115/q15_fig6.webp",
+          "sha256": "d0ae871f54b0fe7c1c2ed84196ac5cd88357d87856ad7b575f4469cb4eabaad9",
+          "width": 758,
+          "height": 532
+        }
+      ]
+    },
+    {
+      "id": "math-115-16",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 16,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:similarity-circles"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(七)，\\(\\triangle ABC\\) 中，\\(\\angle ABC = 90^\\circ\\)，\\(D\\) 點為 \\(\\overline{AC}\\) 的中點，\\(E\\) 點在 \\(\\overline{BD}\\) 上，\\(\\overline{AE}\\) 為 \\(\\angle BAC\\) 的角平分線。若 \\(\\angle C = 40^\\circ\\)，則 \\(\\angle AEB\\) 的度數為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(105\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(110\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(115\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(120\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "\\(D\\) 為直角 \\(\\triangle ABC\\) 斜邊中點（外心），故 \\(\\overline{BD} = \\overline{CD} = \\overline{AD}\\)。因此 \\(\\angle DBC = \\angle C = 40^\\circ\\)，\\(\\angle ABD = 90^\\circ - 40^\\circ = 50^\\circ\\)。又 \\(\\angle BAC = 50^\\circ\\)，\\(\\overline{AE}\\) 平分 \\(\\angle BAC\\) 得 \\(\\angle BAE = 25^\\circ\\)。在 \\(\\triangle ABE\\) 中，\\(\\angle AEB = 180^\\circ - 50^\\circ - 25^\\circ = 105^\\circ\\)，故選 (A)。",
+      "images": [
+        {
+          "id": "math-115-q16_fig7",
+          "role": "stem",
+          "path": "assets/images/math/115/q16_fig7.webp",
+          "sha256": "ac14c6a71bb68d571874bf4a27f19d1b0e428bcad9e3f608259a63a22b5029ad",
+          "width": 604,
+          "height": 641
+        }
+      ]
+    },
+    {
+      "id": "math-115-17",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 17,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:roots-sequences"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "某國政府公布 \\(2023\\) 年的全國用電量為 \\(2700\\) 億度，並預估 \\(2024\\)～\\(2030\\) 年的全國用電量逐年增加，且每年增加的用電量為其前一年的 \\(2.5\\%\\)。根據預估，該國 \\(2030\\) 年的全國用電量為多少億度？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(2700 \\times (1.025)^7\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(2700 \\times (1.025)^8\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2700 + 7 \\times 2700 \\times 0.025\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(2700 + 8 \\times 2700 \\times 0.025\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "每年成為前一年的 \\(1 + 2.5\\% = 1.025\\) 倍，從 \\(2023\\) 年到 \\(2030\\) 年共經過 \\(2030 - 2023 = 7\\) 年，故為等比複利成長 \\(2700 \\times (1.025)^7\\)，故選 (A)。"
+    },
+    {
+      "id": "math-115-18",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 18,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:similarity-circles"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(八)，圓 \\(O\\) 與菱形 \\(ABCD\\) 中，\\(A\\)、\\(B\\)、\\(D\\) 在圓上，\\(C\\) 在圓內，\\(O\\) 在 \\(\\overline{AC}\\) 上。若圓 \\(O\\) 的半徑為 \\(13\\)，\\(\\overline{BD} = 24\\)，則 \\(\\overline{CO}\\) 的長度為多少？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(2\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(3\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(4\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(5\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "設菱形兩對角線交於 \\(M\\)，則 \\(\\overline{BM} = 12\\)、\\(\\overline{OB} = \\overline{AO} = 13\\)，且 \\(\\overline{AC} \\perp \\overline{BD}\\)。在直角 \\(\\triangle OMB\\) 中，\\(\\overline{OM} = \\sqrt{13^2 - 12^2} = 5\\)。由圖(八)知 \\(A, M, O, C\\) 依序共線，故 \\(\\overline{AM} = \\overline{AO} - \\overline{OM} = 13 - 5 = 8\\)。因菱形對角線互相平分，\\(\\overline{CM} = \\overline{AM} = 8\\)，故 \\(\\overline{CO} = \\overline{CM} - \\overline{OM} = 8 - 5 = 3\\)，故選 (B)。",
+      "images": [
+        {
+          "id": "math-115-q18_fig8",
+          "role": "stem",
+          "path": "assets/images/math/115/q18_fig8.webp",
+          "sha256": "7cacd06045460104f91a567d107b294fc4349a3c5ed52bd045550fba8ef51f02",
+          "width": 587,
+          "height": 627
+        }
+      ]
+    },
+    {
+      "id": "math-115-19",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 19,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:similarity-circles"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "已知一圓上有 \\(A\\)、\\(B\\)、\\(C\\)、\\(D\\) 四點，其位置如圖(九)所示，其中 \\(\\overset{\\frown}{AB} = 87^\\circ\\)，\\(\\overset{\\frown}{BC} = 91^\\circ\\)，\\(\\overset{\\frown}{CD} = 88^\\circ\\)，\\(\\overset{\\frown}{AD} = 94^\\circ\\)。若在此圓上找兩點 \\(E\\)、\\(F\\)，使得四邊形 \\(ABEF\\) 為長方形，則下列關於 \\(E\\) 點、\\(F\\) 點位置的敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(E\\) 在 \\(\\overset{\\frown}{BC}\\) 上，\\(F\\) 在 \\(\\overset{\\frown}{CD}\\) 上"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(E\\) 在 \\(\\overset{\\frown}{BC}\\) 上，\\(F\\) 在 \\(\\overset{\\frown}{AD}\\) 上"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(E\\) 在 \\(\\overset{\\frown}{CD}\\) 上，\\(F\\) 在 \\(\\overset{\\frown}{CD}\\) 上"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(E\\) 在 \\(\\overset{\\frown}{CD}\\) 上，\\(F\\) 在 \\(\\overset{\\frown}{AD}\\) 上"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "長方形兩條對角線 \\(\\overline{AE}\\) 與 \\(\\overline{BF}\\) 皆為直徑（各平分圓周為 \\(180^\\circ\\)）。由 \\(A\\) 逆時針經 \\(B, C\\) 到 \\(E\\) 為 \\(180^\\circ\\)：\\(\\overset{\\frown}{AB} + \\overset{\\frown}{BC} = 87^\\circ + 91^\\circ = 178^\\circ < 180^\\circ\\)，加上 \\(\\overset{\\frown}{CD} = 88^\\circ\\) 超過 \\(180^\\circ\\)，故 \\(E\\) 在 \\(\\overset{\\frown}{CD}\\) 上（距 \\(C\\) 為 \\(2^\\circ\\)）。再由 \\(B\\) 逆時針經 \\(C, D\\) 到 \\(F\\) 為 \\(180^\\circ\\)：\\(\\overset{\\frown}{BC} + \\overset{\\frown}{CD} = 91^\\circ + 88^\\circ = 179^\\circ < 180^\\circ\\)，故 \\(F\\) 在 \\(\\overset{\\frown}{AD}\\) 上（距 \\(D\\) 為 \\(1^\\circ\\)），故選 (D)。",
+      "images": [
+        {
+          "id": "math-115-q19_fig9",
+          "role": "stem",
+          "path": "assets/images/math/115/q19_fig9.webp",
+          "sha256": "dd710ec80d08c661b48bb1dc475ce5ad5606bd59d93fea97ac8df7bc322b04d6",
+          "width": 525,
+          "height": 608
+        }
+      ]
+    },
+    {
+      "id": "math-115-20",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 20,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "已知正整數 \\(M\\) 的因數中，除了 \\(M\\) 之外最大的因數是 \\(2^2 \\times 11\\)，正整數 \\(N\\) 的因數中，除了 \\(N\\) 之外最大的因數是 \\(3 \\times 13\\)。甲、乙兩人提出以下看法：\n\n【甲】\\(8\\) 一定是 \\(M\\) 的因數\n\n【乙】\\(9\\) 一定是 \\(N\\) 的因數\n\n對於甲、乙兩人的看法，下列判斷何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲、乙皆正確"
+        },
+        {
+          "key": "B",
+          "textMd": "甲、乙皆錯誤"
+        },
+        {
+          "key": "C",
+          "textMd": "甲正確，乙錯誤"
+        },
+        {
+          "key": "D",
+          "textMd": "甲錯誤，乙正確"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "正整數除了自己外最大的因數，等於該數除以它的「最小質因數」。\\(2^2 \\times 11\\) 的最小質因數是 \\(2\\)，故 \\(M = 2 \\times (2^2 \\times 11) = 2^3 \\times 11\\)，含因數 \\(2^3 = 8\\)（甲正確）。\\(3 \\times 13\\) 最小質因數可能是 \\(2\\) 或 \\(3\\)（例如 \\(N = 2 \\times 3 \\times 13 = 78\\)），故 \\(N\\) 不一定含因數 \\(9\\)（乙錯誤），故選 (C)。"
+    },
+    {
+      "id": "math-115-21",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 21,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:similarity-circles"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(十)，\\(\\triangle ABC\\) 與 \\(\\triangle ADE\\) 中，\\(D\\) 點在 \\(\\triangle ABC\\) 外，\\(E\\) 點在 \\(\\overline{AB}\\) 上，\\(\\angle D = \\angle DEA = \\angle EAC = \\angle C = 65^\\circ\\)。若 \\(\\overline{BC}\\) 上有一點 \\(F\\)，\\(\\overline{AF}\\) 與直線 \\(DE\\) 相交於 \\(P\\) 點，且 \\(\\overline{BF} = 5\\)，\\(\\overline{FC} = 8\\)，\\(\\overline{BE} = 6\\)，則 \\(\\overline{AP}\\) 與 \\(\\overline{AF}\\) 的長度比為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(4 : 5\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(5 : 6\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(6 : 7\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(7 : 8\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "在 \\(\\triangle ABC\\) 中，\\(\\angle BAC = \\angle C = 65^\\circ\\)，故為等腰三角形，\\(\\overline{AB} = \\overline{BC} = 5 + 8 = 13\\)。又內錯角 \\(\\angle DEA = \\angle EAC = 65^\\circ\\)，故直線 \\(DE \\parallel \\overline{AC}\\)。延長直線 \\(DE\\) 交 \\(\\overline{BC}\\) 於 \\(Q\\)，則 \\(\\overline{EQ} \\parallel \\overline{AC}\\)，由平行線截比例線段得 \\(\\frac{\\overline{BQ}}{\\overline{BC}} = \\frac{\\overline{BE}}{\\overline{BA}} = \\frac{6}{13}\\)，故 \\(\\overline{BQ} = 6\\)、\\(\\overline{QC} = 7\\)。因 \\(\\overline{BF} = 5 < 6 = \\overline{BQ}\\)，故 \\(P\\) 在 \\(\\overline{AF}\\) 與 \\(\\overline{EQ}\\) 交點上，在 \\(\\triangle AFC\\) 中由 \\(\\overline{PQ} \\parallel \\overline{AC}\\) 得 \\(\\overline{AP} : \\overline{AF} = \\overline{CQ} : \\overline{CF} = 7 : 8\\)，故選 (D)。",
+      "images": [
+        {
+          "id": "math-115-q21_fig10",
+          "role": "stem",
+          "path": "assets/images/math/115/q21_fig10.webp",
+          "sha256": "3c3f23aaffe21f907b33c114e67e8fbc344794693e8ce65334518b0a325af616",
+          "width": 666,
+          "height": 670
+        }
+      ]
+    },
+    {
+      "id": "math-115-22",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 22,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:triangles-parallel"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(十一)，平行四邊形 \\(ABCD\\) 中，\\(\\overline{AB} = 20\\)，\\(\\overline{AD} = 21\\)。甲、乙兩人想找一點 \\(P\\)，使得 \\(P\\) 到 \\(\\overline{BC}\\) 的距離等於 \\(P\\) 到 \\(\\overline{AD}\\) 的距離，且 \\(P\\) 到 \\(\\overline{AB}\\) 的距離等於 \\(P\\) 到 \\(\\overline{CD}\\) 的距離，其作法如下：\n\n【甲】連接 \\(\\overline{AC}\\)、\\(\\overline{BD}\\)，兩線段相交於 \\(P\\) 點，則 \\(P\\) 即為所求\n\n【乙】作 \\(\\angle C\\)、\\(\\angle D\\) 的角平分線，兩直線相交於 \\(P\\) 點，則 \\(P\\) 即為所求\n\n對於甲、乙兩人的作法，下列判斷何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲、乙皆正確"
+        },
+        {
+          "key": "B",
+          "textMd": "甲、乙皆錯誤"
+        },
+        {
+          "key": "C",
+          "textMd": "甲正確，乙錯誤"
+        },
+        {
+          "key": "D",
+          "textMd": "甲錯誤，乙正確"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "平行四邊形對角線交點 \\(P\\)（對稱中心）平分對角線，由全等三角形可知 \\(P\\) 到兩組對邊的距離皆相等（甲正確）。乙所作的角平分線交點 \\(P\\) 滿足到 \\(\\overline{BC}\\)、\\(\\overline{CD}\\)、\\(\\overline{AD}\\) 三邊等距，但因為 \\(\\overline{AB} = 20 \\ne 21 = \\overline{AD}\\)（非菱形），\\(P\\) 不必到 \\(\\overline{AB}\\) 與 \\(\\overline{CD}\\) 等距（乙錯誤），故選 (C)。",
+      "images": [
+        {
+          "id": "math-115-q22_fig11",
+          "role": "stem",
+          "path": "assets/images/math/115/q22_fig11.webp",
+          "sha256": "eec2a5de6cd337326236c3a072ddb8caabfdba573411cdbec952765d53994a4b",
+          "width": 700,
+          "height": 525
+        }
+      ]
+    },
+    {
+      "id": "math-115-23-s1",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 23,
+      "sectionNumber": 1,
+      "groupId": "math-115-g23",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:linear-inequalities"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據選文，時速錶符合法規的汽車行駛時，若指示速率為 \\(120\\) 公里/小時，則實際速率的最小值與最大值分別是多少公里/小時？（最小值用無條件進入法取概數到個位，最大值用無條件捨去法取概數到個位）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "最小值 \\(105\\)，最大值 \\(120\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "最小值 \\(106\\)，最大值 \\(120\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "最小值 \\(120\\)，最大值 \\(136\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "最小值 \\(120\\)，最大值 \\(137\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "由法規條件 \\(V_{\\text{實}} \\le V_{\\text{指}} = 120\\)，最大值為 \\(120\\)。又 \\(120 - V_{\\text{實}} \\le \\frac{V_{\\text{實}}}{10} + 4 \\implies 116 \\le 1.1 V_{\\text{實}} \\implies V_{\\text{實}} \\ge \\frac{1160}{11} \\approx 105.45\\)，無條件進入法取個位得最小值 \\(106\\)，故選 (B)。"
+    },
+    {
+      "id": "math-115-24-s2",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 24,
+      "sectionNumber": 1,
+      "groupId": "math-115-g23",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據選文，已知有一輛行駛中的汽車，其輪胎轉速為 \\(x\\) 圈/分鐘且輪胎周長為 \\(200\\) 公分。若此車的實際速率為 \\(y\\) 公里/小時，則 \\(y\\) 與 \\(x\\) 的關係為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(y = 0.002x\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(y = 0.12x\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(y = 200x\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(y = 12000x\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "單位換算：轉速 \\(x\\) 圈/分鐘 \\(= 60x\\) 圈/小時；輪胎周長 \\(200\\) 公分 \\(= 2\\) 公尺 \\(= 0.002\\) 公里。故 \\(y = 60x \\times 0.002 = 0.12x\\)，故選 (B)。"
+    },
+    {
+      "id": "math-115-25-s3",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 25,
+      "sectionNumber": 1,
+      "groupId": "math-115-g23",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "根據選文，已知原本甲、乙兩輛車上儀器測出的輪胎轉速跟實際的輪胎轉速相等，兩車儀器設定的輪胎周長也與當時兩車安裝的輪胎周長相等。後來甲的儀器發生故障，導致儀器測出的輪胎轉速比實際的輪胎轉速更高，而乙更換輪胎，新輪胎周長比原本的更小，但儀器設定的仍是原本輪胎周長。若甲、乙此時皆以 \\(60\\) 公里/小時的指示速率行駛，且甲、乙的實際速率分別為 \\(p\\) 公里/小時、\\(q\\) 公里/小時，則下列關係何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(p > 60\\)，\\(q > 60\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(p > 60\\)，\\(q < 60\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(p < 60\\)，\\(q > 60\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(p < 60\\)，\\(q < 60\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "甲車實際轉速 < 儀器測出轉速，周長相同，故實際速率 \\(p < 60\\)；乙車新輪胎實際周長 < 原設定周長，轉速相同，故實際速率 \\(q < 60\\)。兩者皆小於 \\(60\\)，故選 (D)。"
+    },
+    {
+      "id": "math-115-nc2-1",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 1,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "free_response",
+      "chapterId": "math:non-choice",
+      "topicTags": [
+        "math:non-choice:modeling-proof"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "阿川想要挑戰一場馬拉松賽事，並在賽前訓練自己的體能。他決定利用每圈 \\(400\\) 公尺的跑道訓練，並訂定了訓練計畫如下：每週星期一、四訓練，第一週的星期一跑 \\(5\\) 圈，每週星期四的訓練圈數比當週星期一多 \\(2\\) 圈，之後每週星期一的訓練圈數與前一週的星期四相同，直到某日的訓練距離超過 \\(15\\) 公里，就維持該圈數不再增加。\n\n請根據上述資訊回答下列問題，完整寫出你的解題過程並詳細解釋：\n\n(1) 依照訓練計畫，阿川第 \\(2\\) 週的星期四的訓練圈數為幾圈？\n(2) 承(1)，最早從第幾週的星期幾開始，當日的訓練距離會超過 \\(15\\) 公里？",
+      "options": [],
+      "answer": "rubric_self_assessed",
+      "explanationMd": "(1) 依規則，第 1 週星期一 5 圈、星期四 \\(5 + 2 = 7\\) 圈；第 2 週星期一與第 1 週星期四相同為 7 圈，第 2 週星期四為 \\(7 + 2 = 9\\) 圈。(2) 觀察規律，第 \\(k\\) 週星期一跑 \\(5 + 2(k - 1) = 2k + 3\\) 圈，第 \\(k\\) 週星期四跑 \\(2k + 5\\) 圈。因 \\(15\\) 公里 \\(= 15000\\) 公尺，需超過 \\(15000 \\div 400 = 37.5\\) 圈。星期四圈數較多故先超過，解 \\(2k + 5 > 37.5\\) 得 \\(k > 16.25\\)。取最小正整數 \\(k = 17\\)，此時第 16 週星期四與第 17 週星期一皆為 37 圈（14.8 公里），第 17 週星期四為 39 圈（15.6 公里 > 15 公里），故最早為第 17 週的星期四。",
+      "payload": {
+        "scoringMode": "rubricLevels",
+        "referenceAnswer": "(1) 9 圈。W1一=5、W1四=7、W2一=7、W2四=7+2=9 圈。\n(2) 第 17 週星期四。第 k 週一跑 2k+3 圈、第 k 週四跑 2k+5 圈。15 公里 = 15000 公尺 = 37.5 圈。解 2k+5 > 37.5 得 k > 16.25，故 k=17。驗算：第 17 週一 37 圈(14.8 公里)，第 17 週四 39 圈(15.6 公里 > 15 公里)。",
+        "rubric": {
+          "maxLevel": 3,
+          "levels": [
+            {
+              "level": 0,
+              "descriptionMd": "未作答或與題意無關，無法列出訓練圈數規律或換算 15 公里與圈數之關係。"
+            },
+            {
+              "level": 1,
+              "descriptionMd": "僅正確算出第 (1) 小題 9 圈，或僅完成 15 公里等於 37.5 圈之單位換算但未能推進求解週數。"
+            },
+            {
+              "level": 2,
+              "descriptionMd": "正確回答第 (1) 小題，且第 (2) 小題正確求得第 17 週星期四（或誤判為星期一但有正確不等式與驗算邏輯），推導過程略有缺漏。"
+            },
+            {
+              "level": 3,
+              "descriptionMd": "完整回答 9 圈與第 17 週星期四，清楚呈現等差規律、公里與圈數換算，並驗算邊界（37 圈 vs 39 圈）。"
+            }
+          ],
+          "axes": [
+            {
+              "id": "strategy",
+              "labelMd": "解題策略：辨識跨週重複與遞增之數列規律，正確進行單位換算並建立不等式。"
+            },
+            {
+              "id": "expression",
+              "labelMd": "表達過程：步驟清晰完整、正確區分星期一與星期四並明確驗證臨界值。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "math-115-nc2-2",
+      "subject": "math",
+      "year": 115,
+      "questionNumber": 2,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "free_response",
+      "chapterId": "math:non-choice",
+      "topicTags": [
+        "math:non-choice:modeling-proof"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "某場館有一組由三個相同的五邊形沙發緊密拼成的 Y 字型沙發椅，如圖(十三)所示，其俯視圖如圖(十四)所示，其中 \\(\\overline{AB}\\) 為 \\(90\\) 公分，\\(\\overline{BC}\\)、\\(\\overline{AE}\\) 皆為 \\(130\\) 公分，\\(\\overline{CD} = \\overline{DE}\\)，\\(\\angle A = \\angle B = 90^\\circ\\)，且 \\(D\\) 為 Y 字型沙發椅的中心點。\n\n請根據上述資訊回答下列問題，完整寫出你的解題過程並詳細解釋。\n\n(1) 求圖(十四)中 \\(\\angle CDE\\) 的度數為何？\n(2) 今想訂製一塊正六邊形的地毯，並將 Y 字型沙發椅放置在上面，其中正六邊形地毯的對角線交點與 \\(D\\) 點重合，擺放時 \\(\\overline{AB}\\) 與地毯的一邊平行且至少相距 \\(50\\) 公分，如圖(十五)所示，則地毯的邊長至少需要多少公分？（以根式呈現）",
+      "options": [],
+      "answer": "rubric_self_assessed",
+      "explanationMd": "(1) 三個全等五邊形緊密拼成周角 \\(360^\\circ\\)，故 \\(\\angle CDE = 360^\\circ \\div 3 = 120^\\circ\\)。(2) 連接 \\(\\overline{EC}\\) 得矩形 \\(ABCE\\)（\\(\\overline{EC} = \\overline{AB} = 90\\) 公分），過 \\(D\\) 作 \\(\\overline{DM} \\perp \\overline{AB}\\) 交 \\(\\overline{EC}\\) 於 \\(N\\)。由等腰 \\(\\triangle DEC\\) 知 \\(\\overline{NC} = 45\\)、\\(\\angle NDC = 60^\\circ\\)，故 \\(\\overline{DN} = \\frac{45}{\\sqrt{3}} = 15\\sqrt{3}\\) 公分。因此 \\(D\\) 到 \\(\\overline{AB}\\) 之距離為 \\(130 + 15\\sqrt{3}\\) 公分，加上至少相距 50 公分，正六邊形邊心距至少為 \\(180 + 15\\sqrt{3}\\) 公分。設邊長為 \\(s\\)，則 \\(\\frac{\\sqrt{3}}{2}s = 180 + 15\\sqrt{3}\\)，解得 \\(s = 120\\sqrt{3} + 30\\) 公分。",
+      "images": [
+        {
+          "id": "math-115-nc2_fig13_14",
+          "role": "stem",
+          "path": "assets/images/math/115/nc2_fig13_14.webp",
+          "sha256": "56e1c7d1e065ed0f7ae57f50404f7e75f41263c45e415c98be3acfb21ff78447",
+          "width": 1337,
+          "height": 770
+        },
+        {
+          "id": "math-115-nc2_fig15",
+          "role": "stem",
+          "path": "assets/images/math/115/nc2_fig15.webp",
+          "sha256": "b032fca9bba74bc44da96c7c7b9d90a061252ad4c872438bfe201679a19bdca7",
+          "width": 1074,
+          "height": 1008
+        }
+      ],
+      "payload": {
+        "scoringMode": "rubricLevels",
+        "referenceAnswer": "(1) 120°。三個全等五邊形環繞中心點 D 密合，∠CDE = 360° ÷ 3 = 120°。\n(2) 120√3 + 30 公分。ABCE 為矩形且 EC=90，過 D 作 DN⊥EC 得 NC=45、∠NDC=60°，故 DN = 45/√3 = 15√3。D 到 AB 距離為 130 + 15√3，故正六邊形邊心距至少 180 + 15√3。邊長 s 滿足 (√3/2)s = 180 + 15√3，得 s = 120√3 + 30 公分。",
+        "rubric": {
+          "maxLevel": 3,
+          "levels": [
+            {
+              "level": 0,
+              "descriptionMd": "未作答或與題意無關，無法利用中心點周角性質求角度或建立距離關係。"
+            },
+            {
+              "level": 1,
+              "descriptionMd": "正確回答第 (1) 小題 \\(120^\\circ\\)，但第 (2) 小題未能求得 \\(D\\) 到 \\(\\overline{AB}\\) 之距離。"
+            },
+            {
+              "level": 2,
+              "descriptionMd": "正確求得 \\(120^\\circ\\) 與邊心距至少為 \\(180 + 15\\sqrt{3}\\) 公分，但正六邊形邊長換算或有理化過程有小錯誤。"
+            },
+            {
+              "level": 3,
+              "descriptionMd": "完整求得 \\(\\angle CDE = 120^\\circ\\) 及邊長至少為 \\(120\\sqrt{3} + 30\\) 公分，幾何輔助線、特殊直角三角形比例與根式化簡皆清楚無誤。"
+            }
+          ],
+          "axes": [
+            {
+              "id": "strategy",
+              "labelMd": "解題策略：運用周角等分、矩形對邊相等與 \\(30^\\circ-60^\\circ-90^\\circ\\) 三角形連結正六邊形邊心距與邊長。"
+            },
+            {
+              "id": "expression",
+              "labelMd": "表達過程：輔線定義明確、根式運算與有理化正確並完整回答題意。"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
