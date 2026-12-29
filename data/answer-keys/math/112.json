@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "subject": "math",
+  "year": 112,
+  "tctePaperCode": null,
+  "provenance": {
+    "sourceUrl": "https://cap.rcpet.edu.tw/exam/112/112exam.html",
+    "retrievedAt": "2026-12-29",
+    "note": "解析自官方 2 頁跨六科參考答案 PDF（sha256=afd9c0ec0c727b941422e79ef31d371f4000bfd87e315e97d89f8f4bb154d8e9）。選擇題 1–25（非選擇題 2 題採 rubricLevels）。112doubt.html 數學非選第 1、2 題疑義決議不影響各分數評分指引。"
+  },
+  "answers": {
+    "1": "A",
+    "2": "C",
+    "3": "B",
+    "4": "C",
+    "5": "B",
+    "6": "A",
+    "7": "A",
+    "8": "C",
+    "9": "B",
+    "10": "D",
+    "11": "D",
+    "12": "A",
+    "13": "A",
+    "14": "B",
+    "15": "D",
+    "16": "C",
+    "17": "D",
+    "18": "B",
+    "19": "B",
+    "20": "C",
+    "21": "D",
+    "22": "C",
+    "23": "B",
+    "24": "D",
+    "25": "A"
+  }
+}

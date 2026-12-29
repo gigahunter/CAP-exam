@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "bundleVersion": "2026.12.29.3",
-  "generatedAt": "2026-12-29T04:57:02Z",
+  "bundleVersion": "2026.12.29.4",
+  "generatedAt": "2026-12-29T06:49:26Z",
   "minAppSchemaVersion": 11,
   "subjects": [
     {
@@ -11,11 +11,12 @@
       "tcteCode": "cap-chinese",
       "sortOrder": 1,
       "availableYears": [
+        112,
         113,
         114,
         115
       ],
-      "questionCount": 126
+      "questionCount": 168
     },
     {
       "slug": "english",
@@ -24,11 +25,12 @@
       "tcteCode": "cap-english",
       "sortOrder": 2,
       "availableYears": [
+        112,
         113,
         114,
         115
       ],
-      "questionCount": 192
+      "questionCount": 256
     },
     {
       "slug": "math",
@@ -37,11 +39,12 @@
       "tcteCode": "cap-math",
       "sortOrder": 3,
       "availableYears": [
+        112,
         113,
         114,
         115
       ],
-      "questionCount": 81
+      "questionCount": 108
     },
     {
       "slug": "social",
@@ -50,11 +53,12 @@
       "tcteCode": "cap-social",
       "sortOrder": 4,
       "availableYears": [
+        112,
         113,
         114,
         115
       ],
-      "questionCount": 162
+      "questionCount": 216
     },
     {
       "slug": "nature",
@@ -63,14 +67,78 @@
       "tcteCode": "cap-nature",
       "sortOrder": 5,
       "availableYears": [
+        112,
         113,
         114,
         115
       ],
-      "questionCount": 150
+      "questionCount": 200
     }
   ],
   "files": {
+    "assets/images/chinese/112/g25_train.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 112,
+      "sha256": "d5998d4d5b5e43d44ce3c1ecf53c164d3d1e92758eb1a50f4a177672848a31dd",
+      "bytes": 118830
+    },
+    "assets/images/chinese/112/g27_diving.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 112,
+      "sha256": "a9de0dfc468b8798738fbda04702893f2deb7f946d3ea484c87353fe100bb55a",
+      "bytes": 437186
+    },
+    "assets/images/chinese/112/q06_tooth.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 112,
+      "sha256": "94a4af366ab5f7c3e9b1edb9a200073f546bd9565a33c6a2e02dd636d9923b86",
+      "bytes": 14572
+    },
+    "assets/images/chinese/112/q08_a.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 112,
+      "sha256": "47a8692d701a117653004c594c94a3d8e33bab104f6972d061dc8f745caa992b",
+      "bytes": 6498
+    },
+    "assets/images/chinese/112/q08_b.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 112,
+      "sha256": "ba3dd59d8ddf855fbdc4a4f0342cb12c03cda343f79b9629dcaee3ed9ee5b19e",
+      "bytes": 5252
+    },
+    "assets/images/chinese/112/q08_c.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 112,
+      "sha256": "addb636054d4be84157f23196bab965813d93d071f6f471e39f449037aa86e94",
+      "bytes": 5880
+    },
+    "assets/images/chinese/112/q08_d.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 112,
+      "sha256": "d5dbb767a2dad05cd5174e1598790c303ea40684e0d242057c86909de4980708",
+      "bytes": 4620
+    },
+    "assets/images/chinese/112/q17_infographic.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 112,
+      "sha256": "7c84bfb4351fcedfafb0e9994bed3d869c4046b5e5fbbb5c30518fdd447b1b62",
+      "bytes": 84614
+    },
+    "assets/images/chinese/112/q38_napoleon.webp": {
+      "kind": "image",
+      "subject": "chinese",
+      "year": 112,
+      "sha256": "d380cd07e52b217f86ccc79ea453ca1d7dd96bcc34ae11b7fc8974708201f126",
+      "bytes": 255494
+    },
     "assets/images/chinese/113/g31_exhibit.webp": {
       "kind": "image",
       "subject": "chinese",
@@ -329,6 +397,146 @@
       "year": 115,
       "sha256": "3d48620267814e77ba65021afa17b8161b3ba34b1bc376b9c016f47b298053f9",
       "bytes": 7220
+    },
+    "assets/images/english/112/g24_menu.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 112,
+      "sha256": "4072c94dc28646ebac276edb5f32d3cc5379531bec1a4a6c1ac0137eb7e2d5ec",
+      "bytes": 138862
+    },
+    "assets/images/english/112/g26_bird_notes.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 112,
+      "sha256": "6d9405dc884f35e17291db2894bec145b006fa7ccc022d620a8634b7b2ccea89",
+      "bytes": 194484
+    },
+    "assets/images/english/112/g28_food_waste.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 112,
+      "sha256": "957aac01aa394a42fd5e6ac3953cdbefef16f783c0c8ce4e7115b96e72e8a4a5",
+      "bytes": 283856
+    },
+    "assets/images/english/112/g30_mosquito.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 112,
+      "sha256": "09052e1190bd4ddf8f4316e581986706ac1c32d2bfe1cb5f6a1b467ddca35a35",
+      "bytes": 22362
+    },
+    "assets/images/english/112/g33_beethoven.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 112,
+      "sha256": "82124c043b59390a6f305d6daddc07f21133b9a0656e5598e73a9b15e7a86249",
+      "bytes": 32914
+    },
+    "assets/images/english/112/g42_nicereads.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 112,
+      "sha256": "fe5b6c5f8c2a99d571438e4283dd376de48aa04d5281acd20efdae479a789e1c",
+      "bytes": 172036
+    },
+    "assets/images/english/112/q01_grapes.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 112,
+      "sha256": "5ca7fd95897184889248410491c167f9901eab3cc3211ee52005ddcf19a55fae",
+      "bytes": 33928
+    },
+    "assets/images/english/112/q101_a.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 112,
+      "sha256": "c423aac4034224982367f339158e4b136af8333d79dc694280599d2dbeb8c41f",
+      "bytes": 52242
+    },
+    "assets/images/english/112/q101_b.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 112,
+      "sha256": "3807a40cbf3ea1e5ca00dab2dcef99a40738c2383093f9fa5ec347ec7dc677dc",
+      "bytes": 55392
+    },
+    "assets/images/english/112/q101_c.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 112,
+      "sha256": "75eb2e0fec8e81443afefe04f7dad67304cead0bf2313be05a575bcaa18c89d6",
+      "bytes": 53440
+    },
+    "assets/images/english/112/q102_a.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 112,
+      "sha256": "6272a05c47b555e469bace83388d430af5163d6dd8b0d847483482252cf924ca",
+      "bytes": 16352
+    },
+    "assets/images/english/112/q102_b.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 112,
+      "sha256": "e927b24dd1b1641bdfde68c764598662cd4658257a0cced73b03e7456ecc338b",
+      "bytes": 16752
+    },
+    "assets/images/english/112/q102_c.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 112,
+      "sha256": "8626fb75d6b6e526c01f6180dbc243c0df12e0234b8162e0d60c5ae993454c41",
+      "bytes": 10760
+    },
+    "assets/images/english/112/q103_a.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 112,
+      "sha256": "8a87feb25da97d8f0c437d547e60ea9cda9c5c1bfdee7e12dd37f20f89468e69",
+      "bytes": 30544
+    },
+    "assets/images/english/112/q103_b.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 112,
+      "sha256": "ae3106c2bd17d67bcabeb84165c48c12690fad77e6184c29a9dbf2efbbbb1809",
+      "bytes": 26466
+    },
+    "assets/images/english/112/q103_c.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 112,
+      "sha256": "95d0834e99303c3d183a6bda9b16cac7234c2cb4807d2f9aadfc8d3676d162cb",
+      "bytes": 34962
+    },
+    "assets/images/english/112/q118_a.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 112,
+      "sha256": "2dfcd6ba3ca44dc9efc3308e126716766ae91229fa15788b86d70a3352d04ff4",
+      "bytes": 7570
+    },
+    "assets/images/english/112/q118_b.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 112,
+      "sha256": "9bdda02426869dfb64b2cb98180889b0856a8916c1c9db9fdb08f3425c6129f0",
+      "bytes": 7594
+    },
+    "assets/images/english/112/q118_c.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 112,
+      "sha256": "8462f5ad9d1b3da3df9de3988a8cec21cfa8809b9a5da7c7ad22a2708c6c2e0f",
+      "bytes": 7584
+    },
+    "assets/images/english/112/q25_calendar.webp": {
+      "kind": "image",
+      "subject": "english",
+      "year": 112,
+      "sha256": "b72bb66ac2eac49612641701a75363177d1884636f08684cfc363265f4a8e770",
+      "bytes": 45026
     },
     "assets/images/english/113/g24_bakery.webp": {
       "kind": "image",
@@ -651,6 +859,118 @@
       "year": 115,
       "sha256": "6d03420b7122af68087559c442f3733b7328e213243d6f51fa324279266877c0",
       "bytes": 58768
+    },
+    "assets/images/math/112/nc2_fig16.webp": {
+      "kind": "image",
+      "subject": "math",
+      "year": 112,
+      "sha256": "3ad85ccb3d9b860700eaa0a4a03643b5964979964cb6b67f86c44a58a87df122",
+      "bytes": 58612
+    },
+    "assets/images/math/112/nc2_fig17.webp": {
+      "kind": "image",
+      "subject": "math",
+      "year": 112,
+      "sha256": "1af79135e1dcb7792feab991036218dc3ffdee9d3bf4f26ac165b5c28475b9e0",
+      "bytes": 3566
+    },
+    "assets/images/math/112/nc2_fig18.webp": {
+      "kind": "image",
+      "subject": "math",
+      "year": 112,
+      "sha256": "2c1a7aa69989898999cd06ff51722ffa08b8f912ed6ded525baecfc26422b974",
+      "bytes": 41744
+    },
+    "assets/images/math/112/q03_fig1.webp": {
+      "kind": "image",
+      "subject": "math",
+      "year": 112,
+      "sha256": "b3a4132dd92ac5447fabcfe1257627f5e7d991011cfb777cc4f7509df8a4cdf3",
+      "bytes": 20918
+    },
+    "assets/images/math/112/q07_fig2.webp": {
+      "kind": "image",
+      "subject": "math",
+      "year": 112,
+      "sha256": "35fe3753ea5bbf73dced717d4e28e9210b88756cecd33b1e937ed393ca475116",
+      "bytes": 5208
+    },
+    "assets/images/math/112/q08_fig3.webp": {
+      "kind": "image",
+      "subject": "math",
+      "year": 112,
+      "sha256": "f26ed1d2c0b1a22fa67c518e3af07458ba20b9ea7ac09c873273529bdafffc4d",
+      "bytes": 8372
+    },
+    "assets/images/math/112/q12_fig4_5.webp": {
+      "kind": "image",
+      "subject": "math",
+      "year": 112,
+      "sha256": "02a81eee15ee1fc5671d717ed76005f8a99bb79c48b5af719cabec2716614fb1",
+      "bytes": 75806
+    },
+    "assets/images/math/112/q13_fig6.webp": {
+      "kind": "image",
+      "subject": "math",
+      "year": 112,
+      "sha256": "fd2a290c94f34393e0dcc06715418bf79587a0805025f49404d1d4e79de6722d",
+      "bytes": 11998
+    },
+    "assets/images/math/112/q14_fig7.webp": {
+      "kind": "image",
+      "subject": "math",
+      "year": 112,
+      "sha256": "9d5f31a94d5c6da2f22025ed86c987fe1aa9d0daf049bc3925cf392b3953eef7",
+      "bytes": 10968
+    },
+    "assets/images/math/112/q17_fig8.webp": {
+      "kind": "image",
+      "subject": "math",
+      "year": 112,
+      "sha256": "072e86185c8239f243f8b664d4a117f1004cd1f081a21600e359e980bccdee35",
+      "bytes": 6400
+    },
+    "assets/images/math/112/q19_fig9_10.webp": {
+      "kind": "image",
+      "subject": "math",
+      "year": 112,
+      "sha256": "8fcb467ede6842cef22cff76f74db264900180749285914da3a049168731ec18",
+      "bytes": 23266
+    },
+    "assets/images/math/112/q20_fig11.webp": {
+      "kind": "image",
+      "subject": "math",
+      "year": 112,
+      "sha256": "1874f32686b97186227f9db919348a71e1abe0a1e7ed86fe069be13a3f9348bf",
+      "bytes": 10702
+    },
+    "assets/images/math/112/q21_fig12.webp": {
+      "kind": "image",
+      "subject": "math",
+      "year": 112,
+      "sha256": "e847627f132fd2eb95af27366a29506d7a3cd68c798309b0d84ea1b06ef1d812",
+      "bytes": 48578
+    },
+    "assets/images/math/112/q22_fig13.webp": {
+      "kind": "image",
+      "subject": "math",
+      "year": 112,
+      "sha256": "497a9915daf73f3294726ed4e71daf9dfece983a65542aa0fb0198b4900cfd8c",
+      "bytes": 11680
+    },
+    "assets/images/math/112/q23_fig14.webp": {
+      "kind": "image",
+      "subject": "math",
+      "year": 112,
+      "sha256": "c2555a0d27cce133965e2bbd1a4174df4255c68110e7997a53f3e792cc4644ed",
+      "bytes": 8814
+    },
+    "assets/images/math/112/q24_fig15.webp": {
+      "kind": "image",
+      "subject": "math",
+      "year": 112,
+      "sha256": "969e7a59628e4116fec96464c8a6bfed2f42caf2faf5385f4d4c858f2cbfe376",
+      "bytes": 64042
     },
     "assets/images/math/113/nc1_fig17_18.webp": {
       "kind": "image",
@@ -1008,6 +1328,328 @@
       "year": 115,
       "sha256": "eec2a5de6cd337326236c3a072ddb8caabfdba573411cdbec952765d53994a4b",
       "bytes": 6984
+    },
+    "assets/images/nature/112/g43_fig28.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "0e29467e36a9bc4d3396a7b6f95b98d7668dc904469dbe85af64303499882f2e",
+      "bytes": 29690
+    },
+    "assets/images/nature/112/g45_fig29.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "b23e39393eeb5cfa44e0078af208f451b9f3cf8ee50e285eb2c4eef0c061978e",
+      "bytes": 7872
+    },
+    "assets/images/nature/112/g45_fig30.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "131088afefb6d4819e2c64dd320cdf8870fcaf95de366a284d249709661220a3",
+      "bytes": 20712
+    },
+    "assets/images/nature/112/g49_fig31.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "a1e14d007763a95c36f39f15f1a61d88e58d2e9bccea3c9e5613731545ed7f55",
+      "bytes": 27288
+    },
+    "assets/images/nature/112/g49_fig32.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "8c30380f8a861c128b1cfa5573362c53c5e6b7a0510e7c61e6ec934c2c9a9e80",
+      "bytes": 46960
+    },
+    "assets/images/nature/112/q02_fig1.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "49e202faee916a86018119db1dd453552327e3f97c1d1cfe3fbd68e36ac5fdc1",
+      "bytes": 54952
+    },
+    "assets/images/nature/112/q03_fig2.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "397fc5f7d5ee750294de94c5574e31b96d149af5f586f69a0c7bb689bf29269c",
+      "bytes": 48770
+    },
+    "assets/images/nature/112/q05_fig3.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "0d8babf0b7d115c9181625cbe14456939869c6a2a15143382be5a2e6c245c876",
+      "bytes": 36200
+    },
+    "assets/images/nature/112/q06_fig4.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "932687a223d28de4f84357a758aac64588e8de8d290352e1d61a448507e76f52",
+      "bytes": 26332
+    },
+    "assets/images/nature/112/q10_fig5.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "d5633dccf8c973139a6d5a90edc9600156a468863efc4153d4abbb5551591f46",
+      "bytes": 83188
+    },
+    "assets/images/nature/112/q11_fig6.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "7ad56b5621a2f8a87ba386b9947d420f9070290bafb083981f54b8f3ad868866",
+      "bytes": 94116
+    },
+    "assets/images/nature/112/q13_a.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "315f06446d30ca3737b78bee84f181a6dacea0257b87c957fbc7df9a39c7d1b0",
+      "bytes": 14904
+    },
+    "assets/images/nature/112/q13_b.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "7a14113f81b2223ac9f31a52ad2e660e436b01b7146c039cdcbd67a24e2e8415",
+      "bytes": 14584
+    },
+    "assets/images/nature/112/q13_c.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "1775f5e6669bd4985c306d5d2bd1c85ff9d44299119c650f0b751c266dfd1365",
+      "bytes": 17294
+    },
+    "assets/images/nature/112/q13_d.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "13c6aba7a5db6547ebc87a29e03388d3c38f0c6cf7a3cc2b66cfdc32954ddf0d",
+      "bytes": 17640
+    },
+    "assets/images/nature/112/q15_fig7.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "9167131145cde1f226b63fe56218045e4e0afa9bad4e128b1a0cc4ce2b18f24e",
+      "bytes": 34974
+    },
+    "assets/images/nature/112/q18_fig8.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "b804851d1b347cc703aa8f0ac6701d464f4aa2bf154d0294cb4595a2c4c65732",
+      "bytes": 45500
+    },
+    "assets/images/nature/112/q19_fig9.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "c8d88c5adc8ebb714262c4cb6e8015fec22328cdaa0ebfecb80a67bdb1ca2f9e",
+      "bytes": 22900
+    },
+    "assets/images/nature/112/q21_fig10.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "c3d388d5cbfa4902c16ecde01686a5366b66bde580ea515583ff4eadad136908",
+      "bytes": 14182
+    },
+    "assets/images/nature/112/q22_fig11.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "f268fd5a3365f4119fc9586a9c3895eb3a70c0e503b7680d9e89a61f7328cbb6",
+      "bytes": 21552
+    },
+    "assets/images/nature/112/q23_fig12.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "a756b4b227cc7786241afa706a65189a7695927e875e68cafbc9dd96a74a6de2",
+      "bytes": 15456
+    },
+    "assets/images/nature/112/q24_fig13.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "21364ddc1da70c680577b25202030ea2106c281a69a0438c0fe00fe61ca0cadb",
+      "bytes": 18322
+    },
+    "assets/images/nature/112/q25_a.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "f4966fd729938db4c72aec4921249d8d921b63902b7173a2f961ee98bee66566",
+      "bytes": 10006
+    },
+    "assets/images/nature/112/q25_b.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "e0ffc705f0827012608e3783a6482c1384941bf09ca17ca6bdf0ddf3c45a3cd0",
+      "bytes": 14142
+    },
+    "assets/images/nature/112/q25_c.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "cfa1777990d69610d4bc04d76cf9415d6d89806a28c8eb8bc7a172a23e7f5165",
+      "bytes": 11936
+    },
+    "assets/images/nature/112/q25_d.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "8299ee81028c0d708b7e2d2410127de16dfd98bd81829ed1672f7d211cb6f0cb",
+      "bytes": 12366
+    },
+    "assets/images/nature/112/q28_fig14.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "6012829b93960bffaa0ac214c2e08867444e6cf499c4404cc01aecd1df2612b5",
+      "bytes": 37964
+    },
+    "assets/images/nature/112/q29_a.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "1bbf47b764a8f0065cbff6da78434f79397e966140e63e7081bad298fa628488",
+      "bytes": 17482
+    },
+    "assets/images/nature/112/q29_b.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "dc3946a88b057be99fdbfc47914c8e209f269fd9a701796f2228e49f32cdad76",
+      "bytes": 17596
+    },
+    "assets/images/nature/112/q29_c.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "520c8418e6983a138bc97012ad79153d367c67a0c84b6e522a4da33c3a516773",
+      "bytes": 17572
+    },
+    "assets/images/nature/112/q29_d.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "9e6ddad923c7c7a6d33c975aec736f71346d3ed7228bb6ea305775fa73f5cb33",
+      "bytes": 17550
+    },
+    "assets/images/nature/112/q29_fig15.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "f6b41fbfb722416025d0e8688cc686d89232144b68e1ec0d4b23f5ea429a32d6",
+      "bytes": 61512
+    },
+    "assets/images/nature/112/q30_fig16.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "6ea9e830602ab94b13aca2d6daaa5a59b23d03d6a7f15fdb9909fbf4dc628903",
+      "bytes": 29786
+    },
+    "assets/images/nature/112/q31_fig17.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "960040fcec7c08fee82085c05a677a9ed4e407bce4bbe7198ba54ad916b93d04",
+      "bytes": 19492
+    },
+    "assets/images/nature/112/q32_a.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "d184b85feed61ac5460f279baef42f74dc158875ab6e6daea841dce8b1d90aa5",
+      "bytes": 17758
+    },
+    "assets/images/nature/112/q32_b.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "80b167083bd0562b90e3eb576d92b7543f5732910f32e15254250f74bde4080a",
+      "bytes": 17386
+    },
+    "assets/images/nature/112/q32_c.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "31b0134e84fd9cd75bf4be851069b5bc8af0578c24ada2ba6a00a35031fa5652",
+      "bytes": 17446
+    },
+    "assets/images/nature/112/q32_d.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "d56e91abf99baa06624889754ac2898df741d65a18c621dddda5c27bb5dbf237",
+      "bytes": 17798
+    },
+    "assets/images/nature/112/q32_fig18.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "382c6ff9797f1a6db75b41ef952b085e8eb023aa683be2a95917e9ec17151dd3",
+      "bytes": 18240
+    },
+    "assets/images/nature/112/q34_fig19.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "efa1ad86c693aefa232d5ce4922da6266c95e513161db3c2bbab5ee764d83fea",
+      "bytes": 28012
+    },
+    "assets/images/nature/112/q35_fig20_21.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "30a3422b7aa97fc42a204449733e58c4136d56e7838de490d80264c4e7fe7e52",
+      "bytes": 47764
+    },
+    "assets/images/nature/112/q36_fig22.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "79a64536d200cb4a153c11c4859b61d27d6f1b902de4d46e3c4bec0b98b96e64",
+      "bytes": 29800
+    },
+    "assets/images/nature/112/q37_fig23.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "3d9099c3dd149fb19220877d0c76da890d18b09ed5a1c0c09acf73a9aba3d102",
+      "bytes": 24180
+    },
+    "assets/images/nature/112/q39_fig24.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "d384e2f3e984ee457ad27ae6523d7110b66dc1a43e5387453692c7612f781f99",
+      "bytes": 28008
+    },
+    "assets/images/nature/112/q41_fig25.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "1aa7efff900475b49accc520b23195767bdf8a0e4f80e7b899b34b9173fe9665",
+      "bytes": 11548
+    },
+    "assets/images/nature/112/q42_fig26_27.webp": {
+      "kind": "image",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "8a8648d8ed86e889887a51f4a783b5191b372f837b1d40dd215dd6db6dcfde9d",
+      "bytes": 33520
     },
     "assets/images/nature/113/g42_fig22.webp": {
       "kind": "image",
@@ -1961,6 +2603,146 @@
       "sha256": "4f2f582db7949b022f52362ff3447767b814ac519886aa195093f52384e1fbd2",
       "bytes": 3562
     },
+    "assets/images/social/112/g49_fig15.webp": {
+      "kind": "image",
+      "subject": "social",
+      "year": 112,
+      "sha256": "55973cddfb662e17b1ee424d49f3740217486932ee5c784ac9f06bdc4ca121fa",
+      "bytes": 138814
+    },
+    "assets/images/social/112/g52_fig16.webp": {
+      "kind": "image",
+      "subject": "social",
+      "year": 112,
+      "sha256": "f51df7608eff7d9246cd9708e18c22109ea793f50749e99959c06e5320d6187f",
+      "bytes": 48382
+    },
+    "assets/images/social/112/q02_fig1.webp": {
+      "kind": "image",
+      "subject": "social",
+      "year": 112,
+      "sha256": "581e5024ec66a6496b1a1321d78fe14db256b5509742b4fbcb4c35c0d91ef31b",
+      "bytes": 32728
+    },
+    "assets/images/social/112/q07_fig2.webp": {
+      "kind": "image",
+      "subject": "social",
+      "year": 112,
+      "sha256": "ab3a9183dcdefa4f3047b416dde02b16c1432cafbfac88380b3234e91bac8a80",
+      "bytes": 25430
+    },
+    "assets/images/social/112/q10_fig3.webp": {
+      "kind": "image",
+      "subject": "social",
+      "year": 112,
+      "sha256": "42e7e63db6ce36ebaf8f94fb43a038f344d3b3ba3083f6f7bd98e12721a51edb",
+      "bytes": 28106
+    },
+    "assets/images/social/112/q11_fig4.webp": {
+      "kind": "image",
+      "subject": "social",
+      "year": 112,
+      "sha256": "61bd24f3eb4fd282c07fef39a7d88db4b114531dddb0cc35df1c31b0439d3960",
+      "bytes": 74648
+    },
+    "assets/images/social/112/q12_fig5.webp": {
+      "kind": "image",
+      "subject": "social",
+      "year": 112,
+      "sha256": "792fd59e8eb8281cf379e685ce56366b56cfbe63082f314698166560b233fbdb",
+      "bytes": 45048
+    },
+    "assets/images/social/112/q14_fig6.webp": {
+      "kind": "image",
+      "subject": "social",
+      "year": 112,
+      "sha256": "f68ffcfee6e5a86ee5310f5014da0aa283ecf12a53eb6387951b6c672b9ba46b",
+      "bytes": 39566
+    },
+    "assets/images/social/112/q15_fig7.webp": {
+      "kind": "image",
+      "subject": "social",
+      "year": 112,
+      "sha256": "54b59fbb907ff865c963f5436599d15213216dcb81e4b9489f4e5aabd11438b5",
+      "bytes": 49982
+    },
+    "assets/images/social/112/q19_fig8.webp": {
+      "kind": "image",
+      "subject": "social",
+      "year": 112,
+      "sha256": "9de991ad8e3801954b87e4630fb2b5c7f567ae700b1583a88ae118948917ba44",
+      "bytes": 34092
+    },
+    "assets/images/social/112/q23_fig9.webp": {
+      "kind": "image",
+      "subject": "social",
+      "year": 112,
+      "sha256": "1d162fda49c445e337fb753b58c16d9c1b23d5db4cb2ff8811705a88410edf2a",
+      "bytes": 28268
+    },
+    "assets/images/social/112/q25_fig10.webp": {
+      "kind": "image",
+      "subject": "social",
+      "year": 112,
+      "sha256": "a82dd5a83e444d5180511bd30ce910e7f566f38886e3b504e1f0a96fa59719fe",
+      "bytes": 35784
+    },
+    "assets/images/social/112/q26_fig11.webp": {
+      "kind": "image",
+      "subject": "social",
+      "year": 112,
+      "sha256": "e6588b52ad47a2cfc5b1072d735a7479ec9c03786c4a8771e06624587c31cb88",
+      "bytes": 55190
+    },
+    "assets/images/social/112/q27_fig12.webp": {
+      "kind": "image",
+      "subject": "social",
+      "year": 112,
+      "sha256": "c02245ded04302470e4f623f45046b7e0508654284d8ed9ca60e407f48792b48",
+      "bytes": 121066
+    },
+    "assets/images/social/112/q39_a.webp": {
+      "kind": "image",
+      "subject": "social",
+      "year": 112,
+      "sha256": "b0b284203c06dc3877bd6812ef4e1eb1e729b83499f9a04acab01c5718010af6",
+      "bytes": 5920
+    },
+    "assets/images/social/112/q39_b.webp": {
+      "kind": "image",
+      "subject": "social",
+      "year": 112,
+      "sha256": "ed034be1b5770b4d49db9787c819b3c040d2435bad909445227fe95fc8c662c8",
+      "bytes": 6144
+    },
+    "assets/images/social/112/q39_c.webp": {
+      "kind": "image",
+      "subject": "social",
+      "year": 112,
+      "sha256": "c4404d5473231fbcb82c4b9a7ea3be0b099554cceb03403836a6adc1f61045c7",
+      "bytes": 6116
+    },
+    "assets/images/social/112/q39_d.webp": {
+      "kind": "image",
+      "subject": "social",
+      "year": 112,
+      "sha256": "95fcfc99b78e1854fa3c2e719ceb6df9caec327fb8f28172eef2a74d811b496f",
+      "bytes": 6050
+    },
+    "assets/images/social/112/q41_fig13.webp": {
+      "kind": "image",
+      "subject": "social",
+      "year": 112,
+      "sha256": "84cefb3dbfeb7ef4fa12d580d051e0cc633189a53a354e46ce9be797cacb818c",
+      "bytes": 99196
+    },
+    "assets/images/social/112/q47_fig14.webp": {
+      "kind": "image",
+      "subject": "social",
+      "year": 112,
+      "sha256": "1d4f5927d8363364d8abc347553dd2432edc0fb7214c550212688c9c2dcacaa0",
+      "bytes": 61428
+    },
     "assets/images/social/113/g49_fig23.webp": {
       "kind": "image",
       "subject": "social",
@@ -2746,6 +3528,13 @@
       "sha256": "78a8125191d57971b027577d6ece76d4ccd34dbfa9f9f1bb2eaeed58e321fc71",
       "bytes": 2506
     },
+    "data/questions/chinese/112.json": {
+      "kind": "questions",
+      "subject": "chinese",
+      "year": 112,
+      "sha256": "8e26e5e7ddd8a66b274353f0594d9c7c98c06a4d66e3e1bbe662b4a6f27af8ae",
+      "bytes": 71622
+    },
     "data/questions/chinese/113.json": {
       "kind": "questions",
       "subject": "chinese",
@@ -2766,6 +3555,13 @@
       "year": 115,
       "sha256": "2af4ceb2164ec7b230162ca5bef3c3f2d88c2a0d8ca336a337e11e8b08469447",
       "bytes": 70431
+    },
+    "data/questions/english/112.json": {
+      "kind": "questions",
+      "subject": "english",
+      "year": 112,
+      "sha256": "03547e0638b4c69af13814b21a9eba1ce5842c5c1ed66af9b3687b6687e70a0b",
+      "bytes": 91426
     },
     "data/questions/english/113.json": {
       "kind": "questions",
@@ -2788,6 +3584,13 @@
       "sha256": "f15a1297fc1c3dabca32c3b5a58f381fddfbbf44322b9167b14b8fb624261c7e",
       "bytes": 90278
     },
+    "data/questions/math/112.json": {
+      "kind": "questions",
+      "subject": "math",
+      "year": 112,
+      "sha256": "208d7b59bfc1763c837b348940bd22da01e79aa1dcf18397b7f85caba4c70e88",
+      "bytes": 47967
+    },
     "data/questions/math/113.json": {
       "kind": "questions",
       "subject": "math",
@@ -2809,6 +3612,13 @@
       "sha256": "34a769db8462191782c5d21db8587ce81d645c0765e1803d01791c01a838973b",
       "bytes": 50277
     },
+    "data/questions/nature/112.json": {
+      "kind": "questions",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "21ba1e197873864a4ef94d6b2f0ec9d411bbdc5d5e5fd0db69ac8913f2767656",
+      "bytes": 94786
+    },
     "data/questions/nature/113.json": {
       "kind": "questions",
       "subject": "nature",
@@ -2829,6 +3639,13 @@
       "year": 115,
       "sha256": "e41b925d1aa08e6e0e144159a7b3b60fbde867958022b02e7d99902424da6a37",
       "bytes": 89078
+    },
+    "data/questions/social/112.json": {
+      "kind": "questions",
+      "subject": "social",
+      "year": 112,
+      "sha256": "ca2e270e56f4c2f0e4fd3c373e5c0389d3892d6f18bd79578253fc47c833bce9",
+      "bytes": 85738
     },
     "data/questions/social/113.json": {
       "kind": "questions",
@@ -2853,8 +3670,8 @@
     },
     "data/subjects.json": {
       "kind": "subjects",
-      "sha256": "bac6152d1b1b1694470b84bd3bc0ff212726464ce19757dc45e0c290941d611d",
-      "bytes": 1284
+      "sha256": "e933b8ddda51fda9879519c4866be1c47a754f688312137f6ed6e7e5d31a2ba8",
+      "bytes": 1350
     },
     "data/writing/chinese.json": {
       "kind": "writing",

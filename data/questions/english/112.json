@@ -1,0 +1,2526 @@
+{
+  "schemaVersion": 2,
+  "subject": "english",
+  "year": 112,
+  "tctePaperCode": null,
+  "curriculumGeneration": "108",
+  "provenance": {
+    "sourceUrl": "https://cap.rcpet.edu.tw/exam/112/112exam.html",
+    "retrievedAt": "2026-12-29",
+    "note": "正試題本：閱讀 1–43（sectionNumber=1，四選一）＋聽力 101–121（sectionNumber=2，官方原卷為三選一 A/B/C，聽打稿初稿係以 read_file 直接聆聽本機快取之 112P_Listening.zip 音檔逐題產製，ai_assisted=true，待人工複核；不填 audios 欄）。112exam.html 官方聲明英語閱讀第 1 題與 108 年參考試題本第 1 題相同故一律給分（依 D-30 維持官方答案 B、isDeprecated=false 並註記 errataNote）；112doubt.html 英閱第 20、23 題與英聽第 11 題疑義皆維持原公布答案。所有 explanationMd 為原創精簡解析。"
+  },
+  "groups": [
+    {
+      "id": "english-112-g24",
+      "subject": "english",
+      "year": 112,
+      "title": "Four Seasons’ Kitchen (Q24–25)",
+      "contextMd": "### Four Seasons’ Kitchen\n- **Opening hours:** 2:00–8:00 pm, Tuesday–Sunday\n- *(Closed on Mondays and **the second Sunday** of every month.)*\n\n| Sandwiches | Price | Ingredients | Drinks | Price | Ingredients |\n|---|---|---|---|---|---|\n| Beach Sandwich | $70 | Bread + Fish + Lettuce | Spring Rain | $50 | Green Tea + Guava + Lemon |\n| Garden Sandwich | $80 | Bread + Chicken + Tomatoes + Cheese | Summer Rainbow | $60 | Milk + Watermelon |\n| Sunday Sandwich | $90 | Bread + Egg + Steak + Ham + Lettuce | Autumn Wind | $60 | Black Tea + Apple |\n| | | | Winter Snow | $70 | Chocolate Milk + Ice Cream |\n\n**Good News: Star-Collecting Plan**\n- Get a star by ordering a sandwich or a drink.\n- With 15 stars, get a $60 drink for free!\n\n*(calendar：月曆)*",
+      "images": [
+        {
+          "id": "english-112-g24_menu",
+          "role": "context",
+          "path": "assets/images/english/112/g24_menu.webp",
+          "sha256": "4072c94dc28646ebac276edb5f32d3cc5379531bec1a4a6c1ac0137eb7e2d5ec",
+          "width": 1985,
+          "height": 1535
+        }
+      ],
+      "questionIds": [
+        "english-112-24-s1",
+        "english-112-25-s2"
+      ]
+    },
+    {
+      "id": "english-112-g26",
+      "subject": "english",
+      "year": 112,
+      "title": "Baby Bird Out of the Nest (Q26–27)",
+      "contextMd": "### Class: Science — Date: 2020/6/17\n**What Should You Do If You Find a Baby Bird Out of the Nest?**\n\n*(請參閱附圖筆記內容作答。)*\n\n*(nest：鳥巢　feather：羽毛)*",
+      "images": [
+        {
+          "id": "english-112-g26_bird_notes",
+          "role": "context",
+          "path": "assets/images/english/112/g26_bird_notes.webp",
+          "sha256": "6d9405dc884f35e17291db2894bec145b006fa7ccc022d620a8634b7b2ccea89",
+          "width": 1985,
+          "height": 2065
+        }
+      ],
+      "questionIds": [
+        "english-112-26-s1",
+        "english-112-27-s2"
+      ]
+    },
+    {
+      "id": "english-112-g28",
+      "subject": "english",
+      "year": 112,
+      "title": "Five Stages of Food Waste (Q28–29)",
+      "contextMd": "### FROM THE FARM TO THE TABLE: FIVE STAGES OF FOOD WASTE\n*(各階段浪費原因與 2014 年三大區域各階段佔比請參閱附圖資訊圖表。)*\n\n| Area (Total) | Stage 1 | Stage 2 | Stage 3 | Stage 4 | Stage 5 |\n|---|---|---|---|---|---|\n| North America & Oceania (32.4%) | 10.5% | 3.5% | 3.4% | 2.4% | 12.6% |\n| Europe (31.4%) | 11.3% | 3.4% | 3.9% | 2.2% | 10.6% |\n| South & Southeast Asia (28.2%) | 8.7% | 9.6% | 2.7% | 4.6% | 2.6% |\n\n*(stage：階段　waste：浪費　percentage：百分比)*",
+      "images": [
+        {
+          "id": "english-112-g28_food_waste",
+          "role": "context",
+          "path": "assets/images/english/112/g28_food_waste.webp",
+          "sha256": "957aac01aa394a42fd5e6ac3953cdbefef16f783c0c8ce4e7115b96e72e8a4a5",
+          "width": 1981,
+          "height": 2931
+        }
+      ],
+      "questionIds": [
+        "english-112-28-s1",
+        "english-112-29-s2"
+      ]
+    },
+    {
+      "id": "english-112-g30",
+      "subject": "english",
+      "year": 112,
+      "title": "Why Rain Doesn’t Kill Mosquitoes (Q30–32)",
+      "contextMd": "Sometimes when the rain falls hard and fast on you, it might hurt a little. But what happens when it hits a mosquito? A 2012 study says when a raindrop falls on a mosquito, it’s like when a bus hits a person. Besides, the little insect is hit by a raindrop about once every 20 seconds. So why don’t we see many dead mosquitoes after it rains?\n\nA mosquito is as big as a raindrop, but it is much lighter — 0.002 g only. This saves its life in raindrop attacks. Because the mosquito is so light, when it is hit by a raindrop, it won’t experience a force that is strong enough to kill it.\n\nThe study also found that when a mosquito is hit by a raindrop, the insect is pushed by the raindrop and falls together with it. But the mosquito doesn’t get wet easily because it is covered with hairs which keep off water. After dropping about 6 cm, it will roll off the raindrop and fly away.\n\nHowever, this <u>trick</u> isn’t always successful. If the mosquito flies too low when it is hit by the raindrop, it won’t have time to fly off. Then it will hit the ground and meet its death.\n\n*(force：力量)*",
+      "images": [
+        {
+          "id": "english-112-g30_mosquito",
+          "role": "context",
+          "path": "assets/images/english/112/g30_mosquito.webp",
+          "sha256": "09052e1190bd4ddf8f4316e581986706ac1c32d2bfe1cb5f6a1b467ddca35a35",
+          "width": 454,
+          "height": 449
+        }
+      ],
+      "questionIds": [
+        "english-112-30-s1",
+        "english-112-31-s2",
+        "english-112-32-s3"
+      ]
+    },
+    {
+      "id": "english-112-g33",
+      "subject": "english",
+      "year": 112,
+      "title": "Who Was “Elise”? (Q33–35)",
+      "contextMd": "You probably have heard Beethoven’s famous piano piece “For Elise,” but do you know who “Elise” was?\n\nOne story is that Elise was Elisabeth Röckel. She once sang in Beethoven’s opera *Fidelio*, and the two became very good friends. Beethoven called her “Elise.” When Röckel was leaving the city of Vienna, Beethoven wrote “For Elise” to say goodbye to her. Another story is that Elise was Therese Malfatti. Beethoven was in love with her. He wrote a piece for her and put “For Therese” on the manuscript. Malfatti kept the manuscript and left it to her family when she died. Later, a man copied the manuscript and wrote “For Elise” by mistake. There is another possible Elise: Elise Barensfeld. She learned the piano from Malfatti, the same Malfatti in the second story. To help Malfatti, Beethoven wrote the piece for her to use to teach Barensfeld.\n\nThese are just some guesses about who Elise was. We may never know the right answer. No one knew about the piece until 1867, when the manuscript was found. This was 40 years after Beethoven’s death, so he wasn’t around to tell us who Elise was. Only one thing is for sure: “For Elise” will always be enjoyed.\n\n*(opera：歌劇　manuscript：手稿)*",
+      "images": [
+        {
+          "id": "english-112-g33_beethoven",
+          "role": "context",
+          "path": "assets/images/english/112/g33_beethoven.webp",
+          "sha256": "82124c043b59390a6f305d6daddc07f21133b9a0656e5598e73a9b15e7a86249",
+          "width": 458,
+          "height": 593
+        }
+      ],
+      "questionIds": [
+        "english-112-33-s1",
+        "english-112-34-s2",
+        "english-112-35-s3"
+      ]
+    },
+    {
+      "id": "english-112-g36",
+      "subject": "english",
+      "year": 112,
+      "title": "Jesse Cohen Says: Gender & Toys (Q36–38)",
+      "contextMd": "### Jesse Cohen Says — *Family 365* (Jul. 2017)\n\nWhich would you give a boy for his birthday, a toy truck or a doll? If you choose the truck, well, you’re not alone. Most people think that some toys are for boys and some are for girls. We might pick building toys for boys and kitchen toys for girls. But why do we do this? Are boys and girls really born with different interests in toys?\n\nNo, they are not. Children start to show different interests in toys at age three, but only because at this time, they begin to learn about gender and to follow what others of their gender do. If you give a girl kitchen toys, she will think they are girls’ toys because she sees other girls playing with them. But if you give a girl a toy car and show her a group of girls who are playing with cars, she’ll play with the toy car and think it is a girls’ toy. This “watch and follow” habit often becomes a rule for both boys and girls in choosing the “right” toys.\n\nHowever, this rule can be bad for children. Different toys teach children different things. Dolls help with their early language use, and building toys are good for learning math and science. By playing with different toys, children can find out what they are interested in or what they are good at. If they only play one kind of toy, they may lose this important chance. They may also get a wrong idea about what boys or girls are able to do. Some doctors worry that children may use the same kind of thinking when they look for jobs in the future. If they do, they may miss something more important than just getting a chance to play with different toys. They may miss many, perhaps better, chances in life.\n\n*(gender：性別　paragraph：段落)*",
+      "questionIds": [
+        "english-112-36-s1",
+        "english-112-37-s2",
+        "english-112-38-s3"
+      ]
+    },
+    {
+      "id": "english-112-g39",
+      "subject": "english",
+      "year": 112,
+      "title": "Marie Colvin, War Reporter (Q39–41)",
+      "contextMd": "Marie Colvin was a world-famous war reporter. She was born in New York, USA, in 1956 and died in Homs, Syria, in 2012.\n\nWhen she was a student at Yale University, Colvin decided that she wanted to be a reporter in the future. She joined the *Sunday Times*, a UK newspaper, in 1985 and soon became its Middle East reporter. Besides the Middle East, she also reported from other parts of the world: Chechnya, Kosovo and Sri Lanka, for example. When she was reporting on the war in Sri Lanka, she lost her left eye. But that never stopped her. She still went to dangerous places that few reporters wanted to visit and stayed when others left.\n\nColvin showed great <u>empathy</u> in her stories. For her, war reporting was not just some quick interviews and a few photos. She wrote about real people and their real lives. Her writing made you feel so strongly about these people’s stories, just like they were your own. She hoped that through her work the world would understand what really happened in war, and would take action to stop the fighting.\n\nOn February 22, 2012, the day after she gave her report on the war in Homs, Colvin was killed when the house she was staying in was attacked. She always knew what price a war reporter might have to pay. She already lost an eye before. This time, she gave her life to the work she could not give up — telling the true stories to the world.\n\n*(war：戰爭)*",
+      "questionIds": [
+        "english-112-39-s1",
+        "english-112-40-s2",
+        "english-112-41-s3"
+      ]
+    },
+    {
+      "id": "english-112-g42",
+      "subject": "english",
+      "year": 112,
+      "title": "NiceReads: Speaking American (Q42–43)",
+      "contextMd": "### NiceReads\n***Speaking American* is a great book!**\nLucia Leisure  ★★★★★\n\nI just love Josh Katz’s new book! It’s about <u>  (42)  </u> in different parts of the US. The information in the book was collected from the quiz that Katz built on the website in 2013. The quiz asked what words people use for something, and their answers showed interesting facts. For example, there are different names for sports shoes. In most parts of the US, people say “tennis shoes.” In the northeast of the country, people wear “sneakers.” In some towns, “tennis shoes” and “sneakers” become “gym shoes.”\n\nThe use of words tells us where people are from, like Katz’s book says. But in my experience, it also shows <u>  (43)  </u>. My family has lived in New York since my grandparents. It’s not surprising that I say “sneakers.” But my grandfather says “plimsolls,” and my daughter says “kicks” or “vans.” Maybe Katz can study this difference for his next book.\n\n*(website：網站)*",
+      "images": [
+        {
+          "id": "english-112-g42_nicereads",
+          "role": "context",
+          "path": "assets/images/english/112/g42_nicereads.webp",
+          "sha256": "fe5b6c5f8c2a99d571438e4283dd376de48aa04d5281acd20efdae479a789e1c",
+          "width": 1983,
+          "height": 1613
+        }
+      ],
+      "questionIds": [
+        "english-112-42-s1",
+        "english-112-43-s2"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "english-112-1",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 1,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Look at the picture. The man is holding a ______ of grapes in his hands.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "bag"
+        },
+        {
+          "key": "B",
+          "textMd": "basket"
+        },
+        {
+          "key": "C",
+          "textMd": "bowl"
+        },
+        {
+          "key": "D",
+          "textMd": "box"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "圖中男子手上提著裝有葡萄的「籃子」（basket）；其餘 bag（袋子）、bowl（碗）、box（箱子，葡萄在箱子裡的是地面上的蘋果）皆不符。本題官方公告一律給分，故選 (B)。",
+      "isDeprecated": false,
+      "errataNote": "官方公告一律給分：112 年國中教育會考英語閱讀第 1 題官方參考答案為 B，惟與 108 年公告參考試題本第 1 題內容相同，故官方聲明一律給分（依 D-30 維持官方答案 B 並保留原題）。",
+      "images": [
+        {
+          "id": "english-112-q01_grapes",
+          "role": "stem",
+          "path": "assets/images/english/112/q01_grapes.webp",
+          "sha256": "5ca7fd95897184889248410491c167f9901eab3cc3211ee52005ddcf19a55fae",
+          "width": 412,
+          "height": 581
+        }
+      ]
+    },
+    {
+      "id": "english-112-2",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 2,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Dennis enjoys ______ in public. He is proud of his beautiful voice.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "dancing"
+        },
+        {
+          "key": "B",
+          "textMd": "drawing"
+        },
+        {
+          "key": "C",
+          "textMd": "shopping"
+        },
+        {
+          "key": "D",
+          "textMd": "singing"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "後句提示他以優美的嗓音（beautiful voice）為榮，可知他在公開場合喜歡「唱歌」（singing），故選 (D)。"
+    },
+    {
+      "id": "english-112-3",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 3,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Mrs. Johnson can’t hear very well. If you need to talk to her, you must ______.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "explain"
+        },
+        {
+          "key": "B",
+          "textMd": "hurry"
+        },
+        {
+          "key": "C",
+          "textMd": "listen"
+        },
+        {
+          "key": "D",
+          "textMd": "shout"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "前句說明強森太太聽力不太好，因此需要和她說話時必須「大聲喊／大聲說」（shout），故選 (D)。"
+    },
+    {
+      "id": "english-112-4",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 4,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:clauses-connectors"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "People got very excited when they watched Ms. Smith ______ at the party.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "danced"
+        },
+        {
+          "key": "B",
+          "textMd": "dancing"
+        },
+        {
+          "key": "C",
+          "textMd": "has danced"
+        },
+        {
+          "key": "D",
+          "textMd": "to dance"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "感官動詞 watch 後接受詞與現在分詞表「正在做某事」，此處指人們看史密斯小姐正在派對上跳舞，應用 dancing，故選 (B)。"
+    },
+    {
+      "id": "english-112-5",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 5,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "I tried on these shoes in several different ______, and I thought the white pair looked best on me.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "colors"
+        },
+        {
+          "key": "B",
+          "textMd": "prices"
+        },
+        {
+          "key": "C",
+          "textMd": "shapes"
+        },
+        {
+          "key": "D",
+          "textMd": "sizes"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "後句提到覺得「白色那雙」（the white pair）最適合，可知前面是在試穿不同「顏色」（colors）的鞋子，故選 (A)。"
+    },
+    {
+      "id": "english-112-6",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 6,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:tense-voice"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Rex did not feel the earthquake this morning. He ______ in the park at the time.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "jogged"
+        },
+        {
+          "key": "B",
+          "textMd": "was jogging"
+        },
+        {
+          "key": "C",
+          "textMd": "has jogged"
+        },
+        {
+          "key": "D",
+          "textMd": "would jog"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "句子交代今天早上地震發生當下（at the time）正在進行的動作，須使用過去進行式 was jogging，故選 (B)。"
+    },
+    {
+      "id": "english-112-7",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 7,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Mr. Lee has worked in the same store for ten years; he’s never thought about ______ his job.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "changing"
+        },
+        {
+          "key": "B",
+          "textMd": "finding"
+        },
+        {
+          "key": "C",
+          "textMd": "remembering"
+        },
+        {
+          "key": "D",
+          "textMd": "starting"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "前句說李先生在同一間店工作十年，因此從未想過「更換」（changing）工作；think about 後接動名詞，故選 (A)。"
+    },
+    {
+      "id": "english-112-8",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 8,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "I didn’t take the bus today because it was ______. All the seats were taken and a lot of students were standing.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "dirty"
+        },
+        {
+          "key": "B",
+          "textMd": "fast"
+        },
+        {
+          "key": "C",
+          "textMd": "full"
+        },
+        {
+          "key": "D",
+          "textMd": "wrong"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "後句說明座位全被坐滿且許多學生站著，可知公車非常「滿／擁擠」（full），故選 (C)。"
+    },
+    {
+      "id": "english-112-9",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 9,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:clauses-connectors"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Don’t go away when you’re cooking, ______ the food might burn.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "but"
+        },
+        {
+          "key": "B",
+          "textMd": "if"
+        },
+        {
+          "key": "C",
+          "textMd": "or"
+        },
+        {
+          "key": "D",
+          "textMd": "so"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "前句為否定祈使句（煮飯時別離開），後句表未遵照的後果（食物可能會燒焦），應用對等連接詞 or（否則），故選 (C)。"
+    },
+    {
+      "id": "english-112-10",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 10,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:clauses-connectors"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Jerry wanted to know ______ he was kicked off the soccer team, but no one gave him a good reason.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "where"
+        },
+        {
+          "key": "B",
+          "textMd": "when"
+        },
+        {
+          "key": "C",
+          "textMd": "whether"
+        },
+        {
+          "key": "D",
+          "textMd": "why"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "後句提到沒人給他「好的理由」（a good reason），可知間接問句詢問的是原因，應選疑問詞 why，故選 (D)。"
+    },
+    {
+      "id": "english-112-11",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 11,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Jenny is already forty, doesn’t have a job and often makes trouble for her parents. To them, she is really a(n) ______.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "daughter"
+        },
+        {
+          "key": "B",
+          "textMd": "example"
+        },
+        {
+          "key": "C",
+          "textMd": "gift"
+        },
+        {
+          "key": "D",
+          "textMd": "headache"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "前句敘述她已四十歲、沒工作又常惹麻煩，對父母而言真是令人傷腦筋的「頭痛人物」（headache），故選 (D)。"
+    },
+    {
+      "id": "english-112-12",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 12,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:tense-voice"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Ed and Jill ______ camping this weekend, so they have to finish their homework by Friday.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "went"
+        },
+        {
+          "key": "B",
+          "textMd": "were going"
+        },
+        {
+          "key": "C",
+          "textMd": "are going"
+        },
+        {
+          "key": "D",
+          "textMd": "have gone"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "句末交代這週末的安排，且必須在週五前完成作業，表近期確定計畫應用現在進行式 are going（going camping），故選 (C)。"
+    },
+    {
+      "id": "english-112-13",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 13,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:tense-voice"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Doraemon, a blue Japanese robot cat, has hated mice since his ears ______ by a mouse.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "bit"
+        },
+        {
+          "key": "B",
+          "textMd": "bite"
+        },
+        {
+          "key": "C",
+          "textMd": "were bitten"
+        },
+        {
+          "key": "D",
+          "textMd": "have bitten"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "主要子句為現在完成式，since 引導的過去事件子句須用過去簡單式；主詞「他的耳朵」是被老鼠咬，應用被動語態 were bitten，故選 (C)。"
+    },
+    {
+      "id": "english-112-14",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 14,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:tense-voice"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "If we play some interesting games in class, there ______ more fun in learning English.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "are"
+        },
+        {
+          "key": "B",
+          "textMd": "has"
+        },
+        {
+          "key": "C",
+          "textMd": "will be"
+        },
+        {
+          "key": "D",
+          "textMd": "will have"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "If 條件子句用現在簡單式，主要子句表達未來結果應用 will；「有……樂趣」使用 there will be 句型，故選 (C)。"
+    },
+    {
+      "id": "english-112-15",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 15,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "The ______ of this shop was so bad; I never got any answer after I emailed them my questions.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "item"
+        },
+        {
+          "key": "B",
+          "textMd": "business"
+        },
+        {
+          "key": "C",
+          "textMd": "price"
+        },
+        {
+          "key": "D",
+          "textMd": "service"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "後句提到寄電子郵件詢問問題卻從未得到回覆，說明這間店的「服務」（service）很差，故選 (D)。"
+    },
+    {
+      "id": "english-112-16",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 16,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "It’s not easy to see those islands clearly from here on sunny days, and it’s even less ______ to see them on cloudy days.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "difficult"
+        },
+        {
+          "key": "B",
+          "textMd": "lucky"
+        },
+        {
+          "key": "C",
+          "textMd": "possible"
+        },
+        {
+          "key": "D",
+          "textMd": "special"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "前句說晴天就不容易看清楚，承接遞進後句表達陰天更「不可能」（possible，與 less 連用表示更不可能）看到，故選 (C)。"
+    },
+    {
+      "id": "english-112-17",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 17,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Do you remember the CD I was looking for for months? I ______ found it in a small shop. Look, here it is!",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "almost"
+        },
+        {
+          "key": "B",
+          "textMd": "even"
+        },
+        {
+          "key": "C",
+          "textMd": "finally"
+        },
+        {
+          "key": "D",
+          "textMd": "still"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "前句說這張 CD 找了好幾個月，後句展示已經找到了，中間副詞應用表示經過一番波折後「終於」（finally），故選 (C)。"
+    },
+    {
+      "id": "english-112-18",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 18,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Business at Jane’s shop has not been good these days. And the new supermarket across the street only makes things ______.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "easier"
+        },
+        {
+          "key": "B",
+          "textMd": "worse"
+        },
+        {
+          "key": "C",
+          "textMd": "more boring"
+        },
+        {
+          "key": "D",
+          "textMd": "more convenient"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "前句提到生意一直不好，對街新開的超市會形成競爭，只會讓情況「更糟」（worse），故選 (B)。"
+    },
+    {
+      "id": "english-112-19",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 19,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:clauses-connectors"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Scott wasn’t sure if the young woman before him was ______ pulled him out of a car on fire.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "who"
+        },
+        {
+          "key": "B",
+          "textMd": "the one"
+        },
+        {
+          "key": "C",
+          "textMd": "the one she"
+        },
+        {
+          "key": "D",
+          "textMd": "the one who"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "空格前已有 be 動詞 was，後面直接接動詞片語 pulled him out，因此需要「先行詞 the one + 關係代名詞主格 who」補齊結構，故選 (D)。"
+    },
+    {
+      "id": "english-112-20",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 20,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:tense-voice"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "I ______ swimming for several years before I went to this high school. I gave it up because of heavy schoolwork.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "have practiced"
+        },
+        {
+          "key": "B",
+          "textMd": "am practicing"
+        },
+        {
+          "key": "C",
+          "textMd": "practiced"
+        },
+        {
+          "key": "D",
+          "textMd": "would practice"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "後句說明因課業繁重已經放棄，可知在升高中前練習游泳是過去已完成且中斷的動作，應用過去簡單式 practiced，故選 (C)。"
+    },
+    {
+      "id": "english-112-21",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 21,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Frank Kane is so good in the movie that many people ______ he will win the best actor prize.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "expect"
+        },
+        {
+          "key": "B",
+          "textMd": "forget"
+        },
+        {
+          "key": "C",
+          "textMd": "notice"
+        },
+        {
+          "key": "D",
+          "textMd": "plan"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "前句誇讚他在電影中表現極好，因此許多人「預期」（expect）他會贏得最佳男演員獎，故選 (A)。"
+    },
+    {
+      "id": "english-112-22",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 22,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:tense-voice"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "The new medicine that just came out on the market ______ thousands of lives.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "and saved"
+        },
+        {
+          "key": "B",
+          "textMd": "has saved"
+        },
+        {
+          "key": "C",
+          "textMd": "saving"
+        },
+        {
+          "key": "D",
+          "textMd": "to save"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "that just came out on the market 為修飾主詞 The new medicine 的關係子句，整個單數主詞尚缺主要動詞，應用現在完成式 has saved，故選 (B)。"
+    },
+    {
+      "id": "english-112-23",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 23,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:tense-voice"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Now I often think of those days with Pip, my pet dog. When I read in my room, he ______ quietly beside me.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "will come and sit"
+        },
+        {
+          "key": "B",
+          "textMd": "comes and sits"
+        },
+        {
+          "key": "C",
+          "textMd": "has come and sat"
+        },
+        {
+          "key": "D",
+          "textMd": "used to come and sit"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "前句說「現在常回想過去與愛犬相處的日子」，描述過去反覆出現的習慣動作應用 used to + 原形動詞（used to come and sit），故選 (D)。"
+    },
+    {
+      "id": "english-112-24-s1",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 24,
+      "sectionNumber": 1,
+      "groupId": "english-112-g24",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Amy went to Four Seasons’ Kitchen with her mother after she collected 15 stars. They ordered two Garden Sandwiches, an Autumn Wind, and a Winter Snow. After using the stars, how much did they pay for their meals?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "$290."
+        },
+        {
+          "key": "B",
+          "textMd": "$230."
+        },
+        {
+          "key": "C",
+          "textMd": "$220."
+        },
+        {
+          "key": "D",
+          "textMd": "$160."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "原價為兩份 Garden Sandwich（80×2=160）＋Autumn Wind（60）＋Winter Snow（70）＝290 元；集滿 15 顆星可免費兌換一杯 60 元飲料，扣除後實付 290－60＝230 元，故選 (B)。"
+    },
+    {
+      "id": "english-112-25-s2",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 25,
+      "sectionNumber": 1,
+      "groupId": "english-112-g24",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Amy wants to bring her friends to Four Seasons’ Kitchen in August. She looks at her can choose?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "8:30 pm, August 1."
+        },
+        {
+          "key": "B",
+          "textMd": "5:00 pm, August 11."
+        },
+        {
+          "key": "C",
+          "textMd": "3:00 pm, August 13."
+        },
+        {
+          "key": "D",
+          "textMd": "2:00 pm, August 28."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "店家營業時間為週二至週日 2:00–8:00 pm（週一及每月第二個週日公休）。(A) 8:30 pm 已打烊；(C) 8/13 為八月第二個週日公休；(D) 8/28 為週一公休；只有 (B) 8/11 週五 5:00 pm 營業且月曆當天無其他行程，故選 (B)。",
+      "images": [
+        {
+          "id": "english-112-q25_calendar",
+          "role": "stem",
+          "path": "assets/images/english/112/q25_calendar.webp",
+          "sha256": "b72bb66ac2eac49612641701a75363177d1884636f08684cfc363265f4a8e770",
+          "width": 1106,
+          "height": 690
+        }
+      ]
+    },
+    {
+      "id": "english-112-26-s1",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 26,
+      "sectionNumber": 1,
+      "groupId": "english-112-g26",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "According to the notes, which is the WRONG way to help a baby bird that is out of its nest?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Feed it before you take it to a hospital."
+        },
+        {
+          "key": "B",
+          "textMd": "Leave it alone if it is not hurt and has feathers."
+        },
+        {
+          "key": "C",
+          "textMd": "Call the animal center if you can’t find its nest."
+        },
+        {
+          "key": "D",
+          "textMd": "Put it back in its nest if it is not hurt and has few feathers."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "筆記提醒若幼鳥受傷，應保溫且「不要餵牠任何食物」（don't give it any food），因此選項 (A) 送醫前先餵食是錯誤做法，故選 (A)。"
+    },
+    {
+      "id": "english-112-27-s2",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 27,
+      "sectionNumber": 1,
+      "groupId": "english-112-g26",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "According to the notes, what do birds do if their babies have the smell of people on them?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "They keep taking care of them."
+        },
+        {
+          "key": "B",
+          "textMd": "They push them out of the nest."
+        },
+        {
+          "key": "C",
+          "textMd": "They clean them until the smell goes away."
+        },
+        {
+          "key": "D",
+          "textMd": "They leave them behind and move to a new nest."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "筆記右側方框駁斥「沾上人類氣味鳥就會棄養」的迷思（WRONG! Birds don't care!），表示鳥爸媽不在意人類氣味，仍會繼續照顧幼鳥，故選 (A)。"
+    },
+    {
+      "id": "english-112-28-s1",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 28,
+      "sectionNumber": 1,
+      "groupId": "english-112-g28",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "According to the reading, which is one of the reasons for food waste?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Stores do not know how to pack food well."
+        },
+        {
+          "key": "B",
+          "textMd": "Farmers do not have enough machines to collect food."
+        },
+        {
+          "key": "C",
+          "textMd": "There is no refrigerator on the truck to keep food fresh."
+        },
+        {
+          "key": "D",
+          "textMd": "Factories do not have enough trucks to carry food to stores."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "資訊圖表 Stage 2（運送途中）明確列出「沒有冷藏設備保持食物新鮮」與「從卡車掉落」，與選項 (C) 相符，故選 (C)。"
+    },
+    {
+      "id": "english-112-29-s2",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 29,
+      "sectionNumber": 1,
+      "groupId": "english-112-g28",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Which is true about food waste at each stage in the three parts of the world?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "For each area, the highest percentage of food waste happens at Stage 5."
+        },
+        {
+          "key": "B",
+          "textMd": "Europe has a lower percentage of food waste at Stage 3 than the other two areas."
+        },
+        {
+          "key": "C",
+          "textMd": "North America & Oceania has a higher percentage of food waste at Stage 1 than Europe."
+        },
+        {
+          "key": "D",
+          "textMd": "South & Southeast Asia has a higher percentage of food waste at Stage 4 than the other two areas."
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "比對圖表 Stage 4（商店）比例：南亞與東南亞為 4.6%，高於北美與大洋洲的 2.4% 及歐洲的 2.2%，因此 (D) 正確；(A) 南亞最高在 Stage 2；(B) 歐洲 Stage 3 為 3.9% 是最高；(C) 北美 Stage 1 為 10.5% 低於歐洲的 11.3%，故選 (D)。"
+    },
+    {
+      "id": "english-112-30-s1",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 30,
+      "sectionNumber": 1,
+      "groupId": "english-112-g30",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What is the <u>trick</u> that the mosquito uses in rain?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "It shakes its body fast enough to get water off."
+        },
+        {
+          "key": "B",
+          "textMd": "It drops with the raindrop and then rolls off it."
+        },
+        {
+          "key": "C",
+          "textMd": "It flies behind the raindrop and pushes it away."
+        },
+        {
+          "key": "D",
+          "textMd": "It rides on the raindrop and lands on the ground."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "第三段說明蚊子被雨滴擊中後會跟著雨滴一起往下掉，下落約 6 公分後便從雨滴滾開並飛走，此即其保命技巧，故選 (B)。"
+    },
+    {
+      "id": "english-112-31-s2",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 31,
+      "sectionNumber": 1,
+      "groupId": "english-112-g30",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What keeps a mosquito safe in the rain?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "It is very light."
+        },
+        {
+          "key": "B",
+          "textMd": "It has no body hairs."
+        },
+        {
+          "key": "C",
+          "textMd": "It is as big as a raindrop."
+        },
+        {
+          "key": "D",
+          "textMd": "It is strong enough to fight the force of a raindrop."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "第二段指出蚊子雖然體型與雨滴相近，但重量極輕（僅 0.002 公克），因此被撞擊時不會承受足以致命的力量，故選 (A)。"
+    },
+    {
+      "id": "english-112-32-s3",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 32,
+      "sectionNumber": 1,
+      "groupId": "english-112-g30",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "When would it be dangerous for a mosquito in the rain?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "When it flies too close to the ground."
+        },
+        {
+          "key": "B",
+          "textMd": "When the rain falls too hard and too fast."
+        },
+        {
+          "key": "C",
+          "textMd": "When it is hit by raindrops too many times."
+        },
+        {
+          "key": "D",
+          "textMd": "When it drops for more than 6 cm in the rain."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "最後一段說明如果蚊子被雨滴打中時飛得太低（離地面太近），會沒有足夠時間飛離雨滴，最後直接撞地死亡，故選 (A)。"
+    },
+    {
+      "id": "english-112-33-s1",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 33,
+      "sectionNumber": 1,
+      "groupId": "english-112-g33",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What do the three stories in the reading all talk about?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Who Beethoven’s true love was."
+        },
+        {
+          "key": "B",
+          "textMd": "Who played “For Elise” the best."
+        },
+        {
+          "key": "C",
+          "textMd": "How “For Elise” became popular."
+        },
+        {
+          "key": "D",
+          "textMd": "Why Beethoven wrote “For Elise.”"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "文章列出三個不同說法（送別好友、手稿抄錯、幫學生教學），都是在推測貝多芬當初為何創作〈給愛麗絲〉，故選 (D)。"
+    },
+    {
+      "id": "english-112-34-s2",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 34,
+      "sectionNumber": 1,
+      "groupId": "english-112-g33",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What do we know about “For Elise” from the reading?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "It first appeared in the opera *Fidelio*."
+        },
+        {
+          "key": "B",
+          "textMd": "The true “Elise” was Elise Barensfeld."
+        },
+        {
+          "key": "C",
+          "textMd": "The manuscript was found after Beethoven died."
+        },
+        {
+          "key": "D",
+          "textMd": "The manuscript is now kept by the city of Vienna."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "末段指出直到 1867 年、也就是貝多芬逝世 40 年後，這份手稿才被發現，與選項 (C) 一致，故選 (C)。"
+    },
+    {
+      "id": "english-112-35-s3",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 35,
+      "sectionNumber": 1,
+      "groupId": "english-112-g33",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What can we learn about the three women from the stories?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "They were called “Elise” by their friends."
+        },
+        {
+          "key": "B",
+          "textMd": "Elisabeth Röckel was a close friend of Beethoven’s."
+        },
+        {
+          "key": "C",
+          "textMd": "Therese Malfatti changed “For Elise” to “For Therese.”"
+        },
+        {
+          "key": "D",
+          "textMd": "Elise Barensfeld was Beethoven’s student."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "第一則故事提到 Elisabeth Röckel 曾參演貝多芬歌劇並成為好友（became very good friends），因此 (B) 正確，故選 (B)。"
+    },
+    {
+      "id": "english-112-36-s1",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 36,
+      "sectionNumber": 1,
+      "groupId": "english-112-g36",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What idea does Jesse Cohen talk about in the reading?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Not all kinds of toys are helpful for children’s learning."
+        },
+        {
+          "key": "B",
+          "textMd": "Parents should give their children the right toys for their age."
+        },
+        {
+          "key": "C",
+          "textMd": "Children should learn about their gender from playing with toys."
+        },
+        {
+          "key": "D",
+          "textMd": "We should not let gender decide which toys children can play with."
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "全文批判將玩具依性別劃分的刻板觀念，認為限制孩子只玩特定玩具會錯失學習與探索興趣的機會，主張不應由性別決定孩子可玩的玩具，故選 (D)。"
+    },
+    {
+      "id": "english-112-37-s2",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 37,
+      "sectionNumber": 1,
+      "groupId": "english-112-g36",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "In the third paragraph, why does Jesse Cohen think “this rule can be bad for children”?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Children may not want to share their toys with others."
+        },
+        {
+          "key": "B",
+          "textMd": "Children may have the wrong idea about following rules."
+        },
+        {
+          "key": "C",
+          "textMd": "Children may not be able to learn from playing with toys."
+        },
+        {
+          "key": "D",
+          "textMd": "Children may miss the chance to find out what they really like."
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "第三段說明若孩子只玩一種玩具，就可能失去發現自己真正感興趣或擅長之事的重要機會，對應選項 (D)，故選 (D)。"
+    },
+    {
+      "id": "english-112-38-s3",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 38,
+      "sectionNumber": 1,
+      "groupId": "english-112-g36",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "In the reading, after Jesse Cohen talks about an idea, he often gives an example to make it clear. Below are four of the sentences in the third paragraph. Which is used as an example?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "“However, this rule can be bad for children.”"
+        },
+        {
+          "key": "B",
+          "textMd": "“Dolls help with their early language use, and building toys are good for learning math and science.”"
+        },
+        {
+          "key": "C",
+          "textMd": "“Some doctors worry that children may use the same kind of thinking when they look for jobs in the future.”"
+        },
+        {
+          "key": "D",
+          "textMd": "“If they do, they may miss something more important than just getting a chance to play with different toys.”"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "作者先提出「不同玩具教導不同能力」，接著具體舉例「洋娃娃有助語言發展、積木有助學習數學與科學」，因此 (B) 為舉例句，故選 (B)。"
+    },
+    {
+      "id": "english-112-39-s1",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 39,
+      "sectionNumber": 1,
+      "groupId": "english-112-g39",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What is the reading mostly about?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Marie Colvin’s war reports."
+        },
+        {
+          "key": "B",
+          "textMd": "Marie Colvin’s working life."
+        },
+        {
+          "key": "C",
+          "textMd": "Marie Colvin’s schooldays at Yale."
+        },
+        {
+          "key": "D",
+          "textMd": "Marie Colvin’s experiences in Homs."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "全文依序介紹 Marie Colvin 成為戰地記者、派駐世界各地並報導真實人物、失明後仍堅守崗位直到殉職，整體聚焦於她的工作生涯，故選 (B)。"
+    },
+    {
+      "id": "english-112-40-s2",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 40,
+      "sectionNumber": 1,
+      "groupId": "english-112-g39",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What does it mean when someone has <u>empathy</u>?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "They are good at taking war photos."
+        },
+        {
+          "key": "B",
+          "textMd": "They like to read other people’s life stories."
+        },
+        {
+          "key": "C",
+          "textMd": "They are able to understand how other people feel."
+        },
+        {
+          "key": "D",
+          "textMd": "They are good at helping people change their own lives."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "第三段緊接著解釋她的文字會讓人對受訪者的故事感同身受（彷彿是自己的故事一樣），由此推知 empathy 意為能體會他人感受（同理心），故選 (C)。"
+    },
+    {
+      "id": "english-112-41-s3",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 41,
+      "sectionNumber": 1,
+      "groupId": "english-112-g39",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Which is true about Marie Colvin?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "The chance to study at Yale made her leave her job in the Middle East."
+        },
+        {
+          "key": "B",
+          "textMd": "The experience in Sri Lanka did not change her way of reporting news."
+        },
+        {
+          "key": "C",
+          "textMd": "She was killed in Homs when she was interviewing soldiers there for her report."
+        },
+        {
+          "key": "D",
+          "textMd": "She was not sure what to do in the future until she worked for the *Sunday Times*."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "第二段提到她在斯里蘭卡採訪戰爭時失去左眼，但那從未阻止她（never stopped her），她仍持續前往危險地區報導，故選 (B)。"
+    },
+    {
+      "id": "english-112-42-s1",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 42,
+      "sectionNumber": 1,
+      "groupId": "english-112-g42",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:cloze-discourse"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "請選出填入文中空格 (42) 最適當的選項。",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "what things are called"
+        },
+        {
+          "key": "B",
+          "textMd": "how sports are played"
+        },
+        {
+          "key": "C",
+          "textMd": "why different languages are spoken"
+        },
+        {
+          "key": "D",
+          "textMd": "what words are often spelled differently"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "後文說明書中測驗詢問人們對特定事物使用哪些詞語，並舉美國各地對運動鞋有不同名稱為例，因此書的主題是「事物如何被稱呼」（what things are called），故選 (A)。"
+    },
+    {
+      "id": "english-112-43-s2",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 43,
+      "sectionNumber": 1,
+      "groupId": "english-112-g42",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:cloze-discourse"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "請選出填入文中空格 (43) 最適當的選項。",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "how old they are"
+        },
+        {
+          "key": "B",
+          "textMd": "who they speak to"
+        },
+        {
+          "key": "C",
+          "textMd": "where they grew up"
+        },
+        {
+          "key": "D",
+          "textMd": "whether they are men or women"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "後文以作者自己與祖父、女兒三代都住在紐約卻使用不同說法為例，說明用詞也能反映「人們的年齡差異」（how old they are），故選 (A)。"
+    },
+    {
+      "id": "english-112-101",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 101,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nSome ducks are swimming in the pond, and some turtles are sitting on the rocks.\n\n（請依據所聽到的句子，選出符合描述的圖片。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "(A)"
+        },
+        {
+          "key": "B",
+          "textMd": "(B)"
+        },
+        {
+          "key": "C",
+          "textMd": "(C)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "音檔描述「池塘裡有幾隻鴨子在游泳，石頭上有幾隻烏龜坐著」；(A)石頭上是青蛙、(B)鴨子在石頭上而烏龜在游、(C)符合描述，故選 (C)。",
+      "images": [
+        {
+          "id": "english-112-q101_a",
+          "role": "option",
+          "path": "assets/images/english/112/q101_a.webp",
+          "sha256": "c423aac4034224982367f339158e4b136af8333d79dc694280599d2dbeb8c41f",
+          "width": 633,
+          "height": 635,
+          "optionKey": "A"
+        },
+        {
+          "id": "english-112-q101_b",
+          "role": "option",
+          "path": "assets/images/english/112/q101_b.webp",
+          "sha256": "3807a40cbf3ea1e5ca00dab2dcef99a40738c2383093f9fa5ec347ec7dc677dc",
+          "width": 633,
+          "height": 635,
+          "optionKey": "B"
+        },
+        {
+          "id": "english-112-q101_c",
+          "role": "option",
+          "path": "assets/images/english/112/q101_c.webp",
+          "sha256": "75eb2e0fec8e81443afefe04f7dad67304cead0bf2313be05a575bcaa18c89d6",
+          "width": 633,
+          "height": 635,
+          "optionKey": "C"
+        }
+      ]
+    },
+    {
+      "id": "english-112-102",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 102,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nThe umbrella is lying under the window.\n\n（請依據所聽到的句子，選出符合描述的圖片。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "(A)"
+        },
+        {
+          "key": "B",
+          "textMd": "(B)"
+        },
+        {
+          "key": "C",
+          "textMd": "(C)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "音檔描述「雨傘躺在窗戶下方」；(A)橫放在窗戶下方地板、(B)掛在牆上掛勾、(C)放在門下方，故選 (A)。",
+      "images": [
+        {
+          "id": "english-112-q102_a",
+          "role": "option",
+          "path": "assets/images/english/112/q102_a.webp",
+          "sha256": "6272a05c47b555e469bace83388d430af5163d6dd8b0d847483482252cf924ca",
+          "width": 629,
+          "height": 630,
+          "optionKey": "A"
+        },
+        {
+          "id": "english-112-q102_b",
+          "role": "option",
+          "path": "assets/images/english/112/q102_b.webp",
+          "sha256": "e927b24dd1b1641bdfde68c764598662cd4658257a0cced73b03e7456ecc338b",
+          "width": 631,
+          "height": 630,
+          "optionKey": "B"
+        },
+        {
+          "id": "english-112-q102_c",
+          "role": "option",
+          "path": "assets/images/english/112/q102_c.webp",
+          "sha256": "8626fb75d6b6e526c01f6180dbc243c0df12e0234b8162e0d60c5ae993454c41",
+          "width": 633,
+          "height": 633,
+          "optionKey": "C"
+        }
+      ]
+    },
+    {
+      "id": "english-112-103",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 103,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nThe girl looks very tired with all the shopping bags in her hands.\n\n（請依據所聽到的句子，選出符合描述的圖片。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "(A)"
+        },
+        {
+          "key": "B",
+          "textMd": "(B)"
+        },
+        {
+          "key": "C",
+          "textMd": "(C)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "音檔描述「女孩手提所有購物袋，看起來非常疲累」；(A)面露笑容、(B)手提袋子且冒汗顯得疲累、(C)袋子已放在地上，故選 (B)。",
+      "images": [
+        {
+          "id": "english-112-q103_a",
+          "role": "option",
+          "path": "assets/images/english/112/q103_a.webp",
+          "sha256": "8a87feb25da97d8f0c437d547e60ea9cda9c5c1bfdee7e12dd37f20f89468e69",
+          "width": 633,
+          "height": 633,
+          "optionKey": "A"
+        },
+        {
+          "id": "english-112-q103_b",
+          "role": "option",
+          "path": "assets/images/english/112/q103_b.webp",
+          "sha256": "ae3106c2bd17d67bcabeb84165c48c12690fad77e6184c29a9dbf2efbbbb1809",
+          "width": 633,
+          "height": 633,
+          "optionKey": "B"
+        },
+        {
+          "id": "english-112-q103_c",
+          "role": "option",
+          "path": "assets/images/english/112/q103_c.webp",
+          "sha256": "95d0834e99303c3d183a6bda9b16cac7234c2cb4807d2f9aadfc8d3676d162cb",
+          "width": 633,
+          "height": 633,
+          "optionKey": "C"
+        }
+      ]
+    },
+    {
+      "id": "english-112-104",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 104,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nHow many eggs do we have? I want to make fried rice.\n\n（請依據所聽到的內容，選出一個最適合的回應。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Tea eggs are my favorite."
+        },
+        {
+          "key": "B",
+          "textMd": "We have thirty-five dollars."
+        },
+        {
+          "key": "C",
+          "textMd": "There are five in the refrigerator."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "問句詢問「我們還有幾顆蛋？」（How many eggs），最適合回應「冰箱裡有五顆」（There are five in the refrigerator.），故選 (C)。"
+    },
+    {
+      "id": "english-112-105",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 105,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nExcuse me, but you can’t eat in the metro.\n\n（請依據所聽到的內容，選出一個最適合的回應。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Oh, you’re hungry, too?"
+        },
+        {
+          "key": "B",
+          "textMd": "Why not? That’s my seat."
+        },
+        {
+          "key": "C",
+          "textMd": "Oh, sorry. I didn’t know that."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "對方禮貌提醒「捷運裡不能吃東西」，最適合的回應是致歉並表示不知情（Oh, sorry. I didn’t know that.），故選 (C)。"
+    },
+    {
+      "id": "english-112-106",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 106,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nWhat do you like to do on the weekend?\n\n（請依據所聽到的內容，選出一個最適合的回應。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "I like dogs very much."
+        },
+        {
+          "key": "B",
+          "textMd": "I usually go swimming."
+        },
+        {
+          "key": "C",
+          "textMd": "I exercise three times a week."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "問句詢問「你週末喜歡做什麼？」，最適合回應週末休閒活動「我通常去游泳」（I usually go swimming.），故選 (B)。"
+    },
+    {
+      "id": "english-112-107",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 107,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nI heard you invited Alisa to your party. What did she say?\n\n（請依據所聽到的內容，選出一個最適合的回應。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "She said yes."
+        },
+        {
+          "key": "B",
+          "textMd": "She enjoyed it."
+        },
+        {
+          "key": "C",
+          "textMd": "She is very fast."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "對方詢問受邀參加派對的她怎麼說，最適合回應「她答應了」（She said yes.），故選 (A)。"
+    },
+    {
+      "id": "english-112-108",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 108,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nIt’s been a long time since we last met. How have you been?\n\n（請依據所聽到的內容，選出一個最適合的回應。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "No, I haven’t."
+        },
+        {
+          "key": "B",
+          "textMd": "Good, thanks."
+        },
+        {
+          "key": "C",
+          "textMd": "How are you?"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "問候語詢問「你最近過得如何？」（How have you been?），最適合回應「很好，謝謝」（Good, thanks.），故選 (B)。"
+    },
+    {
+      "id": "english-112-109",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 109,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nExcuse me. I’m looking for a John Smith. I was told that I could find him here.\n\n（請依據所聽到的內容，選出一個最適合的回應。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Where did you find him?"
+        },
+        {
+          "key": "B",
+          "textMd": "Oh yeah, I’ve already told him."
+        },
+        {
+          "key": "C",
+          "textMd": "Wait a minute, please. I’ll get him for you."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "對方說正在找 John Smith，最適合回應「請稍等一下，我去幫你叫他」（Wait a minute, please. I’ll get him for you.），故選 (C)。"
+    },
+    {
+      "id": "english-112-110",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 110,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nHey, listen. What’s the name of this song? Grandpa used to sing it to us.\n\n（請依據所聽到的內容，選出一個最適合的回應。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Well, it’s good to know."
+        },
+        {
+          "key": "B",
+          "textMd": "Well, I don’t remember."
+        },
+        {
+          "key": "C",
+          "textMd": "Well, he won’t listen to me."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "問句詢問「這首歌叫什麼名字？」，最適合回應「嗯，我不記得了」（Well, I don’t remember.），故選 (B)。"
+    },
+    {
+      "id": "english-112-111",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 111,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nCan I get you something to drink while you’re looking at the menu?\n\n（請依據所聽到的內容，選出一個最適合的回應。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Yes, I’ll order now."
+        },
+        {
+          "key": "B",
+          "textMd": "Yes, I can have a drink."
+        },
+        {
+          "key": "C",
+          "textMd": "Yes, I’ll have a coffee, please."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "服務人員詢問看菜單時是否要先來點飲料，最自然得體的點餐回應是「好的，請給我一杯咖啡」（Yes, I’ll have a coffee, please.），故選 (C)。"
+    },
+    {
+      "id": "english-112-112",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 112,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nGirl: Hey, Ted. What did the teacher just say?\nBoy: Lesson one and four will be on the test tomorrow.\nGirl: Oh no. Can I go to your house and study?\nBoy: Uh, why?\nGirl: My neighbor’s going to have a party tonight. I can’t study with all that noise.\nBoy: Oh, okay. But I need to ask my mom and dad first.\nGirl: Thanks.\n\nQuestion: Who is the boy?\n\n（請依據所聽到的對話內容，選出一個最適合的答案。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "The girl’s brother."
+        },
+        {
+          "key": "B",
+          "textMd": "The girl’s neighbor."
+        },
+        {
+          "key": "C",
+          "textMd": "The girl’s classmate."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "女生問男孩剛剛老師說了什麼，且提到要去他家讀書並需要問他爸媽，可知兩人是同班同學（The girl’s classmate），故選 (C)。"
+    },
+    {
+      "id": "english-112-113",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 113,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nMan: Hey, Ariana. Let’s play basketball together.\nWoman: Well, I would like to, but I can’t.\nMan: Why not? Do you need to study?\nWoman: No, I don’t have the right shoes today. Maybe next time.\nMan: Okay.\n\nQuestion: Why doesn’t the woman play basketball with the man?\n\n（請依據所聽到的對話內容，選出一個最適合的答案。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "She needs to study."
+        },
+        {
+          "key": "B",
+          "textMd": "She isn’t wearing sports shoes."
+        },
+        {
+          "key": "C",
+          "textMd": "She doesn’t like to play basketball."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "女子明確說明今天沒有穿合適的鞋子（don’t have the right shoes），即沒穿運動鞋，故選 (B)。"
+    },
+    {
+      "id": "english-112-114",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 114,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nMan: Attention please. Attention please. There’s an earthquake happening right now. Everyone, hide under your desk. Stay on your knees and hold on to your head with your arms and hands. Be careful; things may drop from above. Keep quiet and do not come out until your teachers tell you to.\n\nQuestion: What does the man tell the students to do?\n\n（請依據所聽到的短文內容，選出一個最適合的答案。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "To keep themselves safe."
+        },
+        {
+          "key": "B",
+          "textMd": "To help move their desks."
+        },
+        {
+          "key": "C",
+          "textMd": "To do exercises with their teachers."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "地震廣播要求學生躲到桌下、保護頭部並提防掉落物，目的在保護自身安全（To keep themselves safe），故選 (A)。"
+    },
+    {
+      "id": "english-112-115",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 115,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nMan: I heard you had a theater show last night.\nWoman: Yeah, my first one.\nMan: So, tell me about it. Did a lot of people come?\nWoman: Oh, it was a very small show in a very small theater with just a few seats. But I think they both liked it.\nMan: Both? There were only two people there?\nWoman: By the end, yeah.\nMan: Oh, sorry.\n\nQuestion: Why did the man say he was sorry to the woman?\n\n（請依據所聽到的對話內容，選出一個最適合的答案。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Because her show was not successful."
+        },
+        {
+          "key": "B",
+          "textMd": "Because she got a bad seat in the theater."
+        },
+        {
+          "key": "C",
+          "textMd": "Because he did not stay until the end of the show."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "女子說演出到最後只剩兩位觀眾（only two people），男子聽聞後覺得很遺憾並道歉，顯示她的演出不太成功，故選 (A)。"
+    },
+    {
+      "id": "english-112-116",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 116,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nWoman: What’s wrong, Jason? You look worried.\nMan: Yeah. I’m going to Mr. Anderson’s class later. I feel like I’m dying.\nWoman: I know. I’ve been there.\nMan: Oh, you were in his class, too?\nWoman: Yeah, he always asked difficult questions that I couldn’t answer.\nMan: Yes. I spend a lot of time studying, but sometimes I can’t even understand his questions.\nWoman: Well, I started a study group for this class, and it helped a lot.\nMan: That’s a great idea. I’ll try it.\n\nQuestion: What does the woman mean when she says, “I’ve been there”?\n\n（請依據所聽到的對話內容，選出一個最適合的答案。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "She was in Mr. Anderson’s class."
+        },
+        {
+          "key": "B",
+          "textMd": "She asked a lot of questions in class."
+        },
+        {
+          "key": "C",
+          "textMd": "She started a study group for the class."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "女子說「我懂，我也經歷過」（I’ve been there），下一句也證實她曾經上過安德森老師的課並覺得問題很難，故選 (A)。"
+    },
+    {
+      "id": "english-112-117",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 117,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nMan: So, for Thanksgiving dinner, I’ll still make a pumpkin pie like last year?\nWoman: Uh, let’s just buy one from the bakery. We wouldn’t want you to be tired every year.\nMan: It’s no problem. Besides, everyone liked it.\nWoman: Well...\nMan: What? Everyone said they’d never had such a great pie. They finished it all real quick.\nWoman: Um, did you actually see them eat it?\nMan: Well, John said they wanted to enjoy it on the balcony. And Karen and Rose wanted to have it by the pond in the front yard while watching the ducks.\nWoman: I can only tell you that our neighbor’s dogs and the birds all enjoyed your pie.\n\nQuestion: Why does the woman want to buy a pie for Thanksgiving this year?\n\n（請依據所聽到的對話內容，選出一個最適合的答案。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "The woman likes pies from the bakery."
+        },
+        {
+          "key": "B",
+          "textMd": "The pie the man made last year tasted bad."
+        },
+        {
+          "key": "C",
+          "textMd": "The man will be too tired from making pies."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "女子委婉指出去年的南瓜派其實最後是被鄰居的狗和鳥吃掉，暗示沒人喜歡它的味道，因此今年想直接用買的，故選 (B)。"
+    },
+    {
+      "id": "english-112-118",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 118,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nMan: Please come in. Let me show you the apartment. This is the living room. The kitchen and dining room are on your left, the bedroom and bathroom on the other side. The bathroom is by the front door, and you can get to it from both the bedroom and the living room. This way, visitors can use the bathroom without walking through your bedroom. Right across from the bathroom is the dining room, and you can see in here the only door to the kitchen. This way, any smoke in the kitchen won’t get into the living room. How do you like the apartment?\n\nQuestion: Which picture shows the apartment the man is talking about?\n\n（請依據所聽到的短文內容，選出一個最適合的答案。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "(A)"
+        },
+        {
+          "key": "B",
+          "textMd": "(B)"
+        },
+        {
+          "key": "C",
+          "textMd": "(C)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "浴室靠近大門且可從臥室與客廳進入（排除 C）；廚房僅有一扇通往餐廳的門、沒有直接連通客廳（排除 B），唯有圖 (A) 完全符合，故選 (A)。",
+      "images": [
+        {
+          "id": "english-112-q118_a",
+          "role": "option",
+          "path": "assets/images/english/112/q118_a.webp",
+          "sha256": "2dfcd6ba3ca44dc9efc3308e126716766ae91229fa15788b86d70a3352d04ff4",
+          "width": 635,
+          "height": 587,
+          "optionKey": "A"
+        },
+        {
+          "id": "english-112-q118_b",
+          "role": "option",
+          "path": "assets/images/english/112/q118_b.webp",
+          "sha256": "9bdda02426869dfb64b2cb98180889b0856a8916c1c9db9fdb08f3425c6129f0",
+          "width": 635,
+          "height": 587,
+          "optionKey": "B"
+        },
+        {
+          "id": "english-112-q118_c",
+          "role": "option",
+          "path": "assets/images/english/112/q118_c.webp",
+          "sha256": "8462f5ad9d1b3da3df9de3988a8cec21cfa8809b9a5da7c7ad22a2708c6c2e0f",
+          "width": 635,
+          "height": 587,
+          "optionKey": "C"
+        }
+      ]
+    },
+    {
+      "id": "english-112-119",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 119,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nWoman: Oh no, we’ve got the middle seats.\nMan: Isn’t that good? Everyone wants middle seats.\nWoman: It usually is, but it’ll be a lot of trouble when you need to go to the restroom. You know, I just had a large cup of Coke at the restaurant. I really hate to keep saying “excuse me” to people.\nMan: Then go to the restroom now. There are still ten minutes before the movie starts.\nWoman: Oh, stupid me.\nMan: Well, go now before there are a lot of people waiting.\n\nQuestion: Where are the man and the woman?\n\n（請依據所聽到的對話內容，選出一個最適合的答案。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "In a restroom."
+        },
+        {
+          "key": "B",
+          "textMd": "In a restaurant."
+        },
+        {
+          "key": "C",
+          "textMd": "In a movie theater."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "對話提到「中間座位」及「電影還有十分鐘開始」（before the movie starts），可知兩人正待在電影院（In a movie theater），故選 (C)。"
+    },
+    {
+      "id": "english-112-120",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 120,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nWoman: As an art lover, I visit museums a lot. Most of the time, I see people stand in front of a painting, take a picture of it, and then go on to the next painting. They spend less than ten seconds at each painting. They don’t know what they’re missing. You need to look at a painting and study it from different angles. What colors or shapes are used in the painting? How do they make you feel? If you don’t feel a thing, that’s okay. Go and find out stories behind the artwork online. It helps you have a better idea of how the painting was created.\n\nQuestion: What is the woman talking about?\n\n（請依據所聽到的短文內容，選出一個最適合的答案。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Ideas for creating a painting."
+        },
+        {
+          "key": "B",
+          "textMd": "The stories behind a painting."
+        },
+        {
+          "key": "C",
+          "textMd": "Tips for understanding a painting."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "女子提醒看畫不要只拍十秒就走，建議從不同角度觀察顏色與形狀，並查詢背後故事以更了解畫作，主旨為「欣賞與理解畫作的小技巧」（Tips for understanding a painting），故選 (C)。"
+    },
+    {
+      "id": "english-112-121",
+      "subject": "english",
+      "year": 112,
+      "questionNumber": 121,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nWoman: Do you hear that? The Browns are making so much noise again.\nMan: Oh no.\nWoman: It’s two o’clock in the morning. I have to get up early for a meeting, and now I can’t sleep at all.\nMan: Okay, okay, don’t worry. I’ll go tell them to stop.\nWoman: But last time you knocked on their door, they didn’t even answer it.\nMan: Yeah, you’re right. We should think of some other way to deal with them.\n\nQuestion: How are the man and the woman going to deal with the Browns?\n\n（請依據所聽到的對話內容，選出一個最適合的答案。）",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "They have no idea at the moment."
+        },
+        {
+          "key": "B",
+          "textMd": "They’ll ask them to stop the noise right away."
+        },
+        {
+          "key": "C",
+          "textMd": "They’ll have a meeting with them the next day."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "上次敲門對方沒應門，最後男子說「我們該想別的辦法處理」，表示兩人目前還沒有想到具體做法（They have no idea at the moment），故選 (A)。"
+    }
+  ]
+}

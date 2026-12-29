@@ -14,6 +14,27 @@
 
 ---
 
+## [v2026.12.29.4] - 2026-12-29
+
+### Added
+
+- 完成 112 屆國中教育會考五計分科建檔（共 237 題、25 個題組、111 張經自動純白內緣檢查 `meta_bad=0, pad<=16=0` 與全部 10 張紅框 contact sheet 視覺核驗之 300 DPI 純白底 WebP 附圖，不含音檔與紅線文件）：
+  - `chinese`：42 題、8 題組、9 張 WebP。
+  - `english`：64 題（閱讀 `1..43` `sectionNumber: 1` 四選一＋聽力 `101..121` `sectionNumber: 2` 三選一 A/B/C，附 `【播放內容】` 聽打稿且不含題側 `audios` 欄位）、8 題組、20 張 WebP。
+  - `math`：27 題（選擇 `1..25`＋非選 `math-112-nc2-1`/`math-112-nc2-2` 採 `rubricLevels` 兩軸 `0..3` 評分規準）、1 題組、16 張 WebP。
+  - `social`：54 題、4 題組、20 張 WebP。
+  - `nature`：50 題、4 題組、46 張 WebP。
+- 納入 6 份 112 官方白名單試題本 PDF（含自 `112P_Listening.zip` 單獨解出之 `english-112-listening-paper.pdf`）與 5 份 CI-only `data/answer-keys/{subject}/112.json`（共用 `answer_pdf_sha256: afd9c0ec0c727b941422e79ef31d371f4000bfd87e315e97d89f8f4bb154d8e9`）。
+- 依 D-30 處置 `english-112-1`（112 英語閱讀第 1 題）：依官方公告原話「1.英語閱讀第1題正確答案為B，惟該題與108年公告的參考試題本第1題內容相同，故一律給分。」，維持 `isDeprecated: false` 保留供練習、`answer: "B"`，`errataNote` 明確註記「官方公告一律給分」。
+- 核實 112 社會科官方疑義 PDF（`doubt-social.pdf`）：Q4、Q15、Q35、Q41 均維持原公布答案，**無 Q6 疑義條目**，且官方 `social-112-paper.pdf` 第 6 題已載明「2019年政府公告撤銷原本的有罪判決」，故不捏造額外 `errataNote`。
+- 寫入 112 稽核紀錄於 `tools/key_audit_log.csv`（五科隨機抽樣 N=5，`seed=1122026`，25/25 與首末邊界對照 `answer_p1.png`/`answer_p2.png` 零差異）與 `tools/transcript_audit_log.csv`（使用者授權 AI 二次核對，`auditor=ai-second-pass(user-delegated)`、`ai_assisted=true`，待後續人工可選抽查；`112P_Listening.zip` 音檔未入倉）。
+
+### Changed
+
+- 更新 `data/subjects.json`（五科 `availableYears` 納入 `[112, 113, 114, 115]`）與 `manifest.json`（`bundleVersion: "2026.12.29.4"`、`minAppSchemaVersion: 11`）。
+
+---
+
 ## [v2026.12.29.3] - 2026-12-29
 
 ### Added

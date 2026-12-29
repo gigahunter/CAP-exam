@@ -1,0 +1,1191 @@
+{
+  "schemaVersion": 2,
+  "subject": "math",
+  "year": 112,
+  "tctePaperCode": null,
+  "curriculumGeneration": "108",
+  "provenance": {
+    "sourceUrl": "https://cap.rcpet.edu.tw/exam/112/112exam.html",
+    "retrievedAt": "2026-12-29",
+    "note": "正試題本依 2026-12-29 查閱 112doubt.html 確認數學非選第 1、2 題疑義決議不影響各分數評分指引：選擇題 1–25 與非選擇題 1–2（rubricLevels 兩軸 0–3 級分）。所有 explanationMd 與 rubric 為自寫內容，未參考試題說明 PDF。"
+  },
+  "groups": [
+    {
+      "id": "math-112-g24",
+      "subject": "math",
+      "year": 112,
+      "title": "人口老化定義與統計（題24–25）",
+      "contextMd": "人口老化是國家人口分布向高年齡偏移的現象，許多國家已開始面臨此問題。依國際常用定義，一個國家中的 65 歲以上人口占總人口的百分比為 \\(7\\%\\) 以上（含）且未達 \\(14\\%\\) 時稱作「高齡化社會」，\\(14\\%\\) 以上（含）且未達 \\(20\\%\\) 時稱作「高齡社會」，\\(20\\%\\) 以上（含）時稱作「超高齡社會」。\n\n*註：百分比＝百分率*",
+      "questionIds": [
+        "math-112-24-s1",
+        "math-112-25-s2"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "math-112-1",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 1,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "\\((-3)^3\\) 之值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(-27\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(-9\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(9\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(27\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "\\((-3)^3 = (-3) \\times (-3) \\times (-3) = -27\\)，故選 (A)。"
+    },
+    {
+      "id": "math-112-2",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 2,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:polynomials-quadratics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "下列何者為多項式 \\(x^2 - 36\\) 的因式？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(x - 3\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(x - 4\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(x - 6\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(x - 9\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "利用平方差公式：\\(x^2 - 36 = x^2 - 6^2 = (x + 6)(x - 6)\\)，故選 (C)。"
+    },
+    {
+      "id": "math-112-3",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 3,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:solids"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(一)的立體圖形由相同大小的正方體積木堆疊而成。判斷拿走圖(一)的哪一個積木後，此圖形前視圖的形狀會改變？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲"
+        },
+        {
+          "key": "B",
+          "textMd": "乙"
+        },
+        {
+          "key": "C",
+          "textMd": "丙"
+        },
+        {
+          "key": "D",
+          "textMd": "丁"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "從「前面」箭頭方向觀察（由左下往右上看），左排已有 3 層高的積木柱會遮住後方的「甲」；中間排前後有多個積木，「丙」與「丁」後方仍有同高積木不影響剪影；唯有右排的「乙」是該視線方向上的最高積木（2 層高），拿走「乙」會使前視圖高度改變，故選 (B)。",
+      "images": [
+        {
+          "id": "math-112-q03_fig1",
+          "role": "stem",
+          "path": "assets/images/math/112/q03_fig1.webp",
+          "sha256": "b3a4132dd92ac5447fabcfe1257627f5e7d991011cfb777cc4f7509df8a4cdf3",
+          "width": 792,
+          "height": 824
+        }
+      ]
+    },
+    {
+      "id": "math-112-4",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 4,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:roots-sequences"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "化簡 \\(\\sqrt{135}\\) 的結果為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(3\\sqrt{5}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(27\\sqrt{5}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(3\\sqrt{15}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(9\\sqrt{15}\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "\\(135 = 9 \\times 15 = 3^2 \\times 15\\)，故 \\(\\sqrt{135} = 3\\sqrt{15}\\)，選 (C)。"
+    },
+    {
+      "id": "math-112-5",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 5,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:functions-graphs"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "坐標平面上，一次函數 \\(y = -2x - 6\\) 的圖形通過下列哪一個點？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\((-4, 1)\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\((-4, 2)\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\((-4, -1)\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\((-4, -2)\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "將 \\(x = -4\\) 代入得 \\(y = -2(-4) - 6 = 8 - 6 = 2\\)，故通過 \\((-4, 2)\\)，選 (B)。"
+    },
+    {
+      "id": "math-112-6",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 6,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "已知 \\(a = -1\\)，\\(b = -1\\frac{3}{4}\\)，\\(c = -1\\frac{5}{8}\\)，下列關於 \\(a\\)、\\(b\\)、\\(c\\) 三數的大小關係，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(a > c > b\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(a > b > c\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(b > c > a\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(c > b > a\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "通分比較：\\(a = -1\\)，\\(c = -1\\frac{5}{8}\\)，\\(b = -1\\frac{6}{8}\\)。負數愈大絕對值愈小，故 \\(a > c > b\\)，選 (A)。"
+    },
+    {
+      "id": "math-112-7",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 7,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:functions-graphs"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(二)，坐標平面上直線 \\(L\\) 的方程式為 \\(x = -5\\)，直線 \\(M\\) 的方程式為 \\(y = -3\\)，\\(P\\) 點的坐標為 \\((a, b)\\)。根據圖(二)中 \\(P\\) 點位置判斷，下列關係何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(a < -5\\)，\\(b > -3\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(a < -5\\)，\\(b < -3\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(a > -5\\)，\\(b > -3\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(a > -5\\)，\\(b < -3\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "由圖可知 \\(P\\) 點在直線 \\(L(x=-5)\\) 左側故 \\(a < -5\\)，在直線 \\(M(y=-3)\\) 上方故 \\(b > -3\\)，選 (A)。",
+      "images": [
+        {
+          "id": "math-112-q07_fig2",
+          "role": "stem",
+          "path": "assets/images/math/112/q07_fig2.webp",
+          "sha256": "35fe3753ea5bbf73dced717d4e28e9210b88756cecd33b1e937ed393ca475116",
+          "width": 612,
+          "height": 691
+        }
+      ]
+    },
+    {
+      "id": "math-112-8",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 8,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:triangles-parallel"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(三)，梯形 \\(ABCD\\) 中，\\(\\overline{AD} \\parallel \\overline{BC}\\)。若 \\(\\angle ADC = 140^\\circ\\)，且 \\(\\overline{BD} \\perp \\overline{CD}\\)，則 \\(\\angle DBC\\) 的度數為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(30\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(40\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(50\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(60\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "因 \\(\\overline{BD} \\perp \\overline{CD}\\)，\\(\\angle BDC = 90^\\circ\\)，故 \\(\\angle ADB = 140^\\circ - 90^\\circ = 50^\\circ\\)。又 \\(\\overline{AD} \\parallel \\overline{BC}\\)，內錯角相等得 \\(\\angle DBC = \\angle ADB = 50^\\circ\\)，選 (C)。",
+      "images": [
+        {
+          "id": "math-112-q08_fig3",
+          "role": "stem",
+          "path": "assets/images/math/112/q08_fig3.webp",
+          "sha256": "f26ed1d2c0b1a22fa67c518e3af07458ba20b9ea7ac09c873273529bdafffc4d",
+          "width": 607,
+          "height": 437
+        }
+      ]
+    },
+    {
+      "id": "math-112-9",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 9,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "有多少個正整數是 \\(18\\) 的倍數，同時也是 \\(216\\) 的因數？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(2\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(6\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(10\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(12\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "\\(216 \\div 18 = 12\\)，故所求正整數個數等於 \\(12\\) 的正因數個數。\\(12 = 2^2 \\times 3^1\\)，正因數共有 \\((2+1)(1+1) = 6\\) 個，選 (B)。"
+    },
+    {
+      "id": "math-112-10",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 10,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:polynomials-quadratics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "利用公式解可得一元二次方程式 \\(3x^2 - 11x - 1 = 0\\) 的兩解為 \\(a\\)、\\(b\\)，且 \\(a > b\\)，求 \\(a\\) 值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\frac{-11 + \\sqrt{109}}{6}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\frac{-11 + \\sqrt{133}}{6}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\frac{11 + \\sqrt{109}}{6}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\frac{11 + \\sqrt{133}}{6}\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "代入公式解：\\(x = \\frac{-(-11) \\pm \\sqrt{(-11)^2 - 4(3)(-1)}}{2(3)} = \\frac{11 \\pm \\sqrt{121 + 12}}{6} = \\frac{11 \\pm \\sqrt{133}}{6}\\)。因 \\(a > b\\)，故 \\(a = \\frac{11 + \\sqrt{133}}{6}\\)，選 (D)。"
+    },
+    {
+      "id": "math-112-11",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 11,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:linear-inequalities"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "業者販售含咖啡因飲料時通常會以紅、黃、綠三色來標示每杯飲料的咖啡因含量，各顏色的意義如表(一)所示。\n\n**表(一)**\n\n| 咖啡因含量標示 | 咖啡因含量 |\n| --- | --- |\n| 紅色 | 超過 200 毫克 |\n| 黃色 | 超過 100 毫克，但不超過 200 毫克 |\n| 綠色 | 不超過 100 毫克 |\n\n**表(二)**\n\n| 規格 | 容量 | 咖啡因含量標示 |\n| --- | --- | --- |\n| 中杯 | 360 毫升 | 黃色 |\n| 大杯 | 480 毫升 | 紅色 |\n\n我國建議每位成人一日的咖啡因攝取量不超過 \\(300\\) 毫克，歐盟則建議一日不超過 \\(400\\) 毫克。表(二)為某商店美式咖啡的容量及咖啡因含量標示，已知該店美式咖啡每毫升的咖啡因含量相同，判斷一位成人一日喝 \\(2\\) 杯該店中杯的美式咖啡，其咖啡因攝取量是否符合我國或歐盟的建議？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "符合我國也符合歐盟"
+        },
+        {
+          "key": "B",
+          "textMd": "不符合我國也不符合歐盟"
+        },
+        {
+          "key": "C",
+          "textMd": "符合我國，不符合歐盟"
+        },
+        {
+          "key": "D",
+          "textMd": "不符合我國，符合歐盟"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "設每毫升含咖啡因 \\(k\\) 毫克。中杯黃色知 \\(100 < 360k \\le 200\\)；大杯紅色知 \\(480k > 200 \\Rightarrow k > \\frac{5}{12}\\)。故 1 杯中杯含量 \\(360k > 360 \\times \\frac{5}{12} = 150\\) 毫克且 \\(\\le 200\\) 毫克。喝 2 杯中杯總量介於 \\((300, 400]\\) 毫克（大於 300 且不超過 400），因此不符合我國、符合歐盟，選 (D)。"
+    },
+    {
+      "id": "math-112-12",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 12,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:data-probability",
+      "topicTags": [
+        "math:data-probability:probability"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "盒玩的販售方式是將一款玩具裝在盒子中販賣，購買者只能從外盒知道購買的是哪一系列玩具，但無法知道是系列中的哪一款。圖(四)、圖(五)分別為動物系列、汽車系列盒玩中所有可能出現的款式。\n\n已知小友喜歡圖(四)中的 A 款、C 款，喜歡圖(五)中的 B 款，若他打算購買圖(四)的盒玩一盒，且他買到圖(四)中每款玩具的機會相等；他也打算購買圖(五)的盒玩一盒，且他買到圖(五)中每款玩具的機會相等，則他買到的兩盒盒玩內的玩具都是他喜歡的款式的機率為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\frac{1}{15}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\frac{1}{10}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\frac{2}{11}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\frac{3}{11}\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "圖(四)共有 6 款（A～F），喜歡的機率為 \\(\\frac{2}{6} = \\frac{1}{3}\\)；圖(五)共有 5 款（A～E），喜歡的機率為 \\(\\frac{1}{5}\\)。兩者皆為喜歡款式的機率為 \\(\\frac{1}{3} \\times \\frac{1}{5} = \\frac{1}{15}\\)，故選 (A)。",
+      "images": [
+        {
+          "id": "math-112-q12_fig4_5",
+          "role": "stem",
+          "path": "assets/images/math/112/q12_fig4_5.webp",
+          "sha256": "02a81eee15ee1fc5671d717ed76005f8a99bb79c48b5af719cabec2716614fb1",
+          "width": 1828,
+          "height": 666
+        }
+      ]
+    },
+    {
+      "id": "math-112-13",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 13,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:triangles-parallel"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(六)，直角柱 \\(ABCDEF\\) 的底面為直角三角形。若 \\(\\angle ABC = \\angle DEF = 90^\\circ\\)，\\(\\overline{BC} > \\overline{AB} > \\overline{BE}\\)，則連接 \\(\\overline{AE}\\) 後，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\angle ACB < \\angle FDE\\)，\\(\\angle AEB > \\angle ACB\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\angle ACB < \\angle FDE\\)，\\(\\angle AEB < \\angle ACB\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\angle ACB > \\angle FDE\\)，\\(\\angle AEB > \\angle ACB\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\angle ACB > \\angle FDE\\)，\\(\\angle AEB < \\angle ACB\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "直角三角形中，\\(\\tan \\angle ACB = \\frac{\\overline{AB}}{\\overline{BC}} < 1 \\Rightarrow \\angle ACB < 45^\\circ\\)；底面全等知 \\(\\angle FDE = \\angle CAB > 45^\\circ\\)，故 \\(\\angle ACB < \\angle FDE\\)。又 \\(\\overline{BE} < \\overline{AB} < \\overline{BC}\\)，在 \\(\\mathrm{Rt}\\triangle ABE\\) 中 \\(\\tan \\angle AEB = \\frac{\\overline{AB}}{\\overline{BE}} > 1 \\Rightarrow \\angle AEB > 45^\\circ > \\angle ACB\\)，故選 (A)。",
+      "images": [
+        {
+          "id": "math-112-q13_fig6",
+          "role": "stem",
+          "path": "assets/images/math/112/q13_fig6.webp",
+          "sha256": "fd2a290c94f34393e0dcc06715418bf79587a0805025f49404d1d4e79de6722d",
+          "width": 533,
+          "height": 675
+        }
+      ]
+    },
+    {
+      "id": "math-112-14",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 14,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:functions-graphs"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "坐標平面上有兩個二次函數的圖形，其頂點 \\(P\\)、\\(Q\\) 皆在 \\(x\\) 軸上，且有一水平線與兩圖形相交於 \\(A\\)、\\(B\\)、\\(C\\)、\\(D\\) 四點，各點位置如圖(七)所示。若 \\(\\overline{AB} = 10\\)，\\(\\overline{BC} = 5\\)，\\(\\overline{CD} = 6\\)，則 \\(\\overline{PQ}\\) 的長度為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(7\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(8\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(9\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(10\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "兩拋物線對稱軸分別通過頂點 \\(P\\)、\\(Q\\)，故 \\(P\\) 的 \\(x\\) 坐標為弦 \\(\\overline{AC}\\) 之中點，\\(Q\\) 的 \\(x\\) 坐標為弦 \\(\\overline{BD}\\) 之中點。設 \\(A\\) 坐標為 \\(0\\)，則 \\(B=10, C=15, D=21\\)；\\(P\\) 在 \\(\\frac{0+15}{2}=7.5\\)，\\(Q\\) 在 \\(\\frac{10+21}{2}=15.5\\)，故 \\(\\overline{PQ} = 15.5 - 7.5 = 8\\)，選 (B)。",
+      "images": [
+        {
+          "id": "math-112-q14_fig7",
+          "role": "stem",
+          "path": "assets/images/math/112/q14_fig7.webp",
+          "sha256": "9d5f31a94d5c6da2f22025ed86c987fe1aa9d0daf049bc3925cf392b3953eef7",
+          "width": 704,
+          "height": 475
+        }
+      ]
+    },
+    {
+      "id": "math-112-15",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 15,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:roots-sequences"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "若想在等差數列 \\(1, 2, 3, 4, 5\\) 中插入一些數，使得新的數列也是等差數列，且新的數列的首項仍是 \\(1\\)，末項仍是 \\(5\\)，則新的數列的項數可能為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(11\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(15\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(30\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(33\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "原數列相鄰兩項皆差 1，共 4 個間隔。設每個間隔再平分成 \\(k\\) 小段（\\(k\\) 為正整數），則總間隔數為 \\(4k\\)，總項數為 \\(4k + 1\\)（除以 4 餘 1）。檢查選項僅 \\(33 = 4 \\times 8 + 1\\) 符合，故選 (D)。"
+    },
+    {
+      "id": "math-112-16",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 16,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:linear-inequalities"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "已知某速食店販售的套餐內容為一片雞排和一杯可樂，且一份套餐的價錢比單點一片雞排再單點一杯可樂的總價錢便宜 \\(40\\) 元。阿俊打算到該速食店買兩份套餐，若他發現店內有單點一片雞排就再送一片雞排的促銷活動，且單點一片雞排再單點兩杯可樂的總價錢，比兩份套餐的總價錢便宜 \\(10\\) 元，則根據題意可得到下列哪一個結論？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "一份套餐的價錢必為 \\(140\\) 元"
+        },
+        {
+          "key": "B",
+          "textMd": "一份套餐的價錢必為 \\(120\\) 元"
+        },
+        {
+          "key": "C",
+          "textMd": "單點一片雞排的價錢必為 \\(90\\) 元"
+        },
+        {
+          "key": "D",
+          "textMd": "單點一片雞排的價錢必為 \\(70\\) 元"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "設雞排 \\(x\\) 元、可樂 \\(y\\) 元、套餐 \\(s\\) 元。依題意 \\(s = x + y - 40\\)，且 \\(x + 2y = 2s - 10 = 2(x + y - 40) - 10 = 2x + 2y - 90\\)，消去 \\(2y\\) 得 \\(x = 90\\)，故單點一片雞排必為 90 元，選 (C)。"
+    },
+    {
+      "id": "math-112-17",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 17,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:similarity-circles"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(八)的方格紙中，每個方格的邊長為 \\(1\\)，\\(A\\)、\\(O\\) 兩點皆在格線的交點上。今在此方格紙格線的交點上另外找兩點 \\(B\\)、\\(C\\)，使得 \\(\\triangle ABC\\) 的外心為 \\(O\\)，求 \\(\\overline{BC}\\) 的長度為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(4\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(5\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\sqrt{10}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\sqrt{20}\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "設 \\(O = (0, 0)\\)，觀察方格得 \\(A = (1, 3)\\)，外接圓半徑 \\(r = \\overline{OA} = \\sqrt{1^2 + 3^2} = \\sqrt{10}\\)。在格紙範圍（\\(x \\in [-3, 5], y \\in [0, 4]\\)）內滿足 \\(x^2 + y^2 = 10\\) 的其餘格點只有 \\(B = (-3, 1)\\) 與 \\(C = (3, 1)\\) 嗎？確認方格寬度：\\(O\\) 左 2 格、右 6 格（共 8 格），高 4 格，故滿足 \\(x^2 + y^2 = 10\\) 的另外兩點為 \\((-1, 3)\\) 與 \\((3, 1)\\)！其距離 \\(\\overline{BC} = \\sqrt{(3-(-1))^2 + (1-3)^2} = \\sqrt{16 + 4} = \\sqrt{20}\\)，故選 (D)。",
+      "images": [
+        {
+          "id": "math-112-q17_fig8",
+          "role": "stem",
+          "path": "assets/images/math/112/q17_fig8.webp",
+          "sha256": "072e86185c8239f243f8b664d4a117f1004cd1f081a21600e359e980bccdee35",
+          "width": 899,
+          "height": 628
+        }
+      ]
+    },
+    {
+      "id": "math-112-18",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 18,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:linear-inequalities"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "樂樂停車場為 24 小時營業，其收費方式如表(三)所示。\n\n**表(三)**\n\n| 停車時段 | 收費方式 |\n| --- | --- |\n| 08:00～20:00 | 20 元／小時（該時段最多收 100 元） |\n| 20:00～08:00 | 5 元／小時（該時段最多收 30 元） |\n\n*註：若進場與離場時間不在同一時段，則兩時段分別計費。*\n\n已知阿虹某日 10:00 進場停車，停了 \\(x\\) 小時後離場，\\(x\\) 為整數。若阿虹離場的時間介於當日的 20:00～24:00 間，則他此次停車的費用為多少元？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(5x + 30\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(5x + 50\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(5x + 150\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(5x + 200\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "10:00～20:00 共 10 小時，原價 200 元超過上限，收最高 100 元；20:00 後停了 \\((x - 10)\\) 小時（介於 0～4 小時，未逾 30 元上限），費用為 \\(5(x - 10)\\) 元。總費用為 \\(100 + 5(x - 10) = 5x + 50\\) 元，故選 (B)。"
+    },
+    {
+      "id": "math-112-19",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 19,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:similarity-circles"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(九)為一圓形紙片，\\(A\\)、\\(B\\)、\\(C\\) 為圓周上三點，其中 \\(\\overline{AC}\\) 為直徑。今以 \\(\\overline{AB}\\) 為摺線將紙片向右摺後，紙片蓋住部分的 \\(\\overline{AC}\\)，而 \\(\\widehat{AB}\\) 上與 \\(\\overline{AC}\\) 重疊的點為 \\(D\\)，如圖(十)所示。若 \\(\\widehat{BC} = 35^\\circ\\)，則 \\(\\widehat{AD}\\) 的度數為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(105\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(110\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(120\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(145\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "因 \\(\\overline{AC}\\) 為直徑，半圓弧 \\(\\widehat{ABC} = 180^\\circ\\)，故 \\(\\widehat{AB} = 180^\\circ - 35^\\circ = 145^\\circ\\)。對摺後 \\(\\widehat{AD}\\) 與原圓上 \\(\\widehat{AB}\\) 對應相等度數，圓周角 \\(\\angle BAC = \\frac{1}{2}\\widehat{BC} = 17.5^\\circ\\)，摺後兩邊對稱，\\(\\overline{AC}\\) 夾角為 \\(17.5^\\circ\\) 故圓心角對應弦長等於原 \\(\\widehat{AB}\\) 中扣掉對稱弧 \\(\\widehat{BC} = 35^\\circ\\)，即 \\(\\widehat{AD} = 180^\\circ - 2 \\times 35^\\circ = 110^\\circ\\)，選 (B)。",
+      "images": [
+        {
+          "id": "math-112-q19_fig9_10",
+          "role": "stem",
+          "path": "assets/images/math/112/q19_fig9_10.webp",
+          "sha256": "8fcb467ede6842cef22cff76f74db264900180749285914da3a049168731ec18",
+          "width": 932,
+          "height": 566
+        }
+      ]
+    },
+    {
+      "id": "math-112-20",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 20,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:triangles-parallel"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(十一)，\\(\\triangle ABC\\) 中，\\(D\\) 點在 \\(\\overline{BC}\\) 上，且 \\(\\overline{BD}\\) 的中垂線與 \\(\\overline{AB}\\) 相交於 \\(E\\) 點，\\(\\overline{CD}\\) 的中垂線與 \\(\\overline{AC}\\) 相交於 \\(F\\) 點。已知 \\(\\triangle ABC\\) 的三個內角皆不相等，根據圖(十一)中標示的角，判斷下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\angle 1 = \\angle 3\\)，\\(\\angle 2 = \\angle 4\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\angle 1 = \\angle 3\\)，\\(\\angle 2 \\ne \\angle 4\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\angle 1 \\ne \\angle 3\\)，\\(\\angle 2 = \\angle 4\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\angle 1 \\ne \\angle 3\\)，\\(\\angle 2 \\ne \\angle 4\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "由中垂線性質知 \\(\\overline{EB} = \\overline{ED} \\Rightarrow \\angle EDB = \\angle B\\)，故外角 \\(\\angle 1 = 2\\angle B\\)；同理 \\(\\angle 3 = 2\\angle C\\)。因三內角皆不相等（\\(\\angle B \\ne \\angle C\\)），得 \\(\\angle 1 \\ne \\angle 3\\)。又 \\(\\angle 2 = 180^\\circ - \\angle EDB - \\angle FDC = 180^\\circ - \\angle B - \\angle C = \\angle A = \\angle 4\\)，故選 (C)。",
+      "images": [
+        {
+          "id": "math-112-q20_fig11",
+          "role": "stem",
+          "path": "assets/images/math/112/q20_fig11.webp",
+          "sha256": "1874f32686b97186227f9db919348a71e1abe0a1e7ed86fe069be13a3f9348bf",
+          "width": 641,
+          "height": 532
+        }
+      ]
+    },
+    {
+      "id": "math-112-21",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 21,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "有一東西向的直線吊橋橫跨溪谷，小維、阿良分別從西橋頭、東橋頭同時開始往吊橋的另一頭筆直地走過去，如圖(十二)所示。已知小維從西橋頭走了 \\(84\\) 步，阿良從東橋頭走了 \\(60\\) 步時，兩人在吊橋上的某點交會，且交會之後阿良再走 \\(70\\) 步恰好走到西橋頭。若小維每步的距離相等，阿良每步的距離相等，則交會之後小維再走多少步會恰好走到東橋頭？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(46\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(50\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(60\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(72\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "同一段西橋頭至交會點的距離，小維走 84 步、阿良走 70 步，故每步步長比（小維：阿良）\\(= 70 : 84 = 5 : 6\\)。交會點至東橋頭距離阿良走 60 步，換算小維需走 \\(60 \\times \\frac{6}{5} = 72\\) 步，故選 (D)。",
+      "images": [
+        {
+          "id": "math-112-q21_fig12",
+          "role": "stem",
+          "path": "assets/images/math/112/q21_fig12.webp",
+          "sha256": "e847627f132fd2eb95af27366a29506d7a3cd68c798309b0d84ea1b06ef1d812",
+          "width": 1733,
+          "height": 612
+        }
+      ]
+    },
+    {
+      "id": "math-112-22",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 22,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:similarity-circles"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(十三)，正方形 \\(ABCD\\) 與 \\(\\triangle EBC\\) 中，\\(\\overline{AD}\\) 分別與 \\(\\overline{EB}\\)、\\(\\overline{EC}\\) 相交於 \\(F\\) 點、\\(G\\) 點。若 \\(\\triangle EBG\\) 的面積為 \\(6\\)，正方形 \\(ABCD\\) 的面積為 \\(16\\)，則 \\(\\overline{FG}\\) 與 \\(\\overline{BC}\\) 的長度比為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(3 : 5\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(3 : 6\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(3 : 7\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(3 : 8\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "正方形邊長為 \\(4\\)，故 \\(\\triangle GBC\\) 面積為 \\(\\frac{1}{2} \\times 4 \\times 4 = 8\\)。因此 \\(\\frac{\\overline{EG}}{\\overline{GC}} = \\frac{\\triangle EBG}{\\triangle GBC} = \\frac{6}{8} = \\frac{3}{4}\\Rightarrow \\frac{\\overline{EG}}{\\overline{EC}} = \\frac{3}{7}\\)。因 \\(\\overline{FG} \\parallel \\overline{BC}\\)，\\(\\triangle EFG \\sim \\triangle EBC\\)，故 \\(\\overline{FG} : \\overline{BC} = 3 : 7\\)，選 (C)。",
+      "images": [
+        {
+          "id": "math-112-q22_fig13",
+          "role": "stem",
+          "path": "assets/images/math/112/q22_fig13.webp",
+          "sha256": "497a9915daf73f3294726ed4e71daf9dfece983a65542aa0fb0198b4900cfd8c",
+          "width": 449,
+          "height": 767
+        }
+      ]
+    },
+    {
+      "id": "math-112-23",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 23,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:similarity-circles"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(十四)，矩形 \\(ABCD\\) 中，\\(\\overline{AB} = 6\\)，\\(\\overline{AD} = 8\\)，且有一點 \\(P\\) 從 \\(B\\) 點沿著 \\(\\overline{BD}\\) 往 \\(D\\) 點移動。若過 \\(P\\) 點作 \\(\\overline{AB}\\) 的垂線交 \\(\\overline{AB}\\) 於 \\(E\\) 點，過 \\(P\\) 點作 \\(\\overline{AD}\\) 的垂線交 \\(\\overline{AD}\\) 於 \\(F\\) 點，則 \\(\\overline{EF}\\) 的長度最小為多少？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\frac{14}{5}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\frac{24}{5}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(5\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(7\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "四邊形 \\(AEPF\\) 為矩形，故 \\(\\overline{EF} = \\overline{AP}\\)。當 \\(\\overline{AP} \\perp \\overline{BD}\\) 時 \\(\\overline{AP}\\) 最短，即 \\(\\mathrm{Rt}\\triangle ABD\\) 斜邊上的高。斜邊 \\(\\overline{BD} = \\sqrt{6^2 + 8^2} = 10\\)，故最短距離為 \\(\\frac{6 \\times 8}{10} = \\frac{24}{5}\\)，選 (B)。",
+      "images": [
+        {
+          "id": "math-112-q23_fig14",
+          "role": "stem",
+          "path": "assets/images/math/112/q23_fig14.webp",
+          "sha256": "c2555a0d27cce133965e2bbd1a4174df4255c68110e7997a53f3e792cc4644ed",
+          "width": 633,
+          "height": 507
+        }
+      ]
+    },
+    {
+      "id": "math-112-24-s1",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 24,
+      "sectionNumber": 1,
+      "groupId": "math-112-g24",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "math:data-probability",
+      "topicTags": [
+        "math:data-probability:statistics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(十五)為某機構於 2020 年繪製的四個國家 65 歲以上人口占總人口百分比之折線圖，其中 2020 年之後的數值為推估值。\n\n根據圖(十五)推測，下列哪一個國家從進入「高齡社會」到進入「超高齡社會」所花的時間最短？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "法國"
+        },
+        {
+          "key": "B",
+          "textMd": "義大利"
+        },
+        {
+          "key": "C",
+          "textMd": "美國"
+        },
+        {
+          "key": "D",
+          "textMd": "韓國"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "從 14% 升至 20% 所跨的水平年份間隔愈短（曲線愈陡），耗時愈短。圖中韓國曲線在 14%～20% 間最陡峭（約 2018～2025 年，僅約 7 年），明顯短於法、義、美，故選 (D)。",
+      "images": [
+        {
+          "id": "math-112-q24_fig15",
+          "role": "stem",
+          "path": "assets/images/math/112/q24_fig15.webp",
+          "sha256": "969e7a59628e4116fec96464c8a6bfed2f42caf2faf5385f4d4c858f2cbfe376",
+          "width": 1700,
+          "height": 829
+        }
+      ]
+    },
+    {
+      "id": "math-112-25-s2",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 25,
+      "sectionNumber": 1,
+      "groupId": "math-112-g24",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "math:data-probability",
+      "topicTags": [
+        "math:data-probability:statistics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "已知 2019 年我國進入「高齡社會」，預測 2025 年會進入「超高齡社會」。假設我國 2019 年與 2025 年總人口數皆為 \\(2300\\) 萬人，且 2019 年我國 65 歲以上人口占總人口的百分比恰好達到「高齡社會」的最低標準，則根據上述預測，關於我國 65 歲以上人口數，2025 年與 2019 年相比至少增加了多少萬人？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(138\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(161\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(322\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(460\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "高齡社會最低標準為 \\(14\\%\\)，超高齡社會最低標準為 \\(20\\%\\)，至少增加 \\(20\\% - 14\\% = 6\\%\\)。因此至少增加 \\(2300 \\times 6\\% = 138\\) 萬人，故選 (A)。"
+    },
+    {
+      "id": "math-112-nc2-1",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 1,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "free_response",
+      "chapterId": "math:non-choice",
+      "topicTags": [
+        "math:non-choice:modeling-proof"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "A、B 兩廠牌的疫苗皆進行實驗以計算其疫苗效力。兩廠牌的疫苗實驗人數皆為 \\(30000\\) 人，各廠牌實驗人數中一半的人施打疫苗，另一半的人施打不具疫苗成分的安慰劑。經過一段時間後觀察得知，在 A 廠牌的實驗中，施打疫苗後仍感染的人數為 \\(50\\) 人，施打安慰劑後感染的人數為 \\(500\\) 人。而疫苗效力的算式如下：\n\n\\[\\text{疫苗效力} = (1 - p \\div q) \\times 100\\%\\]\n\n其中 \\(p = \\frac{\\text{施打疫苗後仍感染的人數}}{\\text{施打疫苗的人數}}\\)，\\(q = \\frac{\\text{施打安慰劑後感染的人數}}{\\text{施打安慰劑的人數}}\\)。\n\n請根據上述資訊回答下列問題，完整寫出你的解題過程並詳細解釋：\n\n(1) 根據實驗數據算出 A 廠牌的疫苗效力為多少？\n(2) 若 B 廠牌的實驗數據算出的疫苗效力高於 A 廠牌，請詳細說明 B 廠牌的實驗中施打疫苗後仍感染的人數，是否一定低於 A 廠牌實驗中施打疫苗後仍感染的人數？",
+      "options": [],
+      "answer": "rubric_self_assessed",
+      "explanationMd": "(1) 各組人數皆為 \\(15000\\) 人，\\(p = \\frac{50}{15000}\\)，\\(q = \\frac{500}{15000}\\)，故 \\(p \\div q = \\frac{50}{500} = 0.1\\)，疫苗效力為 \\((1 - 0.1) \\times 100\\% = 90\\%\\)。(2) 不一定。因疫苗效力取決於比值 \\(\\frac{p}{q} = \\frac{\\text{疫苗組感染人數}}{\\text{安慰劑組感染人數}}\\)。若 B 廠牌安慰劑組感染人數較多（例如 1000 人），即使疫苗組感染 60 人（多於 50 人），其 \\(p \\div q = 0.06\\)，效力達 \\(94\\% > 90\\%\\)。",
+      "payload": {
+        "scoringMode": "rubricLevels",
+        "referenceAnswer": "(1) 90%。疫苗組與安慰劑組各 15000 人，p=50/15000，q=500/15000，p÷q=50/500=0.1，效力=(1-0.1)×100%=90%。\n(2) 不一定。因人數相同，p÷q 等於兩組感染人數比值。若 B 廠牌安慰劑組感染人數較高（如 1000 人），即使疫苗組感染 60 人（>50 人），效力=(1-60/1000)×100%=94%>90%，故不一定較低。",
+        "rubric": {
+          "maxLevel": 3,
+          "levels": [
+            {
+              "level": 0,
+              "descriptionMd": "未作答或無法代入公式求得 A 廠牌疫苗效力，亦無合理比較邏輯。"
+            },
+            {
+              "level": 1,
+              "descriptionMd": "正確求得第 (1) 小題 90%，但第 (2) 小題回答錯誤或未說明理由。"
+            },
+            {
+              "level": 2,
+              "descriptionMd": "第 (1) 小題正確算出 90%，第 (2) 小題回答「不一定」並提及需同時考慮安慰劑組感染人數，但反例或推導略欠嚴謹。"
+            },
+            {
+              "level": 3,
+              "descriptionMd": "完整算出 90%，明確推導出 p÷q 等於兩組感染人數比值，並舉出合法反例（如 60/1000）論證「不一定」。"
+            }
+          ],
+          "axes": [
+            {
+              "id": "strategy",
+              "labelMd": "解題策略：正確化簡比率關係並理解比值大小同時受分子與分母影響。"
+            },
+            {
+              "id": "expression",
+              "labelMd": "表達過程：步驟清楚、能提出具體數字反例支持結論。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "math-112-nc2-2",
+      "subject": "math",
+      "year": 112,
+      "questionNumber": 2,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "free_response",
+      "chapterId": "math:non-choice",
+      "topicTags": [
+        "math:non-choice:modeling-proof"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "小儀利用一副撲克牌摺疊出一個環套，如圖(十六)所示。環套的上視圖為邊長 \\(6\\) 公分的正八邊形，如圖(十七)所示。\n\n請根據上述資訊回答下列問題，完整寫出你的解題過程並詳細解釋：\n\n(1) 圖(十七)的正八邊形的一個內角度數為多少？\n(2) 已知有一個圓柱形花瓶其底面半徑為 \\(8\\) 公分，假設不考慮花瓶與環套厚度，判斷圖(十六)的環套是否能在不變形的前提下，套在此圓柱形花瓶側面外圍？\n\n*註：圖(十八)呈現 \\(45^\\circ-45^\\circ-90^\\circ\\) 的三角形與 \\(22.5^\\circ-67.5^\\circ-90^\\circ\\) 的三角形，當斜邊為 \\(1\\) 時的兩股近似值，供作答時參考。*",
+      "options": [],
+      "answer": "rubric_self_assessed",
+      "explanationMd": "(1) 正八邊形內角和為 \\((8 - 2) \\times 180^\\circ = 1080^\\circ\\)，每個內角為 \\(1080^\\circ \\div 8 = 135^\\circ\\)。(2) 無法套上。連接正八邊形中心 \\(O\\) 與相鄰兩頂點 \\(A, B\\)，得頂角 \\(45^\\circ\\)、底角 \\(67.5^\\circ\\) 的等腰三角形。作高 \\(\\overline{OM} \\perp \\overline{AB}\\) 形成 \\(22.5^\\circ-67.5^\\circ-90^\\circ\\) 直角三角形，\\(\\overline{MB} = 3\\) 公分。參考圖(十八)，邊心距 \\(\\overline{OM} \\approx 3 \\times \\frac{0.92}{0.38} \\approx 7.26\\) 公分，小於花瓶半徑 \\(8\\) 公分，故環套無法在不變形下套入花瓶外圍。",
+      "images": [
+        {
+          "id": "math-112-nc2_fig16",
+          "role": "stem",
+          "path": "assets/images/math/112/nc2_fig16.webp",
+          "sha256": "3ad85ccb3d9b860700eaa0a4a03643b5964979964cb6b67f86c44a58a87df122",
+          "width": 541,
+          "height": 616
+        },
+        {
+          "id": "math-112-nc2_fig17",
+          "role": "stem",
+          "path": "assets/images/math/112/nc2_fig17.webp",
+          "sha256": "1af79135e1dcb7792feab991036218dc3ffdee9d3bf4f26ac165b5c28475b9e0",
+          "width": 579,
+          "height": 621
+        },
+        {
+          "id": "math-112-nc2_fig18",
+          "role": "stem",
+          "path": "assets/images/math/112/nc2_fig18.webp",
+          "sha256": "2c1a7aa69989898999cd06ff51722ffa08b8f912ed6ded525baecfc26422b974",
+          "width": 1132,
+          "height": 824
+        }
+      ],
+      "payload": {
+        "scoringMode": "rubricLevels",
+        "referenceAnswer": "(1) 135°。正八邊形一內角 = (8-2)×180° ÷ 8 = 135°。\n(2) 不能（無法套上）。正八邊形中心 O 至一邊 AB 作高 OM，得 ∠AOM = 22.5°、MB = 3 公分。由圖(十八)直角三角形比例 OM : 3 ≈ 0.92 : 0.38，求得 OM ≈ 7.26 公分。因內切圓半徑（邊心距）7.26 公分 < 花瓶半徑 8 公分，故無法在不變形下套入花瓶。",
+        "rubric": {
+          "maxLevel": 3,
+          "levels": [
+            {
+              "level": 0,
+              "descriptionMd": "未作答或與題意無關，未能算出正八邊形內角，亦無法建立圓與正八邊形的大小比較。"
+            },
+            {
+              "level": 1,
+              "descriptionMd": "正確算出第 (1) 小題 135°，但第 (2) 小題未能有效比較邊心距與半徑。"
+            },
+            {
+              "level": 2,
+              "descriptionMd": "算出 135° 並嘗試利用邊心距與半徑 8 公分比較（如使用 0.92/0.38），但在計算近似值或說明文字上略有疏失。"
+            },
+            {
+              "level": 3,
+              "descriptionMd": "完整算出 135° 與邊心距約 7.26 公分（或算出所需最小半徑對應邊長大於 6 公分），清楚比較小於 8 公分故無法套上。"
+            }
+          ],
+          "axes": [
+            {
+              "id": "strategy",
+              "labelMd": "解題策略：辨識判斷能否套入的關鍵在於正八邊形邊心距與圓半徑之比較。"
+            },
+            {
+              "id": "expression",
+              "labelMd": "表達過程：善用參考圖近似值完成運算並完整寫出大小比較與結論。"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

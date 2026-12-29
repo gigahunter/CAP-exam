@@ -2,3 +2,4 @@ subject,year,sampled_numbers,transcriber,reviewer,ai_assisted,result,date,audio_
 english,114,101-121,ai-gemini,ai-second-pass(user-delegated),true,pass,2026-12-29,https://cap.rcpet.edu.tw/exam/114/114exam.html,使用者授權 AI 二次核對，待後續人工可選抽查；114P_Listening.zip 音檔未入倉
 english,113,101-121,ai-gemini,ai-second-pass(user-delegated),true,pass,2026-12-29,https://cap.rcpet.edu.tw/exam/113/113exam.html,使用者授權 AI 二次核對，待後續人工可選抽查；113_Listening.zip 音檔未入倉
 english,115,101-121,ai-gemini,ai-second-pass(user-delegated),true,pass,2026-12-29,https://cap.rcpet.edu.tw/exam/115/115exam.html,使用者授權 AI 二次核對，待後續人工可選抽查（備註 english-115-114 網址 www.nec.nch.gov）；115P_Listening.zip 音檔未入倉
+english,112,101-121,ai-gemini,ai-second-pass(user-delegated),true,pass,2026-12-29,https://cap.rcpet.edu.tw/exam/112/112exam.html,使用者授權 AI 二次核對，待後續人工可選抽查；112P_Listening.zip 音檔未入倉
