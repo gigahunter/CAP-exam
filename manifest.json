@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "bundleVersion": "2026.12.29.5",
-  "generatedAt": "2026-12-29T07:23:57Z",
+  "bundleVersion": "2026.12.29.6",
+  "generatedAt": "2026-12-29T08:30:14Z",
   "minAppSchemaVersion": 11,
   "subjects": [
     {
@@ -4126,6 +4126,181 @@
       "year": 115,
       "sha256": "5ebac11993c689ab49c1dc17e7523b2e45a59005bb60680750e9cbbd81cf795c",
       "bytes": 48188
+    },
+    "data/blueprints/chinese/111.json": {
+      "kind": "blueprint",
+      "subject": "chinese",
+      "year": 111,
+      "sha256": "c64b3638cdb7bc370239d97000b5b9fff2e2fd7b69e02ab23982fc2fd93425f6",
+      "bytes": 11661
+    },
+    "data/blueprints/chinese/112.json": {
+      "kind": "blueprint",
+      "subject": "chinese",
+      "year": 112,
+      "sha256": "d8f61f2af5afdcb5c57f9488de703f58439a9ed1ab28b59e544796b2ee944b9c",
+      "bytes": 11704
+    },
+    "data/blueprints/chinese/113.json": {
+      "kind": "blueprint",
+      "subject": "chinese",
+      "year": 113,
+      "sha256": "19d120fafa8ae22a2e57c1b9afd348dc65f191fb61b835c61a355b3754206e35",
+      "bytes": 11539
+    },
+    "data/blueprints/chinese/114.json": {
+      "kind": "blueprint",
+      "subject": "chinese",
+      "year": 114,
+      "sha256": "220b9f7f195674296045208afefabe41efa215a78d0beb4144aad2f867cef675",
+      "bytes": 11704
+    },
+    "data/blueprints/chinese/115.json": {
+      "kind": "blueprint",
+      "subject": "chinese",
+      "year": 115,
+      "sha256": "371ebe4e279abd7f175c54ea523b33d22c42e58897e8f8af6d9ebb3790ab3d51",
+      "bytes": 11582
+    },
+    "data/blueprints/english/111.json": {
+      "kind": "blueprint",
+      "subject": "english",
+      "year": 111,
+      "sha256": "b757ac53637274bd41ae78f793d5f5798d0cf84b792c0afcd5616a074535a615",
+      "bytes": 17391
+    },
+    "data/blueprints/english/112.json": {
+      "kind": "blueprint",
+      "subject": "english",
+      "year": 112,
+      "sha256": "ebeac9a052b168b4947adf01322df84a3a004bdcec94bcabb9d3570ad35dce0b",
+      "bytes": 17262
+    },
+    "data/blueprints/english/113.json": {
+      "kind": "blueprint",
+      "subject": "english",
+      "year": 113,
+      "sha256": "afb1ea7129dadbb5413625f62e4c698db6107b710df6c895d1b9318263358ba2",
+      "bytes": 17348
+    },
+    "data/blueprints/english/114.json": {
+      "kind": "blueprint",
+      "subject": "english",
+      "year": 114,
+      "sha256": "5627fc9a6b39f4df202af8c0f62eb048fd073a8dae1c7ae2de3c5079c7352d80",
+      "bytes": 17434
+    },
+    "data/blueprints/english/115.json": {
+      "kind": "blueprint",
+      "subject": "english",
+      "year": 115,
+      "sha256": "7e0d911504527a794abb7dd8d9c2ee978805904f861e66045b3aaa24646d84d5",
+      "bytes": 17434
+    },
+    "data/blueprints/math/111.json": {
+      "kind": "blueprint",
+      "subject": "math",
+      "year": 111,
+      "sha256": "c002cc59a1178eefa25091c5839e8abf58ad3ed0069f9768296c0d15d7eb6ede",
+      "bytes": 7478
+    },
+    "data/blueprints/math/112.json": {
+      "kind": "blueprint",
+      "subject": "math",
+      "year": 112,
+      "sha256": "e18e664e3d9389f34d2177567450b2a4f880b57d1d8761e873fd24cf570ae8b5",
+      "bytes": 7478
+    },
+    "data/blueprints/math/113.json": {
+      "kind": "blueprint",
+      "subject": "math",
+      "year": 113,
+      "sha256": "c7f769ebc4781523c45548f356926c090e4dcbbc5664c663eadadc1af1174829",
+      "bytes": 7478
+    },
+    "data/blueprints/math/114.json": {
+      "kind": "blueprint",
+      "subject": "math",
+      "year": 114,
+      "sha256": "a2b5ac27bbbc5f08a0597e054352fbcb46ec93071ed490c4c34ff360bdca7aa9",
+      "bytes": 7478
+    },
+    "data/blueprints/math/115.json": {
+      "kind": "blueprint",
+      "subject": "math",
+      "year": 115,
+      "sha256": "b3981df272aafe3fd8192035f0eb28ff7456531f4429bba296f355bfda950651",
+      "bytes": 7518
+    },
+    "data/blueprints/nature/111.json": {
+      "kind": "blueprint",
+      "subject": "nature",
+      "year": 111,
+      "sha256": "882229ad388bb8e54686b94a35fcf30e5b438ffe78de9e86d0ae299d515244ac",
+      "bytes": 12966
+    },
+    "data/blueprints/nature/112.json": {
+      "kind": "blueprint",
+      "subject": "nature",
+      "year": 112,
+      "sha256": "9dc3a1fb5e25f378b6954166b47e4d5970bfdef4fd53259393a14d4de1bb2681",
+      "bytes": 12924
+    },
+    "data/blueprints/nature/113.json": {
+      "kind": "blueprint",
+      "subject": "nature",
+      "year": 113,
+      "sha256": "e4c1e7ad45bf18b76f9a1a2f1804515ff726f16c6ff14ecb06bb3ce485056318",
+      "bytes": 12966
+    },
+    "data/blueprints/nature/114.json": {
+      "kind": "blueprint",
+      "subject": "nature",
+      "year": 114,
+      "sha256": "15c7d53eef01e2b8cfdeb6aae2b6a167cb885b29b68319bf2f90b90ffdac0ab7",
+      "bytes": 13089
+    },
+    "data/blueprints/nature/115.json": {
+      "kind": "blueprint",
+      "subject": "nature",
+      "year": 115,
+      "sha256": "4a05021dc0060eabe089a42506e923d2aff6b16106b6872c21d5c192e80704b1",
+      "bytes": 12966
+    },
+    "data/blueprints/social/111.json": {
+      "kind": "blueprint",
+      "subject": "social",
+      "year": 111,
+      "sha256": "344927a37cba57d1896dd88c788e4e37fb9e5415299c70b135742c52010733ec",
+      "bytes": 14167
+    },
+    "data/blueprints/social/112.json": {
+      "kind": "blueprint",
+      "subject": "social",
+      "year": 112,
+      "sha256": "7ac7cdc487ac0975c186f596b2bea8d74d945e7e3b51db80154090320dc89df4",
+      "bytes": 14167
+    },
+    "data/blueprints/social/113.json": {
+      "kind": "blueprint",
+      "subject": "social",
+      "year": 113,
+      "sha256": "e212f00c415067590105bbbc3e982e0d9beb4130a7f1857bec9024ee14a64130",
+      "bytes": 14002
+    },
+    "data/blueprints/social/114.json": {
+      "kind": "blueprint",
+      "subject": "social",
+      "year": 114,
+      "sha256": "bc4ec52901e732d516ea0db286ed556c010989a4ef6976b7493081e61ee2f7d8",
+      "bytes": 14209
+    },
+    "data/blueprints/social/115.json": {
+      "kind": "blueprint",
+      "subject": "social",
+      "year": 115,
+      "sha256": "a263694663eb8e11a95bb58a926a2100d87bed98306fb2bd3b9b5f4ac08a46db",
+      "bytes": 14002
     },
     "data/curriculum/chinese.json": {
       "kind": "curriculum",
