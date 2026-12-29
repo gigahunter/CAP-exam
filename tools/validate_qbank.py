@@ -35,9 +35,17 @@ ALLOWED_AUDIO_SOURCES = {"official", "synthetic"}
 ALLOWED_SCORING_MODES = {"exactMatch", "rubricLevels"}
 ALLOWED_QUESTION_SOURCES = {"official", "ai_generated"}
 
-SAFE_REL_PATH_RE = re.compile(r"^(data|assets)/[a-z0-9\-_/]+\.(json|webp|md|m4a)$")
+SAFE_REL_PATH_RE = re.compile(
+    r"^(?:(data|assets)/[a-z0-9\-_/]+\.(json|webp|md|m4a)|cap-audio-[a-z0-9.\-_]+/audio-(?:official|synthetic)-[a-z0-9\-_]+\.m4a)$"
+)
 AUDIO_PATH_RE = re.compile(
     r"^assets/audio/([a-z][a-z0-9]*(?:-[a-z0-9]+)*)/(\d{3})/([a-z0-9\-_]+)\.m4a$"
+)
+SYNTHETIC_AUDIO_PATH_RE = re.compile(
+    r"^assets/audio-synthetic/([a-z][a-z0-9]*(?:-[a-z0-9]+)*)/(\d{3})/([a-z0-9\-_]+)\.m4a$"
+)
+RELEASE_AUDIO_PATH_RE = re.compile(
+    r"^(cap-audio-([a-z0-9.\-_]+))/audio-(official|synthetic)-([a-z][a-z0-9]*(?:-[a-z0-9]+)*?)-(\d{3})-([a-z0-9\-_]+)\.m4a$"
 )
 ALLOWED_PAPER_PDF_RE = re.compile(
     r"^data/papers/[a-z0-9\-]+/\d{3}/[a-z0-9\-]+-(?:paper|listening-paper)\.pdf$"
@@ -95,6 +103,49 @@ def _is_strict_int(value: Any) -> bool:
 
 def load_json(path: Path) -> Any:
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+def parse_audio_path(rel_path: str) -> dict[str, Any] | None:
+    if (
+        not rel_path
+        or rel_path.startswith("/")
+        or "\\" in rel_path
+        or ".." in rel_path
+    ):
+        return None
+    m_off = AUDIO_PATH_RE.match(rel_path)
+    if m_off:
+        return {
+            "subject": m_off.group(1),
+            "year": int(m_off.group(2)),
+            "fileId": m_off.group(3),
+            "source": "official",
+            "releaseTag": None,
+        }
+    m_syn = SYNTHETIC_AUDIO_PATH_RE.match(rel_path)
+    if m_syn:
+        return {
+            "subject": m_syn.group(1),
+            "year": int(m_syn.group(2)),
+            "fileId": m_syn.group(3),
+            "source": "synthetic",
+            "releaseTag": None,
+        }
+    m_rel = RELEASE_AUDIO_PATH_RE.match(rel_path)
+    if m_rel:
+        release_tag = m_rel.group(1)
+        tag_suffix = m_rel.group(2)
+        source = m_rel.group(3)
+        if (tag_suffix == "synthetic" or tag_suffix.startswith("synthetic-")) and source != "synthetic":
+            return None
+        return {
+            "subject": m_rel.group(4),
+            "year": int(m_rel.group(5)),
+            "fileId": m_rel.group(6),
+            "source": source,
+            "releaseTag": release_tag,
+        }
+    return None
 
 
 def validate_safe_path(rel_path: str, errors: list[str], context: str) -> None:
@@ -220,6 +271,7 @@ def validate_manifest_and_files(
     *,
     strict: bool,
     errors: list[str],
+    audio_staging_dir: Path | None = None,
 ) -> dict[str, Any] | None:
     manifest_path = repo_root / "manifest.json"
     if not manifest_path.exists():
@@ -273,28 +325,67 @@ def validate_manifest_and_files(
             if not rel_path.endswith(".webp"):
                 errors.append(f"[manifest.files[{rel_path}]] image 類型必須為 .webp")
         elif kind == "audio":
-            m_audio = AUDIO_PATH_RE.match(rel_path)
-            if not m_audio:
+            parsed_audio = parse_audio_path(rel_path)
+            if parsed_audio is None:
                 errors.append(
-                    f"[manifest.files[{rel_path}]] audio 路徑必須符合 assets/audio/{{subject}}/{{year}}/{{id}}.m4a"
+                    f"[manifest.files[{rel_path}]] audio 路徑格式不合法（須符合 legacy/synthetic 或平坦兩段 Release 規則）"
                 )
             else:
-                if entry.get("subject") != m_audio.group(1):
+                if entry.get("subject") != parsed_audio["subject"]:
                     errors.append(
-                        f"[manifest.files[{rel_path}]] audio subject ({entry.get('subject')}) 與路徑 ({m_audio.group(1)}) 不符"
+                        f"[manifest.files[{rel_path}]] audio subject ({entry.get('subject')}) 與路徑 ({parsed_audio['subject']}) 不符"
                     )
-                if entry.get("year") != int(m_audio.group(2)):
+                if entry.get("year") != parsed_audio["year"]:
                     errors.append(
-                        f"[manifest.files[{rel_path}]] audio year ({entry.get('year')}) 與路徑 ({m_audio.group(2)}) 不符"
+                        f"[manifest.files[{rel_path}]] audio year ({entry.get('year')}) 與路徑 ({parsed_audio['year']}) 不符"
                     )
-            if entry.get("source") not in ALLOWED_AUDIO_SOURCES:
+            entry_source = entry.get("source")
+            if entry_source not in ALLOWED_AUDIO_SOURCES:
                 errors.append(
-                    f"[manifest.files[{rel_path}]] audio source 必須為 official/synthetic（目前：{entry.get('source')!r}）"
+                    f"[manifest.files[{rel_path}]] audio source 必須為 official/synthetic（目前：{entry_source!r}）"
                 )
-            if not _is_strict_int(entry.get("bytes")) or entry.get("bytes") > MAX_AUDIO_BYTES:
+            elif parsed_audio is not None and parsed_audio["source"] != entry_source:
                 errors.append(
-                    f"[manifest.files[{rel_path}]] audio bytes 不可超過 {MAX_AUDIO_BYTES}"
+                    f"[manifest.files[{rel_path}]] audio source ({entry_source}) 與路徑前綴 ({parsed_audio['source']}) 不一致"
                 )
+            entry_bytes = entry.get("bytes")
+            if not _is_strict_int(entry_bytes) or entry_bytes <= 0 or entry_bytes > MAX_AUDIO_BYTES:
+                errors.append(
+                    f"[manifest.files[{rel_path}]] audio bytes 須介於 1..{MAX_AUDIO_BYTES}"
+                )
+            if not isinstance(entry.get("sha256"), str) or not SHA256_RE.match(entry["sha256"]):
+                errors.append(
+                    f"[manifest.files[{rel_path}]] audio sha256 格式不合法"
+                )
+            if audio_staging_dir is not None:
+                staging_root = audio_staging_dir.resolve()
+                cand_rel = (staging_root / rel_path).resolve()
+                cand_flat = (staging_root / Path(rel_path).name).resolve()
+                staging_file: Path | None = None
+                if staging_root in cand_rel.parents and cand_rel.is_file():
+                    staging_file = cand_rel
+                elif staging_root in cand_flat.parents and cand_flat.is_file():
+                    staging_file = cand_flat
+                if staging_file is None:
+                    errors.append(
+                        f"[manifest.files[{rel_path}]] staging 目錄缺少實體音檔"
+                    )
+                else:
+                    raw = staging_file.read_bytes()
+                    if len(raw) <= 0 or len(raw) > MAX_AUDIO_BYTES:
+                        errors.append(
+                            f"[manifest.files[{rel_path}]] staging 音檔大小超出限制：{len(raw)} bytes"
+                        )
+                    if len(raw) != entry_bytes:
+                        errors.append(
+                            f"[manifest.files[{rel_path}]] staging 音檔 bytes 不符 (manifest={entry_bytes}, actual={len(raw)})"
+                        )
+                    actual_sha = hashlib.sha256(raw).hexdigest()
+                    if actual_sha != entry.get("sha256"):
+                        errors.append(
+                            f"[manifest.files[{rel_path}]] staging 音檔 sha256 不符 (manifest={entry.get('sha256')}, actual={actual_sha})"
+                        )
+            continue
         elif kind == "grade_cutoffs":
             m_co = GRADE_CUTOFFS_FILE_RE.match(rel_path)
             if not m_co:
@@ -992,6 +1083,26 @@ def validate_questions(
                         errors.append(f"[{rel}] 題目 {qid} 引用孤兒 topicTag：{tag}")
             q_codes.update(q.get("tcteLearningCodes", []) or [])
 
+            for aud in q.get("audios", []) or []:
+                aud_path = aud.get("path", "")
+                aud_source = aud.get("source")
+                parsed_aud = parse_audio_path(aud_path)
+                if parsed_aud is None:
+                    errors.append(f"[{rel}] 題目 {qid} audio 路徑格式不合法：{aud_path}")
+                else:
+                    if parsed_aud["subject"] != q_subj or parsed_aud["year"] != q_yr:
+                        errors.append(
+                            f"[{rel}] 題目 {qid} audio 路徑科年 ({parsed_aud['subject']}/{parsed_aud['year']}) 與題目 ({q_subj}/{q_yr}) 不符"
+                        )
+                    if aud_source not in ALLOWED_AUDIO_SOURCES:
+                        errors.append(
+                            f"[{rel}] 題目 {qid} audio source 無效：{aud_source!r}"
+                        )
+                    elif parsed_aud["source"] != aud_source:
+                        errors.append(
+                            f"[{rel}] 題目 {qid} audio source ({aud_source}) 與路徑前綴 ({parsed_aud['source']}) 不一致"
+                        )
+
             q_type = q.get("type", "single_choice")
             options = q.get("options", [])
             if q_type == "single_choice":
@@ -1566,6 +1677,7 @@ def run_validation_with_context(
     require_cap: bool = False,
     pdf_cache: Path | None = None,
     schemas_dir: Path | None = None,
+    audio_staging_dir: Path | None = None,
 ) -> dict[str, Any]:
     root = repo_root.resolve()
     schemas = Path(schemas_dir) if schemas_dir else root / "tools" / "schemas"
@@ -1583,7 +1695,12 @@ def run_validation_with_context(
     subjects_by_slug = load_subjects_by_slug(root)
     validate_subjects_vs_questions(root, errors)
     manifest = validate_manifest_and_files(
-        root, manifest_schema, known_subjects, strict=strict, errors=errors
+        root,
+        manifest_schema,
+        known_subjects,
+        strict=strict,
+        errors=errors,
+        audio_staging_dir=audio_staging_dir,
     )
     manifest_files = manifest.get("files", {}) if isinstance(manifest, dict) else {}
 
@@ -1649,6 +1766,7 @@ def run_validation(
     require_tcte: bool = False,
     pdf_cache: Path | None = None,
     schemas_dir: Path | None = None,
+    audio_staging_dir: Path | None = None,
 ) -> list[str]:
     ctx = run_validation_with_context(
         repo_root,
@@ -1656,6 +1774,7 @@ def run_validation(
         require_cap=require_cap or require_tcte,
         pdf_cache=pdf_cache,
         schemas_dir=schemas_dir,
+        audio_staging_dir=audio_staging_dir,
     )
     return ctx["errors"]
 
@@ -1679,6 +1798,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--require-cap", action="store_true", help="缺少參考答案 PDF 時視為失敗")
     parser.add_argument("--require-tcte", action="store_true", help="--require-cap 相容別名")
     parser.add_argument("--pdf-cache", type=Path, default=None, help="PDF 快取目錄")
+    parser.add_argument("--audio-staging-dir", type=Path, default=None, help="音檔 staging 目錄（驗證實體 .m4a SHA-256 與 bytes）")
     parser.add_argument("--validate-fixture", type=Path, default=None, metavar="PATH")
     parser.add_argument("--coverage-report", action="store_true", help="輸出課綱覆蓋率報告")
     args = parser.parse_args(argv)
@@ -1701,6 +1821,7 @@ def main(argv: list[str] | None = None) -> int:
         require_cap=args.require_cap or args.require_tcte,
         pdf_cache=args.pdf_cache,
         schemas_dir=schemas_dir,
+        audio_staging_dir=args.audio_staging_dir,
     )
     errors = context["errors"]
     if errors:

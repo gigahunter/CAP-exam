@@ -43,7 +43,7 @@
       ],
       "propertyNames": {
         "type": "string",
-        "pattern": "^(data|assets)/[a-z0-9\\-_/]+\\.(json|webp|md|m4a)$"
+        "pattern": "^(?:(data|assets)/[a-z0-9\\-_/]+\\.(json|webp|md|m4a)|cap-audio-[a-z0-9.\\-_]+/audio-(?:official|synthetic)-[a-z0-9\\-_]+\\.m4a)$"
       },
       "additionalProperties": {
         "$ref": "#/definitions/fileEntry"

@@ -10,7 +10,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-SAFE_REL_PATH_RE = re.compile(r"^(data|assets)/[a-z0-9\-_/]+\.(json|webp|md|m4a)$")
+SAFE_REL_PATH_RE = re.compile(
+    r"^(?:(data|assets)/[a-z0-9\-_/]+\.(json|webp|md|m4a)|cap-audio-[a-z0-9.\-_]+/audio-(?:official|synthetic)-[a-z0-9\-_]+\.m4a)$"
+)
 MANUAL_INDEX_PATH = "data/manual/index.json"
 MANUAL_CHAPTER_RE = re.compile(r"^data/manual/[a-z0-9\-]+\.md$")
 CURRICULUM_FILE_RE = re.compile(r"^data/curriculum/([a-z0-9\-]+)\.json$")
@@ -23,6 +25,59 @@ REFERENCE_JSON_RE = re.compile(r"^data/reference/([a-z0-9\-]+)/.+\.json$")
 REFERENCE_IMAGE_RE = re.compile(r"^data/reference/([a-z0-9\-]+)/images/(\d{3})/[a-z0-9\-_]+\.webp$")
 ASSET_IMAGE_FILE_RE = re.compile(r"^assets/images/([a-z0-9\-]+)/(\d{3})/[a-z0-9\-_]+\.webp$")
 AUDIO_FILE_RE = re.compile(r"^assets/audio/([a-z][a-z0-9]*(?:-[a-z0-9]+)*)/(\d{3})/([a-z0-9\-_]+)\.m4a$")
+SYNTHETIC_AUDIO_PATH_RE = re.compile(
+    r"^assets/audio-synthetic/([a-z][a-z0-9]*(?:-[a-z0-9]+)*)/(\d{3})/([a-z0-9\-_]+)\.m4a$"
+)
+RELEASE_AUDIO_PATH_RE = re.compile(
+    r"^(cap-audio-([a-z0-9.\-_]+))/audio-(official|synthetic)-([a-z][a-z0-9]*(?:-[a-z0-9]+)*?)-(\d{3})-([a-z0-9\-_]+)\.m4a$"
+)
+ALLOWED_AUDIO_SOURCES = {"official", "synthetic"}
+MAX_AUDIO_BYTES = 2 * 1024 * 1024
+SHA256_RE = re.compile(r"^[a-f0-9]{64}$")
+ALLOWED_FILE_ENTRY_KEYS = ("kind", "source", "subject", "year", "sha256", "bytes")
+
+
+def parse_audio_path(rel_path: str) -> dict[str, Any] | None:
+    if (
+        not rel_path
+        or rel_path.startswith("/")
+        or "\\" in rel_path
+        or ".." in rel_path
+    ):
+        return None
+    m_off = AUDIO_FILE_RE.match(rel_path)
+    if m_off:
+        return {
+            "subject": m_off.group(1),
+            "year": int(m_off.group(2)),
+            "fileId": m_off.group(3),
+            "source": "official",
+            "releaseTag": None,
+        }
+    m_syn = SYNTHETIC_AUDIO_PATH_RE.match(rel_path)
+    if m_syn:
+        return {
+            "subject": m_syn.group(1),
+            "year": int(m_syn.group(2)),
+            "fileId": m_syn.group(3),
+            "source": "synthetic",
+            "releaseTag": None,
+        }
+    m_rel = RELEASE_AUDIO_PATH_RE.match(rel_path)
+    if m_rel:
+        release_tag = m_rel.group(1)
+        tag_suffix = m_rel.group(2)
+        source = m_rel.group(3)
+        if (tag_suffix == "synthetic" or tag_suffix.startswith("synthetic-")) and source != "synthetic":
+            return None
+        return {
+            "subject": m_rel.group(4),
+            "year": int(m_rel.group(5)),
+            "fileId": m_rel.group(6),
+            "source": source,
+            "releaseTag": release_tag,
+        }
+    return None
 
 REPO_ONLY_DIRS = {"data/curriculum-index", "data/answer-keys", "data/papers"}
 
@@ -187,15 +242,68 @@ def classify_file(rel_path: str) -> dict[str, Any]:
             "year": int(m_img.group(2)),
         }
 
-    m_audio = AUDIO_FILE_RE.match(rel_path)
-    if m_audio:
+    parsed_audio = parse_audio_path(rel_path)
+    if parsed_audio is not None:
         return {
             "kind": "audio",
-            "subject": m_audio.group(1),
-            "year": int(m_audio.group(2)),
+            "subject": parsed_audio["subject"],
+            "year": parsed_audio["year"],
+            "source": parsed_audio["source"],
         }
 
     raise ValueError(f"Unrecognized qbank file path layout: {rel_path}")
+
+
+def load_audio_manifest_entries(audio_manifest_path: Path) -> dict[str, dict[str, Any]]:
+    doc = json.loads(audio_manifest_path.read_text(encoding="utf-8"))
+    if isinstance(doc, dict) and isinstance(doc.get("files"), dict):
+        raw_items: list[tuple[str, Any]] = list(doc["files"].items())
+    elif isinstance(doc, dict):
+        raw_items = list(doc.items())
+    else:
+        raise ValueError(f"Audio manifest must be a JSON object: {audio_manifest_path}")
+
+    projected: dict[str, dict[str, Any]] = {}
+    for rel_path, entry in raw_items:
+        if not isinstance(entry, dict):
+            raise ValueError(f"Audio manifest entry must be an object: {rel_path}")
+        if not SAFE_REL_PATH_RE.match(rel_path):
+            raise ValueError(f"Unsafe audio manifest path: {rel_path}")
+        parsed = parse_audio_path(rel_path)
+        if parsed is None:
+            raise ValueError(f"Invalid audio manifest path: {rel_path}")
+        source = entry.get("source")
+        if source not in ALLOWED_AUDIO_SOURCES:
+            raise ValueError(f"Invalid audio source for {rel_path}: {source!r}")
+        if parsed["source"] != source:
+            raise ValueError(
+                f"Audio source/path mismatch for {rel_path}: path={parsed['source']}, source={source}"
+            )
+        subject = entry.get("subject", parsed["subject"])
+        year = entry.get("year", parsed["year"])
+        if subject != parsed["subject"] or year != parsed["year"] or isinstance(year, bool):
+            raise ValueError(
+                f"Audio subject/year mismatch for {rel_path}: path=({parsed['subject']}, {parsed['year']}), entry=({subject}, {year})"
+            )
+        sha = entry.get("sha256")
+        if not isinstance(sha, str) or not SHA256_RE.match(sha):
+            raise ValueError(f"Invalid sha256 for {rel_path}: {sha!r}")
+        size = entry.get("bytes")
+        if not isinstance(size, int) or isinstance(size, bool) or size <= 0 or size > MAX_AUDIO_BYTES:
+            raise ValueError(f"Invalid bytes for {rel_path}: {size!r}")
+        raw_kind = entry.get("kind", "audio")
+        if raw_kind != "audio":
+            raise ValueError(f"Audio manifest entry kind must be 'audio': {rel_path} ({raw_kind!r})")
+        file_entry = {
+            "kind": "audio",
+            "source": source,
+            "subject": subject,
+            "year": year,
+            "sha256": sha,
+            "bytes": size,
+        }
+        projected[rel_path] = {k: file_entry[k] for k in ALLOWED_FILE_ENTRY_KEYS}
+    return projected
 
 
 def build_manifest(
@@ -204,6 +312,7 @@ def build_manifest(
     bundle_version: str,
     min_app_schema_version: int = DEFAULT_MIN_APP_SCHEMA_VERSION,
     generated_at: str | None = None,
+    audio_manifest_paths: list[Path] | None = None,
 ) -> dict[str, Any]:
     root = repo_root.resolve()
     subjects_path = root / "data" / "subjects.json"
@@ -257,6 +366,12 @@ def build_manifest(
                 1 for q in q_doc.get("questions", []) if not q.get("isDeprecated", False)
             )
             counts_by_subject[subj] = counts_by_subject.get(subj, 0) + active_count
+
+    for audio_manifest_path in audio_manifest_paths or []:
+        for rel, entry in sorted(load_audio_manifest_entries(audio_manifest_path).items()):
+            if rel in files:
+                raise ValueError(f"Duplicate manifest entry from audio manifest: {rel}")
+            files[rel] = entry
 
     subjects_summary: list[dict[str, Any]] = []
     for subj in subjects_doc.get("subjects", []):
@@ -323,6 +438,13 @@ def main(argv: list[str] | None = None) -> int:
         default=None,
         help="依既有 manifest.json 打包 qbank-content.zip 與 qbank-images.zip 至指定目錄",
     )
+    parser.add_argument(
+        "--audio-manifest",
+        action="append",
+        type=Path,
+        default=None,
+        help="併入外部音檔中繼資料清單（僅投影 fileEntry 6 欄，不讀取 main 分支音檔二進位）",
+    )
     args = parser.parse_args(argv)
 
     if args.package_bundles_dir is not None:
@@ -340,6 +462,7 @@ def main(argv: list[str] | None = None) -> int:
         args.root,
         bundle_version=args.bundle_version,
         min_app_schema_version=args.min_app_schema_version,
+        audio_manifest_paths=args.audio_manifest,
     )
     if args.sync_subjects:
         subjects_path = args.root.resolve() / "data" / "subjects.json"
@@ -361,6 +484,7 @@ def main(argv: list[str] | None = None) -> int:
             bundle_version=args.bundle_version,
             min_app_schema_version=args.min_app_schema_version,
             generated_at=manifest["generatedAt"],
+            audio_manifest_paths=args.audio_manifest,
         )
     out_path = args.out or (args.root / "manifest.json")
     with out_path.open("w", encoding="utf-8", newline="\n") as fh:

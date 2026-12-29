@@ -388,19 +388,37 @@
       "type": "object",
       "additionalProperties": false,
       "required": [
+        "id",
         "path",
         "sha256",
-        "ownerType",
-        "ownerId"
+        "bytes",
+        "source"
       ],
       "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
         "path": {
           "type": "string",
-          "pattern": "^assets/audio/([a-z][a-z0-9]*(?:-[a-z0-9]+)*)/(\\d{3})/([a-z0-9\\-_]+)\\.m4a$"
+          "pattern": "^(?:assets/(?:audio|audio-synthetic)/([a-z][a-z0-9]*(?:-[a-z0-9]+)*)/(\\d{3})/([a-z0-9\\-_]+)\\.m4a|cap-audio-[a-z0-9.\\-_]+/audio-(?:official|synthetic)-[a-z][a-z0-9]*(?:-[a-z0-9]+)*?-\\d{3}-[a-z0-9\\-_]+\\.m4a)$"
         },
         "sha256": {
           "type": "string",
           "pattern": "^[a-f0-9]{64}$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2097152
+        },
+        "source": {
+          "type": "string",
+          "enum": [
+            "official",
+            "synthetic"
+          ]
         },
         "ownerType": {
           "type": "string",

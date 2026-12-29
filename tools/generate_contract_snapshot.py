@@ -117,9 +117,11 @@ def generate_snapshot(exam_packages_root: Path) -> Dict[str, Any]:
         "minAppSchemaVersion": MIN_APP_SCHEMA_VERSION,
         "nonChoiceQuestionTypes": _extract_set_const(src, "nonChoiceQuestionTypes", string_consts),
         "questionIdRegex": _extract_regex_const(src, "questionIdRegex"),
+        "releaseAudioPathRegex": _extract_regex_const(src, "releaseAudioPathRegex"),
         "safeRelativePathRegex": _extract_regex_const(src, "safeRelativePathRegex"),
         "sha256HexRegex": _extract_regex_const(src, "sha256HexRegex"),
         "sourceTag": SOURCE_TAG,
+        "syntheticAudioPathRegex": _extract_regex_const(src, "syntheticAudioPathRegex"),
     }
     return snapshot
 
