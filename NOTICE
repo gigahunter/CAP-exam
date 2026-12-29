@@ -25,8 +25,11 @@
   - **維護窗口**：請於 Issue 中附上權利證明或聯絡方式，如需私下聯繫請於 Issue 內註明並等候維運者回覆處理。
 - 維運者將於收到通知後儘速檢視、移除受影響檔案（含必要之歷史參照更新），並重新執行 `tools/build_manifest.py` 重算 `manifest.json` 與 SHA-256 清單。
 
-## 5. 英語聽力音檔不入倉（錄音著作）
+## 5. 英語聽力音檔託管邊界與免責聲明（錄音著作，Phase 6 D-01）
 
 - 心測中心歷屆發布之英語聽力官方音檔（ZIP 內含之音訊檔）屬**錄音著作**，《著作權法》第 9 條第 1 項第 5 款之試題豁免不及於錄音著作。
-- **嚴禁將任何音檔副檔名（`.mp3`、`.wav`、`.m4a`、`.aac`、`.ogg`、`.wma`、`.flac`）或原始音檔壓縮檔（`.zip`）納入本公開倉庫、`manifest.json` 或 GitHub Release bundle**。
-- 本倉庫僅於 `data/listening/availability.json` 記錄歷年官方音檔可用性盤點結果，並由聽打 SOP（`docs/LISTENING-TRANSCRIPT-SOP.md`）產出自製聽打文字稿。
+- **git `main` 分支維持零音檔**：嚴禁將任何音檔副檔名（`.mp3`、`.wav`、`.m4a`、`.aac`、`.ogg`、`.wma`、`.flac`）或原始音檔壓縮檔（`.zip`）提交進本倉庫 `main` 分支（CONT-02 紅線閘維持零改動）。
+- **公開 GitHub Releases 資產託管（個人備考離線下載用途）**：依 Phase 6 D-01 決策（風險已確認接受），轉碼後之輕量 `.m4a` 音檔僅透過公開 GitHub Releases（tag 前綴 `cap-audio-<bundleVersion>` / `cap-audio-synthetic-<bundleVersion>`）發布供 App 離線下載，並嚴格分離檔名前綴：
+  - `audio-official-english-{year}-{qnum}.m4a`：源自臺師大心測中心公開發布之歷屆官方聽力音檔（原始來源 URL 與轉碼稽核見 `data/listening/availability.json` 與 `tools/audio_audit_log.csv`）。
+  - `audio-synthetic-english-{year}-{qnum}.m4a`：由本專案 TTS 產線依自製聽打文本合成之非官方語音（非官方錄音，僅供缺檔時自由練習使用）。
+- 本倉庫 `manifest.json` 僅收錄音檔中繼資料（`kind`、`source`、`subject`、`year`、`sha256`、`bytes`），不含任何音檔二進位。若權利人有任何異議或下架要求，請立即透過第 4 節 **GitHub Issue（標題註明 `[Takedown / 下架通知]`）** 通報，維運者將於確認後刪除對應 Release 資產並重建 `manifest.json`。

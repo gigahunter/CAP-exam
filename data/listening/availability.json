@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "docType": "index",
   "subject": "english",
-  "noticeText": "本檔記錄歷屆國中教育會考英語科聽力測驗官方音檔可用性盤點結果；官方音檔屬錄音著作，不入本公開內容倉與 Release bundle。109 年因 COVID-19 防疫暫停施測英語聽力，hasOfficialAudio 標記為 null（fail-closed 例外）。",
+  "noticeText": "本檔記錄歷屆國中教育會考英語科聽力測驗官方音檔可用性盤點結果；git main 分支維持零音檔，轉碼音檔改託管於公開 GitHub Releases 資產並附來源標示與下架管道（風險已由專案維護者於 Phase 6 D-01 確認接受）。109 年因 COVID-19 防疫暫停施測英語聽力，hasOfficialAudio 標記為 null（fail-closed 例外）。",
   "years": [
     109,
     111,
