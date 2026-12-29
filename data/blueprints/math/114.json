@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "id": "math-114",
+  "subject": "math",
+  "year": 114,
+  "curriculumEra": "108",
+  "paperSource": "past",
+  "title": "114 年國中教育會考 數學",
+  "durationMinutes": 80,
+  "totalPoints": 100,
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "第一部分：選擇題",
+      "isSubjective": false,
+      "pointsPerItem": 3.4,
+      "slots": [
+        {
+          "slotKey": "q-1",
+          "displayNumber": "1",
+          "questionType": "single_choice",
+          "questionId": "math-114-1",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-2",
+          "displayNumber": "2",
+          "questionType": "single_choice",
+          "questionId": "math-114-2",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-3",
+          "displayNumber": "3",
+          "questionType": "single_choice",
+          "questionId": "math-114-3",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-4",
+          "displayNumber": "4",
+          "questionType": "single_choice",
+          "questionId": "math-114-4",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-5",
+          "displayNumber": "5",
+          "questionType": "single_choice",
+          "questionId": "math-114-5",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-6",
+          "displayNumber": "6",
+          "questionType": "single_choice",
+          "questionId": "math-114-6",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-7",
+          "displayNumber": "7",
+          "questionType": "single_choice",
+          "questionId": "math-114-7",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-8",
+          "displayNumber": "8",
+          "questionType": "single_choice",
+          "questionId": "math-114-8",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-9",
+          "displayNumber": "9",
+          "questionType": "single_choice",
+          "questionId": "math-114-9",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-10",
+          "displayNumber": "10",
+          "questionType": "single_choice",
+          "questionId": "math-114-10",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-11",
+          "displayNumber": "11",
+          "questionType": "single_choice",
+          "questionId": "math-114-11",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-12",
+          "displayNumber": "12",
+          "questionType": "single_choice",
+          "questionId": "math-114-12",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-13",
+          "displayNumber": "13",
+          "questionType": "single_choice",
+          "questionId": "math-114-13",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-14",
+          "displayNumber": "14",
+          "questionType": "single_choice",
+          "questionId": "math-114-14",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-15",
+          "displayNumber": "15",
+          "questionType": "single_choice",
+          "questionId": "math-114-15",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-16",
+          "displayNumber": "16",
+          "questionType": "single_choice",
+          "questionId": "math-114-16",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-17",
+          "displayNumber": "17",
+          "questionType": "single_choice",
+          "questionId": "math-114-17",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-18",
+          "displayNumber": "18",
+          "questionType": "single_choice",
+          "questionId": "math-114-18",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-19",
+          "displayNumber": "19",
+          "questionType": "single_choice",
+          "questionId": "math-114-19",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-20",
+          "displayNumber": "20",
+          "questionType": "single_choice",
+          "questionId": "math-114-20",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-21",
+          "displayNumber": "21",
+          "questionType": "single_choice",
+          "questionId": "math-114-21",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-22",
+          "displayNumber": "22",
+          "questionType": "single_choice",
+          "questionId": "math-114-22",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-23",
+          "displayNumber": "23",
+          "questionType": "single_choice",
+          "questionId": "math-114-23",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4
+        },
+        {
+          "slotKey": "q-24",
+          "displayNumber": "24",
+          "questionType": "single_choice",
+          "questionId": "math-114-24-s1",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4,
+          "groupId": "math-114-g24"
+        },
+        {
+          "slotKey": "q-25",
+          "displayNumber": "25",
+          "questionType": "single_choice",
+          "questionId": "math-114-25-s2",
+          "questionRefTable": "qbank_questions",
+          "points": 3.4,
+          "groupId": "math-114-g24"
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "title": "第二部分：非選擇題",
+      "isSubjective": true,
+      "pointsPerItem": 7.5,
+      "subjectiveRubric": "rubricLevels",
+      "slots": [
+        {
+          "slotKey": "nc2-1",
+          "displayNumber": "非選1",
+          "questionType": "free_response",
+          "questionId": "math-114-nc2-1",
+          "questionRefTable": "qbank_questions",
+          "points": 7.5
+        },
+        {
+          "slotKey": "nc2-2",
+          "displayNumber": "非選2",
+          "questionType": "free_response",
+          "questionId": "math-114-nc2-2",
+          "questionRefTable": "qbank_questions",
+          "points": 7.5
+        }
+      ]
+    }
+  ],
+  "aiGeneration": null,
+  "provenance": {
+    "sourceUrl": "https://cap.rcpet.edu.tw/exam/115/115exam.html",
+    "retrievedAt": "2026-12-29",
+    "note": "依 115 年國中教育會考簡章與心測中心官方計分規則：數學測驗 80 分鐘，選擇題 25 題 × 3.4 = 85.0 分、非選擇題 2 題 × 7.5 = 15.0 分（每級分 2.5 分），totalPoints=100。"
+  }
+}
