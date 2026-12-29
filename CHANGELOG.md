@@ -29,6 +29,14 @@
 - 寫入 111 稽核紀錄於 `tools/key_audit_log.csv`（五科隨機抽樣 N=5，`seed=1112026`，25/25 與首末邊界對照 `answer_p1.png`/`answer_p2.png` 零差異）與 `tools/transcript_audit_log.csv`（使用者授權 AI 二次核對，`auditor=ai-second-pass(user-delegated)`、`ai_assisted=true`，待後續人工可選抽查；`111P_Listening.zip` 音檔未入倉，未收錄 111S 補考卷）。
 - **里程碑：111–115 五屆正試五計分科共 1,185 題全數齊備**（`chinese=210`、`english=320`、`math=135`、`social=270`、`nature=250`）。
 
+### Verified
+
+- **Phase 2 終局收口驗證（2026-12-29）：**
+  - 本地閘門全綠：`build_subjects.py --check`、`generate_contract_snapshot.py --check`（含 `--exam-packages-root R:/exam-packages`，HEAD `88f3943` on top of `v1.1.1`）、`validate_qbank.py --strict --coverage-report`（D-30 保留練習送分題數 `1`：`english-112-1`）、`pytest tools/tests -q`（`30 passed`）。
+  - 資料與稽核完整度：25 份題庫共 1,185 題（每屆 237 題，含數學非選 `free_response` 10 題、英語聽力 105 題且無題側 `audios`）、25 份 `grade_cutoffs`、5 份 `curriculum`、5 份 `curriculum-index`、5 屆 `writing`、`listening/availability.json`（111–115 `true`、109 `null` fail-closed）；`tools/key_audit_log.csv` 25 筆 `pass`（皆含 64 碼 SHA-256）、`tools/transcript_audit_log.csv` 覆蓋 111–115 五屆（皆如實標記 `ai_assisted=true`、`transcriber=ai-gemini`、`reviewer=ai-second-pass(user-delegated)`）。
+  - 紅線掃描：`manifest.json` 共 636 筆（0 筆 `audio`、0 筆 CI-only），`git ls-files` 共 729 檔（0 違規）。
+  - 雙通道遠端驗證：免認證 GET `https://raw.githubusercontent.com/gigahunter/cap-exam/main/manifest.json` 與本地 `bundleVersion: "2026.12.29.5"`、`minAppSchemaVersion: 11` 一致；GitHub Release `bundle-2026.12.29.5` 資產集合為 `['qbank-content.zip', 'qbank-images.zip']`（HTTP 200，不含音檔 bundle）。
+
 ### Changed
 
 - 更新 `data/subjects.json`（五科 `availableYears` 納入完整 `[111, 112, 113, 114, 115]`）與 `manifest.json`（`bundleVersion: "2026.12.29.5"`、`minAppSchemaVersion: 11`）。
