@@ -321,6 +321,51 @@ class QbankContractsTest(unittest.TestCase):
             errors = generate_contract_snapshot.check_snapshot(REPO_ROOT, t_path)
             self.assertTrue(errors)
 
+    def test_single_choice_supports_three_or_four_options(self) -> None:
+        def make_eng(keys: list[str], answer: str) -> dict[str, Any]:
+            return {
+                "id": "english-114-101",
+                "subject": "english",
+                "year": 114,
+                "questionNumber": 101,
+                "sectionNumber": 2,
+                "type": "single_choice",
+                "chapterId": "english:read",
+                "topicTags": ["english:read:main"],
+                "curriculumEra": "108",
+                "stemMd": "Listening stem",
+                "options": [{"key": k, "textMd": f"opt {k}"} for k in keys],
+                "answer": answer,
+                "explanationMd": "解析",
+            }
+
+        def check_case(keys: list[str], answer: str) -> list[str]:
+            with tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                _setup_minimal_repo(
+                    root,
+                    _make_free_response_question(),
+                    english_q=make_eng(keys, answer),
+                )
+                _write_json(
+                    root / "data" / "answer-keys" / "english" / "114.json",
+                    {
+                        "schemaVersion": 1,
+                        "subject": "english",
+                        "year": 114,
+                        "tctePaperCode": None,
+                        "provenance": {"sourceUrl": "https://cap.rcpet.edu.tw/exam/114/114exam.html", "retrievedAt": "2026-12-29"},
+                        "answers": {"101": answer},
+                    },
+                )
+                return validate_qbank.run_validation(root, strict=True, schemas_dir=SCHEMAS_DIR)
+
+        self.assertEqual(check_case(["A", "B", "C"], "C"), [])
+        self.assertEqual(check_case(["A", "B", "C", "D"], "D"), [])
+        self.assertTrue(check_case(["A", "B", "C"], "D"))
+        self.assertTrue(check_case(["A", "B"], "A"))
+        self.assertTrue(check_case(["A", "C", "D"], "A"))
+
 
 if __name__ == "__main__":
     unittest.main()

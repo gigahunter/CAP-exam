@@ -1,1 +1,6 @@
 subject,year,sampled_numbers,result,auditor,date,answer_pdf_sha256
+chinese,114,7-16-22-37-41,pass,ai-second-pass(user-delegated),2026-12-29,62dbd6a3156bcb5fe7215b675ed432e1606463b0ea508469eb2b46d67c1c4afc
+english,114,7-9-20-38-105,pass,ai-second-pass(user-delegated),2026-12-29,62dbd6a3156bcb5fe7215b675ed432e1606463b0ea508469eb2b46d67c1c4afc
+math,114,3-4-11-15-23,pass,ai-second-pass(user-delegated),2026-12-29,62dbd6a3156bcb5fe7215b675ed432e1606463b0ea508469eb2b46d67c1c4afc
+social,114,8-26-34-39-49,pass,ai-second-pass(user-delegated),2026-12-29,62dbd6a3156bcb5fe7215b675ed432e1606463b0ea508469eb2b46d67c1c4afc
+nature,114,20-24-34-44-48,pass,ai-second-pass(user-delegated),2026-12-29,62dbd6a3156bcb5fe7215b675ed432e1606463b0ea508469eb2b46d67c1c4afc

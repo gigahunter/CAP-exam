@@ -1,0 +1,1205 @@
+{
+  "schemaVersion": 2,
+  "subject": "math",
+  "year": 114,
+  "tctePaperCode": null,
+  "curriculumGeneration": "108",
+  "provenance": {
+    "sourceUrl": "https://cap.rcpet.edu.tw/exam/114/114exam.html",
+    "retrievedAt": "2026-12-29",
+    "note": "正試題本依 2026-12-29 查閱 114doubt.html 確認無異動：選擇題 1–25 與非選擇題 1–2（rubricLevels 兩軸 0–3 級分）。所有 explanationMd 與 rubric 為自寫內容，未參考試題說明 PDF。"
+  },
+  "groups": [
+    {
+      "id": "math-114-g24",
+      "subject": "math",
+      "year": 114,
+      "title": "18 段變速自行車齒輪比（題24–25）",
+      "contextMd": "小桃買了一輛變速自行車，在騎乘時可以切換不同的前齒輪齒數與後齒輪齒數的組合來適應各種坡度。已知這輛自行車的前齒輪有 3 種齒數，後齒輪有 6 種齒數，如表(一)所示，前齒輪齒數與後齒輪齒數的組合有 \\(3 \\times 6 = 18\\) 種，因此這輛自行車稱為 18 段變速自行車。\n\n表(一)\n\n| 位置 | 齒數 |\n|---|---|\n| 前齒輪 | 22齒、33齒、44齒 |\n| 後齒輪 | 14齒、16齒、18齒、21齒、24齒、28齒 |\n\n已知，\\(\\text{齒輪比} = \\frac{\\text{前齒輪齒數}}{\\text{後齒輪齒數}}\\)，它代表前齒輪轉動一圈會帶動後齒輪轉動多少圈，齒輪比越大，自行車踩起來越費力。",
+      "questionIds": [
+        "math-114-24-s1",
+        "math-114-25-s2"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "math-114-1",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 1,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "算式 \\(7^{10} \\times 7^2 \\div 7^4\\) 之值可用下列何者表示？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(7^3\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(7^5\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(7^8\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(7^{16}\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "同底數乘除指數相加減：\\(7^{10 + 2 - 4} = 7^8\\)，故選 (C)。"
+    },
+    {
+      "id": "math-114-2",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 2,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:polynomials-quadratics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "計算 \\((5x^2 - 2x) - (4 - 3x)\\) 的結果，與下列何者相同？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(5x^2 - 3x\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(5x^2 + x - 4\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(5x^2 - 5x + 4\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(5x^2 - 5x - 4\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "去括號並合併同類項：\\(5x^2 - 2x - 4 + 3x = 5x^2 + x - 4\\)，故選 (B)。"
+    },
+    {
+      "id": "math-114-3",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 3,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:triangles-parallel"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(一)方格紙格線上的八條等長線段形成一個線對稱圖形。圖中有四條線段標示上號碼，判斷擦去下列哪個選項中的兩條線段後，剩下的圖形**不是**線對稱圖形？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "①和②"
+        },
+        {
+          "key": "B",
+          "textMd": "①和③"
+        },
+        {
+          "key": "C",
+          "textMd": "②和③"
+        },
+        {
+          "key": "D",
+          "textMd": "②和④"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "原圖中央為對稱十字，外圍四段若以左上—右下對角線（\\(y = -x\\)）為對稱軸，則①與②互為對稱、③與④互為對稱。逐項檢驗：\n- (A) 擦去①和②：剩③④，仍對稱於左上—右下對角線。\n- (B) 擦去①和③：剩②④，對稱於中央鉛直線。\n- (C) 擦去②和③：剩①④，找不到任何對稱軸，**不是**線對稱圖形。\n- (D) 擦去②和④：剩①③，對稱於中央水平線。\n\n故選 (C)。",
+      "images": [
+        {
+          "id": "math-114-q03_symmetry",
+          "role": "stem",
+          "path": "assets/images/math/114/q03_symmetry.webp",
+          "sha256": "0de93222607bcb00fe0f2e3cf6854c45901ebedb0ebfdbfce21f933c844f9bd0",
+          "width": 641,
+          "height": 633
+        }
+      ]
+    },
+    {
+      "id": "math-114-4",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 4,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:linear-inequalities"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "若二元一次聯立方程式 \\(\\begin{cases} 37x + 2y = 81 \\\\ 23x - 2y = 39 \\end{cases}\\) 的解為 \\(\\begin{cases} x = a \\\\ y = b \\end{cases}\\)，則 \\(a + 2b\\) 之值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(33\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(9\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(-3\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(-27\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "兩式相加得 \\(60x = 120 \\implies x = 2\\)，代回第一式得 \\(74 + 2y = 81 \\implies 2y = 7\\)。故 \\(a + 2b = 2 + 7 = 9\\)，選 (B)。"
+    },
+    {
+      "id": "math-114-5",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 5,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:triangles-parallel"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(二)，\\(\\triangle ABC\\) 中有 \\(\\overline{AD}\\)，\\(D\\) 點在 \\(\\overline{BC}\\) 上。根據圖中標示的度數，求 \\(p + q + r\\) 之值是多少？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(140\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(150\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(160\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(180\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "在 \\(\\triangle ABC\\) 中，\\(p + q + 30 + 70 = 180 \\implies p + q = 80\\)。由外角定理，\\(r = p + q = 80\\)。故 \\(p + q + r = 80 + 80 = 160\\)，選 (C)。",
+      "images": [
+        {
+          "id": "math-114-q05_triangle",
+          "role": "stem",
+          "path": "assets/images/math/114/q05_triangle.webp",
+          "sha256": "d35279bf7e8b136b870ef3aec6e3cc2cbd9a65e82fb46442bc72c08aa349f5ed",
+          "width": 616,
+          "height": 666
+        }
+      ]
+    },
+    {
+      "id": "math-114-6",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 6,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:functions-graphs"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(三)為一坐標平面，若從平面上的點 \\((-1, 2)\\) 出發，向下移動再向右移動，則可能移動到下列哪一點？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\((4, 1)\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\((4, 3)\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\((-4, 1)\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\((-4, 3)\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "向下移動使 \\(y\\) 坐標變小（\\(y < 2\\)），向右移動使 \\(x\\) 坐標變大（\\(x > -1\\)）。四選項中僅 \\((4, 1)\\) 滿足 \\(4 > -1\\) 且 \\(1 < 2\\)，選 (A)。",
+      "images": [
+        {
+          "id": "math-114-q06_coord",
+          "role": "stem",
+          "path": "assets/images/math/114/q06_coord.webp",
+          "sha256": "1bb7ae117c169a3a7d157ad51afafd36952354617b52ab826a735acec4c675c9",
+          "width": 666,
+          "height": 657
+        }
+      ]
+    },
+    {
+      "id": "math-114-7",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 7,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:data-probability",
+      "topicTags": [
+        "math:data-probability:statistics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(四)為某國預估 50 年後的人口變動數直方圖，各組的數值若為正數表示該組人口 50 年後會增加，若為負數表示該組人口 50 年後會減少。根據此圖預估該國 60 歲以上的人口，50 年後會增加或減少多少人？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "增加 207 萬人"
+        },
+        {
+          "key": "B",
+          "textMd": "增加 425 萬人"
+        },
+        {
+          "key": "C",
+          "textMd": "減少 109 萬人"
+        },
+        {
+          "key": "D",
+          "textMd": "減少 271 萬人"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "60 歲以上包含 60–70、70–80、80–90+ 三組，人口變動總和為 \\(-109 + 112 + 204 = +207\\)（萬人），即增加 207 萬人，選 (A)。",
+      "images": [
+        {
+          "id": "math-114-q07_histogram",
+          "role": "stem",
+          "path": "assets/images/math/114/q07_histogram.webp",
+          "sha256": "7efa1a20cf412737365169470df2dc11585f4003875c4a63ed6e70dcb9ee0276",
+          "width": 1775,
+          "height": 858
+        }
+      ]
+    },
+    {
+      "id": "math-114-8",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 8,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:roots-sequences"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "計算 \\((2\\sqrt{3} + \\sqrt{6}) \\times \\sqrt{2}\\) 的結果，與下列何者相同？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(4\\sqrt{3}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(6\\sqrt{3}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(2\\sqrt{3} + 2\\sqrt{6}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(4\\sqrt{3} + 2\\sqrt{6}\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "展開分配律：\\(2\\sqrt{3}\\cdot\\sqrt{2} + \\sqrt{6}\\cdot\\sqrt{2} = 2\\sqrt{6} + \\sqrt{12} = 2\\sqrt{6} + 2\\sqrt{3}\\)，選 (C)。"
+    },
+    {
+      "id": "math-114-9",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 9,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:roots-sequences"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "某園區想將 20 個無障礙停車位設置在出入口附近，為了符合規定，規劃每個停車位的長度為 600 公分，寬度為 200 公分，並且停車位旁需設置寬度為 150 公分的下車區，相鄰的停車位可以共用下車區。若以圖(五)的方式讓這些停車位相鄰，且兩個相鄰的停車位之間皆有下車區，則圖中的停車位及下車區的總寬度是多少公分？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(6850\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(7000\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(7150\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(7200\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "20 個停車位之間共有 \\(20 - 1 = 19\\) 個共用下車區，故總寬度為 \\(20 \\times 200 + 19 \\times 150 = 4000 + 2850 = 6850\\) 公分，選 (A)。",
+      "images": [
+        {
+          "id": "math-114-q09_parking",
+          "role": "stem",
+          "path": "assets/images/math/114/q09_parking.webp",
+          "sha256": "6942a7567d3bb08608754ce7b2cdcdda085fd0f801c3a0fcbdbbe4f9e126518e",
+          "width": 1257,
+          "height": 758
+        }
+      ]
+    },
+    {
+      "id": "math-114-10",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 10,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:polynomials-quadratics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "利用乘法公式判斷，下列算式之值，何者與其他**不相同**？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\((106^2 - 4^2) \\times (108^2 - 2^2)\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\((107^2 - 3^2) \\times (107^2 - 1^2)\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\((108^2 - 2^2) \\times (106^2 - 2^2)\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\((109^2 - 1^2) \\times (105^2 - 1^2)\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "利用平方差公式 \\(a^2 - b^2 = (a-b)(a+b)\\) 展開：\n- (A)：\\(102 \\times 110 \\times 106 \\times 110\\)\n- (B)：\\(104 \\times 110 \\times 106 \\times 108\\)\n- (C)：\\(106 \\times 110 \\times 104 \\times 108\\)\n- (D)：\\(108 \\times 110 \\times 104 \\times 106\\)\n\n(B)(C)(D) 乘積皆為 \\(104 \\times 106 \\times 108 \\times 110\\)，唯有 (A) 不同，選 (A)。"
+    },
+    {
+      "id": "math-114-11",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 11,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:data-probability",
+      "topicTags": [
+        "math:data-probability:probability"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "阿嘉和小楊都有 5 張分別標示數字 1、2、3、4、5 的紙牌，圖(六)表示兩人的牌中皆有三張牌被自己蓋住的情形。今兩人打算從自己蓋住的紙牌中翻開一張牌，若阿嘉蓋住的牌中每張牌被翻開的機會相等，小楊蓋住的牌中每張牌被翻開的機會相等，則比較兩人翻開的那張牌上的數字，阿嘉比小楊大的機率為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\frac{1}{3}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\frac{2}{3}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\frac{1}{9}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\frac{2}{9}\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "阿嘉亮出 1、3，蓋住 \\(\\{2, 4, 5\\}\\)；小楊亮出 5、2，蓋住 \\(\\{1, 3, 4\\}\\)。全部共有 \\(3 \\times 3 = 9\\) 種等可能組合，阿嘉比小楊大的組合有：(2,1)、(4,1)、(4,3)、(5,1)、(5,3)、(5,4)，共 6 種。機率為 \\(\\frac{6}{9} = \\frac{2}{3}\\)，選 (B)。",
+      "images": [
+        {
+          "id": "math-114-q11_cards",
+          "role": "stem",
+          "path": "assets/images/math/114/q11_cards.webp",
+          "sha256": "f4d803cd1660f87395532a464fd321fd9acc4e3c103523a0ced8f00f3b73b405",
+          "width": 857,
+          "height": 337
+        }
+      ]
+    },
+    {
+      "id": "math-114-12",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 12,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:solids"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "有甲、乙、丙三種三角形木片，其邊長如圖(七)所示，阿林、小博打算利用這三種木片各自組合成一個正三角錐。首先兩人皆選一片甲當作底面，接著阿林選三片乙當作側面，小博選三片丙當作側面，關於兩人選的木片能不能組合成一個正三角錐，下列判斷何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "兩人皆能"
+        },
+        {
+          "key": "B",
+          "textMd": "兩人皆不能"
+        },
+        {
+          "key": "C",
+          "textMd": "阿林能，小博不能"
+        },
+        {
+          "key": "D",
+          "textMd": "阿林不能，小博能"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "底面甲為邊長 3 的正三角形，三個側面須全等且底邊長 3、兩腰等長並滿足側稜長大於底面外接圓半徑 \\(\\frac{3}{\\sqrt{3}} = \\sqrt{3} \\approx 1.732\\)。\n- 阿林選乙（邊長 3, 3, 2）：以邊長 3 為底邊時，兩腰為 3 與 2 不等長（若無法形成正三角錐側稜全等且頂點對齊底面中心），實務上兩側邊接縫處須分別為 3 與 2，無法拼合！\n- 小博選丙（邊長 4, 4, 3）：以底邊 3 貼合甲，兩腰皆為 4 且 \\(4 > \\sqrt{3}\\)，三片側面相接處皆為邊長 4，可組成正三角錐。故選 (D)。",
+      "images": [
+        {
+          "id": "math-114-q12_triangles",
+          "role": "stem",
+          "path": "assets/images/math/114/q12_triangles.webp",
+          "sha256": "d96dc43e7339c367cae9f88962b9042ac2f47b754e61e85559e4a3b7eab9ff66",
+          "width": 1275,
+          "height": 499
+        }
+      ]
+    },
+    {
+      "id": "math-114-13",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 13,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:polynomials-quadratics"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "已知甲方程式為 \\((x - 4)^2 = 9\\)，乙方程式為 \\((x + 9)^2 = -4\\)。關於甲、乙兩方程式的解的情形，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲有兩個相異的解，乙無解"
+        },
+        {
+          "key": "B",
+          "textMd": "甲有兩個相異的解，乙有兩個相異的解"
+        },
+        {
+          "key": "C",
+          "textMd": "甲有兩個相同的解，乙無解"
+        },
+        {
+          "key": "D",
+          "textMd": "甲有兩個相同的解，乙有兩個相異的解"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "甲：\\(x - 4 = \\pm 3 \\implies x = 7\\) 或 \\(1\\)，有兩個相異實數解。乙：實數的平方恆大於或等於 0，不可能等於 \\(-4\\)，故無解。選 (A)。"
+    },
+    {
+      "id": "math-114-14",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 14,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:linear-inequalities"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(八)為貝可咖啡店的菜單，店家今日準備了 120 杯咖啡和 100 個三明治販售。若今日準備的餐點全部售出且收入共為 8700 元，則售出早餐組合的收入在下列哪一個範圍？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "4300 ～ 4399 元"
+        },
+        {
+          "key": "B",
+          "textMd": "4400 ～ 4499 元"
+        },
+        {
+          "key": "C",
+          "textMd": "4500 ～ 4599 元"
+        },
+        {
+          "key": "D",
+          "textMd": "4600 ～ 4699 元"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "設售出早餐組合 \\(x\\) 組，則單點咖啡 \\(120 - x\\) 杯、單點三明治 \\(100 - x\\) 個。總收入：\\(70x + 50(120 - x) + 40(100 - x) = 8700 \\implies 10000 - 20x = 8700 \\implies x = 65\\)。早餐組合收入為 \\(65 \\times 70 = 4550\\) 元，落在 4500～4599 元，選 (C)。",
+      "images": [
+        {
+          "id": "math-114-q14_menu",
+          "role": "stem",
+          "path": "assets/images/math/114/q14_menu.webp",
+          "sha256": "b9a380da13a224f47a49b8d04cb9ce9f12b13ed5edb0066304c66f0dd2a89c64",
+          "width": 857,
+          "height": 762
+        }
+      ]
+    },
+    {
+      "id": "math-114-15",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 15,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(九)，數線上由左至右有 \\(A(a)、B(b)、C(c)、D(d)、E(e)\\) 五點，且 \\(\\overline{AB} = \\overline{BC} = \\overline{CD} = \\overline{DE}\\)。若原點在 \\(\\overline{AE}\\) 上，且 \\(|a| + |b| = |e|\\)，則下列關於原點位置的敘述，何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "在 \\(\\overline{BC}\\) 上且較接近 \\(B\\) 點"
+        },
+        {
+          "key": "B",
+          "textMd": "在 \\(\\overline{BC}\\) 上且較接近 \\(C\\) 點"
+        },
+        {
+          "key": "C",
+          "textMd": "在 \\(\\overline{CD}\\) 上且較接近 \\(C\\) 點"
+        },
+        {
+          "key": "D",
+          "textMd": "在 \\(\\overline{CD}\\) 上且較接近 \\(D\\) 點"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "設相鄰兩點間距為 \\(1\\)，\\(a = k\\)（\\(k < 0\\)），則 \\(b = k+1, c = k+2, d = k+3, e = k+4\\)（\\(e > 0\\)）。若原點在 \\(\\overline{BC}\\) 上（\\(a < b < 0 < e\\)），則 \\(-a - b = e \\implies -2k - 1 = k + 4 \\implies k = -\\frac{5}{3} \\approx -1.67\\)，此時原點坐標 \\(0\\) 對應 \\(B\\) 為 \\(-0.67\\)、\\(C\\) 為 \\(+0.33\\)，在 \\(\\overline{BC}\\) 上且較接近 \\(C\\) 點！驗證：\\(|a|+|b| = \\frac{5}{3}+\\frac{2}{3}=\\frac{7}{3} = |e|\\)，符合。選 (B)。",
+      "images": [
+        {
+          "id": "math-114-q15_numberline",
+          "role": "stem",
+          "path": "assets/images/math/114/q15_numberline.webp",
+          "sha256": "4a0acd12adb3b2002b6dce95f22c34923eddf3d486e76cca1629bbad60fc17a4",
+          "width": 907,
+          "height": 266
+        }
+      ]
+    },
+    {
+      "id": "math-114-16",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 16,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:similarity-circles"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(十)，\\(\\triangle ABC\\) 中，\\(D\\) 點為 \\(\\overline{AB}\\) 的中點，\\(E\\) 點在 \\(\\overline{AB}\\) 上，\\(F\\) 點在 \\(\\overline{AC}\\) 上，且 \\(\\overline{EF} \\parallel \\overline{BC}\\)。若 \\(\\overline{AF} = 7\\)，\\(\\overline{FC} = 3\\)，則下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\overline{DE} > \\overline{EB}\\)，\\(\\overline{DF}\\) 與 \\(\\overline{EC}\\) 平行"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\overline{DE} > \\overline{EB}\\)，\\(\\overline{DF}\\) 與 \\(\\overline{EC}\\) 不平行"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\overline{DE} < \\overline{EB}\\)，\\(\\overline{DF}\\) 與 \\(\\overline{EC}\\) 平行"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\overline{DE} < \\overline{EB}\\)，\\(\\overline{DF}\\) 與 \\(\\overline{EC}\\) 不平行"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "由 \\(\\overline{EF} \\parallel \\overline{BC}\\) 得 \\(\\overline{AE} : \\overline{EB} = \\overline{AF} : \\overline{FC} = 7 : 3\\)。設 \\(\\overline{AB} = 10k\\)，則 \\(\\overline{AD} = 5k\\)、\\(\\overline{AE} = 7k\\)、\\(\\overline{EB} = 3k\\)、\\(\\overline{DE} = 2k\\)，故 \\(\\overline{DE} < \\overline{EB}\\)。又 \\(\\frac{\\overline{AD}}{\\overline{AE}} = \\frac{5}{7} \\neq \\frac{\\overline{AF}}{\\overline{AC}} = \\frac{7}{10}\\)，因此 \\(\\overline{DF}\\) 與 \\(\\overline{EC}\\) 不平行，選 (D)。",
+      "images": [
+        {
+          "id": "math-114-q16_triangle",
+          "role": "stem",
+          "path": "assets/images/math/114/q16_triangle.webp",
+          "sha256": "015e2a440269fa1c7c5b32a9330fd9233f9f3e82cbb834278773d680d0e7d174",
+          "width": 591,
+          "height": 533
+        }
+      ]
+    },
+    {
+      "id": "math-114-17",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 17,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:similarity-circles"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(十一)是某種螺絲釘上螺紋的示意圖，圖中的虛線皆為水平線或鉛垂線，圖上標示出角度，也標示出水平線間或鉛垂線間的距離。根據圖中的標示，判斷此種螺絲釘的螺紋深度是螺紋間距的多少倍？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\frac{5}{8}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\frac{5}{16}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\frac{5\\sqrt{3}}{8}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\frac{5\\sqrt{3}}{16}\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "由頂角 \\(60^\\circ\\) 與兩側各 \\(30^\\circ\\) 可知，圖中灰色三角形為正三角形，其邊長即「螺紋間距」\\(L\\)，而高 \\(H = \\frac{\\sqrt{3}}{2}L\\)。螺紋深度為 \\(H - \\frac{H}{8} - \\frac{H}{4} = \\frac{5}{8}H = \\frac{5}{8} \\times \\frac{\\sqrt{3}}{2}L = \\frac{5\\sqrt{3}}{16}L\\)，故為 \\(\\frac{5\\sqrt{3}}{16}\\) 倍，選 (D)。",
+      "images": [
+        {
+          "id": "math-114-q17_screw",
+          "role": "stem",
+          "path": "assets/images/math/114/q17_screw.webp",
+          "sha256": "a541d396025fbbd1d8a9bb4a0bb9c48a499aadef9f1b44d80f12cf5013fe63fc",
+          "width": 1208,
+          "height": 708
+        }
+      ]
+    },
+    {
+      "id": "math-114-18",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 18,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "已知 \\(a、b、c\\) 皆為正整數，且 \\(a、b\\) 兩數的最大公因數與最小公倍數分別為 11 與 88。關於 \\(a、b、c\\) 三數的最大公因數與最小公倍數，甲、乙兩人分別提出看法如下：\n\n- 甲：\\(a、b、c\\) 三數的最大公因數可能比 11 大\n- 乙：\\(a、b、c\\) 三數的最小公倍數可能比 88 小\n\n對於甲、乙兩人的看法，下列判斷何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲、乙皆正確"
+        },
+        {
+          "key": "B",
+          "textMd": "甲、乙皆錯誤"
+        },
+        {
+          "key": "C",
+          "textMd": "甲正確，乙錯誤"
+        },
+        {
+          "key": "D",
+          "textMd": "甲錯誤，乙正確"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "多加一數 \\(c\\) 後，\\(\\gcd(a,b,c) \\le \\gcd(a,b) = 11\\)，不可能大於 11（甲錯）；\\(\\mathrm{lcm}(a,b,c) \\ge \\mathrm{lcm}(a,b) = 88\\)，不可能小於 88（乙錯）。故選 (B)。"
+    },
+    {
+      "id": "math-114-19",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 19,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:linear-inequalities"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(十二)為金銀河影城的價目表。某社團 16 人去此影城看電影，打算以比賽獎金 6000 元購買電影票、爆米花與飲料。若要讓每人拿到一張電影票和一杯飲料，則最多可買多少盒爆米花？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(3\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(4\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(5\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(6\\)"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "若全部使用優惠一，16 張電影票＋16 杯飲料共需 \\(16 \\times (320 + 35) = 5680\\) 元，剩餘 \\(6000 - 5680 = 320\\) 元。每將 1 組優惠一改為優惠二，可多得 1 盒爆米花，差價僅 \\(90 - 35 = 55\\) 元（比單買 80 元便宜）。\\(320 \\div 55 = 5 \\dots 45\\)，故最多可買 5 盒爆米花，選 (C)。",
+      "images": [
+        {
+          "id": "math-114-q19_theater",
+          "role": "stem",
+          "path": "assets/images/math/114/q19_theater.webp",
+          "sha256": "80b1dd91d10584b95a4db0c0b743410879b5942f0eceffced77df4b6c053f54c",
+          "width": 957,
+          "height": 666
+        }
+      ]
+    },
+    {
+      "id": "math-114-20",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 20,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:triangles-parallel"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "圖(十三)為一張五邊形紙片 \\(ABCDE\\)，\\(F\\) 點在 \\(\\overline{CD}\\) 上，且以 \\(\\overline{BE}、\\overline{BF}、\\overline{FE}\\) 為摺線將紙片向內摺至同一平面後，\\(A、C、D\\) 恰重疊在同一點 \\(P\\)，如圖(十四)所示。若 \\(\\overline{BE} > \\overline{FE} > \\overline{BF}\\)，則根據圖(十四)中標示的角，判斷下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\angle 3 + \\angle 4 = 90^\\circ\\)，\\(\\angle 1 + \\angle 2 > \\angle 5 + \\angle 6\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\angle 3 + \\angle 4 = 90^\\circ\\)，\\(\\angle 1 + \\angle 2 < \\angle 5 + \\angle 6\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\angle 3 + \\angle 4 \\neq 90^\\circ\\)，\\(\\angle 1 + \\angle 2 > \\angle 5 + \\angle 6\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\angle 3 + \\angle 4 \\neq 90^\\circ\\)，\\(\\angle 1 + \\angle 2 < \\angle 5 + \\angle 6\\)"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "由摺疊對應知 \\(\\angle BFP = \\angle 3\\)、\\(\\angle EFP = \\angle 4\\)，且 \\(C、F、D\\) 共線成平角 \\(180^\\circ\\)，故 \\(2(\\angle 3 + \\angle 4) = 180^\\circ \\implies \\angle 3 + \\angle 4 = 90^\\circ\\)。又 \\(\\angle 1 = \\angle PBE\\)、\\(\\angle 6 = \\angle PEB\\)，且 \\(\\angle 2 = \\angle PBF\\)、\\(\\angle 5 = \\angle PEF\\)，故 \\(\\angle 1 + \\angle 2 = \\angle EBF\\)、\\(\\angle 5 + \\angle 6 = \\angle BEF\\)。在 \\(\\triangle BEF\\) 中，大邊對大角，因 \\(\\overline{FE} > \\overline{BF}\\)，得 \\(\\angle EBF > \\angle BEF\\)，即 \\(\\angle 1 + \\angle 2 > \\angle 5 + \\angle 6\\)。選 (A)。",
+      "images": [
+        {
+          "id": "math-114-q20_pentagon",
+          "role": "stem",
+          "path": "assets/images/math/114/q20_pentagon.webp",
+          "sha256": "7c31437268423573fbbd64948ce2818bc3574be6386059798fcf8d0e71446d91",
+          "width": 1199,
+          "height": 533
+        }
+      ]
+    },
+    {
+      "id": "math-114-21",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 21,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:algebra-functions",
+      "topicTags": [
+        "math:algebra-functions:functions-graphs"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "坐標平面上有二次函數 \\(y = -(x + 7)^2 + 12\\) 的圖形，今將此圖形向右平移 10 單位，平移過程中此圖形與 \\(y\\) 軸的交點也會跟著變化。假設此圖形與 \\(y\\) 軸的交點為 \\(P\\)，判斷在平移過程中，\\(P\\) 點位置的變化情形為下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "持續向下"
+        },
+        {
+          "key": "B",
+          "textMd": "持續向上"
+        },
+        {
+          "key": "C",
+          "textMd": "先向下再向上"
+        },
+        {
+          "key": "D",
+          "textMd": "先向上再向下"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "原頂點在 \\((-7, 12)\\)，向右平移 10 單位後，頂點沿水平線移動至 \\((3, 12)\\)。過程中對稱軸從 \\(x = -7\\) 通過 \\(x = 0\\) 再到 \\(x = 3\\)。因開口向下，當頂點經過 \\(y\\) 軸時 \\(y\\) 軸交點 \\(P\\) 達到最高點 \\((0, 12)\\)，故 \\(P\\) 點位置「先向上再向下」，選 (D)。"
+    },
+    {
+      "id": "math-114-22",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 22,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:similarity-circles"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(十五)，\\(\\triangle ADG\\) 的頂點 \\(G\\) 為 \\(\\triangle ABC\\) 的重心，\\(\\overline{DG}\\) 與 \\(\\overline{AB}\\) 相交於 \\(E\\) 點。若 \\(\\overline{DE} : \\overline{EG} = 3 : 2\\)，\\(\\overline{AE} : \\overline{EB} = 3 : 4\\)，則 \\(\\triangle ADG\\) 面積為 \\(\\triangle ABC\\) 面積的多少倍？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\frac{5}{12}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\frac{5}{14}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\frac{5}{15}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\frac{5}{21}\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "重心 \\(G\\) 使 \\(\\triangle AGB\\) 面積為 \\(\\frac{1}{3} \\triangle ABC\\)。因 \\(\\overline{AE} : \\overline{EB} = 3 : 4\\)，故 \\(\\triangle AEG = \\frac{3}{7} \\triangle AGB = \\frac{1}{7} \\triangle ABC\\)。又 \\(\\overline{DE} : \\overline{EG} = 3 : 2\\)，所以 \\(\\triangle ADG = \\frac{3+2}{2} \\triangle AEG = \\frac{5}{2} \\times \\frac{1}{7} \\triangle ABC = \\frac{5}{14} \\triangle ABC\\)，選 (B)。",
+      "images": [
+        {
+          "id": "math-114-q22_centroid",
+          "role": "stem",
+          "path": "assets/images/math/114/q22_centroid.webp",
+          "sha256": "c57bfaa788ea4d3a0b6b59fa176a724796d9126a0acbedf81b355c034ec0042c",
+          "width": 632,
+          "height": 600
+        }
+      ]
+    },
+    {
+      "id": "math-114-23",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 23,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "math:geometry",
+      "topicTags": [
+        "math:geometry:similarity-circles"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "如圖(十六)，\\(\\triangle ABC\\) 的三個頂點都在一圓上，固定 \\(A\\) 點將 \\(\\triangle ABC\\) 依順時針方向旋轉，旋轉後的三角形為 \\(\\triangle AB'C'\\)，且 \\(B'\\) 會落在同一圓上，其中 \\(\\overline{AB}\\) 與 \\(\\overline{AC'}\\) 的夾角為 \\(x^\\circ\\)。若 \\(\\widehat{BC} = 54^\\circ\\)，\\(\\widehat{CA} = 62^\\circ\\)，則 \\(x\\) 值為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(27\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(31\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(32\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(37\\)"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "依圖中點順序，優弧 \\(\\widehat{ACB} = \\widehat{CA} + \\widehat{BC} = 62^\\circ + 54^\\circ = 116^\\circ\\)，故圓周角 \\(\\angle AB'B = \\frac{1}{2}\\widehat{ACB} = 58^\\circ\\)。由旋轉知 \\(\\overline{AB} = \\overline{AB'}\\)，在等腰 \\(\\triangle ABB'\\) 中，\\(\\angle BAB' = 180^\\circ - 2 \\times 58^\\circ = 64^\\circ\\)。又 \\(\\angle C'AB' = \\angle CAB = \\frac{1}{2}\\widehat{BC} = 27^\\circ\\)，故 \\(x = 64 - 27 = 37\\)，選 (D)。",
+      "images": [
+        {
+          "id": "math-114-q23_circle",
+          "role": "stem",
+          "path": "assets/images/math/114/q23_circle.webp",
+          "sha256": "c00ea7332f5f42ec372aaa0809f40026bb0e2e27e391f04279c34bce24edf8e4",
+          "width": 625,
+          "height": 620
+        }
+      ]
+    },
+    {
+      "id": "math-114-24-s1",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 24,
+      "sectionNumber": 1,
+      "groupId": "math-114-g24",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "小桃騎乘該自行車時，原本使用的前齒輪為 33 齒，後齒輪為 21 齒。根據上文，他從原本的前後齒輪組合切換成下列四種組合中的哪一種後，踩起來最費力？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "前齒輪不變，後齒輪切換為 18 齒"
+        },
+        {
+          "key": "B",
+          "textMd": "前齒輪不變，後齒輪切換為 24 齒"
+        },
+        {
+          "key": "C",
+          "textMd": "前齒輪切換為 22 齒，後齒輪不變"
+        },
+        {
+          "key": "D",
+          "textMd": "前齒輪切換為 44 齒，後齒輪不變"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "齒輪比＝前÷後，越大越費力：\n- (A) \\(33/18 \\approx 1.83\\)\n- (B) \\(33/24 = 1.375\\)\n- (C) \\(22/21 \\approx 1.05\\)\n- (D) \\(44/21 \\approx 2.10\\)\n\n(D) 最大，最費力，選 (D)。"
+    },
+    {
+      "id": "math-114-25-s2",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 25,
+      "sectionNumber": 1,
+      "groupId": "math-114-g24",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "math:number-quantity",
+      "topicTags": [
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "即使是不同的前齒輪齒數與後齒輪齒數的組合，仍可能產生相同的齒輪比，因此小桃這輛 18 段變速自行車實際上只能夠產生 14 種不同的齒輪比。根據上文，判斷這輛自行車切換前齒輪齒數與後齒輪齒數的組合時，下列哪一個齒輪比有最多種組合？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "\\(\\frac{11}{6}\\)"
+        },
+        {
+          "key": "B",
+          "textMd": "\\(\\frac{11}{7}\\)"
+        },
+        {
+          "key": "C",
+          "textMd": "\\(\\frac{11}{8}\\)"
+        },
+        {
+          "key": "D",
+          "textMd": "\\(\\frac{11}{9}\\)"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "前齒輪為 \\(11 \\times \\{2, 3, 4\\}\\)，後齒輪為 \\(\\{14, 16, 18, 21, 24, 28\\}\\)：\n- (A) \\(\\frac{11}{6}\\)：\\(33/18\\)、\\(44/24\\)（2 種）\n- (B) \\(\\frac{11}{7}\\)：\\(22/14\\)、\\(33/21\\)、\\(44/28\\)（3 種）\n- (C) \\(\\frac{11}{8}\\)：\\(22/16\\)、\\(33/24\\)（2 種）\n- (D) \\(\\frac{11}{9}\\)：\\(22/18\\)（1 種）\n\n故 \\(\\frac{11}{7}\\) 組合最多，選 (B)。"
+    },
+    {
+      "id": "math-114-nc2-1",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 1,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "free_response",
+      "chapterId": "math:non-choice",
+      "topicTags": [
+        "math:non-choice:modeling-proof",
+        "math:algebra-functions:linear-inequalities"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "某民調公司訪問 A 市的成年民眾對於某項政策的態度，並依年齡分成 3 組。因受訪者的年齡分布與全體成年人口的年齡分布有落差，於是利用「調整倍率」讓調整後的結果更接近全體的民意，如表(二)所示。\n\n表(二)\n\n| 組別 | 人口占比 | 調查比率 | 調整倍率 | 調整前贊成 | 調整前反對 | 調整後贊成 | 調整後反對 |\n|---|---|---|---|---|---|---|---|\n| 18~39歲組 | 40% | 20% | 2 | 8% | 12% | 16% | 24% |\n| 40~59歲組 | 40% | 40% | … | … | … | … | … |\n| 60歲以上組 | 20% | 40% | … | … | … | … | … |\n| 總計 | 100% | 100% | — | 56% | 44% | 49% | 51% |\n\n其中：\n- \\(\\text{人口占比} = \\frac{\\text{該組人口總數}}{\\text{全體成年人口總數}} \\times 100\\%\\)\n- \\(\\text{調查比率} = \\frac{\\text{該組受訪者數}}{\\text{所有受訪者數}} \\times 100\\%\\)\n- \\(\\text{調整倍率} = \\frac{\\text{該組人口占比}}{\\text{該組調查比率}}\\)\n- \\(\\text{調整前贊成(反對)的比率} = \\frac{\\text{該組受訪者中贊成(反對)人數}}{\\text{所有受訪者數}} \\times 100\\%\\)\n- \\(\\text{調整後贊成(反對)的比率} = \\text{該組調整前贊成(反對)的比率} \\times \\text{調整倍率}\\)\n\n表(二)中，全體成年人口有 40% 為 18～39 歲組，但受訪者中只有 20% 為 18～39 歲組，算出調整倍率為 2。因此，分別將贊成與反對的比率 8%、12% 乘以 2，變成 16%、24%。整體結果調整前為贊成大於反對，調整後卻變成反對大於贊成。\n\n請根據上述資訊回答下列問題，完整寫出你的解題過程並詳細解釋：\n(1) 計算 60 歲以上組的調整倍率為何？\n(2) 求 40～59 歲組與 60 歲以上組的調整前贊成比率分別為何？",
+      "options": [],
+      "answer": "rubric_self_assessed",
+      "explanationMd": "(1) 60歲以上組人口占比 20%、調查比率 40%，故調整倍率為 \\(\\frac{20\\%}{40\\%} = 0.5\\)（即 \\(\\frac{1}{2}\\)）。\n(2) 40～59歲組調整倍率為 \\(\\frac{40\\%}{40\\%} = 1\\)。設 40～59歲組與 60歲以上組調整前贊成比率分別為 \\(x\\%\\)、\\(y\\%\\)，列聯立方程：\\(8 + x + y = 56\\) 且 \\(16 + x + 0.5y = 49\\)，化簡得 \\(x + y = 48\\) 與 \\(x + 0.5y = 33\\)。相減得 \\(0.5y = 15 \\implies y = 30\\)，代回得 \\(x = 18\\)。因此分別為 18%、30%。",
+      "payload": {
+        "scoringMode": "rubricLevels",
+        "referenceAnswer": "(1) 60歲以上組調整倍率 = 20% ÷ 40% = 0.5（或 1/2）。(2) 40~59歲組調整倍率 = 40% ÷ 40% = 1。設兩組調整前贊成比率為 x%、y%，由總計得 x + y = 56 - 8 = 48，且調整後 x + 0.5y = 49 - 16 = 33。兩式相減得 0.5y = 15，y = 30，x = 18。故 40~59歲組為 18%，60歲以上組為 30%。",
+        "rubric": {
+          "maxLevel": 3,
+          "axes": [
+            {
+              "id": "strategy",
+              "labelMd": "擬定策略"
+            },
+            {
+              "id": "expression",
+              "labelMd": "表達過程"
+            }
+          ],
+          "levels": [
+            {
+              "level": 0,
+              "descriptionMd": "未作答，或僅抄寫題幹數據而無相關倍率計算或列式。"
+            },
+            {
+              "level": 1,
+              "descriptionMd": "能正確算出 60 歲以上組調整倍率為 0.5（或 1/2），但未能建立調整前後總計關係求兩組贊成比率。"
+            },
+            {
+              "level": 2,
+              "descriptionMd": "策略正確且算出倍率 0.5，並能列出 x + y = 48 與 x + 0.5y = 33 之聯立式，但求解過程有計算疏失或表達不夠完整。"
+            },
+            {
+              "level": 3,
+              "descriptionMd": "解題策略正確、列式與符號定義清楚，完整且正確求得倍率 0.5、40~59 歲組 18%、60 歲以上組 30%。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "math-114-nc2-2",
+      "subject": "math",
+      "year": 114,
+      "questionNumber": 2,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "free_response",
+      "chapterId": "math:non-choice",
+      "topicTags": [
+        "math:non-choice:modeling-proof",
+        "math:number-quantity:integers-ratios"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "商店中販賣一款包含 A、B 兩種圖案的藝術紙片組合包，形狀分別為 \\(16\\text{ 公分} \\times 5\\text{ 公分}\\)、\\(18\\text{ 公分} \\times 5\\text{ 公分}\\) 的長方形，如圖(十七)所示。\n\n小燦打算在不裁切紙片的情況下，將這兩種藝術紙片以緊密相鄰的方式貼成圖(十八)的長方形，其中奇數層為 A 圖案，偶數層為 B 圖案，且最後一層為 A 圖案，而相同圖案的藝術紙片皆為相同的方向。\n\n請根據上述資訊回答下列問題，完整寫出你的解題過程並詳細解釋：\n(1) 以上述方式貼成的長方形，第一層最少有幾個 A 圖案？\n(2) 已知每個組合包中 A、B 兩種圖案的藝術紙片數量比為 \\(4 : 3\\)，若小燦想購買一些組合包，貼成圖(十八)的長方形，其中第一層的 A 圖案數量與 (1) 求出之值相同，判斷他是否可能恰好把購買的藝術紙片用完？請說明理由。",
+      "options": [],
+      "answer": "rubric_self_assessed",
+      "explanationMd": "(1) 奇數層每片 A 寬 16 cm、偶數層每片 B 寬 18 cm，要拼成同寬長方形，最小寬度為 \\(\\mathrm{lcm}(16, 18) = 144\\) cm，故第一層最少有 \\(144 \\div 16 = 9\\) 個 A 圖案（偶數層每層有 \\(144 \\div 18 = 8\\) 個 B 圖案）。\n(2) 設共貼 \\(2k+1\\) 層（\\(k\\) 為非負整數），則 A 有 \\(k+1\\) 層共 \\(9(k+1)\\) 張，B 有 \\(k\\) 層共 \\(8k\\) 張。若恰好用完，須 \\(9(k+1) : 8k = 4 : 3 \\implies 27(k+1) = 32k \\implies 5k = 27\\)，但 \\(k = \\frac{27}{5}\\) 不是整數，因此**不可能**恰好用完。",
+      "images": [
+        {
+          "id": "math-114-nc2_fig17",
+          "role": "stem",
+          "path": "assets/images/math/114/nc2_fig17.webp",
+          "sha256": "21ba0ee844d82b1bef5d7bc5e0c42ce07408058a105d9b2e0956a8170647460f",
+          "width": 1124,
+          "height": 341
+        },
+        {
+          "id": "math-114-nc2_fig18",
+          "role": "stem",
+          "path": "assets/images/math/114/nc2_fig18.webp",
+          "sha256": "680d3773127f4e2be2f732ca35744827c55a127f95a4cb9bd03a5ddbceed5c0a",
+          "width": 1900,
+          "height": 741
+        }
+      ],
+      "payload": {
+        "scoringMode": "rubricLevels",
+        "referenceAnswer": "(1) 每層寬度必為 16 與 18 的公倍數，最小公倍數 lcm(16, 18) = 144 公分，故第一層最少有 144 ÷ 16 = 9 個 A 圖案（每層 B 有 144 ÷ 18 = 8 個）。(2) 設共有 k 層 B 與 (k+1) 層 A（k 為非負整數），則 A:B = 9(k+1) : 8k = 4 : 3，得 27k + 27 = 32k，5k = 27，k = 5.4 非整數。因此不可能恰好把購買的藝術紙片用完。",
+        "rubric": {
+          "maxLevel": 3,
+          "axes": [
+            {
+              "id": "strategy",
+              "labelMd": "擬定策略"
+            },
+            {
+              "id": "expression",
+              "labelMd": "表達過程"
+            }
+          ],
+          "levels": [
+            {
+              "level": 0,
+              "descriptionMd": "未作答，或無法理解層寬需相等與 A、B 層數關係。"
+            },
+            {
+              "level": 1,
+              "descriptionMd": "能運用最小公倍數算出 lcm(16,18)=144 並得第一層最少 9 個 A 圖案，但第(2)小題未能建立數量比關係式。"
+            },
+            {
+              "level": 2,
+              "descriptionMd": "兩小題皆有正確策略（求得 9 個 A 與 8 個 B，並利用 A 比 B 多一層列比例式或分析），但推論說明或整數性驗證略顯不足。"
+            },
+            {
+              "level": 3,
+              "descriptionMd": "完整求得第(1)小題 9 個 A 圖案，第(2)小題明確列出比例式求出 k = 27/5 非整數（或等效整除性矛盾），結論與理由皆清晰無誤。"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

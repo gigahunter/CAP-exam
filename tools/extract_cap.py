@@ -268,6 +268,68 @@ def _parse_column_row_tokens(tokens: list[str]) -> tuple[int, list[str]] | None:
     return q_num, opts
 
 
+def _parse_answer_only_tokens(tokens: list[str]) -> list[str] | None:
+    if not tokens:
+        return None
+    joined = " ".join(tokens).translate(FULLWIDTH_TABLE).strip()
+    if "一律給分" in joined or "送分" in joined:
+        return ["A", "B", "C", "D"]
+    m = re.match(r"^([A-D]{1,4}(?:\s*[,、或/]\s*[A-D])*)$", joined)
+    if not m:
+        return None
+    opts = re.findall(r"[A-D]", m.group(1))
+    return opts if opts else None
+
+
+def _detect_header_block(
+    rows: list[list[tuple[float, float, float, float, str]]],
+) -> tuple[int | None, dict[str, float]]:
+    for idx, row in enumerate(rows):
+        found: dict[str, float] = {}
+        for w in row:
+            key = _detect_header_key(w[4].translate(FULLWIDTH_TABLE))
+            if key is not None and key not in found:
+                found[key] = (w[0] + w[2]) / 2.0
+        if len(found) < 2:
+            continue
+        base_y = sum((w[1] + w[3]) / 2.0 for w in row) / len(row)
+        last_idx = idx
+        for scan_idx in range(idx + 1, min(idx + 5, len(rows))):
+            scan_row = rows[scan_idx]
+            scan_y = sum((w[1] + w[3]) / 2.0 for w in scan_row) / len(scan_row)
+            if scan_y - base_y > 35.0:
+                break
+            has_data_qnum = any(
+                re.fullmatch(r"\d{1,2}", w[4].translate(FULLWIDTH_TABLE).strip())
+                for w in scan_row
+            )
+            if has_data_qnum:
+                break
+            for w in scan_row:
+                key = _detect_header_key(w[4].translate(FULLWIDTH_TABLE))
+                if key is not None and key not in found:
+                    found[key] = (w[0] + w[2]) / 2.0
+                    last_idx = scan_idx
+        return last_idx, found
+    return None, {}
+
+
+def _find_shared_qnum(
+    row: list[tuple[float, float, float, float, str]],
+    left_bound: float,
+) -> int | None:
+    for w in row:
+        cx = (w[0] + w[2]) / 2.0
+        if cx >= left_bound:
+            continue
+        txt = w[4].translate(FULLWIDTH_TABLE).strip()
+        if re.fullmatch(r"\d{1,2}", txt):
+            q_num = int(txt)
+            if 1 <= q_num <= 60:
+                return q_num
+    return None
+
+
 def parse_cap_answer_pdf(
     pdf_path: Path,
     year: int | None = None,
@@ -280,6 +342,7 @@ def parse_cap_answer_pdf(
     doc = fitz.open(str(pdf_path))
     try:
         current_bounds: list[tuple[float, float, str]] = []
+        subject_left_edge: float = 0.0
         for page in doc:
             raw_words = page.get_text("words")
             words = [(float(w[0]), float(w[1]), float(w[2]), float(w[3]), str(w[4])) for w in raw_words]
@@ -287,31 +350,31 @@ def parse_cap_answer_pdf(
                 continue
             rows = _group_words_into_rows(words)
 
-            header_row_idx: int | None = None
-            header_candidates: dict[str, float] = {}
-            for idx, row in enumerate(rows):
-                found_on_row: dict[str, float] = {}
-                for w in row:
-                    key = _detect_header_key(w[4].translate(FULLWIDTH_TABLE))
-                    if key is not None and key not in found_on_row:
-                        found_on_row[key] = (w[0] + w[2]) / 2.0
-                if len(found_on_row) >= 2:
-                    header_row_idx = idx
-                    header_candidates = found_on_row
-                    break
-
+            header_row_idx, header_candidates = _detect_header_block(rows)
             if header_candidates:
+                ordered_xs = sorted(cx for cx in header_candidates.values())
                 current_bounds = _build_column_bounds(
                     [(cx, key) for key, cx in header_candidates.items()]
                 )
+                if len(ordered_xs) >= 2:
+                    col_gap = min(
+                        ordered_xs[i + 1] - ordered_xs[i]
+                        for i in range(len(ordered_xs) - 1)
+                    )
+                    subject_left_edge = ordered_xs[0] - (col_gap / 2.0)
+                else:
+                    subject_left_edge = ordered_xs[0] - 20.0
             if not current_bounds:
                 raise ValueError(f"Unable to detect subject column headers in {pdf_path}")
 
             data_rows = rows[header_row_idx + 1 :] if header_row_idx is not None else rows
             for row in data_rows:
+                shared_qnum = _find_shared_qnum(row, subject_left_edge)
                 col_tokens: dict[str, list[str]] = {}
                 for w in row:
                     cx = (w[0] + w[2]) / 2.0
+                    if shared_qnum is not None and cx < subject_left_edge:
+                        continue
                     col_key = _assign_column(cx, current_bounds)
                     if col_key is not None:
                         col_tokens.setdefault(col_key, []).append(w[4])
@@ -319,6 +382,10 @@ def parse_cap_answer_pdf(
                     if col_key not in per_subject:
                         continue
                     parsed = _parse_column_row_tokens(tokens)
+                    if parsed is None and shared_qnum is not None:
+                        ans_only = _parse_answer_only_tokens(tokens)
+                        if ans_only is not None:
+                            parsed = (shared_qnum, ans_only)
                     if parsed is None:
                         continue
                     q_num, opts = parsed

@@ -7,8 +7,10 @@
       "shortNameZh": "國文",
       "tcteCode": "cap-chinese",
       "sortOrder": 1,
-      "availableYears": [],
-      "questionCount": 0
+      "availableYears": [
+        114
+      ],
+      "questionCount": 42
     },
     {
       "slug": "english",
@@ -16,8 +18,10 @@
       "shortNameZh": "英語",
       "tcteCode": "cap-english",
       "sortOrder": 2,
-      "availableYears": [],
-      "questionCount": 0
+      "availableYears": [
+        114
+      ],
+      "questionCount": 64
     },
     {
       "slug": "math",
@@ -25,8 +29,10 @@
       "shortNameZh": "數學",
       "tcteCode": "cap-math",
       "sortOrder": 3,
-      "availableYears": [],
-      "questionCount": 0
+      "availableYears": [
+        114
+      ],
+      "questionCount": 27
     },
     {
       "slug": "social",
@@ -34,8 +40,10 @@
       "shortNameZh": "社會",
       "tcteCode": "cap-social",
       "sortOrder": 4,
-      "availableYears": [],
-      "questionCount": 0
+      "availableYears": [
+        114
+      ],
+      "questionCount": 54
     },
     {
       "slug": "nature",
@@ -43,8 +51,10 @@
       "shortNameZh": "自然",
       "tcteCode": "cap-nature",
       "sortOrder": 5,
-      "availableYears": [],
-      "questionCount": 0
+      "availableYears": [
+        114
+      ],
+      "questionCount": 50
     }
   ]
 }

@@ -14,6 +14,28 @@
 
 ---
 
+## [v2026.12.29.1] - 2026-12-29
+
+### Added
+
+- 完成 114 屆國中教育會考五科橫切試產（共 237 題、25 個題組、119 張 300 DPI 純白底 WebP 附圖，不含音檔與紅線文件）：
+  - `chinese`：42 題、8 題組、16 張 WebP。
+  - `english`：64 題（閱讀 `1..43` `sectionNumber: 1` 四選一＋聽力 `101..121` `sectionNumber: 2` 三選一 A/B/C，附 `【播放內容】` 聽打稿且不含題側 `audios` 欄位）、8 題組、15 張 WebP。
+  - `math`：27 題（選擇 `1..25`＋非選 `math-114-nc2-1`/`math-114-nc2-2` 採 `rubricLevels` 兩軸 `0..3` 評分規準）、1 題組、17 張 WebP。
+  - `social`：54 題、4 題組、27 張 WebP。
+  - `nature`：50 題、4 題組、44 張 WebP。
+- 納入 6 份 114 官方白名單試題本 PDF（含自 `114P_Listening.zip` 單獨解出之 `english-114-listening-paper.pdf`）與 5 份 CI-only `data/answer-keys/{subject}/114.json`。
+- 記錄 114 官方疑義釋覆核實結果（`114doubt.html`：22 題提出疑義，決議選擇題所有疑義試題均維持原公布答案）。
+- 寫入 114 稽核紀錄於 `tools/key_audit_log.csv` 與 `tools/transcript_audit_log.csv`（使用者授權 AI 二次核對，`auditor=ai-second-pass(user-delegated)`、`ai_assisted=true`，待後續人工可選抽查）。
+
+### Changed
+
+- 對齊英聽三選一（A/B/C）官方格式：調整 `tools/schemas/questions.schema.json`、`tools/validate_qbank.py` 與對應契約測試，允許 `single_choice` 具 3 選項（`A/B/C`）或 4 選項（`A/B/C/D`），並強制 `answer` 必為該題實際存在之選項鍵。
+- 修正 `tools/extract_cap.py` `parse_cap_answer_pdf`，支援心測中心雙列科目表頭與共用最左側題號欄排版並補齊回歸測試。
+- 更新 `data/subjects.json`（五科 `availableYears` 納入 `114`）與 `manifest.json`（`bundleVersion: "2026.12.29.1"`、`minAppSchemaVersion: 11`）。
+
+---
+
 ## [v2026.12.28.1] - 2026-12-28
 
 ### Added

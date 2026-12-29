@@ -995,8 +995,19 @@ def validate_questions(
             options = q.get("options", [])
             if q_type == "single_choice":
                 keys = [opt.get("key") for opt in options]
-                if keys != EXPECTED_OPTION_ORDER:
-                    errors.append(f"[{rel}] 題目 {qid} 選項順序必須為 {EXPECTED_OPTION_ORDER}，目前為 {keys}")
+                expected_keys = EXPECTED_OPTION_ORDER[: len(options)]
+                if len(options) not in (3, 4):
+                    errors.append(
+                        f"[{rel}] 題目 {qid} 選項必須為 3 或 4 筆（目前 {len(options)} 筆）"
+                    )
+                elif keys != expected_keys:
+                    errors.append(
+                        f"[{rel}] 題目 {qid} 選項順序必須為 {expected_keys}，目前為 {keys}"
+                    )
+                elif q.get("answer") not in keys:
+                    errors.append(
+                        f"[{rel}] 題目 {qid} 的 answer ({q.get('answer')}) 不在選項 {keys} 內"
+                    )
             elif q_type == "free_response":
                 _validate_free_response_rubric(q, f"{rel}#{qid}", errors)
             else:

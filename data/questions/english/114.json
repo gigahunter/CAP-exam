@@ -1,0 +1,2489 @@
+{
+  "schemaVersion": 2,
+  "subject": "english",
+  "year": 114,
+  "tctePaperCode": null,
+  "curriculumGeneration": "108",
+  "provenance": {
+    "sourceUrl": "https://cap.rcpet.edu.tw/exam/114/114exam.html",
+    "retrievedAt": "2026-12-29",
+    "note": "正試題本依 2026-12-29 查閱 114doubt.html 確認無異動：閱讀 1–43（sectionNumber=1，四選一）＋聽力 101–121（sectionNumber=2，官方原卷為三選一 A/B/C，聽打稿初稿係以 read_file 直接聆聽本機快取之 114P_Listening.zip 音檔逐題產製，ai_assisted=true，待 Task 3 人工複核；Phase 2 不填 audios 欄）。所有 explanationMd 為自寫解析，未參考試題說明 PDF。"
+  },
+  "groups": [
+    {
+      "id": "english-114-g20",
+      "subject": "english",
+      "year": 114,
+      "title": "Rex the Bakery Dog (Q20–21)",
+      "contextMd": "Rex is a dog that lives at the bakery next to our school. He is cute and friendly. Every morning, he stands in front of the school to welcome everybody. We all see Rex as one of us. But one Monday morning, I was surprised that Rex was not there to say hello to us. “Rex is in the hospital. He was hit by a car last night,” my classmate told me.\n\nWe went to see Rex in the hospital that day after school. Two weeks later, Rex was much better, and we decided to take him for a walk every evening. Because of the exercise, Rex became healthier and stronger. Soon he could happily run and jump again. He is now as handsome and strong as before!",
+      "questionIds": [
+        "english-114-20-s1",
+        "english-114-21-s2"
+      ]
+    },
+    {
+      "id": "english-114-g22",
+      "subject": "english",
+      "year": 114,
+      "title": "Friends Forever Group Chat (Q22–23)",
+      "contextMd": "**Friends Forever Group (3)** — Jenny, Linda, Mark\n\n- **Jenny:** Hey guys, guess what? I’m getting married next year!\n- **Linda:** Wow, I’m so happy for you.\n- **Mark:** I have good news too! I just got the job I’ve wanted so much.\n- **Linda:** Come on, Mark. Don’t start again.\n- **Mark:** (confused sticker)\n- **Linda:** You’re <u>stealing Jenny’s thunder</u>. Jenny was telling us about her big news. It’s very important to her. And you want us to hear about your new job now?\n- **Mark:** I didn’t mean that. I just...\n- **Jenny:** I agree. Last time when we were talking about how delicious Linda’s cake was, you started telling us about the chocolate cake you made at home.\n- **Mark:** All right, all right, my problem. Sorry, Jenny. I’ll never do that again. So do you want to know what job I got?\n- **Linda:** MARK!!",
+      "images": [
+        {
+          "id": "english-114-g22_chat",
+          "role": "context",
+          "path": "assets/images/english/114/g22_chat.webp",
+          "sha256": "1984c05005521ed4ce45bc8cfe2bcb5991407b30d8964b8a30ef7c9a2c634ad1",
+          "width": 1916,
+          "height": 1932
+        }
+      ],
+      "questionIds": [
+        "english-114-22-s1",
+        "english-114-23-s2"
+      ]
+    },
+    {
+      "id": "english-114-g24",
+      "subject": "english",
+      "year": 114,
+      "title": "White Lake City Card (Q24–25)",
+      "contextMd": "### Buy a White Lake City Card When You’re in the City\n\n① With any of the Cards, you can\n- visit the city by metro, bus, or train as many times as you want. *\n- take one child under 12 with you for free.\n- save 20% on tickets to public museums.\n\n② The 1-day, 3-day, and 5-day Cards are for trips from Monday to Friday, and the Weekend Card is for trips on weekends and holidays.\n\n③ Check the map and buy the right Card for the zones you’ll be entering.\n\n| Card | Zone 1 | Zones 1-2 | Zones 1-3 |\n|---|---|---|---|\n| 1-day | $20 | $40 | $60 |\n| 3-day | $40 | $60 | $80 |\n| 5-day | $50 | $80 | $110 |\n| Weekend | $30 | $50 | $80 |\n\n* The Cards are only for trips inside the three zones.\n\nⓐ White Lake Main Station　ⓑ Museum of White Lake City History　ⓒ Museum of Modern Art　ⓓ White Lake　ⓔ White Lake Castle　ⓕ White Lake Airport\n\n*(zone：區)*",
+      "images": [
+        {
+          "id": "english-114-g24_zonemap",
+          "role": "context",
+          "path": "assets/images/english/114/g24_zonemap.webp",
+          "sha256": "16bbc7866ed6131d9e3ca1e26f070ac280bb5ff970f26e0b143139e7a7134024",
+          "width": 749,
+          "height": 766
+        }
+      ],
+      "questionIds": [
+        "english-114-24-s1",
+        "english-114-25-s2"
+      ]
+    },
+    {
+      "id": "english-114-g26",
+      "subject": "english",
+      "year": 114,
+      "title": "Rolling Acres (Q26–28)",
+      "contextMd": "At 5 o’clock every morning, while most people are sleeping, 16-year-old Libby Larson is already up. She mops the floor, gets the mail and the newspapers, and gets ready for visitors to Rolling Acres. Libby’s grandparents started Rolling Acres in 1970, and since then all of the Larson family have been working there. Rolling Acres used to be just a sheep farm, but now, with its fruit trees, vegetable gardens, and many other kinds of animals, it has become a popular place for families to go on vacation. Visitors can pick fruits, collect eggs, and feed the animals. It is one of Libby’s jobs to show kids how to feed the baby sheep.\n\nFor her work, Libby is paid $10 an hour. This summer, she expects to make about $1,200 and plans to buy a cell phone. Her friends think it’s great to make that much money in a summer. However, for Libby, working at a family business also means <u>making sacrifices</u>. “I’d love to sleep until noon or go to summer camp like other kids. My friends stopped inviting me on trips because I’m always busy in the summer.” However, Libby also said, “But it’s better to see both sides. Working with your family is great. You feel closer to each other.”",
+      "questionIds": [
+        "english-114-26-s1",
+        "english-114-27-s2",
+        "english-114-28-s3"
+      ]
+    },
+    {
+      "id": "english-114-g29",
+      "subject": "english",
+      "year": 114,
+      "title": "Easter Island Comics (Q29–31)",
+      "contextMd": "1. Around the year 400, people came to Easter Island. (“So many trees here!”)\n2. They used trees to make fire and build houses. Because of the trees, people had a great life on the island.\n3. In their free time, they loved making statues with big rocks. With the trees they cut down, they could move the statues around easily.\n4. Trees were needed and used in every part of their life. Years passed, and there were fewer and fewer trees on Easter Island. (YEAR 400 → YEAR 1400)\n5. Without enough trees to keep water under the ground, the land became dry, and plants didn’t grow. (“I’m thirsty.” / “And I’m hungry.”)\n6. People began to fight for water and food. The statues were moved to fighting grounds to show their power. The last trees were probably cut down at this time.\n7. Those who cut down the last trees surely understood how important trees were to them—but still, they <u>did it</u>. When the last trees fell to the ground, people on the island fell, too.\n8. Let’s not make Earth, our only home, another Easter Island.",
+      "images": [
+        {
+          "id": "english-114-g29_comics_p1",
+          "role": "context",
+          "path": "assets/images/english/114/g29_comics_p1.webp",
+          "sha256": "800228f985ac789a06a9f345d306e905a51a077b7b3b9871eb2b691bd80fe91a",
+          "width": 1916,
+          "height": 2807
+        },
+        {
+          "id": "english-114-g29_comics_p2",
+          "role": "context",
+          "path": "assets/images/english/114/g29_comics_p2.webp",
+          "sha256": "5acf9d6a3d4e65a990c8f47997d54e161a066605bf9189d5056425155dff8f30",
+          "width": 1916,
+          "height": 1474
+        }
+      ],
+      "questionIds": [
+        "english-114-29-s1",
+        "english-114-30-s2",
+        "english-114-31-s3"
+      ]
+    },
+    {
+      "id": "english-114-g32",
+      "subject": "english",
+      "year": 114,
+      "title": "The IKEA Effect (Q32–34)",
+      "contextMd": "Many years ago, Dan Ariely bought a cabinet from IKEA. IKEA is a famous furniture store that sells boxes of furniture parts. People who buy them have to put all the parts together themselves. It took Ariely hours to build his cabinet. Ariely didn’t really enjoy himself when he was trying to put all the parts together. However, after he finished, he felt quite good about himself and his cabinet. Later, he found that he loved his cabinet more than any of his other furniture.\n\nAriely wanted to know if anyone shared his feelings, so he did a fun origami study. He invited two groups of people to join his study. He called one group “builders” and the other group “buyers.” Builders were told to make origami, like paper frogs or paper birds. When they finished, they were asked how much they would spend on their works. Ariely then showed the origami to buyers and asked them how much they would pay for them. The two groups gave very different answers. Though buyers would pay only five cents for builders’ origami, builders would spend 25 cents! Interestingly, builders believed others would think their works were good enough to cost that much money!\n\nAriely’s study showed that he was not alone in his IKEA experience—we just love things more, sometimes blindly, when we make them ourselves. Ariely called it “the IKEA effect.”\n\n*(effect：效應　furniture：家具)*",
+      "questionIds": [
+        "english-114-32-s1",
+        "english-114-33-s2",
+        "english-114-34-s3"
+      ]
+    },
+    {
+      "id": "english-114-g35",
+      "subject": "english",
+      "year": 114,
+      "title": "UK Electricity Workers in the 1970s (Q35–37)",
+      "contextMd": "In the picture is a UK electricity worker in the 1970s. Pictures like this appeared in many newspapers at the time. In 1972, electricity workers in the UK asked to be paid more, and they decided to stop working until their wish was answered. The government worried that there wouldn’t be enough electricity for the country if these workers didn’t go to work, so it agreed to give them the pay rise. However, the story didn’t end there.\n\nA year later, the electricity workers asked for another pay rise. To get what they wanted, they worked shorter hours and acted like they would walk away from their job anytime. But this time, the government decided to fight. To save electricity, it made new rules for people to follow. For example, each family could turn on the heat in only one room; TV stations had to stop their shows at 10:30 p.m.; businesses could open only three days a week.\n\nPeople’s lives were greatly changed. Without enough heat to keep the house warm, people covered themselves in blankets all the time. Hospitals had to use candles because they couldn’t keep all the lights on. Factories couldn’t keep their machines working. Many people lost their jobs. For months, people were paying the price while the electricity workers were fighting for their wish. In the end, the government agreed to the second pay rise. This picture shows what many people thought of the electricity workers during the “dark” time.\n\n*(electricity：電力　government：政府)*",
+      "images": [
+        {
+          "id": "english-114-g35_worker",
+          "role": "context",
+          "path": "assets/images/english/114/g35_worker.webp",
+          "sha256": "f2f811e1ad63c1d0ca54b019ee3bfe1c28d43c18e1aed1eb00e27040175d4f4f",
+          "width": 1249,
+          "height": 1000
+        }
+      ],
+      "questionIds": [
+        "english-114-35-s1",
+        "english-114-36-s2",
+        "english-114-37-s3"
+      ]
+    },
+    {
+      "id": "english-114-g38",
+      "subject": "english",
+      "year": 114,
+      "title": "Cameron's Birthday Gift (Q38–43)",
+      "contextMd": "Most kids want gifts from their parents on their birthdays, but Cameron doesn’t. On his birthday, he gives his mom a gift. He ____38____ doing this in his first year of junior high school. That year, during one class, he watched a video about how a baby is pushed from its mother’s body. After class, ____39____. How brave a woman is to have a baby! Thank God I’ll never have to do that!\n\nWhen Cameron came home that day, he held his mom in his arms for a long time. He decided that his birthday ____40____. During those nine months inside his mom, he just ate and slept while his mom was doing all the hard work. So why should he get a birthday gift for doing nothing? If anyone should get a gift on his birthday, it should be his mom.\n\nThe ____41____ “birthday gift” Cameron prepared was a bag of cookies he baked. The cookies tasted so bad, but his mom said they were the best thing she ever got. Hearing that ____42____. It was so much better than getting a gift. Now, on his birthday every year, Cameron makes a gift for his mother to thank her for giving him life.\n\nThis year, Cameron ____43____ his mom a nice dress. A few months ago, he learned to make dresses at school and decided to make one for his mom. Now the dress is finished and hanging behind Cameron’s bedroom door. He believes the gift will tell his mother how much he loves her.",
+      "questionIds": [
+        "english-114-38-s1",
+        "english-114-39-s2",
+        "english-114-40-s3",
+        "english-114-41-s4",
+        "english-114-42-s5",
+        "english-114-43-s6"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "english-114-1",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 1,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Look at the picture. A ______ is flying over the houses.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "bird"
+        },
+        {
+          "key": "B",
+          "textMd": "butterfly"
+        },
+        {
+          "key": "C",
+          "textMd": "kite"
+        },
+        {
+          "key": "D",
+          "textMd": "plane"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "觀察圖片：鳥停在屋頂上、蝴蝶飛在花叢旁、風箏在男孩上方低空，飛越屋頂上方（over the houses）的是飛機（plane），選 (D)。",
+      "images": [
+        {
+          "id": "english-114-r01_street",
+          "role": "stem",
+          "path": "assets/images/english/114/r01_street.webp",
+          "sha256": "82db789078763ccad09bbc645b28ec69099dcde755e1f5690d8aad865be09a71",
+          "width": 1096,
+          "height": 824
+        }
+      ]
+    },
+    {
+      "id": "english-114-2",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 2,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "When I was a teenager, I was very ______. But now, it’s easier for me to talk to people.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "happy"
+        },
+        {
+          "key": "B",
+          "textMd": "lazy"
+        },
+        {
+          "key": "C",
+          "textMd": "popular"
+        },
+        {
+          "key": "D",
+          "textMd": "shy"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "由轉折詞 But 與後句「現在更容易與人交談」推知，青少年時期的我非常害羞（shy），選 (D)。"
+    },
+    {
+      "id": "english-114-3",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 3,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Lena doesn’t want to go ______ with John because she is afraid of water.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "dancing"
+        },
+        {
+          "key": "B",
+          "textMd": "hiking"
+        },
+        {
+          "key": "C",
+          "textMd": "sailing"
+        },
+        {
+          "key": "D",
+          "textMd": "shopping"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "因她怕水（afraid of water），故不想去帆船航行（sailing），選 (C)。"
+    },
+    {
+      "id": "english-114-4",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 4,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:clauses-connectors"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Cindy enjoys ______ her dad read stories to her before bed.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "to listen to"
+        },
+        {
+          "key": "B",
+          "textMd": "listening to"
+        },
+        {
+          "key": "C",
+          "textMd": "listen to"
+        },
+        {
+          "key": "D",
+          "textMd": "listens to"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "動詞 enjoy 後方須接動名詞（V-ing），故選 (B) listening to。"
+    },
+    {
+      "id": "english-114-5",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 5,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Dad is busy cooking in the kitchen. Dinner will be ______ in ten minutes.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "free"
+        },
+        {
+          "key": "B",
+          "textMd": "full"
+        },
+        {
+          "key": "C",
+          "textMd": "medium"
+        },
+        {
+          "key": "D",
+          "textMd": "ready"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "爸爸正在廚房忙著煮飯，晚餐十分鐘後就會準備好（ready），選 (D)。"
+    },
+    {
+      "id": "english-114-6",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 6,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "There are so many new ______ in the office. It’ll take me some time to remember who is who.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "faces"
+        },
+        {
+          "key": "B",
+          "textMd": "ideas"
+        },
+        {
+          "key": "C",
+          "textMd": "rules"
+        },
+        {
+          "key": "D",
+          "textMd": "tools"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "後句提到「需要一點時間記住誰是誰」，表示辦公室有許多新面孔（faces），選 (A)。"
+    },
+    {
+      "id": "english-114-7",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 7,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "I feel like a ______. I was looking for my keys for hours but they have been in my pocket the whole time.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "fool"
+        },
+        {
+          "key": "B",
+          "textMd": "ghost"
+        },
+        {
+          "key": "C",
+          "textMd": "king"
+        },
+        {
+          "key": "D",
+          "textMd": "stranger"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "找鑰匙找了好幾個小時卻一直都在自己口袋裡，因此覺得自己像個傻瓜（fool），選 (A)。"
+    },
+    {
+      "id": "english-114-8",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 8,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:clauses-connectors"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Mr. and Mrs. Wu have three daughters. Two are in high school, and ______ is in elementary school.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "each"
+        },
+        {
+          "key": "B",
+          "textMd": "the other"
+        },
+        {
+          "key": "C",
+          "textMd": "the one"
+        },
+        {
+          "key": "D",
+          "textMd": "the next"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "共有三位女兒（特定總數 3），其中兩位（Two）念高中，剩下的「那一位」用單數限定代名詞 the other，選 (B)。"
+    },
+    {
+      "id": "english-114-9",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 9,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "It is hard for trees to ______ along this beach because of the strong winds from the sea.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "blow"
+        },
+        {
+          "key": "B",
+          "textMd": "build"
+        },
+        {
+          "key": "C",
+          "textMd": "follow"
+        },
+        {
+          "key": "D",
+          "textMd": "grow"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "因為海風強勁，樹木很難在海灘沿岸生長（grow），選 (D)。"
+    },
+    {
+      "id": "english-114-10",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 10,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:tense-voice"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Christmas ______ and I want to visit my aunt abroad. Do you have any plans yet?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "came"
+        },
+        {
+          "key": "B",
+          "textMd": "comes"
+        },
+        {
+          "key": "C",
+          "textMd": "is coming"
+        },
+        {
+          "key": "D",
+          "textMd": "was coming"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "以現在進行式表示即將來臨的節日（Christmas is coming），與後句 Do you have any plans yet? 時態呼應，選 (C)。"
+    },
+    {
+      "id": "english-114-11",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 11,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:tense-voice"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Jo won’t be happy if you’re late for his party tonight, so ______ sure that you arrive on time.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "make"
+        },
+        {
+          "key": "B",
+          "textMd": "makes"
+        },
+        {
+          "key": "C",
+          "textMd": "to make"
+        },
+        {
+          "key": "D",
+          "textMd": "is making"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "對等連接詞 so 後接祈使句表達建議，須使用原形動詞 make，選 (A)。"
+    },
+    {
+      "id": "english-114-12",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 12,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "You may have a long drive because of the terrible ______. There are usually a lot of cars and buses during this time.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "experience"
+        },
+        {
+          "key": "B",
+          "textMd": "machine"
+        },
+        {
+          "key": "C",
+          "textMd": "service"
+        },
+        {
+          "key": "D",
+          "textMd": "traffic"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "後句提到這段時間通常有許多汽車與公車，故因交通（traffic）壅塞導致車程變長，選 (D)。"
+    },
+    {
+      "id": "english-114-13",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 13,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "In the future, there will ______ be greater basketball players than Stephen Curry, but now we believe he is the best!",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "again"
+        },
+        {
+          "key": "B",
+          "textMd": "already"
+        },
+        {
+          "key": "C",
+          "textMd": "never"
+        },
+        {
+          "key": "D",
+          "textMd": "perhaps"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "語意表未來「或許（perhaps）」會有更偉大的籃球員，但目前他是最好的，選 (D)。"
+    },
+    {
+      "id": "english-114-14",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 14,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "I guess the rainwater has come in from the kitchen. See? ______ of the windows are closed except the one in the kitchen.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "All"
+        },
+        {
+          "key": "B",
+          "textMd": "Both"
+        },
+        {
+          "key": "C",
+          "textMd": "Most"
+        },
+        {
+          "key": "D",
+          "textMd": "Some"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "除了廚房那扇窗以外，其他「所有（All）」窗戶都關著，搭配 except 表排除單一例外，選 (A)。"
+    },
+    {
+      "id": "english-114-15",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 15,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:clauses-connectors"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "______ machines have been used to pick fruits for a long time, they were not used on strawberry farms until several years ago.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Although"
+        },
+        {
+          "key": "B",
+          "textMd": "Because"
+        },
+        {
+          "key": "C",
+          "textMd": "Before"
+        },
+        {
+          "key": "D",
+          "textMd": "If"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "前後兩子句語意對比（早已用於採水果 vs 直到幾年前才用於草莓園），應填讓步連接詞 Although，選 (A)。"
+    },
+    {
+      "id": "english-114-16",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 16,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:vocabulary-usage",
+      "topicTags": [
+        "english:vocabulary-usage:core-words"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "There are online videos that teach you exercises you can do at home. They’ll ______ you a trip to the gym, and some money too.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "cost"
+        },
+        {
+          "key": "B",
+          "textMd": "give"
+        },
+        {
+          "key": "C",
+          "textMd": "keep"
+        },
+        {
+          "key": "D",
+          "textMd": "save"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "在家運動的線上影片能替你「省下（save）」跑一趟健身房的麻煩與金錢，選 (D)。"
+    },
+    {
+      "id": "english-114-17",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 17,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:tense-voice"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Jane’s parents are always happy to see their grandchildren, but mine ______ less so when I visit them with my kids.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "is"
+        },
+        {
+          "key": "B",
+          "textMd": "are"
+        },
+        {
+          "key": "C",
+          "textMd": "do"
+        },
+        {
+          "key": "D",
+          "textMd": "does"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "對稱前句 Jane’s parents are always happy，mine 指代 my parents（複數），後接形容詞 less so，故須用 be 動詞 are，選 (B)。"
+    },
+    {
+      "id": "english-114-18",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 18,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:tense-voice"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Before she ______ about it, you should tell Daphne you broke her favorite cup.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "asks"
+        },
+        {
+          "key": "B",
+          "textMd": "asked"
+        },
+        {
+          "key": "C",
+          "textMd": "was asking"
+        },
+        {
+          "key": "D",
+          "textMd": "will ask"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "時間副詞子句（Before 引導）表未來情況時須以現在簡單式代替未來式，主詞 she 為第三人稱單數，故選 (A) asks。"
+    },
+    {
+      "id": "english-114-19",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 19,
+      "sectionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:clauses-connectors"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "It was very windy this morning. Some of the shirts on the balcony were blown away ______ in the pond.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "fell"
+        },
+        {
+          "key": "B",
+          "textMd": "and fell"
+        },
+        {
+          "key": "C",
+          "textMd": "fallen"
+        },
+        {
+          "key": "D",
+          "textMd": "and fallen"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "並列的兩個過去動作以 and 連接：were blown away（被風吹走）and fell（掉進池塘，主動過去式），選 (B)。"
+    },
+    {
+      "id": "english-114-20-s1",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 20,
+      "sectionNumber": 1,
+      "groupId": "english-114-g20",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What happened to Rex?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "He got lost."
+        },
+        {
+          "key": "B",
+          "textMd": "He got hurt."
+        },
+        {
+          "key": "C",
+          "textMd": "He bit people."
+        },
+        {
+          "key": "D",
+          "textMd": "He ate too much."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "文中同學說 “Rex is in the hospital. He was hit by a car last night”，可知他被車撞傷住院（got hurt），選 (B)。"
+    },
+    {
+      "id": "english-114-21-s2",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 21,
+      "sectionNumber": 1,
+      "groupId": "english-114-g20",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "How did the writer help Rex?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "By calling the police."
+        },
+        {
+          "key": "B",
+          "textMd": "By making him exercise."
+        },
+        {
+          "key": "C",
+          "textMd": "By taking him to see a doctor."
+        },
+        {
+          "key": "D",
+          "textMd": "By looking for a new home for him."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "文中寫 “we decided to take him for a walk every evening. Because of the exercise, Rex became healthier and stronger”，選 (B)。"
+    },
+    {
+      "id": "english-114-22-s1",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 22,
+      "sectionNumber": 1,
+      "groupId": "english-114-g22",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What do we know about Mark from the dialogue?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "He made Linda unhappy."
+        },
+        {
+          "key": "B",
+          "textMd": "He is looking for a new job."
+        },
+        {
+          "key": "C",
+          "textMd": "He did not like Linda’s cake."
+        },
+        {
+          "key": "D",
+          "textMd": "He is getting married to Jenny."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "Mark 在 Jenny 宣布喜訊時搶著分享自己錄取新工作，結尾又重複問大家想不想知道他的工作，令 Linda 大喊 “MARK!!” 明顯不滿，選 (A)。"
+    },
+    {
+      "id": "english-114-23-s2",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 23,
+      "sectionNumber": 1,
+      "groupId": "english-114-g22",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Which is most likely an example of *stealing someone’s thunder*?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Dennis never changes his mind except when his wife tells him to."
+        },
+        {
+          "key": "B",
+          "textMd": "Melisa tells Tom she’ll go to the party but tells her mom she’ll stay home."
+        },
+        {
+          "key": "C",
+          "textMd": "Jeff tells everyone he’ll move abroad when Ivy is still telling them about her baby."
+        },
+        {
+          "key": "D",
+          "textMd": "Alisa says she doesn’t care what we have for lunch but also doesn’t like the restaurant we chose."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "由對話脈絡可知 stealing someone’s thunder 指在別人分享重要喜訊或受關注時搶走風頭。(C) 在 Ivy 講寶寶的事時插話宣布自己要出國，最符合，選 (C)。"
+    },
+    {
+      "id": "english-114-24-s1",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 24,
+      "sectionNumber": 1,
+      "groupId": "english-114-g24",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What can you do with a White Lake City Card?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Save 20% on children’s train tickets."
+        },
+        {
+          "key": "B",
+          "textMd": "Visit any public museum in the city for free."
+        },
+        {
+          "key": "C",
+          "textMd": "Take a train to places out of the three zones."
+        },
+        {
+          "key": "D",
+          "textMd": "Move around the city by metro as much as you want."
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "條款①明言 “visit the city by metro, bus, or train as many times as you want”（限三區內），選 (D)；博物館是打八折非免費，12 歲以下一名孩童免費非八折。"
+    },
+    {
+      "id": "english-114-25-s2",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 25,
+      "sectionNumber": 1,
+      "groupId": "english-114-g24",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Stacy is going to White Lake City and is staying at a hotel near the White Lake Main Station. She wants to visit the Museum of White Lake City History on Friday and see White Lake on Saturday. If she plans to buy (a) White Lake City Card(s), which of the four choices will be best for her and cost her the least?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "A 3-day Card for Zone 1."
+        },
+        {
+          "key": "B",
+          "textMd": "A Weekend Card for Zones 1-3."
+        },
+        {
+          "key": "C",
+          "textMd": "A 1-day Card for Zone 1 and a Weekend Card for Zones 1-2."
+        },
+        {
+          "key": "D",
+          "textMd": "A 1-day Card for Zones 1-2 and a Weekend Card for Zones 1-2."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "車站 ⓐ 與歷史博物館 ⓑ 都在 Zone 1；White Lake ⓓ 在 Zone 2。週五須平日票（1-day Zone 1 = $20），週六須週末票（Weekend Zones 1-2 = $50），合計 $70 且最省，選 (C)。"
+    },
+    {
+      "id": "english-114-26-s1",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 26,
+      "sectionNumber": 1,
+      "groupId": "english-114-g26",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What is Rolling Acres?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "A zoo."
+        },
+        {
+          "key": "B",
+          "textMd": "A campground."
+        },
+        {
+          "key": "C",
+          "textMd": "A vacation farm."
+        },
+        {
+          "key": "D",
+          "textMd": "A family restaurant."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "文中說明 Rolling Acres 原本是牧羊農場，現在成為受家庭歡迎的度假去處（採水果、撿雞蛋、餵動物），即度假農場（vacation farm），選 (C)。"
+    },
+    {
+      "id": "english-114-27-s2",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 27,
+      "sectionNumber": 1,
+      "groupId": "english-114-g26",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What do we learn from the first paragraph?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "What Libby does at Rolling Acres."
+        },
+        {
+          "key": "B",
+          "textMd": "What visitors think of Rolling Acres."
+        },
+        {
+          "key": "C",
+          "textMd": "Why Libby’s grandparents started Rolling Acres."
+        },
+        {
+          "key": "D",
+          "textMd": "What the Larson family’s plans are for Rolling Acres."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "第一段描述 Libby 早上五點起床拖地、拿信件報紙以及教小孩餵小羊等工作內容，選 (A)。"
+    },
+    {
+      "id": "english-114-28-s3",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 28,
+      "sectionNumber": 1,
+      "groupId": "english-114-g26",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What does *making sacrifices* mean?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Learning to make money and use it wisely."
+        },
+        {
+          "key": "B",
+          "textMd": "Getting to know different sides of your family."
+        },
+        {
+          "key": "C",
+          "textMd": "Making excuses for failing to do something difficult."
+        },
+        {
+          "key": "D",
+          "textMd": "Giving up something important to do something else."
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "後句 Libby 提到暑假沒法睡到中午、去夏令營或跟朋友旅遊，表示必須為了家族事業放棄部分重要享受或自由，故選 (D)。"
+    },
+    {
+      "id": "english-114-29-s1",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 29,
+      "sectionNumber": 1,
+      "groupId": "english-114-g29",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What do the comics tell us?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Enjoy life while we can."
+        },
+        {
+          "key": "B",
+          "textMd": "Follow the old ways of life."
+        },
+        {
+          "key": "C",
+          "textMd": "Save our planet before it’s too late."
+        },
+        {
+          "key": "D",
+          "textMd": "Treat others the way we want to be treated."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "第 8 格明確呼籲 “Let’s not make Earth, our only home, another Easter Island.”，即提醒人類在為時已晚前保護地球環境，選 (C)。"
+    },
+    {
+      "id": "english-114-30-s2",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 30,
+      "sectionNumber": 1,
+      "groupId": "english-114-g29",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What can we learn about the people in the comics?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "They made fire before starting a fight."
+        },
+        {
+          "key": "B",
+          "textMd": "They fought for land and plants all the time."
+        },
+        {
+          "key": "C",
+          "textMd": "They prayed to the statues beside a large fire."
+        },
+        {
+          "key": "D",
+          "textMd": "They used statues to show how strong they were."
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "第 6 格明寫 “The statues were moved to fighting grounds to show their power.”，選 (D)。"
+    },
+    {
+      "id": "english-114-31-s3",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 31,
+      "sectionNumber": 1,
+      "groupId": "english-114-g29",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What does *did it* in Picture 7 mean?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Fall to the ground."
+        },
+        {
+          "key": "B",
+          "textMd": "Cut down the last trees."
+        },
+        {
+          "key": "C",
+          "textMd": "Move the statues to fighting grounds."
+        },
+        {
+          "key": "D",
+          "textMd": "Understand how important trees were."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "前文 “Those who cut down the last trees surely understood how important trees were to them—but still, they did it.”，did it 回指砍下最後一批樹木，選 (B)。"
+    },
+    {
+      "id": "english-114-32-s1",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 32,
+      "sectionNumber": 1,
+      "groupId": "english-114-g32",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What did Ariely try to find out in the origami study?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "If he could stop the IKEA effect."
+        },
+        {
+          "key": "B",
+          "textMd": "Why people love making origami."
+        },
+        {
+          "key": "C",
+          "textMd": "Why IKEA furniture is so famous."
+        },
+        {
+          "key": "D",
+          "textMd": "If anyone shared his IKEA experience."
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "第二段首句 “Ariely wanted to know if anyone shared his feelings, so he did a fun origami study.”，選 (D)。"
+    },
+    {
+      "id": "english-114-33-s2",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 33,
+      "sectionNumber": 1,
+      "groupId": "english-114-g32",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Which is true about the origami study?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Buyers would spend less on builders’ origami than builders would."
+        },
+        {
+          "key": "B",
+          "textMd": "Builders and buyers needed to decide a price on the origami they made."
+        },
+        {
+          "key": "C",
+          "textMd": "Builders knew others would not pay as much for the origami as they would."
+        },
+        {
+          "key": "D",
+          "textMd": "Buyers would spend more on builders’ origami after knowing how they were made."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "文中寫 buyers 只願付 5 美分，而 builders 卻願付 25 美分，買家出價遠低於製作者，選 (A)。"
+    },
+    {
+      "id": "english-114-34-s3",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 34,
+      "sectionNumber": 1,
+      "groupId": "english-114-g32",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Jerry just can’t get his daughter Mia to eat more vegetables at dinner. Every time he tries to do so, there is always a lot of shouting and crying. If Jerry wants to have Mia eat more vegetables by using the IKEA effect, what should he do?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Tell Mia that he cooks the vegetables just for her."
+        },
+        {
+          "key": "B",
+          "textMd": "Ask Mia to help him cook vegetables for her meal."
+        },
+        {
+          "key": "C",
+          "textMd": "Give Mia her favorite candy after she eats vegetables."
+        },
+        {
+          "key": "D",
+          "textMd": "Ask Mia what vegetables she likes and cook them for her."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "IKEA 效應核心在於「親手參與製作的東西會更珍惜喜歡」，因此請 Mia 一起幫忙煮蔬菜最符合，選 (B)。"
+    },
+    {
+      "id": "english-114-35-s1",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 35,
+      "sectionNumber": 1,
+      "groupId": "english-114-g35",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "What is the reading mainly about?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "The tips on using a picture to tell a story."
+        },
+        {
+          "key": "B",
+          "textMd": "The change that electricity brought to people’s lives."
+        },
+        {
+          "key": "C",
+          "textMd": "The history behind the picture of a UK electricity worker."
+        },
+        {
+          "key": "D",
+          "textMd": "The story of a famous UK electricity worker from the 1970s."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "首尾段皆圍繞著一張 1970 年代英國電力工人的報紙諷刺漫畫，說明其背後罷工與限電的歷史背景與大眾看法，選 (C)。"
+    },
+    {
+      "id": "english-114-36-s2",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 36,
+      "sectionNumber": 1,
+      "groupId": "english-114-g35",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "In the UK in the 1970s, what did people most likely think of the UK electricity workers?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "They were not brave enough to fix their problems."
+        },
+        {
+          "key": "B",
+          "textMd": "They worked like robots and never learned to change."
+        },
+        {
+          "key": "C",
+          "textMd": "They were asking too much and did not know when to stop."
+        },
+        {
+          "key": "D",
+          "textMd": "They did not care whether their job might hurt people’s health."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "漫畫標示嘴巴「OPEN ALL THE TIME」、心臟「NOTHING HERE」、手「ALWAYS OUT」（伸手要錢），搭配文章兩度要求加薪引發全民痛苦，反映民眾認為他們貪得無厭、索求無度，選 (C)。"
+    },
+    {
+      "id": "english-114-37-s3",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 37,
+      "sectionNumber": 1,
+      "groupId": "english-114-g35",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Why does the writer put the “ ” mark around the word *dark* in the last sentence?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "To say that the “dark” time was actually not dark."
+        },
+        {
+          "key": "B",
+          "textMd": "To tell people that the word was said by the government."
+        },
+        {
+          "key": "C",
+          "textMd": "To mean both the days without lights and the difficult lives people lived."
+        },
+        {
+          "key": "D",
+          "textMd": "To show that the government and the electricity workers both lost their fights."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "作者對 dark 加引號取雙關之意：既指當時限電缺乏照明的「黑暗」，也指民眾度過的艱困「低潮」時期，選 (C)。"
+    },
+    {
+      "id": "english-114-38-s1",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 38,
+      "sectionNumber": 1,
+      "groupId": "english-114-g38",
+      "groupOrder": 1,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:cloze-discourse"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Choose the best answer for blank 38.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "starts"
+        },
+        {
+          "key": "B",
+          "textMd": "started"
+        },
+        {
+          "key": "C",
+          "textMd": "has started"
+        },
+        {
+          "key": "D",
+          "textMd": "will start"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "後文說明 in his first year of junior high school（過去明確時間），須使用過去簡單式 started，選 (B)。"
+    },
+    {
+      "id": "english-114-39-s2",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 39,
+      "sectionNumber": 1,
+      "groupId": "english-114-g38",
+      "groupOrder": 2,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:cloze-discourse"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Choose the best answer for blank 39.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "he got quite scared of two things"
+        },
+        {
+          "key": "B",
+          "textMd": "he still couldn’t understand two things"
+        },
+        {
+          "key": "C",
+          "textMd": "he couldn’t stop thinking about two things"
+        },
+        {
+          "key": "D",
+          "textMd": "he did two things that would change his life"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "空格後方列出兩個感嘆句（母親好勇敢！幸好我永遠不用生小孩！），可見他課後一直想著這兩件事，選 (C)。"
+    },
+    {
+      "id": "english-114-40-s3",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 40,
+      "sectionNumber": 1,
+      "groupId": "english-114-g38",
+      "groupOrder": 3,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:cloze-discourse"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Choose the best answer for blank 40.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "should be spent helping his mom"
+        },
+        {
+          "key": "B",
+          "textMd": "should be a time of welcoming a new start"
+        },
+        {
+          "key": "C",
+          "textMd": "should not be about him, but about his mom"
+        },
+        {
+          "key": "D",
+          "textMd": "should not be celebrated for just one day, but for nine months"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "後段總結 “If anyone should get a gift on his birthday, it should be his mom.”，可見他認為生日主角不該是自己而是母親，選 (C)。"
+    },
+    {
+      "id": "english-114-41-s4",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 41,
+      "sectionNumber": 1,
+      "groupId": "english-114-g38",
+      "groupOrder": 4,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:cloze-discourse"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Choose the best answer for blank 41.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "first"
+        },
+        {
+          "key": "B",
+          "textMd": "last"
+        },
+        {
+          "key": "C",
+          "textMd": "only"
+        },
+        {
+          "key": "D",
+          "textMd": "other"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "下文敘述現在他每年都會做禮物給母親，此處指國中開始送禮時的「第一份（first）」生日禮物，選 (A)。"
+    },
+    {
+      "id": "english-114-42-s5",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 42,
+      "sectionNumber": 1,
+      "groupId": "english-114-g38",
+      "groupOrder": 5,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:cloze-discourse"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Choose the best answer for blank 42.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "made his head hurt"
+        },
+        {
+          "key": "B",
+          "textMd": "made his heart sing"
+        },
+        {
+          "key": "C",
+          "textMd": "made him change his mind"
+        },
+        {
+          "key": "D",
+          "textMd": "made him give up baking"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "後句說 “It was so much better than getting a gift.”，表示聽到媽媽稱讚讓他非常開心（made his heart sing），選 (B)。"
+    },
+    {
+      "id": "english-114-43-s6",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 43,
+      "sectionNumber": 1,
+      "groupId": "english-114-g38",
+      "groupOrder": 6,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:cloze-discourse"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "Choose the best answer for blank 43.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "is going to give"
+        },
+        {
+          "key": "B",
+          "textMd": "gives"
+        },
+        {
+          "key": "C",
+          "textMd": "has given"
+        },
+        {
+          "key": "D",
+          "textMd": "gave"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "後文說洋裝剛完成掛在房門後，他相信這份禮物「將會」告訴媽媽自己有多愛她，可見尚未送出，應填未來式 is going to give，選 (A)。"
+    },
+    {
+      "id": "english-114-101",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 101,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nThe girl is taking a picture of the foxes.\n\n請選出符合描述的圖片。",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "english-114-l01_opt_a",
+              "role": "option",
+              "path": "assets/images/english/114/l01_opt_a.webp",
+              "sha256": "cb99e8a1c423ece80cd1b6e40ead8c1e446c17e96939880ed472c96d8384d0c8",
+              "width": 649,
+              "height": 629,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "english-114-l01_opt_b",
+              "role": "option",
+              "path": "assets/images/english/114/l01_opt_b.webp",
+              "sha256": "5c0384b95007c29d183ad4fc17cc54413a60416aa1cbe2e8272afd8101812b0d",
+              "width": 649,
+              "height": 629,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "english-114-l01_opt_c",
+              "role": "option",
+              "path": "assets/images/english/114/l01_opt_c.webp",
+              "sha256": "a662dcfff7daf7e4859f9f8da144ea0e84a3b0f351036513b68fcb2022419c4e",
+              "width": 649,
+              "height": 629,
+              "optionKey": "C"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "播放內容為「女孩正在拍狐狸的照片（taking a picture of the foxes）」。圖 (A) 拿相機拍狐狸，(B) 為畫畫，(C) 為拍青蛙，選 (A)。"
+    },
+    {
+      "id": "english-114-102",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 102,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nThe girl is eating popcorn and watching a movie on her computer.\n\n請選出符合描述的圖片。",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "english-114-l02_opt_a",
+              "role": "option",
+              "path": "assets/images/english/114/l02_opt_a.webp",
+              "sha256": "6ba6cfc547805ecfaf2ba8dc6c1fe1b60ffadf3f3b4edaea35e75a0c9b99d955",
+              "width": 649,
+              "height": 520,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "english-114-l02_opt_b",
+              "role": "option",
+              "path": "assets/images/english/114/l02_opt_b.webp",
+              "sha256": "bd872412be7c5a0a81ebb0a9ba444a5c56245deba3f1f289f4c352bfcde559a3",
+              "width": 649,
+              "height": 520,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "english-114-l02_opt_c",
+              "role": "option",
+              "path": "assets/images/english/114/l02_opt_c.webp",
+              "sha256": "e14b5fb3e1a98ae6bfb6ef96ebda90d869ee94fdcc9b2c3d92c09f2767ac7ab2",
+              "width": 649,
+              "height": 520,
+              "optionKey": "C"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "播放內容為「女孩在電腦前一邊吃爆米花一邊看電影」。(A) 在電影院，(B) 在喝飲料，(C) 在電腦前吃爆米花，選 (C)。"
+    },
+    {
+      "id": "english-114-103",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 103,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nThe typhoon will move over the north of the island. It is going to hit the land at 6:30 and leave before noon.\n\n請選出符合描述的圖片。",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "",
+          "images": [
+            {
+              "id": "english-114-l03_opt_a",
+              "role": "option",
+              "path": "assets/images/english/114/l03_opt_a.webp",
+              "sha256": "6f17177c1aabe2194531226f12bde9804689bce220378a45a7fcd1322725e396",
+              "width": 649,
+              "height": 628,
+              "optionKey": "A"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "textMd": "",
+          "images": [
+            {
+              "id": "english-114-l03_opt_b",
+              "role": "option",
+              "path": "assets/images/english/114/l03_opt_b.webp",
+              "sha256": "00910e58ac91352b75bbd472e6e49d2e6d77d078ed5833c9ea7b814c91b0b69a",
+              "width": 649,
+              "height": 628,
+              "optionKey": "B"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "textMd": "",
+          "images": [
+            {
+              "id": "english-114-l03_opt_c",
+              "role": "option",
+              "path": "assets/images/english/114/l03_opt_c.webp",
+              "sha256": "f8bdca4f08021d1c24e4916b45af1dc951462326b0f5d113200c02b673a201a8",
+              "width": 649,
+              "height": 628,
+              "optionKey": "C"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "播放內容為「颱風將經過島嶼北部，6:30 登陸，中午前離開」。(A) 走南部，(B) 下午 3:30 離開，(C) 經過北部並於 11:30 AM 離開，選 (C)。"
+    },
+    {
+      "id": "english-114-104",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 104,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nHow do you usually go to work?\n\n請選出最適合的回應。",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "I love my job."
+        },
+        {
+          "key": "B",
+          "textMd": "Usually by metro."
+        },
+        {
+          "key": "C",
+          "textMd": "Usually at six thirty."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "問句詢問通常如何去上班（交通方式），回應 Usually by metro. 最恰當，選 (B)。"
+    },
+    {
+      "id": "english-114-105",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 105,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nExcuse me, where should I put these pencils?\n\n請選出最適合的回應。",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Just leave them on the table."
+        },
+        {
+          "key": "B",
+          "textMd": "They’re in the wrong drawer."
+        },
+        {
+          "key": "C",
+          "textMd": "I need them for tomorrow’s test."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "問句詢問應將鉛筆放在哪裡，回應 Just leave them on the table. 最恰當，選 (A)。"
+    },
+    {
+      "id": "english-114-106",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 106,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nWhat’s in the kitchen? It smells great!\n\n請選出最適合的回應。",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Yes, a dress."
+        },
+        {
+          "key": "B",
+          "textMd": "Your favorite apple pie."
+        },
+        {
+          "key": "C",
+          "textMd": "I bought some new plates."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "問句詢問廚房裡是什麼東西聞起來這麼香，回應 Your favorite apple pie. 最恰當，選 (B)。"
+    },
+    {
+      "id": "english-114-107",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 107,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nI’ve got a crazy idea. Do you want to hear it?\n\n請選出最適合的回應。",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Sure, what is it?"
+        },
+        {
+          "key": "B",
+          "textMd": "Really? That’s crazy."
+        },
+        {
+          "key": "C",
+          "textMd": "I haven’t heard of it before."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "對方問「想不想聽我的瘋狂點子」，最適合回答 Sure, what is it?，選 (A)。"
+    },
+    {
+      "id": "english-114-108",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 108,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nOh no! I just missed the last bus. Now I have to walk home.\n\n請選出最適合的回應。",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Hurry up! Let’s run for it."
+        },
+        {
+          "key": "B",
+          "textMd": "Don’t worry. I can give you a ride."
+        },
+        {
+          "key": "C",
+          "textMd": "Sorry. Please come again some other time."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "對方說錯過末班公車只好走路回家，回應 Don’t worry. I can give you a ride.（載你一程）最自然，選 (B)。"
+    },
+    {
+      "id": "english-114-109",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 109,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nAren’t you going to have some dinner? It’s seven already.\n\n請選出最適合的回應。",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Yes, it tastes delicious."
+        },
+        {
+          "key": "B",
+          "textMd": "OK. See you at seven."
+        },
+        {
+          "key": "C",
+          "textMd": "No, I’m not really hungry."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "對方問「你不要吃晚餐嗎？已經七點了」，回應 No, I’m not really hungry. 最合理，選 (C)。"
+    },
+    {
+      "id": "english-114-110",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 110,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nI didn’t know that you could play the piano so well. Who was your teacher?\n\n請選出最適合的回應。",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "I taught myself."
+        },
+        {
+          "key": "B",
+          "textMd": "I won a prize once."
+        },
+        {
+          "key": "C",
+          "textMd": "I take lessons twice a week."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "對方問鋼琴老師是誰，回應 I taught myself.（我自學的）最恰當，選 (A)。"
+    },
+    {
+      "id": "english-114-111",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 111,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:picture-qa"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nDo you know where I can find Dr. Holland? I need to talk to him.\n\n請選出最適合的回應。",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "I’m not sure if he’s with me."
+        },
+        {
+          "key": "B",
+          "textMd": "No, have you tried calling him?"
+        },
+        {
+          "key": "C",
+          "textMd": "Yes, you can ask him by yourself."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "對方詢問在哪裡可以找到 Dr. Holland，回應 No, have you tried calling him? 最合理，選 (B)。"
+    },
+    {
+      "id": "english-114-112",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 112,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nMan: Hey Lisa, are you ready for Father’s Day?\nWoman: Well, I’m thinking to make Dad a card. What do you think?\nMan: But he already has a lot of cards. We make him cards every year. Any other ideas?\nWoman: Hmm, why don’t we take him to that new restaurant? I heard it’s very good.\nMan: Yeah, it is. But I’m afraid everyone wants to take their dad there. And Father’s Day’s tomorrow. It’s too late to get a table now.\nWoman: Hmm. Maybe we could cook a nice dinner for him. It’s more comfortable at home, isn’t it?\nMan: Yeah. That’s a good idea.\n\nQuestion: What are the man and the woman going to do for their father?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Make him a card."
+        },
+        {
+          "key": "B",
+          "textMd": "Cook him a nice dinner."
+        },
+        {
+          "key": "C",
+          "textMd": "Take him to a restaurant."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "兩人先後否決做卡片與去新餐廳訂位，最後一致同意在家煮一頓豐盛晚餐（cook a nice dinner for him），選 (B)。"
+    },
+    {
+      "id": "english-114-113",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 113,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\n(Voicemail)\nMan: Hey honey, could you help me do some shopping on your way home? I need cookies, milk, and ice cream. Hmm, maybe no ice cream this time. Oh, I also want some tomatoes. I’m going to make sandwiches. That’s all for now. Thanks. See you later.\n\nQuestion: What does the man need from the shop?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Cookies, milk, and tomatoes."
+        },
+        {
+          "key": "B",
+          "textMd": "Cookies, milk, ice cream, and tomatoes."
+        },
+        {
+          "key": "C",
+          "textMd": "Cookies, milk, tomatoes, and sandwiches."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "男子先要 cookies, milk, ice cream，隨即取消冰淇淋（maybe no ice cream this time），最後加上 tomatoes，故需要餅乾、牛奶與番茄，選 (A)。"
+    },
+    {
+      "id": "english-114-114",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 114,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nMan: It’s $1,500.\nWoman: Here.\nMan: Thanks. Remember to wash it in cold water and hang it to dry.\nWoman: Okay, thanks.\nMan: Do you need a bag?\nWoman: Uh, can I have a box for the shirt? It’s a gift.\nMan: Sorry, I’m afraid we only have paper bags.\nWoman: That’s okay. Do you know where I can get a box?\nMan: There is a gift shop on the second floor, next to a candy shop.\nWoman: Great, thank you.\n\nQuestion: Where are the man and the woman?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "In a gift shop."
+        },
+        {
+          "key": "B",
+          "textMd": "In a bookstore."
+        },
+        {
+          "key": "C",
+          "textMd": "In a clothes shop."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "男子提醒用冷水洗滌與吊掛晾乾，女子要求襯衫（shirt）裝盒，且男子指引二樓有禮品店，故兩人在服飾店（clothes shop），選 (C)。"
+    },
+    {
+      "id": "english-114-115",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 115,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nMan: Oh, I had a close call today.\nWoman: Really? What happened?\nMan: I was driving around a corner, and I didn’t notice a man was crossing the street. He just suddenly appeared. Lucky for us, he jumped out of the way at just the right moment, so I missed him.\nWoman: Phew! Be more careful next time.\nMan: I know. I was just trying to answer a phone call while I was driving.\n\nQuestion: What did the man mean when he said “I had a close call”?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "He almost hit someone."
+        },
+        {
+          "key": "B",
+          "textMd": "He drove around a corner."
+        },
+        {
+          "key": "C",
+          "textMd": "He was trying to answer a call."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "男子開車轉彎沒注意到過馬路的路人，幸好對方即時閃開沒撞到，故 close call 意指「差點撞到人、驚險一刻」，選 (A)。"
+    },
+    {
+      "id": "english-114-116",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 116,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nWoman: Hey Scott, is your class ready for tomorrow?\nMan: Sure. We’ve baked some pies and bought some fruit for making juice. How about yours?\nWoman: We’re not selling food. We’ll invite people to paint cups and plates.\nMan: That sounds interesting. I’ll visit your stand if I have time.\nWoman: Do you know what Lily’s class is going to do?\nMan: They’re preparing some games.\n\nQuestion: Whose class is going to sell food?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "The man’s class."
+        },
+        {
+          "key": "B",
+          "textMd": "The woman’s class."
+        },
+        {
+          "key": "C",
+          "textMd": "Lily’s class."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "Scott（男子）的班級烤了派並買了水果做果汁；女子班級彩繪杯盤（not selling food）；Lily 班級準備遊戲，故賣食物的是男子班級，選 (A)。"
+    },
+    {
+      "id": "english-114-117",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 117,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nWoman: We’re all looking for you. What are you doing here in the kitchen?\nMan: I’m washing plates. We need more for the cake later.\nWoman: Now I feel like I’m a bad friend. We’re here to celebrate your birthday today, and you’re washing plates for us.\nMan: No worries. I’ll be out in a minute. I’ve only got a few more to wash.\nWoman: Let me.\nMan: Are you sure?\nWoman: Hey, I know I’m not as good at housework as you, but I can deal with a few dirty plates, all right?\nMan: Okay, don’t break them.\nWoman: I won’t. Now go and have fun.\n\nQuestion: Why won’t the woman let the man wash the plates?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "She tries to make him feel bad."
+        },
+        {
+          "key": "B",
+          "textMd": "She wants him to enjoy his birthday."
+        },
+        {
+          "key": "C",
+          "textMd": "She can deal with dirty plates herself."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "女子說今天是幫男子慶生，不該讓他待在廚房洗盤子，並催促他出去玩（Now go and have fun），可見她希望壽星好好享受生日，選 (B)。"
+    },
+    {
+      "id": "english-114-118",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 118,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nWoman: Remember the interview I had last week? They just called to tell me I got the job.\nMan: I’m so happy for you. But why do you sound worried?\nWoman: Well, I think they gave me the job because I told them I speak Chinese.\nMan: Why did you do that? You can only say xiaolongbao and xiexie.\nWoman: I know, I know, but it is my dream job.\nMan: But if they find out, you’ll be in trouble.\nMan: I’m sure you’ll find a better job if you keep looking.\nWoman: I’m not sure if I can, but still, I’ll call them and tell them that I’m not taking the job.\nMan: You’ll be glad that you did.\n\nQuestion: Why has the woman decided not to take the job?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Because she wants a better job."
+        },
+        {
+          "key": "B",
+          "textMd": "Because she already found a job."
+        },
+        {
+          "key": "C",
+          "textMd": "Because she lied in the job interview."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "女子在面試時謊稱自己會說中文（其實只會說小籠包與謝謝），因擔心被發現惹上麻煩而決定婉拒工作，選 (C)。"
+    },
+    {
+      "id": "english-114-119",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 119,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\n(Garbage truck music)\nMan: Did you hear the music? Is there a show on the street tonight?\nWoman: No, that’s the garbage truck music in Taiwan. When people hear it, they know the garbage truck is coming. They take out their garbage and throw it into the truck.\nMan: That’s new to me. In my country, people just leave their garbage in front of their houses and someone will collect it in the middle of the night.\nWoman: That sounds much more convenient.\nMan: I guess so. Oh, I actually have some trash in my room. I should take it out now.\nWoman: Then you should hurry. The garbage truck stops for only five minutes.\n\nQuestion: What is the woman telling the man?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "What days the garbage truck comes."
+        },
+        {
+          "key": "B",
+          "textMd": "How garbage is collected in Taiwan."
+        },
+        {
+          "key": "C",
+          "textMd": "Which music garbage trucks in Taiwan play."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "女子向男子說明臺灣聽到垃圾車音樂就出門倒垃圾的收運方式（stops for only five minutes），選 (B)。"
+    },
+    {
+      "id": "english-114-120",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 120,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\nMan: You know what? Alan told me he plans to move to America this Christmas.\nWoman: And?\nMan: This is big news!\nWoman: To you, yes. You only just met him. I don’t know how many times I’ve heard him say the same thing over the past five years.\nMan: But he sounded very serious.\nWoman: Well, you’ll know what I mean next year.\n\nQuestion: Why does the woman say “you’ll know what I mean next year”?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "She thinks the man knows Alan well."
+        },
+        {
+          "key": "B",
+          "textMd": "She does not think Alan will move to America."
+        },
+        {
+          "key": "C",
+          "textMd": "She thinks Alan will move to America next year."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "女子過去五年已經聽過 Alan 說無數次要搬去美國，因此根本不相信他真的會搬走，選 (B)。"
+    },
+    {
+      "id": "english-114-121",
+      "subject": "english",
+      "year": 114,
+      "questionNumber": 121,
+      "sectionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:listening",
+      "topicTags": [
+        "english:listening:dialogue-inference"
+      ],
+      "curriculumEra": "108",
+      "stemMd": "【播放內容】\n(Baseball song)\nMan: Good afternoon, ladies and gentlemen. We hope you are enjoying today’s baseball game. Because of the rain, we will now take a long break. The rain is expected to get heavier the next 20 minutes, but it should stop in an hour. During this time, all snacks at our food stands come with a free drink. Go get yourself a basket of fries and a drink. We’ll let you know when the game will begin again. Thank you for understanding.\n\nQuestion: What is the man trying to say?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "The game will begin soon."
+        },
+        {
+          "key": "B",
+          "textMd": "The snacks at the food stands are free."
+        },
+        {
+          "key": "C",
+          "textMd": "People have to wait until the rain stops."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "廣播公告因大雨比賽須暫停較長時間，預計一小時後停雨並另行通知復賽；(A) 誤（非 soon），(B) 誤（買點心才送免費飲料），故選 (C)。"
+    }
+  ]
+}

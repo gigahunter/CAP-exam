@@ -119,6 +119,45 @@ class ExtractCapTest(unittest.TestCase):
             self.assertEqual(min(k for k in parsed["english"] if k >= 100), 101)
             self.assertEqual(max(parsed["english"].keys()), 121)
 
+    def test_parse_cap_answer_pdf_shared_qnum_two_row_header(self) -> None:
+        effective_counts = extract_cap.EXPECTED_QUESTION_COUNTS
+        opts = ["A", "B", "C", "D"]
+        columns = [
+            ("chinese", "國文", 164.0, 135.0),
+            ("english_reading", "閱讀", 231.0, 155.0),
+            ("english_listening", "聽力", 297.0, 155.0),
+            ("math", "數學", 364.0, 135.0),
+            ("social", "社會", 430.0, 135.0),
+            ("nature", "自然", 496.0, 135.0),
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            out_path = Path(tmp) / "real-layout.pdf"
+            doc = fitz.open()
+            for page_idx, (q_start, q_end) in enumerate([(1, 30), (31, 54)]):
+                page = doc.new_page(width=595, height=842)
+                for _key, label, x, hy in columns:
+                    page.insert_text((x - 15, hy), label, fontname="china-t", fontsize=11)
+                for row_idx, q_num in enumerate(range(q_start, q_end + 1)):
+                    y = 180 + row_idx * 19
+                    page.insert_text((95, y), str(q_num), fontsize=10)
+                    for col_idx, (key, _label, x, _hy) in enumerate(columns):
+                        if q_num <= effective_counts[key]:
+                            ans = opts[(q_num + col_idx + page_idx) % 4]
+                            page.insert_text((x, y), ans, fontsize=10)
+            doc.save(str(out_path))
+            doc.close()
+
+            parsed = extract_cap.parse_cap_answer_pdf(out_path, year=114)
+            self.assertEqual(len(parsed["chinese"]), 42)
+            self.assertEqual(len(parsed["english_reading"]), 43)
+            self.assertEqual(len(parsed["english_listening"]), 21)
+            self.assertEqual(len(parsed["math"]), 25)
+            self.assertEqual(len(parsed["social"]), 54)
+            self.assertEqual(len(parsed["nature"]), 50)
+            self.assertEqual(len(parsed["english"]), 64)
+            self.assertEqual(parsed["chinese"][1], ["B"])
+            self.assertEqual(parsed["english"][101], ["D"])
+
     def test_parse_cap_answer_pdf_fails_closed_on_missing_question(self) -> None:
         short_counts = dict(extract_cap.EXPECTED_QUESTION_COUNTS)
         short_counts["math"] = 24
