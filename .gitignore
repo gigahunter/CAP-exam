@@ -1,6 +1,7 @@
 tools/.cache_pdfs/
 tools/.cache_audio/
 tools/.staging_audio/
+tools/.staging_tts/
 *.[pP][dD][fF]
 *.[dD][oO][cC][xX]
 *.[zZ][iI][pP]
