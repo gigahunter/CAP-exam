@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "bundleVersion": "2026.12.30.1",
-  "generatedAt": "2026-12-29T23:43:54Z",
+  "bundleVersion": "2027.01.01.1",
+  "generatedAt": "2027-01-01T05:04:20Z",
   "minAppSchemaVersion": 11,
   "subjects": [
     {
@@ -4512,6 +4512,61 @@
       "subject": "english",
       "sha256": "9f342a9852aa67b23ded6c9290507efbad315f53c05356eaee34b37af8333640",
       "bytes": 2615
+    },
+    "data/manual/daily-loop.md": {
+      "kind": "manual",
+      "sha256": "6fbead75ad4346dfae9bf5135f0f1bb125d99f2a15af6758463b364e9ff1beab",
+      "bytes": 2767
+    },
+    "data/manual/data-privacy.md": {
+      "kind": "manual",
+      "sha256": "bc79e048f5f46ede5a0b9548af9e3f427433479d9502576b864c025cf7902110",
+      "bytes": 4379
+    },
+    "data/manual/faq.md": {
+      "kind": "manual",
+      "sha256": "e0768b9958c49de8e826c26b7a171cb92d95c2444eba88d2eecd7d0fb693c769",
+      "bytes": 3670
+    },
+    "data/manual/getting-started.md": {
+      "kind": "manual",
+      "sha256": "9f175d8e926d5d5bf01d6436dc3168bfdc996c2939c3f2394c95670bc7a213dc",
+      "bytes": 2446
+    },
+    "data/manual/index.json": {
+      "kind": "manual",
+      "sha256": "df8bd89d68f94df24bf4e4668377be058ccb2e6c9be850f31a902843e29c415f",
+      "bytes": 1680
+    },
+    "data/manual/listening.md": {
+      "kind": "manual",
+      "sha256": "94bd7eee9407d2a78396e58ad80f5c31633d4cf0bdd0a3533189ada5dc63b6f5",
+      "bytes": 2391
+    },
+    "data/manual/mock-exam.md": {
+      "kind": "manual",
+      "sha256": "7a48cf39e40e211d931bfdff7ab8292f2664ea5efc23ce6829b173752531a243",
+      "bytes": 2559
+    },
+    "data/manual/parents-guide.md": {
+      "kind": "manual",
+      "sha256": "a9abb3e8f6fadf28b80e4c7812abd9c03a537a8803dac78b03222f589d46e13f",
+      "bytes": 4170
+    },
+    "data/manual/practice-review.md": {
+      "kind": "manual",
+      "sha256": "0f5e9bc219a78c4a1abc8479d4a33a9fdaee219a7fb2b4933cc2be460f8e4995",
+      "bytes": 2472
+    },
+    "data/manual/stats-review.md": {
+      "kind": "manual",
+      "sha256": "d5bdca2e6562d2c2c4c8ac13dce70092ef7e5bbd27b380ec96dc3be5730cd398",
+      "bytes": 2014
+    },
+    "data/manual/writing.md": {
+      "kind": "manual",
+      "sha256": "bf54e28619d85f0203a9504a5fb4fbe6283b13f8e36e476be4e9b0597743429d",
+      "bytes": 2339
     },
     "data/questions/chinese/111.json": {
       "kind": "questions",
