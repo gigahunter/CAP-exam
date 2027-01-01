@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "subject": "chinese",
+  "year": 900,
+  "source": "ai_generated",
+  "provenance": {
+    "sourceUrl": "https://github.com/gigahunter/unified-exam/tree/main/data/ai-batches/batch-20270101-chinese",
+    "retrievedAt": "2027-01-01",
+    "model": "glm-5.3-flash",
+    "pass2Model": "glm-5.3-flash",
+    "specVersion": "1.0.0",
+    "pipelineVersion": "1.0.0",
+    "curriculumIndexVersion": "108@2026-12-28"
+  },
+  "curriculumGeneration": "108",
+  "groups": [],
+  "questions": [
+    {
+      "id": "ai-chinese-batch20270101chinese-1",
+      "subject": "chinese",
+      "year": 900,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:characters-words",
+      "topicTags": [
+        "chinese:characters-words:forms-sounds"
+      ],
+      "tcteLearningCodes": [
+        "4-Ⅳ-1"
+      ],
+      "stemMd": "「請、清、情、晴」四字皆以「青」為聲符。依據形聲字「形符表義、聲符表音」的造字原則判斷，下列哪一個字的本義最可能與「水」有關？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "請"
+        },
+        {
+          "key": "B",
+          "textMd": "清"
+        },
+        {
+          "key": "C",
+          "textMd": "情"
+        },
+        {
+          "key": "D",
+          "textMd": "晴"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "四字皆以「青」為聲符表音，其意義差別由形符決定：「請」从言，與言語有關；「清」从水（氵），本義與水有關，指水澄淨；「情」从心，與心境、感受有關；「晴」从日，與天氣、日光有關。故與「水」有關者為「清」，選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-chinese-batch20270101chinese-2",
+      "subject": "chinese",
+      "year": 900,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:characters-words",
+      "topicTags": [
+        "chinese:characters-words:forms-sounds"
+      ],
+      "tcteLearningCodes": [
+        "4-Ⅳ-2"
+      ],
+      "stemMd": "東漢許慎《說文解字》：「江，从水，工聲。」其中「从水」表示該字在意義上隸屬於「水」部，「工聲」則表示「工」為標示讀音的部分。根據上述文字與形聲字「形符表義、聲符表音」的造字原理判斷，「江」字最可能屬於下列哪一種造字原則？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "象形"
+        },
+        {
+          "key": "B",
+          "textMd": "指事"
+        },
+        {
+          "key": "C",
+          "textMd": "會意"
+        },
+        {
+          "key": "D",
+          "textMd": "形聲"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "《說文解字》明言「江，从水，工聲」，由表義的形符「水」與標音的聲符「工」組合而成，符合形聲字「形符表義、聲符表音」的特徵，故選 (D)。象形字是描摹實物外形，指事字以抽象符號表意，會意字則由兩個以上的意符組合表義，皆與「工聲」標音的結構不符。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-chinese-batch20270101chinese-3",
+      "subject": "chinese",
+      "year": 900,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:classical-chinese",
+      "topicTags": [
+        "chinese:classical-chinese:prose"
+      ],
+      "tcteLearningCodes": [
+        "5-Ⅳ-1"
+      ],
+      "stemMd": "「齊宣王使人吹竽，必三百人。南郭處士請為王吹竽，宣王說之，廩食以數百人。宣王死，湣王立，好一一聽之，處士逃。」根據這段文字，南郭處士得以混在樂隊中的主要原因，下列敘述何者最恰當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "宣王聽演奏時只愛聽獨奏，他恰好擅長獨奏而受重用"
+        },
+        {
+          "key": "B",
+          "textMd": "宣王以三百人合奏，他可蒙混其中而不被察覺"
+        },
+        {
+          "key": "C",
+          "textMd": "他向宣王請求與處士們互相切磋，因而獲得厚遇"
+        },
+        {
+          "key": "D",
+          "textMd": "湣王即位後沿襲舊制，使他繼續領取數百人的俸祿"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "文中「宣王使人吹竽，必三百人」顯示宣王聽竽採合奏方式，「南郭處士請為王吹竽」後受「廩食以數百人」的待遇，正是因人多可濫竽充數；後來湣王「好一一聽之」，他無所遁形便逃走。可見他混入樂隊的主因是合奏型態提供掩護，故選 (B)。(A) 與文意相反，宣王並非獨奏；(C) 他只是「請為王吹竽」，並非切磋；(D) 湣王改變聽竽方式，正是他逃走的原因。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-chinese-batch20270101chinese-4",
+      "subject": "chinese",
+      "year": 900,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:narrative-lyric"
+      ],
+      "tcteLearningCodes": [
+        "5-Ⅳ-2"
+      ],
+      "stemMd": "晚餐後，祖母總愛搬張竹椅坐在庭院裡，搖著扇子說從前的事。她說起兒時躲空襲的日子，說起田裡的稻子如何隨季節黃了又綠。那時我年紀小，只覺得這些故事像收音機裡不斷重播的老歌，聽久了便不以為意。直到祖母離開那年，我站在同一個庭院，才發現扇子還掛在牆上，故事卻再也沒有人說了。原來那些被我聽到厭煩的老歌，一直是我童年最安穩的背景音樂。\n\n根據這段文字，作者情感的轉變主要因何而起？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "庭院中竹椅與扇子的陳設，喚起對祖母生活起居的具體回憶"
+        },
+        {
+          "key": "B",
+          "textMd": "自己年紀漸長後，終於聽懂了祖母故事中的情節內容"
+        },
+        {
+          "key": "C",
+          "textMd": "祖母離開後，原本習以為常的日常情景再無法重現"
+        },
+        {
+          "key": "D",
+          "textMd": "重新聽見收音機裡的老歌，想起祖母生前愛聽的曲目"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "文中的「我」起初對祖母反覆講述的往事「聽久了便不以為意」，直到祖母離開、故事「再也沒有人說了」，才體悟那些平淡的日常正是「童年最安穩的背景音樂」。情感轉變的關鍵在於熟悉的情景因祖母的離去而不復存在，故選 (C)。(A) 物件只是觸發點，並非情感轉變的主因；(B) 文中未提及聽懂故事內容；(D) 文中「老歌」是比喻，並非真實聽見收音機播放。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-chinese-batch20270101chinese-5",
+      "subject": "chinese",
+      "year": 900,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:narrative-lyric"
+      ],
+      "tcteLearningCodes": [
+        "5-Ⅳ-3"
+      ],
+      "stemMd": "清晨的菜市場裡，賣豆花的阿伯總是提早一小時開攤。他說：「豆花要趁熱吃，人要趁醒著的時候做事。」我每天上學經過，看他把黃豆磨成漿，動作緩慢卻一絲不苟。多年後我在外地工作，偶然吃到一碗街邊豆花，忽然想起那個清晨的蒸氣、阿伯彎著的背，還有他沒說完的話。原來有些味道之所以難忘，不在於它多美味，而在於它與一段時光緊緊相連。根據本文，作者最想表達的情感是下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "感嘆在外地難以吃到道地的傳統小吃"
+        },
+        {
+          "key": "B",
+          "textMd": "緬懷豆花滋味與青春歲月相互交織的記憶"
+        },
+        {
+          "key": "C",
+          "textMd": "肯定阿伯敬業態度值得現代業者學習"
+        },
+        {
+          "key": "D",
+          "textMd": "說明早起工作才能品嘗食物真正的美味"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "文末點出「有些味道之所以難忘……在於它與一段時光緊緊相連」，可知作者由豆花引發對往日時光（清晨市場、阿伯身影）的懷想，重在味覺與記憶的連結，而非食物本身或敬業精神，故選 (B)。(A) 只觸及表面情節；(C)「值得學習」文中未論及；(D) 曲解阿伯話語的意涵。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-chinese-batch20270101chinese-6",
+      "subject": "chinese",
+      "year": 900,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:exposition-argument"
+      ],
+      "tcteLearningCodes": [
+        "5-Ⅳ-4"
+      ],
+      "stemMd": "學校舉辦「校園飲食健康」論壇，四位同學分別發表意見：\n\n**甲**：根據衛生局的統計資料，本校學生每月平均購買含糖飲料次數為12次，高於全市國中平均的8次。\n\n**乙**：校門口那家手搖飲料店的檸檬茶喝起來特別順口，我幾乎天天買，好不好喝比健不健康更重要。\n\n**丙**：統計資料只能顯示購買次數偏多，不代表學生真的把含糖飲料喝下肚，也可能是買了分給同學，因此不能直接推論本校學生糖分攝取量偏高。\n\n**丁**：含糖飲料喝多容易肥胖，這是經過醫學研究證實的。學校應該全面禁止在校內販售含糖飲料，才能有效改善學生的健康。\n\n根據上述內容，下列敘述何者最恰當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲的發言屬於主觀立場，因為他選擇對本校不利的數據來批評同學"
+        },
+        {
+          "key": "B",
+          "textMd": "乙的發言屬於事實陳述，因為他以自己天天購買的實際經驗為依據"
+        },
+        {
+          "key": "C",
+          "textMd": "丙的發言指出「購買次數多」與「糖分攝取量高」之間的推論尚有漏洞"
+        },
+        {
+          "key": "D",
+          "textMd": "丁的發言邏輯最嚴密，因為他以醫學研究為論據並提出具體做法"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "(A) 甲引述衛生局統計資料，屬事實陳述，「選擇不利數據批評同學」是主觀臆測，故錯誤。(B) 「喝起來特別順口」「好不好喝更重要」是個人感受與主觀立場，並非事實陳述，故錯誤。(C) 丙正確指出：購買次數多未必等同糖分攝取量高（可能買了分給同學），點出推論漏洞，故選 (C)。(D) 丁雖引醫學研究為論據，但「全面禁止才能有效改善」的因果推論過於武斷，未必嚴密，故錯誤。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-chinese-batch20270101chinese-7",
+      "subject": "chinese",
+      "year": 900,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:modern-reading",
+      "topicTags": [
+        "chinese:modern-reading:exposition-argument"
+      ],
+      "tcteLearningCodes": [
+        "5-Ⅳ-5"
+      ],
+      "stemMd": "**【甲】** 為減少塑膠垃圾，某市自去年起推行「自備杯折價」政策：民眾攜帶自備杯購買飲料，每杯折價 5 元。環保局統計，政策實施一年後，全市飲料店每年使用的塑膠杯數量約減少 12%。\n\n**【乙】** 有學者指出，折價金額過小，難以改變多數人的消費習慣；要真正減少塑膠杯用量，應從提高一次性塑膠製品價格、限制店家免費提供塑膠杯等強制作為著手。\n\n根據上述兩則文本，下列敘述何者最恰當？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "環保局的統計數據顯示折價政策無效，因此學者的質疑完全正確。"
+        },
+        {
+          "key": "B",
+          "textMd": "學者對政策效果持保留態度，但甲文的數據顯示政策仍有一定減量成效。"
+        },
+        {
+          "key": "C",
+          "textMd": "學者主張直接禁止店家販售飲料，才能徹底解決塑膠垃圾問題。"
+        },
+        {
+          "key": "D",
+          "textMd": "兩則文本都認為折價金額太小，是政策無法奏效的唯一原因。"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "甲文以統計數據（減少 12%）陳述政策已有減量成效，屬事實陳述；乙文學者則對政策強度提出主觀評估與替代建議，屬立場陳述。(B) 整合兩者：學者持保留態度，但數據顯示仍有成效，最為恰當。(A) 錯在「無效」，數據顯示有效果；(C) 學者僅主張限縮免費提供與提高價格，未主張禁售飲料；(D) 兩文並未同認「唯一原因」，甲文更未指出政策無法奏效。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-chinese-batch20270101chinese-8",
+      "subject": "chinese",
+      "year": 900,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:characters-words",
+      "topicTags": [
+        "chinese:characters-words:forms-sounds"
+      ],
+      "tcteLearningCodes": [
+        "Ab-Ⅳ-1"
+      ],
+      "stemMd": "古人常以星象入詩。下列詩句「」中的字，何者讀音正確？\n\n(A) 參「宿」七星是冬季夜空中醒目的星群，讀音同「宿舍」的「宿」\n(B) 「參」橫斗轉，秋夜漸深，詩人以「參」表星名，讀音同「參加」的「參」\n(C) 這批藥材以「參」為主，指的是人「參」，讀音同「參差」的「參」\n(D) 他對這件事的看法與我略有「參」差，讀音同「人參」的「參」",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "參「宿」七星是冬季夜空中醒目的星群，讀音同「宿舍」的「宿」"
+        },
+        {
+          "key": "B",
+          "textMd": "「參」橫斗轉，秋夜漸深，詩人以「參」表星名，讀音同「參加」的「參」"
+        },
+        {
+          "key": "C",
+          "textMd": "這批藥材以「參」為主，指的是人「參」，讀音同「參差」的「參」"
+        },
+        {
+          "key": "D",
+          "textMd": "他對這件事的看法與我略有「參」差，讀音同「人參」的「參」"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "「參」為常見破音字：表「參加」義讀 ㄘㄢ；表「人參」義讀 ㄕㄣ；「參差」讀 ㄘㄣ ㄘㄧ；表星名（參宿、參商）讀 ㄕㄣ，「宿」作星宿解時讀 ㄒㄧㄡˋ，與「宿舍」的「宿（ㄙㄨˋ）」不同。\n- (A) 正確：星宿義讀 ㄒㄧㄡˋ。\n- (B) 錯誤：星名讀 ㄕㄣ。\n- (C) 錯誤：人參讀 ㄕㄣ。\n- (D) 錯誤：參差讀 ㄘㄣ。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-chinese-batch20270101chinese-9",
+      "subject": "chinese",
+      "year": 900,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:characters-words",
+      "topicTags": [
+        "chinese:characters-words:forms-sounds"
+      ],
+      "tcteLearningCodes": [
+        "Ab-Ⅳ-2"
+      ],
+      "stemMd": "「薄」為常見的破音字，須依語境判讀讀音。下列文句「」中的字，何者讀音正確？\n\n(A) 泡茶時加入幾片「薄」荷葉，香氣更清爽：讀作 ㄅㄛˊ\n\n(B) 山頂的雲霧較「薄」，風一吹便散去：讀作 ㄅㄛˋ\n\n(C) 這家麵店切麵特別厚實，絕不「薄」利多銷：讀作 ㄅㄛˊ\n\n(D) 他行事風格「薄」倖，常令人不敢領教：讀作 ㄅㄛˋ",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "泡茶時加入幾片「薄」荷葉，香氣更清爽：讀作 ㄅㄛˊ"
+        },
+        {
+          "key": "B",
+          "textMd": "山頂的雲霧較「薄」，風一吹便散去：讀作 ㄅㄛˊ"
+        },
+        {
+          "key": "C",
+          "textMd": "這家麵店切麵特別厚實，絕不「薄」利多銷：讀作 ㄅㄛˊ"
+        },
+        {
+          "key": "D",
+          "textMd": "他行事風格「薄」倖，常令人不敢領教：讀作 ㄅㄛˋ"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "「薄」有三種讀法：表扁薄、濃度低時讀 ㄅㄛˊ，如「雲霧較薄」；(B) 正確。指「薄荷」植物名時讀 ㄅㄛˋ，(A) 錯誤。表利益微薄時讀 ㄅㄛˊ，「薄利多銷」讀 ㄅㄛˊ 而題幹標 ㄅㄛˊ 雖看似合理，但「薄倖」讀 ㄅㄛˊ 倖，(D) 標 ㄅㄛˋ 錯誤。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-chinese-batch20270101chinese-10",
+      "subject": "chinese",
+      "year": 900,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "chinese:characters-words",
+      "topicTags": [
+        "chinese:characters-words:forms-sounds"
+      ],
+      "tcteLearningCodes": [
+        "Ab-Ⅳ-3"
+      ],
+      "stemMd": "東漢許慎《說文解字》記載：「休，从人依木。」意思是「休」由「人」與「木」兩個部件組成，表示人倚靠在樹木旁休息。根據上述解說，下列何字與「休」的造字原則相同？\n\n(A) 洋：从水，羊聲\n(B) 旦：日出地平線之上，一橫表示地面\n(C) 明：从日，从月，取日月交輝光明之意\n(D) 上：在長橫上方加短橫，以位置標示方位",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "洋：从水，羊聲"
+        },
+        {
+          "key": "B",
+          "textMd": "旦：日出地平線之上，一橫表示地面"
+        },
+        {
+          "key": "C",
+          "textMd": "明：从日，从月，取日月交輝光明之意"
+        },
+        {
+          "key": "D",
+          "textMd": "上：在長橫上方加短橫，以位置標示方位"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "「休」由「人」、「木」兩個意義符號組合，會合成新的意義，屬會意字。(C)「明」由「日」、「月」兩個部件會合成「光明」之意，同屬會意字。(A)「洋」由形符「水」與聲符「羊」組成，屬形聲字。(B)「旦」為象形上加符號的指事字。(D)「上」以抽象符號標示位置，屬指事字。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "subject": "social",
+  "year": 900,
+  "source": "ai_generated",
+  "provenance": {
+    "sourceUrl": "https://github.com/gigahunter/unified-exam/tree/main/data/ai-batches/batch-20270101-social-topup",
+    "retrievedAt": "2027-01-01",
+    "model": "glm-5.3-flash",
+    "pass2Model": "glm-5.3-flash",
+    "specVersion": "1.0.0",
+    "pipelineVersion": "1.0.0",
+    "curriculumIndexVersion": "108@2026-12-28"
+  },
+  "curriculumGeneration": "108",
+  "groups": [],
+  "questions": [
+    {
+      "id": "ai-social-batch20270101socialv2-1",
+      "subject": "social",
+      "year": 900,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:civics-economics",
+      "topicTags": [
+        "social:civics-economics:choices-markets"
+      ],
+      "tcteLearningCodes": [
+        "公Bl-Ⅳ-1"
+      ],
+      "stemMd": "小黎原本在一家公司擔任行政助理，月薪 $ 32,000。今年她辭去工作，將自己名下一間原本以每月 $ 8,000 出租的小套房收回改為店面，自立門戶開設手作甜點店。開店一年後，她計算全年營收扣除食材、房租水電、人事等實際支出後，淨賺 $ 500,000。若其他條件不變，僅根據上述資訊判斷，下列敘述何者最正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "小黎開店的機會成本為 $ 384,000，即她放棄的年薪與全年租金收入總和"
+        },
+        {
+          "key": "B",
+          "textMd": "小黎開店一年的會計成本為 $ 500,000，因為這是她實際支付的各項支出總額"
+        },
+        {
+          "key": "C",
+          "textMd": "小黎將套房收回自用，使租金收入消失，這屬於開店的隱藏成本，應納入機會成本的考量"
+        },
+        {
+          "key": "D",
+          "textMd": "小黎淨賺 $ 500,000，遠高於原本的年薪，顯示開店必然比擔任行政助理更划算"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "機會成本包含外顯成本與隱藏成本。小黎放棄的月薪 $ 32,000 與每月租金 $ 8,000 都屬於隱藏成本，放棄的全年租金收入 $ 96,000 應納入機會成本考量，故 (C) 正確。(A) 錯誤：機會成本不僅是放棄的薪資與租金（$ 480,000），還應包含實際支出等外顯成本；(B) 錯誤：$ 500,000 是扣除實際支出後的利潤，並非會計成本；(D) 錯誤：判斷是否划算須同時考量隱藏成本，不能僅以淨利高於年薪就直接下結論。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-social-batch20270101socialv2-2",
+      "subject": "social",
+      "year": 900,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:civics-economics",
+      "topicTags": [
+        "social:civics-economics:choices-markets"
+      ],
+      "tcteLearningCodes": [
+        "公Bm-Ⅳ-1"
+      ],
+      "stemMd": "小崴是國中三年級學生，下個週六他有三個安排可選：一是參加學校舉辦的免費會考衝刺課程，二是到速食店打工可賺得 $ 1,200，三是陪家人出遊。小崴仔細考慮後決定參加衝刺課程。根據機會成本的概念判斷，小崴選擇參加衝刺課程的機會成本為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "打工賺得的 $ 1,200 與陪家人出遊的樂趣"
+        },
+        {
+          "key": "B",
+          "textMd": "參加衝刺課程所花費的一整天時間"
+        },
+        {
+          "key": "C",
+          "textMd": "速食店打工的 $ 1,200，或陪家人出遊的樂趣"
+        },
+        {
+          "key": "D",
+          "textMd": "打工賺得的 $ 1,200 加上陪家人出遊的樂趣"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "機會成本是指作出選擇後，所放棄的其他選項中**價值最高**的那一個。小崴在三個選項中選擇參加衝刺課程，放棄的選項有二：打工（$ 1,200）與陪家人出遊（情感價值）。機會成本只取「放棄選項中價值最高者」，而非兩者相加，故應為打工的 $ 1,200 **或**出遊的樂趣，選 (C)。(A)(D) 誤將多個被放棄選項的價值合併計算；(B) 參加課程本身耗費的時間是取得該選項的代價，並非被放棄的替代方案。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-social-batch20270101socialv2-3",
+      "subject": "social",
+      "year": 900,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:civics-economics",
+      "topicTags": [
+        "social:civics-economics:choices-markets"
+      ],
+      "tcteLearningCodes": [
+        "公Bn-Ⅳ-1"
+      ],
+      "stemMd": "某縣市盛產芒果，去(2018)年夏天颱風接連侵襲，造成當地芒果園嚴重受損，產量減少。若其他條件不變，根據市場供需與價格機能的運作判斷，今年當地芒果市場最可能出現下列何種變化？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "供給減少，價格上漲"
+        },
+        {
+          "key": "B",
+          "textMd": "供給減少，價格下跌"
+        },
+        {
+          "key": "C",
+          "textMd": "需求減少，價格上漲"
+        },
+        {
+          "key": "D",
+          "textMd": "需求減少，價格下跌"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "颱風造成芒果產量減少，屬於生產條件惡化，使供給減少（供給曲線左移），而非需求變動。在需求不變的情況下，依市場供需與價格機能的運作，供給減少將導致均衡價格上漲，故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-social-batch20270101socialv2-4",
+      "subject": "social",
+      "year": 900,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:civics-economics",
+      "topicTags": [
+        "social:civics-economics:choices-markets"
+      ],
+      "tcteLearningCodes": [
+        "公Bp-Ⅳ-1"
+      ],
+      "stemMd": "新聞報導：某地區爆發禽流感疫情，防疫單位為防止疫情擴散，大規模撲殺雞場的蛋雞，使市面上雞蛋的供貨量明顯減少。若其他條件不變，根據市場供需與價格機能的運作判斷，該地區雞蛋市場最可能出現下列何種變化？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "雞蛋價格下跌，交易量增加"
+        },
+        {
+          "key": "B",
+          "textMd": "雞蛋價格下跌，交易量減少"
+        },
+        {
+          "key": "C",
+          "textMd": "雞蛋價格上漲，交易量減少"
+        },
+        {
+          "key": "D",
+          "textMd": "雞蛋價格上漲，交易量增加"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "禽流感疫情導致蛋雞遭撲殺，雞蛋生產能力下降，屬於**供給減少**（供給曲線左移），而非需求變動。供給減少且需求不變時，依價格機能，雞蛋價格會**上漲**，市場交易量則**減少**。選項 (A)、(B) 價格下跌的方向錯誤；選項 (D) 交易量增加與供給減少的結果不符。故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-social-batch20270101socialv2-5",
+      "subject": "social",
+      "year": 900,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "topicTags": [
+        "social:geography-taiwan-east-asia:skills-taiwan"
+      ],
+      "tcteLearningCodes": [
+        "地Aa-Ⅳ-1"
+      ],
+      "stemMd": "某遠洋漁船的船長在海上收到氣象警報，警報內容以世界標準時間（UTC）發布：「某強烈颱風中心於 10 月 5 日 21 時（UTC）位於東經 165 度、北緯 22 度附近海面，向西北西方向移動。」已知臺灣採用東八區（UTC+8）的時間，若該颱風依此方向持續移動，最可能先接近下列哪一個地區？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "日本南方海域"
+        },
+        {
+          "key": "B",
+          "textMd": "菲律賓東方海域"
+        },
+        {
+          "key": "C",
+          "textMd": "南海（海南島南方）海域"
+        },
+        {
+          "key": "D",
+          "textMd": "馬紹爾群島東方海域"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "東經 165 度、北緯 22 度位於西太平洋馬紹爾群島附近西方海域。颱風向西北西移動，會先經過關島、塞班島一帶，接著接近菲律賓東方海域，再可能轉向臺灣或華南。日本南方海域位於其移動路徑的東北方，南海則在其移動方向的西側更遠處，均非「先接近」的區域，故選 (B)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-social-batch20270101socialv2-6",
+      "subject": "social",
+      "year": 900,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "topicTags": [
+        "social:geography-taiwan-east-asia:skills-taiwan"
+      ],
+      "tcteLearningCodes": [
+        "地Ab-Ⅳ-1"
+      ],
+      "stemMd": "某媒體報導指出：「臺灣西部沿海某段海岸，沙洲與潟湖發達，沿岸淺灘寬廣，漲退潮時灘地面積變化明顯；當地居民自古即利用此環境曬鹽、養殖蚵仔。」根據上述海岸景觀與居民活動判斷，該段海岸最可能屬於下列何種類型？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "沙岸——堆積作用旺盛形成沙洲與潟湖"
+        },
+        {
+          "key": "B",
+          "textMd": "岩岸——海蝕作用發達多岬角與灣澳"
+        },
+        {
+          "key": "C",
+          "textMd": "珊瑚礁海岸——生物堆積形成裙礁地形"
+        },
+        {
+          "key": "D",
+          "textMd": "斷層海岸——斷崖直逼海洋水深驟增"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "臺灣西部沿海地勢低平，河川攜帶大量泥沙至河口堆積，加上潮差大，易形成沙洲與潟湖，灘地寬廣淺平，適合曬鹽與蚵仔養殖，故該段海岸為堆積作用旺盛的沙岸，選 (A)。岩岸與斷層海岸多見於東部及北部，水深較深；珊瑚礁海岸主要分布在恆春半島及離島，皆與題述景觀不符。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-social-batch20270101socialv2-7",
+      "subject": "social",
+      "year": 900,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "topicTags": [
+        "social:geography-taiwan-east-asia:skills-taiwan"
+      ],
+      "tcteLearningCodes": [
+        "地Ac-Ⅳ-1"
+      ],
+      "stemMd": "小華參加登山活動前，閱讀某地區等高線地形圖的描述資料：「該地區東側等高線密集且數值高，西側等高線稀疏且數值低；在中間偏西處，等高線呈現一封閉曲線，且曲線內側數值低於外側；另有一條河流大致由東向西流動。」根據上述資料判斷，該地區的地形特徵最可能是下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "地勢東高西低，封閉曲線處為山頭，河流流向與地勢傾斜方向一致"
+        },
+        {
+          "key": "B",
+          "textMd": "地勢西高東低，封閉曲線處為盆地，河流由西側高地向東流出"
+        },
+        {
+          "key": "C",
+          "textMd": "地勢東高西低，封閉曲線處為窪地，河流向西流係因潮汐漲退影響"
+        },
+        {
+          "key": "D",
+          "textMd": "地勢東高西低，封閉曲線處為窪地，河流兩側等高線凸向低處形成谷地"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "等高線密集代表坡度陡、數值高，東側密集且數值高表示地勢東高西低；封閉曲線內側數值低於外側，代表該處為窪地而非山頭；河流上游在東、下游在西，故由東向西流，與地勢傾斜方向一致。(A) 誤將內低外高的封閉曲線判為山頭；(B) 地勢高低判斷相反；(C) 內陸河流流向由地勢決定，與潮汐無關，且「窪地」與「河流向西流因潮汐」的推論矛盾。河流兩側等高線凸向低處（下游）即為谷地，故 (D) 正確。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-social-batch20270101socialv2-8",
+      "subject": "social",
+      "year": 900,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "topicTags": [
+        "social:geography-taiwan-east-asia:skills-taiwan"
+      ],
+      "tcteLearningCodes": [
+        "地Ad-Ⅳ-1"
+      ],
+      "stemMd": "人口成長包括自然增加與社會增加，兩者合稱社會成長。表(六)為2023年臺灣四個縣市的人口相關統計資料（單位：人）。根據表中資料判斷，何者該年的總人口數較前一年減少？\n\n**表(六)**\n\n| 縣市 | 出生數 | 死亡數 | 遷入數 | 遷出數 |\n|------|--------|--------|--------|--------|\n| 甲 | 8,000 | 10,500 | 30,000 | 26,000 |\n| 乙 | 6,500 | 8,000 | 12,000 | 9,000 |\n| 丙 | 4,000 | 5,000 | 8,000 | 12,000 |\n| 丁 | 9,000 | 11,000 | 5,000 | 4,000 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲"
+        },
+        {
+          "key": "B",
+          "textMd": "乙"
+        },
+        {
+          "key": "C",
+          "textMd": "丙"
+        },
+        {
+          "key": "D",
+          "textMd": "丁"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "人口成長由自然增加（出生數－死亡數）與社會增加（遷入數－遷出數）共同決定。丙縣市自然增加為 \\( 4000-5000=-1000 \\) 人，社會增加為 \\( 8000-12000=-4000 \\) 人，合計減少 5,000 人，總人口為負成長。甲社會增加 +4,000、乙社會增加 +3,000、丁社會增加 +1,000，皆抵銷自然減少而人口正成長或接近平衡，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-social-batch20270101socialv2-9",
+      "subject": "social",
+      "year": 900,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "topicTags": [
+        "social:geography-taiwan-east-asia:skills-taiwan"
+      ],
+      "tcteLearningCodes": [
+        "地Ae-Ⅳ-1"
+      ],
+      "stemMd": "新聞報導：「臺灣南部某鄉鎮的農民，因耕地狹小且人口稠密，多在自己小小的農地上投入大量勞力與資金，搭建溫網室精緻栽培小番茄，一年可多期作收穫，單位面積產量與產值都相當高，所產果實主要供應都會區市場。」根據上述內容判斷，該鄉鎮的農業經營最能呈現臺灣農業的下列哪項特色？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "高度集約的精緻農業經營"
+        },
+        {
+          "key": "B",
+          "textMd": "大規模機械化的企業化農場經營"
+        },
+        {
+          "key": "C",
+          "textMd": "仰賴廣大草原發展的游牧式農業"
+        },
+        {
+          "key": "D",
+          "textMd": "以休耕輪替為主的大面積粗放農業"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "題幹中「耕地狹小」「投入大量勞力與資金」「單位面積產量與產值高」正是臺灣農業因人多地少而發展出的**集約經營（精緻農業）**特色；企業化農場需大面積土地，游牧農業不符臺灣環境，粗放農業則與高投入、高產值的描述相反，故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-social-batch20270101socialtopup-1",
+      "subject": "social",
+      "year": 900,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "social:civics-economics",
+      "topicTags": [
+        "social:civics-economics:choices-markets"
+      ],
+      "tcteLearningCodes": [
+        "公Cf-Ⅳ-1"
+      ],
+      "stemMd": "某市的共享單車服務原本由甲、乙兩家業者共同經營，兩家業者為了爭取使用者，經常推出騎乘折扣，也不斷增設車輛停放點，讓民眾能在更多地方租車與還車。去年乙業者因連年虧損而退出該市場，此後甲業者逐步調高收費，並減少部分地區的停放點。根據上述內容判斷，該市場競爭程度的變化，最可能對使用者造成下列何種影響？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "騎乘費用下降，且可租還車輛的地點增加"
+        },
+        {
+          "key": "B",
+          "textMd": "騎乘費用下降，但可租還車輛的地點減少"
+        },
+        {
+          "key": "C",
+          "textMd": "騎乘費用提高，且可租還車輛的地點減少"
+        },
+        {
+          "key": "D",
+          "textMd": "騎乘費用提高，但可租還車輛的地點增加"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "當甲、乙兩家業者共同經營時，彼此為了爭取顧客而推出騎乘折扣、增設停放點，使用者因此享有較低的費用與較多的租還車地點；乙業者退出後，市場僅剩一家業者經營，競爭壓力消失，甲業者便調高收費並減少停放點。由此可知，競爭程度降低使使用者面臨費用提高且可租還地點減少的不利影響，也印證了廠商間的競爭通常會促使價格下降、服務選擇增加，對消費者較為有利，故選 (C)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    }
+  ]
+}

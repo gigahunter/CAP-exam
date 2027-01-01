@@ -28,12 +28,13 @@ MAX_PAYLOAD_ITEM_LENGTH = 500
 MAX_RUBRIC_DESCRIPTION_LENGTH = 1000
 MIN_APP_SCHEMA_VERSION = 11
 
-CI_ONLY_DIRS = {"data/curriculum-index", "data/answer-keys", "data/papers"}
+CI_ONLY_DIRS = {"data/curriculum-index", "data/answer-keys", "data/papers", "data/ai-batches"}
 ALLOWED_SUBJECT_KINDS = {"question_bank", "reference"}
 ALLOWED_CURRICULUM_GENERATIONS = {"99", "108", "116"}
 ALLOWED_AUDIO_SOURCES = {"official", "synthetic"}
 ALLOWED_SCORING_MODES = {"exactMatch", "rubricLevels"}
 ALLOWED_QUESTION_SOURCES = {"official", "ai_generated"}
+MAX_SUSPICIOUS_RATE = 0.25
 
 SAFE_REL_PATH_RE = re.compile(
     r"^(?:(data|assets)/[a-z0-9\-_/]+\.(json|webp|md|m4a)|cap-audio-[a-z0-9.\-_]+/audio-(?:official|synthetic)-[a-z0-9\-_]+\.m4a)$"
@@ -68,6 +69,9 @@ QUESTION_ID_RE = re.compile(
 )
 QUESTION_ID_V2_RE = re.compile(
     r"^(?!ai-)([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\d{3})-(nc(\d+)-)?(\d+)(?:-s(\d+))?$"
+)
+AI_QUESTION_ID_RE = re.compile(
+    r"^ai-([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-([a-z0-9]+)-(\d+)$"
 )
 GROUP_ID_RE = re.compile(r"^([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-(\d{3})-g(\d+)$")
 
@@ -1001,6 +1005,22 @@ def validate_questions(
         if known_chapters is None:
             errors.append(f"[{rel}] 找不到對應科目課綱 data/curriculum/{subject}.json")
 
+        is_ai = doc.get("source") == "ai_generated"
+        file_name = Path(rel).name
+        if is_ai and not file_name.startswith("ai-"):
+            errors.append(f"[{rel}] source == 'ai_generated' 之檔案名稱必須以 ai- 開頭")
+        elif not is_ai and file_name.startswith("ai-"):
+            errors.append(f"[{rel}] ai-*.json 檔案之 source 必須為 'ai_generated'")
+
+        if is_ai:
+            if not _is_strict_int(year) or year < 900 or year > 999:
+                errors.append(f"[{rel}] AI 補充題 year 必須介於 900..999（目前：{year}）")
+            if doc.get("groups"):
+                errors.append(f"[{rel}] AI 補充題不可包含 groups")
+        else:
+            if not _is_strict_int(year) or year < 100 or year > 899:
+                errors.append(f"[{rel}] 官方試題 year 必須介於 100..899（目前：{year}）")
+
         if subject and _is_strict_int(year):
             sy_key = (subject, year)
             if sy_key in seen_subject_years:
@@ -1027,6 +1047,7 @@ def validate_questions(
         schema_version = doc.get("schemaVersion", 1)
         id_re = QUESTION_ID_RE if schema_version == 1 else QUESTION_ID_V2_RE
         seen_qids: set[str] = set()
+        seen_ai_qnums: set[int] = set()
         nc_numbers_by_section: dict[int, list[int]] = {}
 
         for q in doc.get("questions", []):
@@ -1038,37 +1059,59 @@ def validate_questions(
             q_subj = q.get("subject", subject)
             q_yr = q.get("year", year)
             q_num = q.get("questionNumber")
-            q_match = id_re.match(qid)
-            if not q_match:
-                errors.append(f"[{rel}] 題目 ID 格式不合法：{qid}")
-            else:
-                if schema_version == 1:
-                    id_number_ok = int(q_match.group(3)) == q_num
-                    sub_suffix = q_match.group(4)
+            if is_ai:
+                q_match = AI_QUESTION_ID_RE.match(qid)
+                if not q_match:
+                    errors.append(f"[{rel}] AI 題目 ID 格式不合法：{qid}")
                 else:
-                    nc_form = q_match.group(3)
-                    nc_section = int(q_match.group(4)) if nc_form else None
-                    id_number_ok = int(q_match.group(5)) == q_num
-                    sub_suffix = q_match.group(6)
-                    if nc_form:
-                        section_number = q.get("sectionNumber")
-                        if section_number is None or nc_section != section_number:
-                            errors.append(f"[{rel}] 題目 {qid} nc 大題號與 sectionNumber 不一致")
-                        else:
-                            nc_numbers_by_section.setdefault(nc_section, []).append(q_num)
+                    if q_subj != subject or q_yr != year:
+                        errors.append(f"[{rel}] 題目 {qid} subject/year 與檔案不符")
+                    if q_match.group(1) != q_subj:
+                        errors.append(f"[{rel}] AI 題目 ID {qid} 科目與 {q_subj} 不符")
+                    if int(q_match.group(3)) < 1:
+                        errors.append(f"[{rel}] AI 題目 ID {qid} 序號必須 >= 1")
+                if _is_strict_int(q_num):
+                    if q_num in seen_ai_qnums:
+                        errors.append(f"[{rel}] AI 題檔 questionNumber 重複：{q_num}")
+                    seen_ai_qnums.add(q_num)
+                if q.get("groupId") is not None or q.get("groupOrder") is not None:
+                    errors.append(f"[{rel}] AI 題目 {qid} 禁止包含 groupId/groupOrder")
+                if q.get("type", "single_choice") != "single_choice":
+                    errors.append(f"[{rel}] AI 題目 {qid} 僅允許 single_choice 題型")
+                if q.get("images"):
+                    errors.append(f"[{rel}] AI 題目 {qid} 禁止包含 images")
+            else:
+                q_match = id_re.match(qid)
+                if not q_match:
+                    errors.append(f"[{rel}] 題目 ID 格式不合法：{qid}")
+                else:
+                    if schema_version == 1:
+                        id_number_ok = int(q_match.group(3)) == q_num
+                        sub_suffix = q_match.group(4)
+                    else:
+                        nc_form = q_match.group(3)
+                        nc_section = int(q_match.group(4)) if nc_form else None
+                        id_number_ok = int(q_match.group(5)) == q_num
+                        sub_suffix = q_match.group(6)
+                        if nc_form:
+                            section_number = q.get("sectionNumber")
+                            if section_number is None or nc_section != section_number:
+                                errors.append(f"[{rel}] 題目 {qid} nc 大題號與 sectionNumber 不一致")
+                            else:
+                                nc_numbers_by_section.setdefault(nc_section, []).append(q_num)
 
-                if q_match.group(1) != q_subj or int(q_match.group(2)) != q_yr or not id_number_ok:
-                    errors.append(f"[{rel}] 題目 ID {qid} 與 subject/year/questionNumber 不一致")
+                    if q_match.group(1) != q_subj or int(q_match.group(2)) != q_yr or not id_number_ok:
+                        errors.append(f"[{rel}] 題目 ID {qid} 與 subject/year/questionNumber 不一致")
 
-                gid = q.get("groupId")
-                g_order = q.get("groupOrder")
-                if gid is not None:
-                    if gid not in group_ids:
-                        errors.append(f"[{rel}] 題目 {qid} 引用不存在題組 {gid}")
-                    if sub_suffix is None or g_order is None or g_order < 1:
-                        errors.append(f"[{rel}] 題組子題 {qid} 必須具備 -s{{n}} 後綴與 groupOrder >= 1")
-                elif sub_suffix is not None:
-                    errors.append(f"[{rel}] 非題組單題 {qid} 不可含 -s{{n}} 後綴")
+                    gid = q.get("groupId")
+                    g_order = q.get("groupOrder")
+                    if gid is not None:
+                        if gid not in group_ids:
+                            errors.append(f"[{rel}] 題目 {qid} 引用不存在題組 {gid}")
+                        if sub_suffix is None or g_order is None or g_order < 1:
+                            errors.append(f"[{rel}] 題組子題 {qid} 必須具備 -s{{n}} 後綴與 groupOrder >= 1")
+                    elif sub_suffix is not None:
+                        errors.append(f"[{rel}] 非題組單題 {qid} 不可含 -s{{n}} 後綴")
 
             era = q.get("curriculumEra")
             if era is not None and era not in ALLOWED_CURRICULUM_GENERATIONS:
@@ -1128,6 +1171,8 @@ def validate_questions(
                     errors.append(f"[{rel}] 題型 {q_type} 不允許使用 scoringMode=rubricLevels")
 
             for opt in options:
+                if is_ai and opt.get("images"):
+                    errors.append(f"[{rel}] AI 題目 {qid} 選項 {opt.get('key')} 禁止包含 images")
                 for img in opt.get("images", []):
                     validate_image_ref(img, repo_root, f"{rel}#{qid}.option({opt.get('key')})", errors)
             for img in q.get("images", []):
@@ -1141,7 +1186,7 @@ def validate_questions(
 
         tcte_codes_by_rel[rel] = q_codes
 
-        if strict:
+        if strict and not is_ai:
             verify_cap_answers(doc, rel, pdf_cache, require_cap=require_cap, errors=errors)
 
     return tcte_codes_by_rel, questions_by_path
@@ -1217,6 +1262,25 @@ def validate_provenance(
     if not isinstance(provenance, dict):
         errors.append(f"[{rel}] 缺少 provenance")
         return
+    if "questions" in kinds:
+        source = doc.get("source")
+        if source is not None and source not in ALLOWED_QUESTION_SOURCES:
+            errors.append(
+                f"[{rel}] paper 級 source 非白名單值（{'/'.join(sorted(ALLOWED_QUESTION_SOURCES))}）：{source}"
+            )
+        if source == "ai_generated":
+            _validate_http_url(provenance.get("sourceUrl"), f"{rel}#provenance", errors, require_official=False)
+            _validate_iso_calendar_date(provenance.get("retrievedAt"), f"{rel}#provenance", errors)
+            for field in (
+                "model",
+                "specVersion",
+                "pipelineVersion",
+                "curriculumIndexVersion",
+            ):
+                val = provenance.get(field)
+                if not isinstance(val, str) or not val.strip():
+                    errors.append(f"[{rel}] AI provenance.{field} 缺失或空白")
+            return
     _validate_http_url(provenance.get("sourceUrl"), f"{rel}#provenance", errors, require_official=True)
     _validate_iso_calendar_date(provenance.get("retrievedAt"), f"{rel}#provenance", errors)
 
@@ -1374,6 +1438,8 @@ def validate_answer_keys(
                 )
 
     for q_rel, qdoc in sorted(questions_by_path.items()):
+        if qdoc.get("source") == "ai_generated":
+            continue
         subject = qdoc.get("subject", "")
         year = qdoc.get("year")
         key_rel = f"data/answer-keys/{subject}/{year}.json"
@@ -1387,6 +1453,189 @@ def validate_answer_keys(
             errors.append(f"[{q_rel}] 試題檔含 single_choice 題但缺少答案鍵檔 {key_rel}")
 
     return free_credit_count
+
+
+def validate_ai_batches(
+    repo_root: Path,
+    questions_by_path: dict[str, dict[str, Any]],
+    errors: list[str],
+) -> None:
+    reported_by_id: dict[str, tuple[str, dict[str, Any]]] = {}
+    batches_dir = repo_root / "data" / "ai-batches"
+    if batches_dir.exists():
+        for report_path in sorted(batches_dir.rglob("report.json")):
+            rel_report = report_path.relative_to(repo_root).as_posix()
+            try:
+                report_doc = load_json(report_path)
+            except (OSError, json.JSONDecodeError) as exc:
+                errors.append(f"[{rel_report}] 無法解析 AI 批次報告：{exc}")
+                continue
+            if not isinstance(report_doc, dict):
+                errors.append(f"[{rel_report}] AI 批次報告根節點必須為 JSON 物件")
+                continue
+
+            report_questions = report_doc.get("questions") or []
+            passed_cnt = 0
+            flagged = 0
+            error_cnt = 0
+            for entry in report_questions:
+                if not isinstance(entry, dict):
+                    continue
+                status = str(entry.get("status", "")).strip()
+                if status == "passed":
+                    passed_cnt += 1
+                elif status == "flagged":
+                    flagged += 1
+                elif status == "error":
+                    error_cnt += 1
+                qid = str(entry.get("id", "")).strip()
+                if qid:
+                    if qid in reported_by_id:
+                        prev_rel, _ = reported_by_id[qid]
+                        errors.append(
+                            f"[{rel_report}] 批次報告重複發布題目 ID {qid}（已存在於 {prev_rel}）"
+                        )
+                    else:
+                        reported_by_id[qid] = (rel_report, entry)
+
+            evaluated = passed_cnt + flagged + error_cnt
+            rate = (flagged + error_cnt) / evaluated if evaluated > 0 else 0.0
+            exceeded = rate > MAX_SUSPICIOUS_RATE
+            if exceeded:
+                errors.append(
+                    f"[{rel_report}] AI 批次可疑率 {rate:.2%} ({flagged} flagged + {error_cnt} error / {evaluated} evaluated) "
+                    f"超過紅線 {MAX_SUSPICIOUS_RATE:.2%}"
+                )
+
+            summary = report_doc.get("summary")
+            if isinstance(summary, dict):
+                s_passed = summary.get("passed")
+                s_flagged = summary.get("flagged", 0) or 0
+                s_error = summary.get("error", 0) or 0
+                if _is_strict_int(s_passed):
+                    s_evaluated = s_passed + s_flagged + s_error
+                elif _is_strict_int(summary.get("evaluated")):
+                    s_evaluated = summary["evaluated"]
+                else:
+                    s_evaluated = 0
+
+                if s_evaluated > 0:
+                    s_rate = (s_flagged + s_error) / s_evaluated
+                elif summary.get("suspiciousRate") is not None:
+                    try:
+                        s_rate = float(summary["suspiciousRate"])
+                    except (TypeError, ValueError):
+                        s_rate = 0.0
+                else:
+                    s_rate = 0.0
+
+                if not exceeded and s_rate > MAX_SUSPICIOUS_RATE:
+                    errors.append(
+                        f"[{rel_report}] AI 批次 summary 可疑率 {s_rate:.2%} "
+                        f"超過紅線 {MAX_SUSPICIOUS_RATE:.2%}"
+                    )
+
+                raw_declared_rate = summary.get("suspiciousRate")
+                if raw_declared_rate is not None:
+                    try:
+                        declared_rate = float(raw_declared_rate)
+                    except (TypeError, ValueError):
+                        errors.append(
+                            f"[{rel_report}] AI 批次 summary.suspiciousRate 格式錯誤：{raw_declared_rate}"
+                        )
+                    else:
+                        if not exceeded and declared_rate > MAX_SUSPICIOUS_RATE:
+                            errors.append(
+                                f"[{rel_report}] AI 批次 summary.suspiciousRate {declared_rate:.2%} "
+                                f"超過紅線 {MAX_SUSPICIOUS_RATE:.2%}"
+                            )
+                        expected_rate = rate if evaluated > 0 else s_rate
+                        if (evaluated > 0 or s_evaluated > 0) and abs(
+                            declared_rate - expected_rate
+                        ) > 1e-6:
+                            errors.append(
+                                f"[{rel_report}] AI 批次 summary.suspiciousRate ({declared_rate}) "
+                                f"與重算可疑率 ({expected_rate}) 不一致"
+                            )
+
+    for rel, doc in sorted(questions_by_path.items()):
+        if doc.get("source") != "ai_generated":
+            continue
+        for q in doc.get("questions", []):
+            qid = q.get("id", "")
+            text_fields = [
+                q.get("stemMd", ""),
+                q.get("explanationMd", ""),
+                *[opt.get("textMd", "") for opt in q.get("options", [])],
+            ]
+            for text in text_fields:
+                if isinstance(text, str) and EXTERNAL_IMAGE_LINK_RE.search(text):
+                    errors.append(
+                        f"[{rel}] AI 題目 {qid} 不可包含外部 HTTP/HTTPS 圖片連結"
+                    )
+                    break
+
+            report_hit = reported_by_id.get(qid)
+            if report_hit is None:
+                errors.append(
+                    f"[{rel}] AI 題目 {qid} 在 data/ai-batches/*/report.json 找不到對應驗證記錄"
+                )
+                continue
+            rel_report, r_entry = report_hit
+            if r_entry.get("status") != "passed":
+                errors.append(
+                    f"[{rel}] AI 題目 {qid} 在 {rel_report} 狀態為 {r_entry.get('status')}，不可發布"
+                )
+            verdict = r_entry.get("verdict")
+            if not isinstance(verdict, dict):
+                errors.append(f"[{rel}] AI 題目 {qid} 在 {rel_report} 缺少 verdict 物件")
+                continue
+            if verdict.get("agreed") is not True:
+                errors.append(
+                    f"[{rel}] AI 題目 {qid} 在 {rel_report} verdict.agreed 非 true"
+                )
+            sg = verdict.get("structuralGate")
+            if not isinstance(sg, dict) or sg.get("passed") is not True:
+                errors.append(
+                    f"[{rel}] AI 題目 {qid} 在 {rel_report} structuralGate.passed 非 true"
+                )
+            pub_ans = str(q.get("answer") or "").strip()
+            rep_ans = str(r_entry.get("answer") or "").strip()
+            p1_ans = str(verdict.get("pass1Answer") or "").strip()
+            p2_ans = str(verdict.get("pass2Answer") or "").strip()
+            if not rep_ans or not (pub_ans == rep_ans == p1_ans == p2_ans):
+                errors.append(
+                    f"[{rel}] AI 題目 {qid} 答案 {pub_ans} 與 {rel_report}／雙趟結論不符"
+                    f"（rep={rep_ans}, p1={p1_ans}, p2={p2_ans}）"
+                )
+            rep_stem = r_entry.get("stemMd")
+            if not isinstance(rep_stem, str) or q.get("stemMd") != rep_stem:
+                errors.append(
+                    f"[{rel}] AI 題目 {qid} stemMd 與 {rel_report} 記錄不符"
+                )
+            rep_opts = r_entry.get("options")
+            pub_opts = [
+                {"key": o.get("key"), "textMd": o.get("textMd")}
+                for o in (q.get("options") or [])
+                if isinstance(o, dict)
+            ]
+            norm_rep_opts = (
+                [
+                    {"key": o.get("key"), "textMd": o.get("textMd")}
+                    for o in rep_opts
+                    if isinstance(o, dict)
+                ]
+                if isinstance(rep_opts, list)
+                else None
+            )
+            if (
+                norm_rep_opts is None
+                or len(norm_rep_opts) != len(rep_opts)
+                or pub_opts != norm_rep_opts
+            ):
+                errors.append(
+                    f"[{rel}] AI 題目 {qid} options 與 {rel_report} 記錄不符"
+                )
 
 
 def load_index_docs(repo_root: Path) -> dict[str, dict[str, Any]]:
@@ -1740,6 +1989,7 @@ def run_validation_with_context(
     validate_grade_cutoffs(root, cutoffs_schema, known_subjects, manifest_files, errors)
     validate_listening_availability(root, reference_schema, errors)
     validate_blueprints(root, known_subjects, questions_by_path, errors)
+    validate_ai_batches(root, questions_by_path, errors)
 
     if (root / MANUAL_INDEX_PATH).exists() or any(
         isinstance(v, dict) and v.get("kind") == "manual" for v in manifest_files.values()

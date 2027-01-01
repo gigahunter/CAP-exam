@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "subject": "english",
+  "year": 900,
+  "source": "ai_generated",
+  "provenance": {
+    "sourceUrl": "https://github.com/gigahunter/unified-exam/tree/main/data/ai-batches/batch-20270101-english-topup",
+    "retrievedAt": "2027-01-01",
+    "model": "glm-5.3-flash",
+    "pass2Model": "glm-5.3-flash",
+    "specVersion": "1.0.0",
+    "pipelineVersion": "1.0.0",
+    "curriculumIndexVersion": "108@2026-12-28"
+  },
+  "curriculumGeneration": "108",
+  "groups": [],
+  "questions": [
+    {
+      "id": "ai-english-batch20270101english-1",
+      "subject": "english",
+      "year": 900,
+      "questionNumber": 1,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:clauses-connectors"
+      ],
+      "tcteLearningCodes": [
+        "3-Ⅳ-10"
+      ],
+      "stemMd": "Emma couldn't decide ______ to buy the red dress or the blue one, so she asked her sister for advice.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "whether"
+        },
+        {
+          "key": "B",
+          "textMd": "that"
+        },
+        {
+          "key": "C",
+          "textMd": "what"
+        },
+        {
+          "key": "D",
+          "textMd": "which"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "句意為「無法決定**是否**要買紅色還是藍色的洋裝」，表示猶豫、二選一的疑慮時，使用名詞子句引導詞 whether（whether... or...）。that 引導肯定敘述子句，不合句意；what、which 語意不通。故選 (A)。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-english-batch20270101english-2",
+      "subject": "english",
+      "year": 900,
+      "questionNumber": 2,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "tcteLearningCodes": [
+        "3-Ⅳ-11"
+      ],
+      "stemMd": "Read the following notice from a community library:\n\n**Library Closed for Renovation**\nThe Hillside Library will be closed from June 3 to June 24. We are adding more study rooms and a new children's area. During this time, please return your books to the blue box outside the front gate. Online services and the e-book library will remain open as usual. We are sorry for any trouble this may cause, and we look forward to seeing you on June 25!\n\nAccording to the notice, which is true?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "People may still borrow e-books while the library is closed."
+        },
+        {
+          "key": "B",
+          "textMd": "The blue box outside the gate will be removed on June 25."
+        },
+        {
+          "key": "C",
+          "textMd": "The children's area is closed because it is too old."
+        },
+        {
+          "key": "D",
+          "textMd": "Study rooms can be reserved online before June 3."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "告示明確寫出「Online services and the e-book library will remain open as usual」，故閉館期間仍可借閱電子書，(A) 正確。(B) 告示未提及藍色還書箱會被移除，屬過度推演；(C) 兒童區是「新增」的設施，並非因老舊而關閉；(D) 告示僅說明新增更多自習室，未提供線上預約資訊。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-english-batch20270101english-3",
+      "subject": "english",
+      "year": 900,
+      "questionNumber": 3,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "tcteLearningCodes": [
+        "3-Ⅳ-12"
+      ],
+      "stemMd": "Nina is looking for a weekend job. She saw this ad on the school bulletin board:\n\n**Part-Time Helper Wanted at Sunshine Bakery**\n\n- Work hours: Saturdays and Sundays, 8 a.m. – 1 p.m.\n- Pay: $180 per hour\n- Duties: packing bread, taking orders, cleaning tables\n- No experience needed, but you must be able to ride a bike to deliver cakes to nearby customers.\n\nNina has swimming lessons every Saturday morning, but she is free on Sundays and owns a bike. According to the ad, which is most likely true?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Nina cannot take the job because she has no work experience."
+        },
+        {
+          "key": "B",
+          "textMd": "Nina could work only on Sundays if the bakery allows it."
+        },
+        {
+          "key": "C",
+          "textMd": "Nina will be paid $180 for the whole weekend of work."
+        },
+        {
+          "key": "D",
+          "textMd": "Nina does not need to deliver cakes if she works at the bakery."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "廣告指出工作時間為週六與週日，且需騎腳踏車送蛋糕；Nina 週六早上有游泳課但週日有空，且有自己的腳踏車，因此 (B)「若麵包店允許，她可以只在週日上班」是最合理的推論。(A) 錯誤，廣告寫明 No experience needed；(C) 錯誤，$180 是每小時的工資，非整個週末的工資；(D) 錯誤，騎車送蛋糕是工作要求之一，無法免除。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-english-batch20270101english-4",
+      "subject": "english",
+      "year": 900,
+      "questionNumber": 4,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:clauses-connectors"
+      ],
+      "tcteLearningCodes": [
+        "3-Ⅳ-6"
+      ],
+      "stemMd": "Ted still remembers the bakery ______ he bought fresh bread every morning when he lived in Tainan.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "which"
+        },
+        {
+          "key": "B",
+          "textMd": "where"
+        },
+        {
+          "key": "C",
+          "textMd": "that"
+        },
+        {
+          "key": "D",
+          "textMd": "when"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "先行詞 the bakery 在關係子句中作地點副詞（he bought bread **at the bakery**），故須使用關係副詞 where，選 (B)。若選 (A) 或 (C)，子句內會缺少介系詞而文法不完整；(D) when 僅用於時間先行詞。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-english-batch20270101english-5",
+      "subject": "english",
+      "year": 900,
+      "questionNumber": 5,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:cloze-discourse"
+      ],
+      "tcteLearningCodes": [
+        "3-Ⅳ-7"
+      ],
+      "stemMd": "Ken 在社群平台上和同學 Amy 聊天。請依對話內容選出最適合填入空格 (44) 的選項。\n\n**Ken:** Amy, are you still going to the beach with us this Saturday?\n\n**Amy:** I'd love to, but my mom asked me to look after my little brother that day.\n\n**Ken:** No problem. **(44)**\n\n**Amy:** Great! I'll tell her tonight. Thanks for understanding.\n\n(A) How about moving it to next Saturday then?\n(B) Why don't you bring your brother with us?\n(C) You should tell your mom to change her plan.\n(D) I think your brother needs to stay home alone.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "How about moving it to next Saturday then?"
+        },
+        {
+          "key": "B",
+          "textMd": "Why don't you bring your brother with us?"
+        },
+        {
+          "key": "C",
+          "textMd": "You should tell your mom to change her plan."
+        },
+        {
+          "key": "D",
+          "textMd": "I think your brother needs to stay home alone."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "Amy 說無法去海灘是因為要照顧弟弟，接著 Ken 說「No problem」，而 Amy 回答「I'll tell her tonight」表示會告訴媽媽這個新安排，可知 Ken 的提議與弟弟同行有關，故選 (B)「何不帶弟弟一起去？」。(A) 改期無法解釋 Amy 要「告訴媽媽今晚的安排」；(C)(D) 語氣不合且與後文感謝理解的反應不符。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-english-batch20270101english-6",
+      "subject": "english",
+      "year": 900,
+      "questionNumber": 6,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:cloze-discourse"
+      ],
+      "tcteLearningCodes": [
+        "3-Ⅳ-8"
+      ],
+      "stemMd": "Beth 在學校的留言板上看到一段關於校外教學的通知，但其中有一個句子被遮住了。請根據前後文，選出最適合填入空格的選項。\n\n**Notice for Our Field Trip**\n\nNext Friday, all Grade 9 students will visit the City Science Museum. The bus will leave from the school gate at 8:30 in the morning. ______ Students who want to eat there should bring their own lunch boxes. We will return to school at about 4:00 p.m. Please be on time!",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Lunch will not be provided by the museum."
+        },
+        {
+          "key": "B",
+          "textMd": "The museum is closed on weekends."
+        },
+        {
+          "key": "C",
+          "textMd": "Students must wear their sports shoes on the bus."
+        },
+        {
+          "key": "D",
+          "textMd": "Parents are welcome to join the trip."
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "空格後一句說「Students who want to eat there should bring their own lunch boxes」（想在博物館用餐的學生需自備餐盒），由此可推知空格應說明「博物館不供應午餐」，故選 (A)。(B) 與校外教學日期無關；(C)、(D) 雖與活動相關，但無法銜接後句「自備餐盒」的轉折邏輯。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-english-batch20270101english-7",
+      "subject": "english",
+      "year": 900,
+      "questionNumber": 7,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:grammar-syntax",
+      "topicTags": [
+        "english:grammar-syntax:tense-voice"
+      ],
+      "tcteLearningCodes": [
+        "5-Ⅳ-3"
+      ],
+      "stemMd": "Winnie was excited because her new dress, which was made by her grandmother, ______ for her birthday party. She couldn't wait to wear it.",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "was washing"
+        },
+        {
+          "key": "B",
+          "textMd": "has been washed"
+        },
+        {
+          "key": "C",
+          "textMd": "had been washed"
+        },
+        {
+          "key": "D",
+          "textMd": "is washed"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "主句為過去式 was excited，洋裝是「在生日派對之前」已被洗好，應用過去完成式被動語態 had been washed。洋裝與洗之間為被動關係，故選 (C)。(A) 主動且時態不符；(B) 現在完成式與過去情境不符；(D) 現在簡單式被動亦與過去敘述不符。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-english-batch20270101english-8",
+      "subject": "english",
+      "year": 900,
+      "questionNumber": 8,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "tcteLearningCodes": [
+        "9-Ⅳ-1"
+      ],
+      "stemMd": "Read the following message posted on the school class group:\n\n**From: Ms. Chen (Class Teacher)**\nHi, everyone. Tomorrow's class trip to the Science Museum is still on, but the weather report says it will rain all day. Please bring an umbrella and wear your raincoat over the school uniform. Also, we will not have the picnic in the park as planned. Instead, we will eat lunch at the museum's food court. Don't forget to arrive at school ten minutes earlier than usual, or you may miss the bus.\n\nAccording to the message, which is true about tomorrow's trip?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "Students should get to school at the usual time."
+        },
+        {
+          "key": "B",
+          "textMd": "The trip will be canceled because of the rain."
+        },
+        {
+          "key": "C",
+          "textMd": "Students will have lunch inside the museum area."
+        },
+        {
+          "key": "D",
+          "textMd": "Students need to wear their raincoats instead of the uniform."
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "訊息中明確說明因下雨取消公園野餐，改在 the museum's food court（博物館美食街）用餐，故選 (C)。(A) 與「arrive at school ten minutes earlier than usual」相反；(B) 與「is still on」矛盾；(D) 原文是將雨衣穿在制服外面，並非以雨衣取代制服，皆可排除。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-english-batch20270101englishtopup-1",
+      "subject": "english",
+      "year": 900,
+      "questionNumber": 9,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "tcteLearningCodes": [
+        "3-Ⅳ-16"
+      ],
+      "stemMd": "**Cleaning Up Sunshine Beach**\n\nLast Saturday, I joined the beach cleanup activity held by my school. Before the activity, I thought picking up trash under the hot sun for three hours would be boring. However, when I saw the dirty beach slowly become clean and beautiful again, I felt proud of our work. A tourist even stopped and took pictures of us. Now I understand why Ms. Lin, our science teacher, always says, \"Small actions can change the world.\" I have already signed up for next month's cleanup, and I will ask my little brother to join me.\n\nWhat can we infer about the writer?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "The writer thought the beach was beautiful before the cleanup."
+        },
+        {
+          "key": "B",
+          "textMd": "The writer enjoyed the cleanup more than expected."
+        },
+        {
+          "key": "C",
+          "textMd": "The writer often cleans the beach with Ms. Lin."
+        },
+        {
+          "key": "D",
+          "textMd": "The writer's little brother joined the cleanup last Saturday."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "文中作者原本以為「頂著大太陽撿三小時垃圾會很無聊」（would be boring），但實際看到骯髒的沙灘慢慢變得乾淨美麗後，感到「以我們的工作為榮」（felt proud of our work）。由這前後對比可做出合理推論：這次淨灘帶給作者的收穫與樂趣超出原先預期，故選 (B)。\n- (A) 與原文相矛盾：文中寫沙灘原本是 dirty（髒亂的），是淨灘後才變得 clean and beautiful，並非淨灘前就很美麗。\n- (C) 過度推演：Ms. Lin 只是作者引用其名言的科學老師，文中並未提及作者常與她一起淨灘。\n- (D) 時序錯誤：作者說已報名「下個月」的淨灘並將邀弟弟同行，可推知上週六弟弟並未參加活動。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    },
+    {
+      "id": "ai-english-batch20270101englishtopup-2",
+      "subject": "english",
+      "year": 900,
+      "questionNumber": 10,
+      "groupId": null,
+      "groupOrder": null,
+      "type": "single_choice",
+      "chapterId": "english:reading-comprehension",
+      "topicTags": [
+        "english:reading-comprehension:main-idea-inference"
+      ],
+      "tcteLearningCodes": [
+        "3-Ⅳ-9"
+      ],
+      "stemMd": "*The Missing Kite*\n\nKen had waited for the kite festival for months. On the big day, he arrived at the park early with Wind Dancer, the kite he had spent two weeks making. He hoped to win the prize for the longest flight.\n\nWhen Ken got there, the sky was already full of colorful kites. He found a quiet spot, ran across the grass, and let Wind Dancer rise. At first, everything went well. Then a strong wind pulled the string out of his hands, and Wind Dancer disappeared behind the trees. Ken searched everywhere but could not find it. He sat on the grass, feeling like crying.\n\nJust then, an old man walked toward him with a kite in his hands. \"This landed in my garden this morning,\" the man said. \"I saw your name and phone number on it, so I came to look for you.\" Ken jumped up with joy and thanked the old man. Although he did not win any prize that day, he fixed the broken string and flew Wind Dancer happily until the sun went down.\n\nWhat is the story mainly about?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "How Ken won the prize with the kite he made for the festival."
+        },
+        {
+          "key": "B",
+          "textMd": "How Ken got his lost kite back and enjoyed the festival."
+        },
+        {
+          "key": "C",
+          "textMd": "Why Ken felt too sad to keep flying his kite that day."
+        },
+        {
+          "key": "D",
+          "textMd": "Why Ken spent two weeks making a kite for the old man."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**正解 (B)**：本文前半段描述 Ken 的風箏 Wind Dancer 被強風吹走而遺失，他四處尋找卻找不到；後半段描述老先生撿到風箏並送還給他。雖然 Ken 沒有贏得任何獎項，仍修好風箏、開心地放到日落。(B) 完整涵蓋「風箏失而復得」與「仍享受風箏節」兩大情節重點，故選 (B)。\n\n- (A) 與文中「he did not win any prize that day」矛盾，Ken 並未贏得比賽。\n- (C) 與文末情節相反，找回風箏後 Ken「flew Wind Dancer happily until the sun went down」，並未因難過而放棄飛風箏。\n- (D) 混淆細節：Ken 花兩週製作風箏是為了參加風箏節比賽，並非為老先生製作。",
+      "images": [],
+      "isDeprecated": false,
+      "revision": 1
+    }
+  ]
+}

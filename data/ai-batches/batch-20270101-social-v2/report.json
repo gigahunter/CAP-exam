@@ -1,0 +1,575 @@
+{
+  "schemaVersion": 1,
+  "batchId": "batch-20270101-social-v2",
+  "batchToken": "batch20270101socialv2",
+  "generatedAt": "2027-01-01",
+  "dryPublish": false,
+  "specVersion": "1.0.0",
+  "pipelineVersion": "1.0.0",
+  "summary": {
+    "total": 10,
+    "evaluated": 10,
+    "passed": 9,
+    "flagged": 1,
+    "error": 0,
+    "dedupRejected": 0,
+    "suspiciousCount": 1,
+    "suspiciousRate": 0.1,
+    "totalInputTokens": 36072,
+    "totalOutputTokens": 6286,
+    "totalCostUsd": 0.027465000000000003
+  },
+  "questions": [
+    {
+      "id": "ai-social-batch20270101socialv2-1",
+      "taskKey": "social:公Bl-Ⅳ-1:0",
+      "subject": "social",
+      "tcteCode": "公Bl-Ⅳ-1",
+      "chapterId": "social:civics-economics",
+      "kpId": "social:civics-economics:choices-markets",
+      "kpTitle": "選擇、機會成本與市場供需",
+      "tcteLearningCodes": [
+        "公Bl-Ⅳ-1"
+      ],
+      "status": "passed",
+      "stemMd": "小黎原本在一家公司擔任行政助理，月薪 $ 32,000。今年她辭去工作，將自己名下一間原本以每月 $ 8,000 出租的小套房收回改為店面，自立門戶開設手作甜點店。開店一年後，她計算全年營收扣除食材、房租水電、人事等實際支出後，淨賺 $ 500,000。若其他條件不變，僅根據上述資訊判斷，下列敘述何者最正確？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "小黎開店的機會成本為 $ 384,000，即她放棄的年薪與全年租金收入總和"
+        },
+        {
+          "key": "B",
+          "textMd": "小黎開店一年的會計成本為 $ 500,000，因為這是她實際支付的各項支出總額"
+        },
+        {
+          "key": "C",
+          "textMd": "小黎將套房收回自用，使租金收入消失，這屬於開店的隱藏成本，應納入機會成本的考量"
+        },
+        {
+          "key": "D",
+          "textMd": "小黎淨賺 $ 500,000，遠高於原本的年薪，顯示開店必然比擔任行政助理更划算"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "機會成本包含外顯成本與隱藏成本。小黎放棄的月薪 $ 32,000 與每月租金 $ 8,000 都屬於隱藏成本，放棄的全年租金收入 $ 96,000 應納入機會成本考量，故 (C) 正確。(A) 錯誤：機會成本不僅是放棄的薪資與租金（$ 480,000），還應包含實際支出等外顯成本；(B) 錯誤：$ 500,000 是扣除實際支出後的利潤，並非會計成本；(D) 錯誤：判斷是否划算須同時考量隱藏成本，不能僅以淨利高於年薪就直接下結論。",
+      "anchorQuote": "比較會計成本與機會成本（含外顯與隱藏成本），正確判讀供需曲線移動與價格變動、匯率升貶對進出口之影響。",
+      "pass1Model": "glm-5.3-flash",
+      "pass2Model": "glm-5.3-flash",
+      "inputTokens": 3777,
+      "outputTokens": 840,
+      "costUsd": 0.0031485000000000003,
+      "verdict": {
+        "schemaVersion": 1,
+        "validatedAt": "2027-01-01T03:45:15.561073Z",
+        "structuralGate": {
+          "passed": true,
+          "issues": []
+        },
+        "pass1Answer": "C",
+        "pass1Rationale": "機會成本包含外顯成本與隱藏成本。小黎放棄的月薪 $ 32,000 與每月租金 $ 8,000 都屬於隱藏成本，放棄的全年租金收入 $ 96,000 應納入機會成本考量，故 (C) 正確。(A) 錯誤：機會成本不僅是放棄的薪資與租金（$ 480,000），還應包含實際支出等外顯成本；(B) 錯誤：$ 500,000 是扣除實際支出後的利潤，並非會計成本；(D) 錯誤：判斷是否划算須同時考量隱藏成本，不能僅以淨利高於年薪就直接下結論。",
+        "pass2Answer": "C",
+        "pass2Rationale": "小黎放棄的月薪 $32,000（全年 $384,000）與房租收入 $8,000（全年 $96,000）都是開店的隱藏成本（機會成本），選項 C 正確指出這些未實際支付的放棄收入應納入機會成本考量。選項 A 數字錯誤（總和應為 $480,000 而非 $384,000），選項 B 忽略機會成本不能只看會計利潤，選項 D 誤將淨賺當成會計成本。",
+        "pass2Model": "glm-5.3-flash",
+        "agreed": true,
+        "anchorQuote": "比較會計成本與機會成本（含外顯與隱藏成本），正確判讀供需曲線移動與價格變動、匯率升貶對進出口之影響。"
+      }
+    },
+    {
+      "id": "ai-social-batch20270101socialv2-2",
+      "taskKey": "social:公Bm-Ⅳ-1:0",
+      "subject": "social",
+      "tcteCode": "公Bm-Ⅳ-1",
+      "chapterId": "social:civics-economics",
+      "kpId": "social:civics-economics:choices-markets",
+      "kpTitle": "選擇、機會成本與市場供需",
+      "tcteLearningCodes": [
+        "公Bm-Ⅳ-1"
+      ],
+      "status": "passed",
+      "stemMd": "小崴是國中三年級學生，下個週六他有三個安排可選：一是參加學校舉辦的免費會考衝刺課程，二是到速食店打工可賺得 $ 1,200，三是陪家人出遊。小崴仔細考慮後決定參加衝刺課程。根據機會成本的概念判斷，小崴選擇參加衝刺課程的機會成本為何？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "打工賺得的 $ 1,200 與陪家人出遊的樂趣"
+        },
+        {
+          "key": "B",
+          "textMd": "參加衝刺課程所花費的一整天時間"
+        },
+        {
+          "key": "C",
+          "textMd": "速食店打工的 $ 1,200，或陪家人出遊的樂趣"
+        },
+        {
+          "key": "D",
+          "textMd": "打工賺得的 $ 1,200 加上陪家人出遊的樂趣"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "機會成本是指作出選擇後，所放棄的其他選項中**價值最高**的那一個。小崴在三個選項中選擇參加衝刺課程，放棄的選項有二：打工（$ 1,200）與陪家人出遊（情感價值）。機會成本只取「放棄選項中價值最高者」，而非兩者相加，故應為打工的 $ 1,200 **或**出遊的樂趣，選 (C)。(A)(D) 誤將多個被放棄選項的價值合併計算；(B) 參加課程本身耗費的時間是取得該選項的代價，並非被放棄的替代方案。",
+      "anchorQuote": "比較會計成本與機會成本（含外顯與隱藏成本），正確判讀供需曲線移動與價格變動、匯率升貶對進出口之影響。",
+      "pass1Model": "glm-5.3-flash",
+      "pass2Model": "glm-5.3-flash",
+      "inputTokens": 3733,
+      "outputTokens": 683,
+      "costUsd": 0.0028910000000000003,
+      "verdict": {
+        "schemaVersion": 1,
+        "validatedAt": "2027-01-01T03:45:26.690119Z",
+        "structuralGate": {
+          "passed": true,
+          "issues": []
+        },
+        "pass1Answer": "C",
+        "pass1Rationale": "機會成本是指作出選擇後，所放棄的其他選項中**價值最高**的那一個。小崴在三個選項中選擇參加衝刺課程，放棄的選項有二：打工（$ 1,200）與陪家人出遊（情感價值）。機會成本只取「放棄選項中價值最高者」，而非兩者相加，故應為打工的 $ 1,200 **或**出遊的樂趣，選 (C)。(A)(D) 誤將多個被放棄選項的價值合併計算；(B) 參加課程本身耗費的時間是取得該選項的代價，並非被放棄的替代方案。",
+        "pass2Answer": "C",
+        "pass2Rationale": "機會成本是指資源用途中「次佳選項」的價值，即放棄的諸多選項中價值最高者。小崴放棄的選項有打工賺 $ 1,200 與陪家人出遊兩者，故其機會成本是兩者之一（擇價值較高者），而非兩者相加。",
+        "pass2Model": "glm-5.3-flash",
+        "agreed": true,
+        "anchorQuote": "比較會計成本與機會成本（含外顯與隱藏成本），正確判讀供需曲線移動與價格變動、匯率升貶對進出口之影響。"
+      }
+    },
+    {
+      "id": "ai-social-batch20270101socialv2-3",
+      "taskKey": "social:公Bn-Ⅳ-1:0",
+      "subject": "social",
+      "tcteCode": "公Bn-Ⅳ-1",
+      "chapterId": "social:civics-economics",
+      "kpId": "social:civics-economics:choices-markets",
+      "kpTitle": "選擇、機會成本與市場供需",
+      "tcteLearningCodes": [
+        "公Bn-Ⅳ-1"
+      ],
+      "status": "passed",
+      "stemMd": "某縣市盛產芒果，去(2018)年夏天颱風接連侵襲，造成當地芒果園嚴重受損，產量減少。若其他條件不變，根據市場供需與價格機能的運作判斷，今年當地芒果市場最可能出現下列何種變化？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "供給減少，價格上漲"
+        },
+        {
+          "key": "B",
+          "textMd": "供給減少，價格下跌"
+        },
+        {
+          "key": "C",
+          "textMd": "需求減少，價格上漲"
+        },
+        {
+          "key": "D",
+          "textMd": "需求減少，價格下跌"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "颱風造成芒果產量減少，屬於生產條件惡化，使供給減少（供給曲線左移），而非需求變動。在需求不變的情況下，依市場供需與價格機能的運作，供給減少將導致均衡價格上漲，故選 (A)。",
+      "anchorQuote": "正確判讀供需曲線移動與價格變動、匯率升貶對進出口之影響。",
+      "pass1Model": "glm-5.3-flash",
+      "pass2Model": "glm-5.3-flash",
+      "inputTokens": 3679,
+      "outputTokens": 384,
+      "costUsd": 0.0024155,
+      "verdict": {
+        "schemaVersion": 1,
+        "validatedAt": "2027-01-01T03:45:34.321360Z",
+        "structuralGate": {
+          "passed": true,
+          "issues": []
+        },
+        "pass1Answer": "A",
+        "pass1Rationale": "颱風造成芒果產量減少，屬於生產條件惡化，使供給減少（供給曲線左移），而非需求變動。在需求不變的情況下，依市場供需與價格機能的運作，供給減少將導致均衡價格上漲，故選 (A)。",
+        "pass2Answer": "A",
+        "pass2Rationale": "颱風造成芒果園受損、產量減少，屬於供給減少（供給線左移），需求不變下價格會上漲。因此市場最可能出現供給減少、價格上漲的變化。",
+        "pass2Model": "glm-5.3-flash",
+        "agreed": true,
+        "anchorQuote": "正確判讀供需曲線移動與價格變動、匯率升貶對進出口之影響。"
+      }
+    },
+    {
+      "id": "ai-social-batch20270101socialv2-4",
+      "taskKey": "social:公Bp-Ⅳ-1:0",
+      "subject": "social",
+      "tcteCode": "公Bp-Ⅳ-1",
+      "chapterId": "social:civics-economics",
+      "kpId": "social:civics-economics:choices-markets",
+      "kpTitle": "選擇、機會成本與市場供需",
+      "tcteLearningCodes": [
+        "公Bp-Ⅳ-1"
+      ],
+      "status": "passed",
+      "stemMd": "新聞報導：某地區爆發禽流感疫情，防疫單位為防止疫情擴散，大規模撲殺雞場的蛋雞，使市面上雞蛋的供貨量明顯減少。若其他條件不變，根據市場供需與價格機能的運作判斷，該地區雞蛋市場最可能出現下列何種變化？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "雞蛋價格下跌，交易量增加"
+        },
+        {
+          "key": "B",
+          "textMd": "雞蛋價格下跌，交易量減少"
+        },
+        {
+          "key": "C",
+          "textMd": "雞蛋價格上漲，交易量減少"
+        },
+        {
+          "key": "D",
+          "textMd": "雞蛋價格上漲，交易量增加"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "禽流感疫情導致蛋雞遭撲殺，雞蛋生產能力下降，屬於**供給減少**（供給曲線左移），而非需求變動。供給減少且需求不變時，依價格機能，雞蛋價格會**上漲**，市場交易量則**減少**。選項 (A)、(B) 價格下跌的方向錯誤；選項 (D) 交易量增加與供給減少的結果不符。故選 (C)。",
+      "anchorQuote": "比較會計成本與機會成本（含外顯與隱藏成本），正確判讀供需曲線移動與價格變動、匯率升貶對進出口之影響。",
+      "pass1Model": "glm-5.3-flash",
+      "pass2Model": "glm-5.3-flash",
+      "inputTokens": 3707,
+      "outputTokens": 720,
+      "costUsd": 0.0029335,
+      "verdict": {
+        "schemaVersion": 1,
+        "validatedAt": "2027-01-01T03:45:47.074480Z",
+        "structuralGate": {
+          "passed": true,
+          "issues": []
+        },
+        "pass1Answer": "C",
+        "pass1Rationale": "禽流感疫情導致蛋雞遭撲殺，雞蛋生產能力下降，屬於**供給減少**（供給曲線左移），而非需求變動。供給減少且需求不變時，依價格機能，雞蛋價格會**上漲**，市場交易量則**減少**。選項 (A)、(B) 價格下跌的方向錯誤；選項 (D) 交易量增加與供給減少的結果不符。故選 (C)。",
+        "pass2Answer": "C",
+        "pass2Rationale": "撲殺蛋雞使雞蛋供給減少，供給曲線向左移動，需求不變下，市場均衡價格上漲且交易量減少。故選供給減少造成「價格上漲、交易量減少」的選項。",
+        "pass2Model": "glm-5.3-flash",
+        "agreed": true,
+        "anchorQuote": "比較會計成本與機會成本（含外顯與隱藏成本），正確判讀供需曲線移動與價格變動、匯率升貶對進出口之影響。"
+      }
+    },
+    {
+      "taskKey": "social:公Cf-Ⅳ-1:0",
+      "subject": "social",
+      "tcteCode": "公Cf-Ⅳ-1",
+      "chapterId": "social:civics-economics",
+      "kpId": "social:civics-economics:choices-markets",
+      "kpTitle": "選擇、機會成本與市場供需",
+      "tcteLearningCodes": [
+        "公Cf-Ⅳ-1"
+      ],
+      "status": "flagged",
+      "stemMd": "某社區原本只有一家手搖飲料店，奶茶每杯售價 $ 60。近年同條街上新開了多家手搖飲料店，各家為了吸引顧客，紛紛推出買一送一、加量不加價等優惠，並研發新口味搶攻市場。根據上述，廠商間的競爭最可能為該社區的消費者帶來下列何種影響？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "可以較低的價格或更多的選擇購買商品，消費福祉提升"
+        },
+        {
+          "key": "B",
+          "textMd": "廠商為回收研發成本，售價必然持續上漲"
+        },
+        {
+          "key": "C",
+          "textMd": "消費者只能被動接受廠商訂定的單一價格"
+        },
+        {
+          "key": "D",
+          "textMd": "市場上商品種類減少，消費者選擇受限"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "當市場上廠商家數增加且彼此競爭時，業者為吸引顧客會降價、提供優惠或開發新產品，消費者因此能以較低價格購買，或享有更多樣的選擇，福利提升，故選 (A)。(B) 競爭通常使價格下降而非必然上漲；(C) 消費者可在多家廠商間比較選擇，並非被動接受單一價格；(D) 競爭使商品種類增加而非減少。",
+      "anchorQuote": "廠商間的競爭對消費者有何影響？",
+      "pass1Model": "glm-5.3-flash",
+      "pass2Model": "GLM-5.3-Flash",
+      "inputTokens": 2932,
+      "outputTokens": 472,
+      "costUsd": 0.002174,
+      "verdict": {
+        "schemaVersion": 1,
+        "validatedAt": "2027-01-01T03:45:54.682652Z",
+        "structuralGate": {
+          "passed": false,
+          "issues": [
+            "章節引句未出現在來源要點（anchor_quote_not_found）：引句未出現在單一章節摘要或知識點內文中"
+          ]
+        },
+        "pass1Answer": "A",
+        "pass1Rationale": "當市場上廠商家數增加且彼此競爭時，業者為吸引顧客會降價、提供優惠或開發新產品，消費者因此能以較低價格購買，或享有更多樣的選擇，福利提升，故選 (A)。(B) 競爭通常使價格下降而非必然上漲；(C) 消費者可在多家廠商間比較選擇，並非被動接受單一價格；(D) 競爭使商品種類增加而非減少。",
+        "pass2Answer": null,
+        "pass2Rationale": null,
+        "pass2Model": null,
+        "agreed": null,
+        "anchorQuote": "廠商間的競爭對消費者有何影響？"
+      }
+    },
+    {
+      "id": "ai-social-batch20270101socialv2-5",
+      "taskKey": "social:地Aa-Ⅳ-1:0",
+      "subject": "social",
+      "tcteCode": "地Aa-Ⅳ-1",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "kpId": "social:geography-taiwan-east-asia:skills-taiwan",
+      "kpTitle": "地理工具與臺灣自然人文環境",
+      "tcteLearningCodes": [
+        "地Aa-Ⅳ-1"
+      ],
+      "status": "passed",
+      "stemMd": "某遠洋漁船的船長在海上收到氣象警報，警報內容以世界標準時間（UTC）發布：「某強烈颱風中心於 10 月 5 日 21 時（UTC）位於東經 165 度、北緯 22 度附近海面，向西北西方向移動。」已知臺灣採用東八區（UTC+8）的時間，若該颱風依此方向持續移動，最可能先接近下列哪一個地區？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "日本南方海域"
+        },
+        {
+          "key": "B",
+          "textMd": "菲律賓東方海域"
+        },
+        {
+          "key": "C",
+          "textMd": "南海（海南島南方）海域"
+        },
+        {
+          "key": "D",
+          "textMd": "馬紹爾群島東方海域"
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "東經 165 度、北緯 22 度位於西太平洋馬紹爾群島附近西方海域。颱風向西北西移動，會先經過關島、塞班島一帶，接著接近菲律賓東方海域，再可能轉向臺灣或華南。日本南方海域位於其移動路徑的東北方，南海則在其移動方向的西側更遠處，均非「先接近」的區域，故選 (B)。",
+      "anchorQuote": "熟練經緯度時區、等高線地形圖與氣候圖判讀；連結臺灣板塊地形、季風降水、河川特性與人口產業空間分布。",
+      "pass1Model": "glm-5.3-flash",
+      "pass2Model": "glm-5.3-flash",
+      "inputTokens": 3541,
+      "outputTokens": 682,
+      "costUsd": 0.0027935,
+      "verdict": {
+        "schemaVersion": 1,
+        "validatedAt": "2027-01-01T03:46:07.686636Z",
+        "structuralGate": {
+          "passed": true,
+          "issues": []
+        },
+        "pass1Answer": "B",
+        "pass1Rationale": "東經 165 度、北緯 22 度位於西太平洋馬紹爾群島附近西方海域。颱風向西北西移動，會先經過關島、塞班島一帶，接著接近菲律賓東方海域，再可能轉向臺灣或華南。日本南方海域位於其移動路徑的東北方，南海則在其移動方向的西側更遠處，均非「先接近」的區域，故選 (B)。",
+        "pass2Answer": "B",
+        "pass2Rationale": "颱風中心位於東經165度、北緯22度，向西北西移動會沿低緯度往西通過北緯20度上下海域，先後經過關島一帶再朝菲律賓呂宋島東方海域接近。馬紹爾群島位於颱風東方、南海與日本南方偏離西北西路徑，故菲律賓東方海域最可能先接近。",
+        "pass2Model": "glm-5.3-flash",
+        "agreed": true,
+        "anchorQuote": "熟練經緯度時區、等高線地形圖與氣候圖判讀；連結臺灣板塊地形、季風降水、河川特性與人口產業空間分布。"
+      }
+    },
+    {
+      "id": "ai-social-batch20270101socialv2-6",
+      "taskKey": "social:地Ab-Ⅳ-1:0",
+      "subject": "social",
+      "tcteCode": "地Ab-Ⅳ-1",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "kpId": "social:geography-taiwan-east-asia:skills-taiwan",
+      "kpTitle": "地理工具與臺灣自然人文環境",
+      "tcteLearningCodes": [
+        "地Ab-Ⅳ-1"
+      ],
+      "status": "passed",
+      "stemMd": "某媒體報導指出：「臺灣西部沿海某段海岸，沙洲與潟湖發達，沿岸淺灘寬廣，漲退潮時灘地面積變化明顯；當地居民自古即利用此環境曬鹽、養殖蚵仔。」根據上述海岸景觀與居民活動判斷，該段海岸最可能屬於下列何種類型？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "沙岸——堆積作用旺盛形成沙洲與潟湖"
+        },
+        {
+          "key": "B",
+          "textMd": "岩岸——海蝕作用發達多岬角與灣澳"
+        },
+        {
+          "key": "C",
+          "textMd": "珊瑚礁海岸——生物堆積形成裙礁地形"
+        },
+        {
+          "key": "D",
+          "textMd": "斷層海岸——斷崖直逼海洋水深驟增"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "臺灣西部沿海地勢低平，河川攜帶大量泥沙至河口堆積，加上潮差大，易形成沙洲與潟湖，灘地寬廣淺平，適合曬鹽與蚵仔養殖，故該段海岸為堆積作用旺盛的沙岸，選 (A)。岩岸與斷層海岸多見於東部及北部，水深較深；珊瑚礁海岸主要分布在恆春半島及離島，皆與題述景觀不符。",
+      "anchorQuote": "掌握地圖判讀、地形與氣候成因、人口聚落產業分布，以及臺灣與全球各區域地理特徵。",
+      "pass1Model": "glm-5.3-flash",
+      "pass2Model": "glm-5.3-flash",
+      "inputTokens": 3594,
+      "outputTokens": 535,
+      "costUsd": 0.0025995000000000002,
+      "verdict": {
+        "schemaVersion": 1,
+        "validatedAt": "2027-01-01T03:46:17.295494Z",
+        "structuralGate": {
+          "passed": true,
+          "issues": []
+        },
+        "pass1Answer": "A",
+        "pass1Rationale": "臺灣西部沿海地勢低平，河川攜帶大量泥沙至河口堆積，加上潮差大，易形成沙洲與潟湖，灘地寬廣淺平，適合曬鹽與蚵仔養殖，故該段海岸為堆積作用旺盛的沙岸，選 (A)。岩岸與斷層海岸多見於東部及北部，水深較深；珊瑚礁海岸主要分布在恆春半島及離島，皆與題述景觀不符。",
+        "pass2Answer": "A",
+        "pass2Rationale": "題幹描述沙洲、潟湖發達且淺灘寬廣，並利用潮差曬鹽、養蚵，這是堆積作用旺盛的沙岸典型特徵，常見於臺灣西部沿海。岩岸、斷層海岸與珊瑚礁海岸皆無此類寬廣潮間帶與潟湖景觀。",
+        "pass2Model": "glm-5.3-flash",
+        "agreed": true,
+        "anchorQuote": "掌握地圖判讀、地形與氣候成因、人口聚落產業分布，以及臺灣與全球各區域地理特徵。"
+      }
+    },
+    {
+      "id": "ai-social-batch20270101socialv2-7",
+      "taskKey": "social:地Ac-Ⅳ-1:0",
+      "subject": "social",
+      "tcteCode": "地Ac-Ⅳ-1",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "kpId": "social:geography-taiwan-east-asia:skills-taiwan",
+      "kpTitle": "地理工具與臺灣自然人文環境",
+      "tcteLearningCodes": [
+        "地Ac-Ⅳ-1"
+      ],
+      "status": "passed",
+      "stemMd": "小華參加登山活動前，閱讀某地區等高線地形圖的描述資料：「該地區東側等高線密集且數值高，西側等高線稀疏且數值低；在中間偏西處，等高線呈現一封閉曲線，且曲線內側數值低於外側；另有一條河流大致由東向西流動。」根據上述資料判斷，該地區的地形特徵最可能是下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "地勢東高西低，封閉曲線處為山頭，河流流向與地勢傾斜方向一致"
+        },
+        {
+          "key": "B",
+          "textMd": "地勢西高東低，封閉曲線處為盆地，河流由西側高地向東流出"
+        },
+        {
+          "key": "C",
+          "textMd": "地勢東高西低，封閉曲線處為窪地，河流向西流係因潮汐漲退影響"
+        },
+        {
+          "key": "D",
+          "textMd": "地勢東高西低，封閉曲線處為窪地，河流兩側等高線凸向低處形成谷地"
+        }
+      ],
+      "answer": "D",
+      "explanationMd": "等高線密集代表坡度陡、數值高，東側密集且數值高表示地勢東高西低；封閉曲線內側數值低於外側，代表該處為窪地而非山頭；河流上游在東、下游在西，故由東向西流，與地勢傾斜方向一致。(A) 誤將內低外高的封閉曲線判為山頭；(B) 地勢高低判斷相反；(C) 內陸河流流向由地勢決定，與潮汐無關，且「窪地」與「河流向西流因潮汐」的推論矛盾。河流兩側等高線凸向低處（下游）即為谷地，故 (D) 正確。",
+      "anchorQuote": "熟練經緯度時區、等高線地形圖與氣候圖判讀；連結臺灣板塊地形、季風降水、河川特性與人口產業空間分布。",
+      "pass1Model": "glm-5.3-flash",
+      "pass2Model": "glm-5.3-flash",
+      "inputTokens": 3647,
+      "outputTokens": 714,
+      "costUsd": 0.0028945,
+      "verdict": {
+        "schemaVersion": 1,
+        "validatedAt": "2027-01-01T03:46:29.764242Z",
+        "structuralGate": {
+          "passed": true,
+          "issues": []
+        },
+        "pass1Answer": "D",
+        "pass1Rationale": "等高線密集代表坡度陡、數值高，東側密集且數值高表示地勢東高西低；封閉曲線內側數值低於外側，代表該處為窪地而非山頭；河流上游在東、下游在西，故由東向西流，與地勢傾斜方向一致。(A) 誤將內低外高的封閉曲線判為山頭；(B) 地勢高低判斷相反；(C) 內陸河流流向由地勢決定，與潮汐無關，且「窪地」與「河流向西流因潮汐」的推論矛盾。河流兩側等高線凸向低處（下游）即為谷地，故 (D) 正確。",
+        "pass2Answer": "D",
+        "pass2Rationale": "東側等高線密集且數值高、西側稀疏且數值低，表示地勢東高西低，河流由東向西流與地勢傾斜一致；封閉曲線內側數值低於外側為窪地。河流流經處等高線應凸向低處（上游）形成谷地，故 B 正確。",
+        "pass2Model": "glm-5.3-flash",
+        "agreed": true,
+        "anchorQuote": "熟練經緯度時區、等高線地形圖與氣候圖判讀；連結臺灣板塊地形、季風降水、河川特性與人口產業空間分布。"
+      }
+    },
+    {
+      "id": "ai-social-batch20270101socialv2-8",
+      "taskKey": "social:地Ad-Ⅳ-1:0",
+      "subject": "social",
+      "tcteCode": "地Ad-Ⅳ-1",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "kpId": "social:geography-taiwan-east-asia:skills-taiwan",
+      "kpTitle": "地理工具與臺灣自然人文環境",
+      "tcteLearningCodes": [
+        "地Ad-Ⅳ-1"
+      ],
+      "status": "passed",
+      "stemMd": "人口成長包括自然增加與社會增加，兩者合稱社會成長。表(六)為2023年臺灣四個縣市的人口相關統計資料（單位：人）。根據表中資料判斷，何者該年的總人口數較前一年減少？\n\n**表(六)**\n\n| 縣市 | 出生數 | 死亡數 | 遷入數 | 遷出數 |\n|------|--------|--------|--------|--------|\n| 甲 | 8,000 | 10,500 | 30,000 | 26,000 |\n| 乙 | 6,500 | 8,000 | 12,000 | 9,000 |\n| 丙 | 4,000 | 5,000 | 8,000 | 12,000 |\n| 丁 | 9,000 | 11,000 | 5,000 | 4,000 |",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "甲"
+        },
+        {
+          "key": "B",
+          "textMd": "乙"
+        },
+        {
+          "key": "C",
+          "textMd": "丙"
+        },
+        {
+          "key": "D",
+          "textMd": "丁"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "人口成長由自然增加（出生數－死亡數）與社會增加（遷入數－遷出數）共同決定。丙縣市自然增加為 \\( 4000-5000=-1000 \\) 人，社會增加為 \\( 8000-12000=-4000 \\) 人，合計減少 5,000 人，總人口為負成長。甲社會增加 +4,000、乙社會增加 +3,000、丁社會增加 +1,000，皆抵銷自然減少而人口正成長或接近平衡，故選 (C)。",
+      "anchorQuote": "熟練經緯度時區、等高線地形圖與氣候圖判讀；連結臺灣板塊地形、季風降水、河川特性與人口產業空間分布。",
+      "pass1Model": "glm-5.3-flash",
+      "pass2Model": "glm-5.3-flash",
+      "inputTokens": 3707,
+      "outputTokens": 631,
+      "costUsd": 0.0028,
+      "verdict": {
+        "schemaVersion": 1,
+        "validatedAt": "2027-01-01T03:46:39.699238Z",
+        "structuralGate": {
+          "passed": true,
+          "issues": []
+        },
+        "pass1Answer": "C",
+        "pass1Rationale": "人口成長由自然增加（出生數－死亡數）與社會增加（遷入數－遷出數）共同決定。丙縣市自然增加為 \\( 4000-5000=-1000 \\) 人，社會增加為 \\( 8000-12000=-4000 \\) 人，合計減少 5,000 人，總人口為負成長。甲社會增加 +4,000、乙社會增加 +3,000、丁社會增加 +1,000，皆抵銷自然減少而人口正成長或接近平衡，故選 (C)。",
+        "pass2Answer": "C",
+        "pass2Rationale": "總人口變化＝（出生數−死亡數）＋（遷入數−遷出數）。丙縣市為（4,000−5,000）＋（8,000−12,000）＝−1,000−4,000＝−5,000，為負成長，總人口較前一年減少；甲、乙、丁皆為正成長。",
+        "pass2Model": "glm-5.3-flash",
+        "agreed": true,
+        "anchorQuote": "熟練經緯度時區、等高線地形圖與氣候圖判讀；連結臺灣板塊地形、季風降水、河川特性與人口產業空間分布。"
+      }
+    },
+    {
+      "id": "ai-social-batch20270101socialv2-9",
+      "taskKey": "social:地Ae-Ⅳ-1:0",
+      "subject": "social",
+      "tcteCode": "地Ae-Ⅳ-1",
+      "chapterId": "social:geography-taiwan-east-asia",
+      "kpId": "social:geography-taiwan-east-asia:skills-taiwan",
+      "kpTitle": "地理工具與臺灣自然人文環境",
+      "tcteLearningCodes": [
+        "地Ae-Ⅳ-1"
+      ],
+      "status": "passed",
+      "stemMd": "新聞報導：「臺灣南部某鄉鎮的農民，因耕地狹小且人口稠密，多在自己小小的農地上投入大量勞力與資金，搭建溫網室精緻栽培小番茄，一年可多期作收穫，單位面積產量與產值都相當高，所產果實主要供應都會區市場。」根據上述內容判斷，該鄉鎮的農業經營最能呈現臺灣農業的下列哪項特色？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "高度集約的精緻農業經營"
+        },
+        {
+          "key": "B",
+          "textMd": "大規模機械化的企業化農場經營"
+        },
+        {
+          "key": "C",
+          "textMd": "仰賴廣大草原發展的游牧式農業"
+        },
+        {
+          "key": "D",
+          "textMd": "以休耕輪替為主的大面積粗放農業"
+        }
+      ],
+      "answer": "A",
+      "explanationMd": "題幹中「耕地狹小」「投入大量勞力與資金」「單位面積產量與產值高」正是臺灣農業因人多地少而發展出的**集約經營（精緻農業）**特色；企業化農場需大面積土地，游牧農業不符臺灣環境，粗放農業則與高投入、高產值的描述相反，故選 (A)。",
+      "anchorQuote": "熟練經緯度時區、等高線地形圖與氣候圖判讀；連結臺灣板塊地形、季風降水、河川特性與人口產業空間分布。",
+      "pass1Model": "glm-5.3-flash",
+      "pass2Model": "glm-5.3-flash",
+      "inputTokens": 3755,
+      "outputTokens": 625,
+      "costUsd": 0.002815,
+      "verdict": {
+        "schemaVersion": 1,
+        "validatedAt": "2027-01-01T03:46:51.100898Z",
+        "structuralGate": {
+          "passed": true,
+          "issues": []
+        },
+        "pass1Answer": "A",
+        "pass1Rationale": "題幹中「耕地狹小」「投入大量勞力與資金」「單位面積產量與產值高」正是臺灣農業因人多地少而發展出的**集約經營（精緻農業）**特色；企業化農場需大面積土地，游牧農業不符臺灣環境，粗放農業則與高投入、高產值的描述相反，故選 (A)。",
+        "pass2Answer": "A",
+        "pass2Rationale": "題幹描述耕地狹小、投入大量勞力與資金、搭建溫網室精緻栽培且單位面積產值高，正符合高度集約的精緻農業經營特色。其他選項的粗放休耕、大規模機械化企業化農場或游牧農業，皆與題幹情境不符。",
+        "pass2Model": "glm-5.3-flash",
+        "agreed": true,
+        "anchorQuote": "熟練經緯度時區、等高線地形圖與氣候圖判讀；連結臺灣板塊地形、季風降水、河川特性與人口產業空間分布。"
+      }
+    }
+  ]
+}

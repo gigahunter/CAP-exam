@@ -17,6 +17,7 @@ MANUAL_INDEX_PATH = "data/manual/index.json"
 MANUAL_CHAPTER_RE = re.compile(r"^data/manual/[a-z0-9\-]+\.md$")
 CURRICULUM_FILE_RE = re.compile(r"^data/curriculum/([a-z0-9\-]+)\.json$")
 QUESTIONS_FILE_RE = re.compile(r"^data/questions/([a-z0-9\-]+)/(\d{3})\.json$")
+AI_QUESTIONS_FILE_RE = re.compile(r"^data/questions/([a-z0-9\-]+)/ai-[a-z0-9\-]+\.json$")
 WRITING_FILE_RE = re.compile(r"^data/writing/([a-z0-9\-]+)\.json$")
 BLUEPRINT_FILE_RE = re.compile(r"^data/blueprints/([a-z0-9\-]+)/(\d{3})\.json$")
 GRADE_CUTOFFS_FILE_RE = re.compile(r"^data/grade-cutoffs/([a-z0-9\-]+)/(\d{3})\.json$")
@@ -79,7 +80,7 @@ def parse_audio_path(rel_path: str) -> dict[str, Any] | None:
         }
     return None
 
-REPO_ONLY_DIRS = {"data/curriculum-index", "data/answer-keys", "data/papers"}
+REPO_ONLY_DIRS = {"data/curriculum-index", "data/answer-keys", "data/papers", "data/ai-batches"}
 
 TEXT_EXTENSIONS = {".json", ".md"}
 CONTENT_BUNDLE_NAME = "qbank-content.zip"
@@ -200,6 +201,15 @@ def classify_file(rel_path: str) -> dict[str, Any]:
             "kind": "questions",
             "subject": m_q.group(1),
             "year": int(m_q.group(2)),
+        }
+
+    m_ai_q = AI_QUESTIONS_FILE_RE.match(rel_path)
+    if m_ai_q:
+        return {
+            "kind": "questions",
+            "subject": m_ai_q.group(1),
+            "year": 900,
+            "source": "ai_generated",
         }
 
     m_writing = WRITING_FILE_RE.match(rel_path)
@@ -357,11 +367,15 @@ def build_manifest(
                     f"{rel}: subject mismatch (doc={subj!r}, path={meta['subject']!r})"
                 )
             yr = int(q_doc["year"])
-            if yr != meta["year"]:
-                raise ValueError(
-                    f"{rel}: year mismatch (doc={yr!r}, path={meta['year']!r})"
-                )
-            years_by_subject.setdefault(subj, set()).add(yr)
+            if q_doc.get("source") == "ai_generated":
+                entry["source"] = "ai_generated"
+                entry["year"] = yr
+            else:
+                if yr != meta["year"]:
+                    raise ValueError(
+                        f"{rel}: year mismatch (doc={yr!r}, path={meta['year']!r})"
+                    )
+                years_by_subject.setdefault(subj, set()).add(yr)
             active_count = sum(
                 1 for q in q_doc.get("questions", []) if not q.get("isDeprecated", False)
             )

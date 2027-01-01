@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "excluded": [
+    {
+      "code": "1-Ⅳ-1",
+      "subject": "english",
+      "reason": "英語聽力學習表現屬音檔聽辨範疇，不適合作為純文字單選題"
+    },
+    {
+      "code": "1-Ⅳ-2",
+      "subject": "english",
+      "reason": "英語聽力學習表現屬音檔聽辨範疇，不適合作為純文字單選題"
+    },
+    {
+      "code": "1-Ⅳ-3",
+      "subject": "english",
+      "reason": "英語聽力學習表現屬音檔聽辨範疇，不適合作為純文字單選題"
+    },
+    {
+      "code": "1-Ⅳ-4",
+      "subject": "english",
+      "reason": "英語聽力學習表現屬音檔聽辨範疇，不適合作為純文字單選題"
+    },
+    {
+      "code": "1-Ⅳ-5",
+      "subject": "english",
+      "reason": "英語聽力學習表現屬音檔聽辨範疇，不適合作為純文字單選題"
+    },
+    {
+      "code": "1-Ⅳ-6",
+      "subject": "english",
+      "reason": "英語聽力學習表現屬音檔聽辨範疇，不適合作為純文字單選題"
+    },
+    {
+      "code": "1-Ⅳ-7",
+      "subject": "english",
+      "reason": "英語聽力學習表現屬音檔聽辨範疇，不適合作為純文字單選題"
+    },
+    {
+      "code": "1-Ⅳ-8",
+      "subject": "english",
+      "reason": "英語聽力學習表現屬音檔聽辨範疇，不適合作為純文字單選題"
+    },
+    {
+      "code": "2-Ⅳ-1",
+      "subject": "english",
+      "reason": "英語口說學習表現非純文字單選題評量範疇"
+    },
+    {
+      "code": "2-Ⅳ-2",
+      "subject": "english",
+      "reason": "英語口說學習表現非純文字單選題評量範疇"
+    },
+    {
+      "code": "2-Ⅳ-3",
+      "subject": "english",
+      "reason": "英語口說學習表現非純文字單選題評量範疇"
+    },
+    {
+      "code": "2-Ⅳ-4",
+      "subject": "english",
+      "reason": "英語口說學習表現非純文字單選題評量範疇"
+    },
+    {
+      "code": "2-Ⅳ-5",
+      "subject": "english",
+      "reason": "英語口說學習表現非純文字單選題評量範疇"
+    },
+    {
+      "code": "2-Ⅳ-6",
+      "subject": "english",
+      "reason": "英語口說學習表現非純文字單選題評量範疇"
+    },
+    {
+      "code": "2-Ⅳ-7",
+      "subject": "english",
+      "reason": "英語口說學習表現非純文字單選題評量範疇"
+    },
+    {
+      "code": "2-Ⅳ-8",
+      "subject": "english",
+      "reason": "英語口說發音與語調非純文字單選題評量範疇"
+    },
+    {
+      "code": "2-Ⅳ-9",
+      "subject": "english",
+      "reason": "英語角色扮演屬口語互動評量"
+    },
+    {
+      "code": "2-Ⅳ-10",
+      "subject": "english",
+      "reason": "英語看圖描述依賴外部圖片或口語表達"
+    },
+    {
+      "code": "2-Ⅳ-12",
+      "subject": "english",
+      "reason": "英語引導式討論屬口語互動評量"
+    },
+    {
+      "code": "2-Ⅳ-13",
+      "subject": "english",
+      "reason": "英語口語日常溝通屬口語產出評量"
+    },
+    {
+      "code": "2-Ⅳ-14",
+      "subject": "english",
+      "reason": "英語口語介紹屬口語產出評量"
+    },
+    {
+      "code": "4-Ⅳ-1",
+      "subject": "english",
+      "reason": "英語拼寫屬書寫產出評量，非純閱讀單選題優先目標"
+    },
+    {
+      "code": "4-Ⅳ-2",
+      "subject": "english",
+      "reason": "看圖寫句依賴外部圖片與書寫產出"
+    },
+    {
+      "code": "4-Ⅳ-3",
+      "subject": "english",
+      "reason": "書寫格式屬書寫產出評量"
+    },
+    {
+      "code": "4-Ⅳ-4",
+      "subject": "english",
+      "reason": "填寫表格屬書寫產出評量"
+    },
+    {
+      "code": "4-Ⅳ-5",
+      "subject": "english",
+      "reason": "提示寫句屬書寫產出評量"
+    },
+    {
+      "code": "4-Ⅳ-6",
+      "subject": "english",
+      "reason": "中譯英屬書寫產出評量"
+    },
+    {
+      "code": "4-Ⅳ-7",
+      "subject": "english",
+      "reason": "寫賀卡簡訊書信屬書寫產出評量"
+    },
+    {
+      "code": "4-Ⅳ-8",
+      "subject": "english",
+      "reason": "段落寫作屬書寫產出評量"
+    },
+    {
+      "code": "5-Ⅳ-4",
+      "subject": "english",
+      "reason": "朗讀屬口語評量"
+    },
+    {
+      "code": "5-Ⅳ-6",
+      "subject": "english",
+      "reason": "轉述所聽內容屬聽力與口語評量"
+    },
+    {
+      "code": "5-Ⅳ-7",
+      "subject": "english",
+      "reason": "聽懂對話記要點屬聽力評量"
+    },
+    {
+      "code": "5-Ⅳ-8",
+      "subject": "english",
+      "reason": "聽懂故事記要點屬聽力評量"
+    },
+    {
+      "code": "5-Ⅳ-9",
+      "subject": "english",
+      "reason": "聽懂廣播記要點屬聽力評量"
+    },
+    {
+      "code": "Ab-Ⅳ-1",
+      "subject": "english",
+      "reason": "句子發音重音與語調屬聽力語音範疇"
+    },
+    {
+      "code": "Ae-Ⅳ-2",
+      "subject": "english",
+      "reason": "常見生活對話言談屬會考英聽範疇，非純文字單選題優先目標"
+    },
+    {
+      "code": "1-Ⅳ-1",
+      "subject": "chinese",
+      "reason": "國文聆聽學習表現非紙筆單選題評量範疇"
+    },
+    {
+      "code": "1-Ⅳ-2",
+      "subject": "chinese",
+      "reason": "國文聆聽學習表現非紙筆單選題評量範疇"
+    },
+    {
+      "code": "1-Ⅳ-3",
+      "subject": "chinese",
+      "reason": "國文聆聽學習表現非紙筆單選題評量範疇"
+    },
+    {
+      "code": "1-Ⅳ-4",
+      "subject": "chinese",
+      "reason": "國文聆聽學習表現非紙筆單選題評量範疇"
+    },
+    {
+      "code": "2-Ⅳ-1",
+      "subject": "chinese",
+      "reason": "國文口語表達非紙筆單選題評量範疇"
+    },
+    {
+      "code": "2-Ⅳ-2",
+      "subject": "chinese",
+      "reason": "國文口語表達非紙筆單選題評量範疇"
+    },
+    {
+      "code": "2-Ⅳ-3",
+      "subject": "chinese",
+      "reason": "國文口語表達非紙筆單選題評量範疇"
+    },
+    {
+      "code": "2-Ⅳ-4",
+      "subject": "chinese",
+      "reason": "國文口語表達非紙筆單選題評量範疇"
+    },
+    {
+      "code": "2-Ⅳ-5",
+      "subject": "chinese",
+      "reason": "國文口語表達非紙筆單選題評量範疇"
+    },
+    {
+      "code": "4-Ⅳ-4",
+      "subject": "chinese",
+      "reason": "書體欣賞與碑帖偏實作與圖片鑑賞，非純文字單選題優先目標"
+    },
+    {
+      "code": "4-Ⅳ-5",
+      "subject": "chinese",
+      "reason": "書法行款布局與硬筆書寫非純文字單選題評量範疇"
+    },
+    {
+      "code": "5-Ⅳ-6",
+      "subject": "chinese",
+      "reason": "圖書館與科技工具蒐集資訊屬實作歷程"
+    },
+    {
+      "code": "6-Ⅳ-1",
+      "subject": "chinese",
+      "reason": "國文寫作學習表現歸寫作測驗專區，非單選題評量範疇"
+    },
+    {
+      "code": "6-Ⅳ-2",
+      "subject": "chinese",
+      "reason": "國文寫作學習表現歸寫作測驗專區，非單選題評量範疇"
+    },
+    {
+      "code": "6-Ⅳ-3",
+      "subject": "chinese",
+      "reason": "國文寫作學習表現歸寫作測驗專區，非單選題評量範疇"
+    },
+    {
+      "code": "6-Ⅳ-4",
+      "subject": "chinese",
+      "reason": "國文寫作學習表現歸寫作測驗專區，非單選題評量範疇"
+    },
+    {
+      "code": "6-Ⅳ-5",
+      "subject": "chinese",
+      "reason": "國文寫作學習表現歸寫作測驗專區，非單選題評量範疇"
+    },
+    {
+      "code": "6-Ⅳ-6",
+      "subject": "chinese",
+      "reason": "國文寫作學習表現歸寫作測驗專區，非單選題評量範疇"
+    }
+  ],
+  "downweighted": []
+}

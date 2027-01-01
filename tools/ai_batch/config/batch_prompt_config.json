@@ -1,0 +1,17 @@
+{
+  "examFullName": "台灣國中教育會考（CAP）",
+  "examShortName": "會考",
+  "localeStyleLabel": "繁體中文（台灣國中教育會考用語）",
+  "calculationSubjects": [
+    "math",
+    "nature"
+  ],
+  "subjectDisplayNames": {
+    "chinese": "國文",
+    "english": "英語",
+    "math": "數學",
+    "social": "社會",
+    "nature": "自然"
+  },
+  "styleSampleHeading": "會考風格範例題（僅供模仿語氣與難度，勿抄襲或改寫原題）"
+}

@@ -14,7 +14,7 @@
         114,
         115
       ],
-      "questionCount": 210
+      "questionCount": 220
     },
     {
       "slug": "english",
@@ -29,7 +29,7 @@
         114,
         115
       ],
-      "questionCount": 320
+      "questionCount": 330
     },
     {
       "slug": "math",
@@ -44,7 +44,7 @@
         114,
         115
       ],
-      "questionCount": 135
+      "questionCount": 145
     },
     {
       "slug": "social",
@@ -59,7 +59,7 @@
         114,
         115
       ],
-      "questionCount": 270
+      "questionCount": 280
     },
     {
       "slug": "nature",
@@ -74,7 +74,7 @@
         114,
         115
       ],
-      "questionCount": 250
+      "questionCount": 260
     }
   ]
 }

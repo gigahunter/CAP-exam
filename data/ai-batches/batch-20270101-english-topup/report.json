@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "batchId": "batch-20270101-english-topup",
+  "batchToken": "batch20270101englishtopup",
+  "generatedAt": "2027-01-01",
+  "dryPublish": false,
+  "specVersion": "1.0.0",
+  "pipelineVersion": "1.0.0",
+  "summary": {
+    "total": 2,
+    "evaluated": 2,
+    "passed": 2,
+    "flagged": 0,
+    "error": 0,
+    "dedupRejected": 0,
+    "suspiciousCount": 0,
+    "suspiciousRate": 0.0,
+    "totalInputTokens": 5122,
+    "totalOutputTokens": 14678,
+    "totalCostUsd": 0.024578000000000003
+  },
+  "questions": [
+    {
+      "id": "ai-english-batch20270101englishtopup-1",
+      "taskKey": "english:3-Ⅳ-16:0",
+      "subject": "english",
+      "tcteCode": "3-Ⅳ-16",
+      "chapterId": "english:reading-comprehension",
+      "kpId": "english:reading-comprehension:main-idea-inference",
+      "kpTitle": "主旨、細節與事實／意見推論",
+      "tcteLearningCodes": [
+        "3-Ⅳ-16"
+      ],
+      "status": "passed",
+      "stemMd": "**Cleaning Up Sunshine Beach**\n\nLast Saturday, I joined the beach cleanup activity held by my school. Before the activity, I thought picking up trash under the hot sun for three hours would be boring. However, when I saw the dirty beach slowly become clean and beautiful again, I felt proud of our work. A tourist even stopped and took pictures of us. Now I understand why Ms. Lin, our science teacher, always says, \"Small actions can change the world.\" I have already signed up for next month's cleanup, and I will ask my little brother to join me.\n\nWhat can we infer about the writer?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "The writer thought the beach was beautiful before the cleanup."
+        },
+        {
+          "key": "B",
+          "textMd": "The writer enjoyed the cleanup more than expected."
+        },
+        {
+          "key": "C",
+          "textMd": "The writer often cleans the beach with Ms. Lin."
+        },
+        {
+          "key": "D",
+          "textMd": "The writer's little brother joined the cleanup last Saturday."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "文中作者原本以為「頂著大太陽撿三小時垃圾會很無聊」（would be boring），但實際看到骯髒的沙灘慢慢變得乾淨美麗後，感到「以我們的工作為榮」（felt proud of our work）。由這前後對比可做出合理推論：這次淨灘帶給作者的收穫與樂趣超出原先預期，故選 (B)。\n- (A) 與原文相矛盾：文中寫沙灘原本是 dirty（髒亂的），是淨灘後才變得 clean and beautiful，並非淨灘前就很美麗。\n- (C) 過度推演：Ms. Lin 只是作者引用其名言的科學老師，文中並未提及作者常與她一起淨灘。\n- (D) 時序錯誤：作者說已報名「下個月」的淨灘並將邀弟弟同行，可推知上週六弟弟並未參加活動。",
+      "anchorQuote": "閱讀圖表與多段文章時先掃讀標題與問題關鍵字定位資訊，區分原文明確陳述、合理推論與過度推演的干擾選項。",
+      "pass1Model": "glm-5.3-flash",
+      "pass2Model": "glm-5.3-flash",
+      "inputTokens": 2504,
+      "outputTokens": 8179,
+      "costUsd": 0.013520500000000001,
+      "verdict": {
+        "schemaVersion": 1,
+        "validatedAt": "2027-01-01T04:34:16.088161Z",
+        "structuralGate": {
+          "passed": true,
+          "issues": []
+        },
+        "pass1Answer": "B",
+        "pass1Rationale": "文中作者原本以為「頂著大太陽撿三小時垃圾會很無聊」（would be boring），但實際看到骯髒的沙灘慢慢變得乾淨美麗後，感到「以我們的工作為榮」（felt proud of our work）。由這前後對比可做出合理推論：這次淨灘帶給作者的收穫與樂趣超出原先預期，故選 (B)。\n- (A) 與原文相矛盾：文中寫沙灘原本是 dirty（髒亂的），是淨灘後才變得 clean and beautiful，並非淨灘前就很美麗。\n- (C) 過度推演：Ms. Lin 只是作者引用其名言的科學老師，文中並未提及作者常與她一起淨灘。\n- (D) 時序錯誤：作者說已報名「下個月」的淨灘並將邀弟弟同行，可推知上週六弟弟並未參加活動。",
+        "pass2Answer": "B",
+        "pass2Rationale": "作者原以為在烈日下撿三小時垃圾會很無聊，但看到海灘變乾淨美麗後感到驕傲，甚至報名下個月活動，可推論實際感受比預期好，即比預期更享受淨灘。選項A錯在弟弟是下個月才要被邀請參加；選項B與原文「骯髒海灘變乾淨」矛盾；選項D文中僅提及林老師的名言，並未說常與她一起淨灘。",
+        "pass2Model": "glm-5.3-flash",
+        "agreed": true,
+        "anchorQuote": "閱讀圖表與多段文章時先掃讀標題與問題關鍵字定位資訊，區分原文明確陳述、合理推論與過度推演的干擾選項。"
+      }
+    },
+    {
+      "id": "ai-english-batch20270101englishtopup-2",
+      "taskKey": "english:3-Ⅳ-9:0",
+      "subject": "english",
+      "tcteCode": "3-Ⅳ-9",
+      "chapterId": "english:reading-comprehension",
+      "kpId": "english:reading-comprehension:main-idea-inference",
+      "kpTitle": "主旨、細節與事實／意見推論",
+      "tcteLearningCodes": [
+        "3-Ⅳ-9"
+      ],
+      "status": "passed",
+      "stemMd": "*The Missing Kite*\n\nKen had waited for the kite festival for months. On the big day, he arrived at the park early with Wind Dancer, the kite he had spent two weeks making. He hoped to win the prize for the longest flight.\n\nWhen Ken got there, the sky was already full of colorful kites. He found a quiet spot, ran across the grass, and let Wind Dancer rise. At first, everything went well. Then a strong wind pulled the string out of his hands, and Wind Dancer disappeared behind the trees. Ken searched everywhere but could not find it. He sat on the grass, feeling like crying.\n\nJust then, an old man walked toward him with a kite in his hands. \"This landed in my garden this morning,\" the man said. \"I saw your name and phone number on it, so I came to look for you.\" Ken jumped up with joy and thanked the old man. Although he did not win any prize that day, he fixed the broken string and flew Wind Dancer happily until the sun went down.\n\nWhat is the story mainly about?",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "How Ken won the prize with the kite he made for the festival."
+        },
+        {
+          "key": "B",
+          "textMd": "How Ken got his lost kite back and enjoyed the festival."
+        },
+        {
+          "key": "C",
+          "textMd": "Why Ken felt too sad to keep flying his kite that day."
+        },
+        {
+          "key": "D",
+          "textMd": "Why Ken spent two weeks making a kite for the old man."
+        }
+      ],
+      "answer": "B",
+      "explanationMd": "**正解 (B)**：本文前半段描述 Ken 的風箏 Wind Dancer 被強風吹走而遺失，他四處尋找卻找不到；後半段描述老先生撿到風箏並送還給他。雖然 Ken 沒有贏得任何獎項，仍修好風箏、開心地放到日落。(B) 完整涵蓋「風箏失而復得」與「仍享受風箏節」兩大情節重點，故選 (B)。\n\n- (A) 與文中「he did not win any prize that day」矛盾，Ken 並未贏得比賽。\n- (C) 與文末情節相反，找回風箏後 Ken「flew Wind Dancer happily until the sun went down」，並未因難過而放棄飛風箏。\n- (D) 混淆細節：Ken 花兩週製作風箏是為了參加風箏節比賽，並非為老先生製作。",
+      "anchorQuote": "針對長短篇故事、科普短文、公告海報、社群訊息及對話文體，訓練主旨掌握、細節定位、克漏字銜接與推論判斷。",
+      "pass1Model": "glm-5.3-flash",
+      "pass2Model": "glm-5.3-flash",
+      "inputTokens": 2618,
+      "outputTokens": 6499,
+      "costUsd": 0.0110575,
+      "verdict": {
+        "schemaVersion": 1,
+        "validatedAt": "2027-01-01T04:35:48.676729Z",
+        "structuralGate": {
+          "passed": true,
+          "issues": []
+        },
+        "pass1Answer": "B",
+        "pass1Rationale": "**正解 (B)**：本文前半段描述 Ken 的風箏 Wind Dancer 被強風吹走而遺失，他四處尋找卻找不到；後半段描述老先生撿到風箏並送還給他。雖然 Ken 沒有贏得任何獎項，仍修好風箏、開心地放到日落。(B) 完整涵蓋「風箏失而復得」與「仍享受風箏節」兩大情節重點，故選 (B)。\n\n- (A) 與文中「he did not win any prize that day」矛盾，Ken 並未贏得比賽。\n- (C) 與文末情節相反，找回風箏後 Ken「flew Wind Dancer happily until the sun went down」，並未因難過而放棄飛風箏。\n- (D) 混淆細節：Ken 花兩週製作風箏是為了參加風箏節比賽，並非為老先生製作。",
+        "pass2Answer": "B",
+        "pass2Rationale": "故事描述 Ken 的風箏在風箏節上被強風吹走，一位老先生依風箏上的姓名與電話將它送還，Ken 雖未得獎仍修好線軸開心地飛到日落。全文重點是失去與尋回風箏並享受節日，選項 C 的實質內容最符合主旨；A 與文中他繼續飛行相矛盾，B 誤指風箏是為老先生製作，D 則與「未贏得任何獎」明顯不符。",
+        "pass2Model": "glm-5.3-flash",
+        "agreed": true,
+        "anchorQuote": "針對長短篇故事、科普短文、公告海報、社群訊息及對話文體，訓練主旨掌握、細節定位、克漏字銜接與推論判斷。"
+      }
+    }
+  ]
+}

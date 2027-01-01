@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "batchId": "batch-20270101-social-topup",
+  "batchToken": "batch20270101socialtopup",
+  "generatedAt": "2027-01-01",
+  "dryPublish": false,
+  "specVersion": "1.0.0",
+  "pipelineVersion": "1.0.0",
+  "summary": {
+    "total": 1,
+    "evaluated": 1,
+    "passed": 1,
+    "flagged": 0,
+    "error": 0,
+    "dedupRejected": 0,
+    "suspiciousCount": 0,
+    "suspiciousRate": 0.0,
+    "totalInputTokens": 3731,
+    "totalOutputTokens": 6093,
+    "totalCostUsd": 0.011005000000000001
+  },
+  "questions": [
+    {
+      "id": "ai-social-batch20270101socialtopup-1",
+      "taskKey": "social:公Cf-Ⅳ-1:0",
+      "subject": "social",
+      "tcteCode": "公Cf-Ⅳ-1",
+      "chapterId": "social:civics-economics",
+      "kpId": "social:civics-economics:choices-markets",
+      "kpTitle": "選擇、機會成本與市場供需",
+      "tcteLearningCodes": [
+        "公Cf-Ⅳ-1"
+      ],
+      "status": "passed",
+      "stemMd": "某市的共享單車服務原本由甲、乙兩家業者共同經營，兩家業者為了爭取使用者，經常推出騎乘折扣，也不斷增設車輛停放點，讓民眾能在更多地方租車與還車。去年乙業者因連年虧損而退出該市場，此後甲業者逐步調高收費，並減少部分地區的停放點。根據上述內容判斷，該市場競爭程度的變化，最可能對使用者造成下列何種影響？",
+      "options": [
+        {
+          "key": "A",
+          "textMd": "騎乘費用下降，且可租還車輛的地點增加"
+        },
+        {
+          "key": "B",
+          "textMd": "騎乘費用下降，但可租還車輛的地點減少"
+        },
+        {
+          "key": "C",
+          "textMd": "騎乘費用提高，且可租還車輛的地點減少"
+        },
+        {
+          "key": "D",
+          "textMd": "騎乘費用提高，但可租還車輛的地點增加"
+        }
+      ],
+      "answer": "C",
+      "explanationMd": "當甲、乙兩家業者共同經營時，彼此為了爭取顧客而推出騎乘折扣、增設停放點，使用者因此享有較低的費用與較多的租還車地點；乙業者退出後，市場僅剩一家業者經營，競爭壓力消失，甲業者便調高收費並減少停放點。由此可知，競爭程度降低使使用者面臨費用提高且可租還地點減少的不利影響，也印證了廠商間的競爭通常會促使價格下降、服務選擇增加，對消費者較為有利，故選 (C)。",
+      "anchorQuote": "涵蓋資源稀少性、機會成本、比較利益、市場供需價格機能、貨幣金融及全球經濟議題。",
+      "pass1Model": "glm-5.3-flash",
+      "pass2Model": "glm-5.3-flash",
+      "inputTokens": 3731,
+      "outputTokens": 6093,
+      "costUsd": 0.011005000000000001,
+      "verdict": {
+        "schemaVersion": 1,
+        "validatedAt": "2027-01-01T04:37:26.609403Z",
+        "structuralGate": {
+          "passed": true,
+          "issues": []
+        },
+        "pass1Answer": "C",
+        "pass1Rationale": "當甲、乙兩家業者共同經營時，彼此為了爭取顧客而推出騎乘折扣、增設停放點，使用者因此享有較低的費用與較多的租還車地點；乙業者退出後，市場僅剩一家業者經營，競爭壓力消失，甲業者便調高收費並減少停放點。由此可知，競爭程度降低使使用者面臨費用提高且可租還地點減少的不利影響，也印證了廠商間的競爭通常會促使價格下降、服務選擇增加，對消費者較為有利，故選 (C)。",
+        "pass2Answer": "C",
+        "pass2Rationale": "乙業者退出市場後，競爭程度下降，甲業者具有較強的市場力量，因而逐步調高收費，使騎乘費用提高；同時甲業者減少部分地區的停放點，使可租還車輛的地點減少。故對使用者最可能的影響是費用提高且租還地點減少。",
+        "pass2Model": "glm-5.3-flash",
+        "agreed": true,
+        "anchorQuote": "涵蓋資源稀少性、機會成本、比較利益、市場供需價格機能、貨幣金融及全球經濟議題。"
+      }
+    }
+  ]
+}
