@@ -362,7 +362,7 @@
       "type": "single_choice",
       "chapterId": "math:number-quantity",
       "topicTags": [
-        "math:number-quantity:roots-sequences"
+        "math:number-quantity:integers-ratios"
       ],
       "curriculumEra": "108",
       "stemMd": "某園區想將 20 個無障礙停車位設置在出入口附近，為了符合規定，規劃每個停車位的長度為 600 公分，寬度為 200 公分，並且停車位旁需設置寬度為 150 公分的下車區，相鄰的停車位可以共用下車區。若以圖(五)的方式讓這些停車位相鄰，且兩個相鄰的停車位之間皆有下車區，則圖中的停車位及下車區的總寬度是多少公分？",
@@ -710,7 +710,7 @@
       "type": "single_choice",
       "chapterId": "math:geometry",
       "topicTags": [
-        "math:geometry:similarity-circles"
+        "math:geometry:triangles-parallel"
       ],
       "curriculumEra": "108",
       "stemMd": "圖(十一)是某種螺絲釘上螺紋的示意圖，圖中的虛線皆為水平線或鉛垂線，圖上標示出角度，也標示出水平線間或鉛垂線間的距離。根據圖中的標示，判斷此種螺絲釘的螺紋深度是螺紋間距的多少倍？",

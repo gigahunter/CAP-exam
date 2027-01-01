@@ -936,7 +936,7 @@
       "type": "single_choice",
       "chapterId": "math:geometry",
       "topicTags": [
-        "math:geometry:similarity-circles"
+        "math:geometry:triangles-parallel"
       ],
       "curriculumEra": "108",
       "stemMd": "如圖(十四)，矩形 \\(ABCD\\) 中，\\(\\overline{AB} = 6\\)，\\(\\overline{AD} = 8\\)，且有一點 \\(P\\) 從 \\(B\\) 點沿著 \\(\\overline{BD}\\) 往 \\(D\\) 點移動。若過 \\(P\\) 點作 \\(\\overline{AB}\\) 的垂線交 \\(\\overline{AB}\\) 於 \\(E\\) 點，過 \\(P\\) 點作 \\(\\overline{AD}\\) 的垂線交 \\(\\overline{AD}\\) 於 \\(F\\) 點，則 \\(\\overline{EF}\\) 的長度最小為多少？",

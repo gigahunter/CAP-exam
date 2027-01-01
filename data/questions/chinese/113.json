@@ -539,9 +539,9 @@
       "groupId": null,
       "groupOrder": null,
       "type": "single_choice",
-      "chapterId": "chinese:characters-words",
+      "chapterId": "chinese:syntax-rhetoric",
       "topicTags": [
-        "chinese:characters-words:meanings-idioms"
+        "chinese:syntax-rhetoric:rhetoric-application"
       ],
       "curriculumEra": "108",
       "stemMd": "下列各項比賽優勝的獎牌題辭，何者搭配最恰當？\n\n| | 比賽項目 | 題辭 |\n|---|---|---|\n| (A) | 演說 | 妙筆生花 |\n| (B) | 作文 | 新鶯出谷 |\n| (C) | 書法 | 鐵畫銀鉤 |\n| (D) | 歌唱 | 口若懸河 |",
@@ -909,9 +909,9 @@
       "groupId": null,
       "groupOrder": null,
       "type": "single_choice",
-      "chapterId": "chinese:classical-chinese",
+      "chapterId": "chinese:syntax-rhetoric",
       "topicTags": [
-        "chinese:classical-chinese:prose"
+        "chinese:syntax-rhetoric:rhetoric-application"
       ],
       "curriculumEra": "108",
       "stemMd": "鞠武〈報燕太子丹書〉曰：「臣聞快於意者虧於行，甘於心者傷於性。今太子欲滅悁悁¹ 之恥，除久久之恨，此實臣所當糜軀碎首而不避也。私以為智者不冀僥倖以要功，明者不苟從志以順心。事必成，然後舉；身必安，而後行。故發無失舉之尤，動無蹉跌² 之愧也。太子貴匹夫之勇，信一劍之任，而欲望功，臣以為疏。」關於這段文字的寫作分析，下列敘述何者最恰當？",

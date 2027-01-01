@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "bundleVersion": "2027.01.01.2",
-  "generatedAt": "2027-01-01T06:39:44Z",
+  "bundleVersion": "2027.01.01.3",
+  "generatedAt": "2027-01-01T06:41:55Z",
   "minAppSchemaVersion": 11,
   "subjects": [
     {
@@ -4572,8 +4572,8 @@
       "kind": "questions",
       "subject": "chinese",
       "year": 111,
-      "sha256": "7f95345b6c7d6fd9791a5a8cadfc8ac3c9250fc7564def483e361a6860438ccd",
-      "bytes": 72383
+      "sha256": "6af7903286c852500f8f72af9b6aa2b26ae8f960e17e08c93131309a17cfe699",
+      "bytes": 72394
     },
     "data/questions/chinese/112.json": {
       "kind": "questions",
@@ -4586,8 +4586,8 @@
       "kind": "questions",
       "subject": "chinese",
       "year": 113,
-      "sha256": "63debd48646c64acd6f5137de9fd5509a91d077d209caa762f98d63ca42573fc",
-      "bytes": 71707
+      "sha256": "20f6b3a5284f83e87fd430e1861318a8ddc9695fd8429c2407f724878d0ec5c4",
+      "bytes": 71721
     },
     "data/questions/chinese/114.json": {
       "kind": "questions",
@@ -4615,8 +4615,8 @@
       "kind": "questions",
       "subject": "english",
       "year": 111,
-      "sha256": "80f6dcb5411203d4f8225f597a976252cb291af4aedadf5e28de8e9d13fb5272",
-      "bytes": 100077
+      "sha256": "ba589a1cb4a47605d734220bc0173b8018806b062bf946ff13cf859aee482e6c",
+      "bytes": 100096
     },
     "data/questions/english/112.json": {
       "kind": "questions",
@@ -4636,15 +4636,15 @@
       "kind": "questions",
       "subject": "english",
       "year": 114,
-      "sha256": "ad1f3944b3e1733444ea2ce7c5056cc2e9e5f2b3ce73fb2706bac532a657b993",
-      "bytes": 96186
+      "sha256": "2886f82b41606bdbbd17e4be15d348e0cf9ad2816defa17df3b2e0eee3a658e0",
+      "bytes": 96190
     },
     "data/questions/english/115.json": {
       "kind": "questions",
       "subject": "english",
       "year": 115,
-      "sha256": "97ae747e0f9d8689af3d635d9322f8569c15d47e01a7c53c08336433438a7f59",
-      "bytes": 98606
+      "sha256": "85d4c416710104eda9e2e8ad23d2e9b88daa804a298f0acc65d1c8b78600a62a",
+      "bytes": 98618
     },
     "data/questions/english/ai-supplement.json": {
       "kind": "questions",
@@ -4658,14 +4658,14 @@
       "kind": "questions",
       "subject": "math",
       "year": 111,
-      "sha256": "85673d871a7e7040bbb08ccc8b7a8d14ebe3745f5c109f7ef167293869340010",
+      "sha256": "ba31bd758286e200ee93b5bb6ac7802db2bc65aa077ca5af73437ca12d0dccf4",
       "bytes": 49049
     },
     "data/questions/math/112.json": {
       "kind": "questions",
       "subject": "math",
       "year": 112,
-      "sha256": "208d7b59bfc1763c837b348940bd22da01e79aa1dcf18397b7f85caba4c70e88",
+      "sha256": "309d7a968617ea4fc07171e6926f2057ef551ddaa0a4dd8222c61a9682fff901",
       "bytes": 47967
     },
     "data/questions/math/113.json": {
@@ -4679,15 +4679,15 @@
       "kind": "questions",
       "subject": "math",
       "year": 114,
-      "sha256": "7276499c2eb8bc8c065cb71c64c11924d134476785ca5af475c6f160cab49184",
+      "sha256": "157503d068d05be721edc84180f51c6a1748dbf831f118dd55cd9ef0cc1f8f3f",
       "bytes": 49928
     },
     "data/questions/math/115.json": {
       "kind": "questions",
       "subject": "math",
       "year": 115,
-      "sha256": "34a769db8462191782c5d21db8587ce81d645c0765e1803d01791c01a838973b",
-      "bytes": 50277
+      "sha256": "05042cc640e6317f6e9c53035d0e8bf2f2398676f7f6df1fab6d8ce714e729d8",
+      "bytes": 50269
     },
     "data/questions/math/ai-supplement.json": {
       "kind": "questions",
@@ -4701,8 +4701,8 @@
       "kind": "questions",
       "subject": "nature",
       "year": 111,
-      "sha256": "f334114cd5592c4055da8479c03f5f11d1d10b8f68dd37966f30726856a8985c",
-      "bytes": 90489
+      "sha256": "074fb01e5e2affe728e893fea81159e6ae43766e5dc1bbfc7ff49e3c59c0bedf",
+      "bytes": 90465
     },
     "data/questions/nature/112.json": {
       "kind": "questions",
@@ -4722,15 +4722,15 @@
       "kind": "questions",
       "subject": "nature",
       "year": 114,
-      "sha256": "b36b9039b1eff84a5f685ce9edb3442c2e616480c2ba2dccca699fc3e52a0dff",
-      "bytes": 90884
+      "sha256": "49d04e4f08c7788dcadec8e3cb916f4294c0b70d261c481a58d3cc2fcbd34cdf",
+      "bytes": 90771
     },
     "data/questions/nature/115.json": {
       "kind": "questions",
       "subject": "nature",
       "year": 115,
-      "sha256": "e41b925d1aa08e6e0e144159a7b3b60fbde867958022b02e7d99902424da6a37",
-      "bytes": 89078
+      "sha256": "7f0923112c398e5bcddf0144894951fc12a573c2c68b02703fab3eecd34cd7e7",
+      "bytes": 89094
     },
     "data/questions/nature/ai-supplement.json": {
       "kind": "questions",
@@ -4765,14 +4765,14 @@
       "kind": "questions",
       "subject": "social",
       "year": 114,
-      "sha256": "cb528e4be4fe4e8883caf37383c9b9b9807e31563e53e3706650a329e27d973d",
+      "sha256": "61442a1d44057105342a1c04f3a5d9b6f024f2c510c3f609755dcf4bdf991c9e",
       "bytes": 87736
     },
     "data/questions/social/115.json": {
       "kind": "questions",
       "subject": "social",
       "year": 115,
-      "sha256": "120a4e5122644c5cce1e9fe21c73104b765badfb8e0937010a82b71a2aa70a7f",
+      "sha256": "8e49684aed568b9e29660d900f8347037a27ec4a87d4a5c05c332d847678ee11",
       "bytes": 89033
     },
     "data/questions/social/ai-supplement.json": {

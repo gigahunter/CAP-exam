@@ -465,9 +465,9 @@
       "groupId": null,
       "groupOrder": null,
       "type": "single_choice",
-      "chapterId": "english:vocabulary-usage",
+      "chapterId": "english:grammar-syntax",
       "topicTags": [
-        "english:vocabulary-usage:core-words"
+        "english:grammar-syntax:clauses-connectors"
       ],
       "curriculumEra": "108",
       "stemMd": "You can’t push that door open with only one hand. It’s too heavy. You have to use ______!",
@@ -573,9 +573,9 @@
       "groupId": null,
       "groupOrder": null,
       "type": "single_choice",
-      "chapterId": "english:vocabulary-usage",
+      "chapterId": "english:grammar-syntax",
       "topicTags": [
-        "english:vocabulary-usage:core-words"
+        "english:grammar-syntax:clauses-connectors"
       ],
       "curriculumEra": "108",
       "stemMd": "Ken is going abroad with a woman he met online, though he doesn’t know ______ well.",
@@ -789,9 +789,9 @@
       "groupId": null,
       "groupOrder": null,
       "type": "single_choice",
-      "chapterId": "english:vocabulary-usage",
+      "chapterId": "english:grammar-syntax",
       "topicTags": [
-        "english:vocabulary-usage:core-words"
+        "english:grammar-syntax:clauses-connectors"
       ],
       "curriculumEra": "108",
       "stemMd": "Our dog Lassie hides under the bed every time the moon comes out. She has been ______ for years, but we don’t know why.",

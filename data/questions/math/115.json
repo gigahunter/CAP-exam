@@ -387,9 +387,9 @@
       "groupId": null,
       "groupOrder": null,
       "type": "single_choice",
-      "chapterId": "math:algebra-functions",
+      "chapterId": "math:number-quantity",
       "topicTags": [
-        "math:algebra-functions:linear-inequalities"
+        "math:number-quantity:integers-ratios"
       ],
       "curriculumEra": "108",
       "stemMd": "某書店舉辦優惠活動，購買的書原價合計滿 \\(1100\\) 元折扣 \\(200\\) 元，圖(三)為兄妹兩人的對話情形。\n\n- 哥哥：「我要買的書原價只有 720 元，沒辦法折扣。」\n- 妹妹：「我要買的書原價也不到 1100 元。我們一起買的話，就能折扣 200 元。」\n- 哥哥：「那就一起買吧！依我們要買的書原價的比，來分攤折扣後的總金額。」\n- 妹妹：「這樣的話，哥哥你要分攤 600 元。」\n\n根據圖中的對話計算，妹妹要買的書原價為多少元？",

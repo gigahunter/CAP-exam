@@ -880,9 +880,9 @@
       "groupId": null,
       "groupOrder": null,
       "type": "single_choice",
-      "chapterId": "english:vocabulary-usage",
+      "chapterId": "english:reading-comprehension",
       "topicTags": [
-        "english:vocabulary-usage:core-words"
+        "english:reading-comprehension:main-idea-inference"
       ],
       "curriculumEra": "108",
       "stemMd": "While reading this story, Brad saw the word “trolling” and didn’t know what it meant.\n\n> Josh turned off the screen and sat back. “Why are they trolling me like this?” He didn’t understand. They wanted him to share what he thought about the show, and he did. And now look what he got. In the end, all they wanted was nice words.\n\nHe found several meanings of the word in a dictionary. Which one should Brad choose?",

@@ -946,7 +946,7 @@
       "type": "single_choice",
       "chapterId": "math:geometry",
       "topicTags": [
-        "math:geometry:similarity-circles"
+        "math:geometry:triangles-parallel"
       ],
       "curriculumEra": "108",
       "stemMd": "\\(\\triangle ABC\\) 的邊上有 \\(D\\)、\\(E\\)、\\(F\\) 三點，各點位置如圖(十四)所示。若 \\(\\angle B = \\angle FAC\\)，\\(\\overline{BD} = \\overline{AC}\\)，\\(\\angle BDE = \\angle C\\)，則根據圖中標示的長度，求四邊形 \\(ADEF\\) 與 \\(\\triangle ABC\\) 的面積比為何？",

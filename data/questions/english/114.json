@@ -643,9 +643,9 @@
       "groupId": null,
       "groupOrder": null,
       "type": "single_choice",
-      "chapterId": "english:vocabulary-usage",
+      "chapterId": "english:grammar-syntax",
       "topicTags": [
-        "english:vocabulary-usage:core-words"
+        "english:grammar-syntax:clauses-connectors"
       ],
       "curriculumEra": "108",
       "stemMd": "I guess the rainwater has come in from the kitchen. See? ______ of the windows are closed except the one in the kitchen.",

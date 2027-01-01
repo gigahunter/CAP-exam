@@ -2166,9 +2166,9 @@
       "groupId": "nature-115-g46",
       "groupOrder": 1,
       "type": "single_choice",
-      "chapterId": "nature:inquiry-practice",
+      "chapterId": "nature:physics-mechanics-energy",
       "topicTags": [
-        "nature:inquiry-practice:variables-evidence"
+        "nature:physics-mechanics-energy:motion-forces-work"
       ],
       "curriculumEra": "108",
       "stemMd": "科學家想要觀察水滴以不同的速度，衝擊石英板時的變化情形，若不考慮空氣阻力，則他調整下列哪一項實驗條件最合理？",
