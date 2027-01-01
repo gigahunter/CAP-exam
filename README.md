@@ -13,7 +13,7 @@
 
 1. **試題文字可入倉：** 正試題本與英語聽力題本 PDF 文字依《著作權法》第 9 條第 1 項第 5 款豁免。
 2. **參考答案 PDF 不入倉：** 僅於本機 `tools/.cache_pdfs/` 暫存解析，SHA-256 記於 `tools/key_audit_log.csv`。
-3. **音檔副檔名與 ZIP 不入倉：** 英語聽力音檔屬錄音著作，嚴禁追蹤任何 `.mp3/.wav/.m4a/.aac/.ogg/.wma/.flac/.zip`。
+3. **音檔副檔名與 ZIP 不入倉：** 英語聽力音檔屬錄音著作，git `main` 分支嚴禁追蹤任何 `.mp3/.wav/.m4a/.aac/.ogg/.wma/.flac/.zip`；轉碼後之 `.m4a` 僅託管於公開 GitHub Releases（見 [`NOTICE`](NOTICE) §5 與 [`docs/COLLABORATOR-SOP.md`](docs/COLLABORATOR-SOP.md)）。
 4. **試題說明／分析／疑義釋覆稿不入倉：** 官方報告非豁免標的，亦不得作為詳解複製來源。
 
 ## 已登錄科目代碼（五計分科）

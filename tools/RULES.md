@@ -9,7 +9,7 @@
 1. **四條版權紅線（詳見 `NOTICE`）：**
    - 試題文字（含英語聽力題本 PDF 文字）可入倉。
    - **參考答案 PDF 嚴禁入倉**：僅存於本機 `tools/.cache_pdfs/`，SHA-256 登記於 `tools/key_audit_log.csv`。
-   - **音檔副檔名與 ZIP 嚴禁入倉**：不得追蹤 `.mp3`、`.wav`、`.m4a`、`.aac`、`.ogg`、`.wma`、`.flac` 或 `.zip`。
+   - **音檔副檔名與 ZIP 嚴禁入倉**：git `main` 分支不得追蹤 `.mp3`、`.wav`、`.m4a`、`.aac`、`.ogg`、`.wma`、`.flac` 或 `.zip`；轉碼後之 `.m4a` 僅託管於公開 GitHub Releases（詳見 `NOTICE` §5 與 `docs/COLLABORATOR-SOP.md`）。
    - **試題說明 PDF、試題分析、疑義釋覆稿嚴禁入倉**：官方報告非豁免標的，且不得作為 `explanationMd` 複製來源。
 2. **官方版本政策（D-06）：** 正試題本一律採用官方**最新公告版**作為轉錄依據（疑義釋覆後重新上傳者），釋覆依據記入 `provenance.note`。補考卷 v1 不收錄。
 3. **官方送分題與改題幹題處置（D-30）：**
