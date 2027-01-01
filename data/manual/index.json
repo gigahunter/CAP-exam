@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "chapters": [
+    {
+      "id": "getting-started",
+      "titleZh": "快速開始",
+      "file": "getting-started.md",
+      "order": 1,
+      "targetRoute": "/settings"
+    },
+    {
+      "id": "daily-loop",
+      "titleZh": "每日學習閉環與連續紀錄",
+      "file": "daily-loop.md",
+      "order": 2,
+      "targetRoute": "/today"
+    },
+    {
+      "id": "practice-review",
+      "titleZh": "練題、錯題本與閃卡",
+      "file": "practice-review.md",
+      "order": 3,
+      "targetRoute": "/quiz"
+    },
+    {
+      "id": "listening",
+      "titleZh": "英語聽力練習與離線音檔",
+      "file": "listening.md",
+      "order": 4,
+      "targetRoute": "/quiz"
+    },
+    {
+      "id": "mock-exam",
+      "titleZh": "模擬考與會考等級推估",
+      "file": "mock-exam.md",
+      "order": 5,
+      "targetRoute": "/quiz"
+    },
+    {
+      "id": "writing",
+      "titleZh": "寫作測驗與多稿進步",
+      "file": "writing.md",
+      "order": 6,
+      "targetRoute": "/study/writing"
+    },
+    {
+      "id": "stats-review",
+      "titleZh": "統計與弱點診斷",
+      "file": "stats-review.md",
+      "order": 7,
+      "targetRoute": "/stats"
+    },
+    {
+      "id": "parents-guide",
+      "titleZh": "家長須知",
+      "file": "parents-guide.md",
+      "order": 8,
+      "targetRoute": null
+    },
+    {
+      "id": "faq",
+      "titleZh": "常見問題（FAQ）",
+      "file": "faq.md",
+      "order": 9,
+      "targetRoute": null
+    },
+    {
+      "id": "data-privacy",
+      "titleZh": "資料與隱私",
+      "file": "data-privacy.md",
+      "order": 10,
+      "targetRoute": "/settings"
+    }
+  ]
+}
